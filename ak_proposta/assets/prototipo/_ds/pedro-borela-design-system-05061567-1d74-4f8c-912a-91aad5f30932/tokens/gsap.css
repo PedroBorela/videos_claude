@@ -1,0 +1,9 @@
+/* GSAP Motion Lab (curso_Gsap) — tailwind.config.js + index.css */
+:root{
+--gs-blue-50:#DFDFF0;--gs-blue-75:#DFDFF2;--gs-blue-100:#F0F2FA;--gs-blue-200:#010101;--gs-blue-300:#4FB7DD;
+--gs-violet-300:#5724FF;--gs-yellow-100:#8E983F;--gs-yellow-300:#EDFF66;--gs-loader:#5D3FD3;--gs-black:#000000;--gs-neutral-800:#262626;
+--gs-font-display:"zentry",sans-serif;--gs-font-ui:"general",sans-serif;--gs-font-body:"circular-web",sans-serif;--gs-font-robert:"robert-regular",sans-serif;--gs-font-robert-medium:"robert-medium",sans-serif;
+--gs-border-hsla:1px solid rgba(255,255,255,.2);/* @kind other */
+/* semantic */
+--gs-surface-page:var(--gs-blue-50);--gs-surface-dark:var(--gs-black);--gs-accent:var(--gs-yellow-300);--gs-accent-2:var(--gs-violet-300);
+}

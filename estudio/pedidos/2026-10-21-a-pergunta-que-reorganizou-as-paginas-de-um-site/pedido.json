@@ -1,0 +1,255 @@
+{
+  "titulo": "A pergunta que reorganizou as páginas de um site",
+  "ambiente": "pedroborela",
+  "tipo": "carrossel",
+  "formato": "4:5",
+  "duracao": 30,
+  "duracaoLivre": true,
+  "brief": "Gancho: Como organizar as páginas de um site? Antes de desenhar qualquer coisa, faça esta pergunta ao seu cliente.\n\nLegenda:\nPor onde começar um projeto de site com o cliente? Antes de desenhar qualquer coisa, faça esta pergunta no briefing.\n\nNum projeto meu, o rascunho era só uma lista de páginas. Mudou quando eu perguntei o que o cliente queria que a pessoa fizesse ao abrir o site.\n\nDali em diante, cada página virou um passo até essa ação, e o que não levava a ela saiu ou virou seção.\n\nO resumo está no último slide. Salva para quando for começar o próximo site.\n\nCTA: Salva este post para a próxima vez que for começar um projeto de site com um cliente.\n\nRoteiro: estudio/roteiros/2026-10-21-um-caso-real-do-pedro-a-pergunta-que-mud/ROTEIRO.md",
+  "paleta": "",
+  "estilo": "",
+  "efeitos": [],
+  "trilha": "minha",
+  "sons": [],
+  "voz": "sem",
+  "assets": [],
+  "web": [],
+  "roteiro": {
+    "fonte": "Criar roteiro · 2026-10-21-um-caso-real-do-pedro-a-pergunta-que-mud",
+    "titulo": "A pergunta que reorganizou as páginas de um site",
+    "texto": "Por onde começar um projeto de site com o cliente?\nAntes de desenhar qualquer coisa, faça uma pergunta.\n\nEu começava como quase todo mundo:\numa lista de páginas.\nHome, Sobre, Serviços, Contato.\n\nO começo do projeto não é a lista de páginas.\nÉ uma pergunta no briefing:\n\"Quando alguém abrir o site, o que você quer que essa pessoa faça?\"\n\nA lista de páginas parte do que o cliente tem para mostrar.\nA pergunta parte do que quem visita precisa fazer.\n\nCom a ação definida, cada página vira um passo até ela.\n\nPágina que não leva à ação sai.\nOu vira uma seção dentro de outra.\n\nNo mapa final, mandou a ação.\nA lista de assuntos do cliente se encaixou nela.\n\nPor onde começar:\n1. Pergunte o que a pessoa deve fazer\n2. Ligue cada página a esse passo\n3. Corte ou una o que não leva à ação\n\nSalva para o próximo site.\n@pedroborela.dev",
+    "blocos": [
+      {
+        "tempo": "",
+        "fala": "Por onde começar um projeto de site com o cliente?\nAntes de desenhar qualquer coisa, faça uma pergunta.",
+        "tela": "Gancho"
+      },
+      {
+        "tempo": "",
+        "fala": "Eu começava como quase todo mundo:\numa lista de páginas.\nHome, Sobre, Serviços, Contato.",
+        "tela": "O rascunho"
+      },
+      {
+        "tempo": "",
+        "fala": "O começo do projeto não é a lista de páginas.\nÉ uma pergunta no briefing:\n\"Quando alguém abrir o site, o que você quer que essa pessoa faça?\"",
+        "tela": "O primeiro passo"
+      },
+      {
+        "tempo": "",
+        "fala": "A lista de páginas parte do que o cliente tem para mostrar.\nA pergunta parte do que quem visita precisa fazer.",
+        "tela": "Por que ela funciona"
+      },
+      {
+        "tempo": "",
+        "fala": "Com a ação definida, cada página vira um passo até ela.",
+        "tela": "Páginas viram caminho"
+      },
+      {
+        "tempo": "",
+        "fala": "Página que não leva à ação sai.\nOu vira uma seção dentro de outra.",
+        "tela": "O que sai do mapa"
+      },
+      {
+        "tempo": "",
+        "fala": "No mapa final, mandou a ação.\nA lista de assuntos do cliente se encaixou nela.",
+        "tela": "Do rascunho à versão entregue"
+      },
+      {
+        "tempo": "",
+        "fala": "Por onde começar:\n1. Pergunte o que a pessoa deve fazer\n2. Ligue cada página a esse passo\n3. Corte ou una o que não leva à ação\n\nSalva para o próximo site.\n@pedroborela.dev",
+        "tela": "Resumo para salvar"
+      }
+    ],
+    "palavras": 156,
+    "wpm": 150,
+    "durEstimada": 66
+  },
+  "wpm": 150,
+  "rascunhoId": "u3hk8ktbl",
+  "quadros": [
+    {
+      "cena": 0,
+      "tempo": "",
+      "escolha": "quadro",
+      "copia": "quadros/cena01.png",
+      "extra": ""
+    },
+    {
+      "cena": 1,
+      "tempo": "",
+      "escolha": "quadro",
+      "copia": "quadros/cena02.png",
+      "extra": ""
+    },
+    {
+      "cena": 2,
+      "tempo": "",
+      "escolha": "quadro",
+      "copia": "quadros/cena03.png",
+      "extra": ""
+    },
+    {
+      "cena": 3,
+      "tempo": "",
+      "escolha": "assets",
+      "copia": null,
+      "extra": ""
+    },
+    {
+      "cena": 4,
+      "tempo": "",
+      "escolha": "quadro",
+      "copia": "quadros/cena05.png",
+      "extra": ""
+    },
+    {
+      "cena": 5,
+      "tempo": "",
+      "escolha": "quadro",
+      "copia": "quadros/cena06.png",
+      "extra": ""
+    },
+    {
+      "cena": 6,
+      "tempo": "",
+      "escolha": "quadro",
+      "copia": "quadros/cena07.png",
+      "extra": ""
+    },
+    {
+      "cena": 7,
+      "tempo": "",
+      "escolha": "assets",
+      "copia": null,
+      "extra": ""
+    }
+  ],
+  "rascunho": "u3hk8ktbl",
+  "arquivosMeta": [
+    {
+      "arquivo": "estudio/rascunhos/u3hk8ktbl/assets/a43ea5e4ea1b800865dd27ad2cfcdac4.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/u3hk8ktbl/assets/9828254aae5049ba90656004670b51b4.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/u3hk8ktbl/assets/364eb09d045c5cb07f03c9a562d792af.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/u3hk8ktbl/assets/c7e7dbc5b79f452e82bd22e96bc29ab1.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/u3hk8ktbl/assets/a8653a3d5ad64a09a7bfb17fa901c42d.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/u3hk8ktbl/assets/1620ab5eb41f19866c2c7a4f99834a70.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/u3hk8ktbl/assets/fafb9fd1eb89d80b30b9deda2183886a.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/u3hk8ktbl/assets/175b765d77ab507ed8f3eaa1e2a1e2fd.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/u3hk8ktbl/assets/b85faff13b98ce3b86682aa101da2cf2.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/u3hk8ktbl/assets/e5df676fc9837ef78663455c5490b513.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/u3hk8ktbl/assets/ded22b998730e78f93ebdbd68754e9f7.jpg",
+      "tipo": "assets",
+      "nota": ""
+    }
+  ],
+  "criadoEm": "2026-10-21T14:57:00.242Z",
+  "status": "novo",
+  "anexos": [
+    {
+      "nome": "a43ea5e4ea1b800865dd27ad2cfcdac4.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 29820
+    },
+    {
+      "nome": "9828254aae5049ba90656004670b51b4.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 81714
+    },
+    {
+      "nome": "364eb09d045c5cb07f03c9a562d792af.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 61888
+    },
+    {
+      "nome": "c7e7dbc5b79f452e82bd22e96bc29ab1.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 103256
+    },
+    {
+      "nome": "a8653a3d5ad64a09a7bfb17fa901c42d.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 96459
+    },
+    {
+      "nome": "1620ab5eb41f19866c2c7a4f99834a70.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 55963
+    },
+    {
+      "nome": "fafb9fd1eb89d80b30b9deda2183886a.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 164400
+    },
+    {
+      "nome": "175b765d77ab507ed8f3eaa1e2a1e2fd.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 18657
+    },
+    {
+      "nome": "b85faff13b98ce3b86682aa101da2cf2.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 76537
+    },
+    {
+      "nome": "e5df676fc9837ef78663455c5490b513.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 237403
+    },
+    {
+      "nome": "ded22b998730e78f93ebdbd68754e9f7.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 427915
+    }
+  ]
+}

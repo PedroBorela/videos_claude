@@ -1,0 +1,410 @@
+{
+  "titulo": "Dois negócios iguais. Qual você chamaria?",
+  "ambiente": "pedroborela",
+  "tipo": "reel",
+  "formato": "9:16",
+  "duracao": 30,
+  "duracaoLivre": false,
+  "brief": "Gancho: Tela: “Dois negócios iguais. Qual você chamaria?” Fala: “Vou te mostrar como a apresentação no site muda essa escolha.”\n\nLegenda:\nDois negócios com o mesmo produto e preço. Qual site faria você chamar primeiro?\n\nPensa na primeira tela como a vitrine de uma loja: a pessoa precisa entender o que você oferece e encontrar o caminho para falar com você.\n\nSe ela precisa procurar essas respostas, a escolha fica mais difícil.\n\nSou Pedro Borela, dev full-stack. Crio sites para negócios que querem apresentar melhor o que oferecem e facilitar o primeiro contato. @pedroborela.dev\n\n#sitesparanegocios #designparanegocios #criacaodesites #webdesign\n\nCTA: Comenta SITE que eu te mando um checklist do que mostrar na primeira tela.\n\nRoteiro: estudio/roteiros/2026-10-21-o-diferencial-que-um-site-pode-trazer-pr/ROTEIRO.md",
+  "paleta": "",
+  "estilo": "glass-product",
+  "efeitos": [
+    "thinking-orbs",
+    "trilha-numpy",
+    "legendas-voz",
+    "pull-back-reveal",
+    "glass-type"
+  ],
+  "trilha": "sem",
+  "sons": [
+    "crispy_click",
+    "riser_click",
+    "scitech",
+    "digital_click",
+    "camera_click_ring",
+    "modern_shutter",
+    "confirm",
+    "woosh",
+    "ui_riser",
+    "gears"
+  ],
+  "voz": "anexo",
+  "assets": [
+    "centralizar_div/ref/mao_grid.jpg",
+    "centralizar_div/ref/recortes.jpg",
+    "centralizar_div/ref/comp_check.jpg",
+    "animacaozinha/assets/star_flat.png"
+  ],
+  "web": [],
+  "roteiro": {
+    "fonte": "Criar roteiro · 2026-10-21-o-diferencial-que-um-site-pode-trazer-pr",
+    "titulo": "Dois negócios iguais. Qual você chamaria?",
+    "texto": "Vou te mostrar como a apresentação no site muda essa escolha.\n\nImagina duas lojas com o mesmo produto e o mesmo preço.\n\nNa primeira, você entra e precisa procurar o que ela vende, quanto custa e como pedir.\n\nNa segunda, você bate o olho e já entende tudo isso.\n\nO site funciona como a vitrine da loja: ele ajuda a pessoa a decidir se vale entrar em contato.\n\nEu sou o Pedro Borela. Crio sites que ajudam negócios a mostrar o que oferecem e facilitar o primeiro contato.",
+    "blocos": [
+      {
+        "tempo": "5 s",
+        "fala": "Vou te mostrar como a apresentação no site muda essa escolha.",
+        "tela": "Dois cartões de negócios fictícios, lado a lado. Texto: \"Dois negócios iguais. Qual você chamaria?\""
+      },
+      {
+        "tempo": "4 s",
+        "fala": "Imagina duas lojas com o mesmo produto e o mesmo preço.",
+        "tela": "Os cartões revelam o mesmo produto e o mesmo preço. A câmera enquadra os dois por igual."
+      },
+      {
+        "tempo": "6 s",
+        "fala": "Na primeira, você entra e precisa procurar o que ela vende, quanto custa e como pedir.",
+        "tela": "Um dos cartões vira uma página confusa. O olhar percorre a tela até encontrar o botão de contato."
+      },
+      {
+        "tempo": "5 s",
+        "fala": "Na segunda, você bate o olho e já entende tudo isso.",
+        "tela": "O outro cartão vira uma página clara. Produto, preço e botão de contato entram em sequência e permanecem visíveis."
+      },
+      {
+        "tempo": "6 s",
+        "fala": "O site funciona como a vitrine da loja: ele ajuda a pessoa a decidir se vale entrar em contato.",
+        "tela": "As páginas voltam a aparecer lado a lado. Uma pessoa toca no botão de contato da página clara."
+      },
+      {
+        "tempo": "4 s",
+        "fala": "Eu sou o Pedro Borela. Crio sites que ajudam negócios a mostrar o que oferecem e facilitar o primeiro contato.",
+        "tela": "Seu nome e @pedroborela.dev entram na tela e permanecem até o fim."
+      }
+    ],
+    "palavras": 88,
+    "wpm": 150,
+    "durEstimada": 38
+  },
+  "wpm": 150,
+  "rascunhoId": "oc5tksqpy",
+  "quadros": [
+    {
+      "cena": 0,
+      "tempo": "5 s",
+      "escolha": "quadro",
+      "copia": "quadros/cena01.png",
+      "extra": "use os assets e esses quadros"
+    },
+    {
+      "cena": 1,
+      "tempo": "4 s",
+      "escolha": "quadro",
+      "copia": "quadros/cena02.png",
+      "extra": "use os assets e esses quadros"
+    },
+    {
+      "cena": 2,
+      "tempo": "6 s",
+      "escolha": "quadro",
+      "copia": "quadros/cena03.png",
+      "extra": "use os assets e esses quadros"
+    },
+    {
+      "cena": 3,
+      "tempo": "5 s",
+      "escolha": "quadro",
+      "copia": "quadros/cena04.png",
+      "extra": "use os assets e esses quadros"
+    },
+    {
+      "cena": 4,
+      "tempo": "6 s",
+      "escolha": "quadro",
+      "copia": "quadros/cena05.png",
+      "extra": "use os assets e esses quadros"
+    },
+    {
+      "cena": 5,
+      "tempo": "4 s",
+      "escolha": "assets",
+      "copia": null,
+      "extra": ""
+    }
+  ],
+  "rascunho": "oc5tksqpy",
+  "arquivosMeta": [
+    {
+      "arquivo": "estudio/rascunhos/oc5tksqpy/voz/voz_Dois-negocios-iguais-Qual-voce_013258.webm",
+      "tipo": "voz",
+      "nota": "voz · fala 1 · 0:03"
+    },
+    {
+      "arquivo": "estudio/rascunhos/oc5tksqpy/voz/voz_Dois-negocios-iguais-Qual-voce_013306.webm",
+      "tipo": "voz",
+      "nota": "voz · fala 2 · 0:03"
+    },
+    {
+      "arquivo": "estudio/rascunhos/oc5tksqpy/voz/voz_Dois-negocios-iguais-Qual-voce_013313.webm",
+      "tipo": "voz",
+      "nota": "voz · fala 3 · 0:04"
+    },
+    {
+      "arquivo": "estudio/rascunhos/oc5tksqpy/voz/voz_Dois-negocios-iguais-Qual-voce_013319.webm",
+      "tipo": "voz",
+      "nota": "voz · fala 4 · 0:03"
+    },
+    {
+      "arquivo": "estudio/rascunhos/oc5tksqpy/voz/voz_Dois-negocios-iguais-Qual-voce_013327.webm",
+      "tipo": "voz",
+      "nota": "voz · fala 5 · 0:05"
+    },
+    {
+      "arquivo": "estudio/rascunhos/oc5tksqpy/voz/voz_Dois-negocios-iguais-Qual-voce_013344.webm",
+      "tipo": "voz",
+      "nota": "voz · fala 6 · 0:04"
+    },
+    {
+      "arquivo": "estudio/rascunhos/oc5tksqpy/assets/684c8862a92bc8d3b662340bcd5899f2.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/oc5tksqpy/assets/4cc29149d259e37cb33034bd61eb83d3.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/oc5tksqpy/assets/9b0d17bcba18ed01104db547746ce27f.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/oc5tksqpy/assets/5213612e8e4fe6449beea4e087272490.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/oc5tksqpy/assets/cb5f89a91b6c7d15cdc981d642514d9d.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/oc5tksqpy/assets/03f538cd1749103482af254dcfb04713.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/oc5tksqpy/assets/2531fde0f48871a1476a12d1b4ae310b.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/oc5tksqpy/assets/7ac3efbcaedbf4c7be7250a139cc7978.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/oc5tksqpy/assets/140507928f7405b0d3c930a3046013bb.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/oc5tksqpy/assets/efd6dc3e5a8392453c105d33324bb746.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/oc5tksqpy/assets/200d105f5a2fbf90fdecdccc8f1fe825.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/oc5tksqpy/assets/ea5fd4b756192ebb858629b1e285421f.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/oc5tksqpy/assets/b3ac3b0ef2297002ad28a75edff1e1d4.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/oc5tksqpy/assets/649180d3a43433915708e86a4733b9a4.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/oc5tksqpy/assets/502ca38f11741508b983858048cf9f06.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/oc5tksqpy/assets/bae0715e2f70bdbd1af1431461dec987.jpg",
+      "tipo": "assets",
+      "nota": ""
+    }
+  ],
+  "criadoEm": "2026-10-21T04:51:28.335Z",
+  "status": "novo",
+  "anexos": [
+    {
+      "nome": "voz_Dois-negocios-iguais-Qual-voce_013258.webm",
+      "tipo": "voz",
+      "nota": "voz · fala 1 · 0:03",
+      "tamanho": 86969,
+      "take": {
+        "de": 0,
+        "ate": 0,
+        "video": false,
+        "dur": "0:03"
+      }
+    },
+    {
+      "nome": "voz_Dois-negocios-iguais-Qual-voce_013306.webm",
+      "tipo": "voz",
+      "nota": "voz · fala 2 · 0:03",
+      "tamanho": 82631,
+      "take": {
+        "de": 1,
+        "ate": 1,
+        "video": false,
+        "dur": "0:03"
+      }
+    },
+    {
+      "nome": "voz_Dois-negocios-iguais-Qual-voce_013313.webm",
+      "tipo": "voz",
+      "nota": "voz · fala 3 · 0:04",
+      "tamanho": 113013,
+      "take": {
+        "de": 2,
+        "ate": 2,
+        "video": false,
+        "dur": "0:04"
+      }
+    },
+    {
+      "nome": "voz_Dois-negocios-iguais-Qual-voce_013319.webm",
+      "tipo": "voz",
+      "nota": "voz · fala 4 · 0:03",
+      "tamanho": 73939,
+      "take": {
+        "de": 3,
+        "ate": 3,
+        "video": false,
+        "dur": "0:03"
+      }
+    },
+    {
+      "nome": "voz_Dois-negocios-iguais-Qual-voce_013327.webm",
+      "tipo": "voz",
+      "nota": "voz · fala 5 · 0:05",
+      "tamanho": 126043,
+      "take": {
+        "de": 4,
+        "ate": 4,
+        "video": false,
+        "dur": "0:05"
+      }
+    },
+    {
+      "nome": "voz_Dois-negocios-iguais-Qual-voce_013344.webm",
+      "tipo": "voz",
+      "nota": "voz · fala 6 · 0:04",
+      "tamanho": 99999,
+      "take": {
+        "de": 5,
+        "ate": 5,
+        "video": false,
+        "dur": "0:04"
+      }
+    },
+    {
+      "nome": "684c8862a92bc8d3b662340bcd5899f2.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 147854
+    },
+    {
+      "nome": "4cc29149d259e37cb33034bd61eb83d3.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 100398
+    },
+    {
+      "nome": "9b0d17bcba18ed01104db547746ce27f.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 163318
+    },
+    {
+      "nome": "5213612e8e4fe6449beea4e087272490.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 550481
+    },
+    {
+      "nome": "cb5f89a91b6c7d15cdc981d642514d9d.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 75899
+    },
+    {
+      "nome": "03f538cd1749103482af254dcfb04713.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 119640
+    },
+    {
+      "nome": "2531fde0f48871a1476a12d1b4ae310b.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 191775
+    },
+    {
+      "nome": "7ac3efbcaedbf4c7be7250a139cc7978.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 37023
+    },
+    {
+      "nome": "140507928f7405b0d3c930a3046013bb.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 127357
+    },
+    {
+      "nome": "efd6dc3e5a8392453c105d33324bb746.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 121505
+    },
+    {
+      "nome": "200d105f5a2fbf90fdecdccc8f1fe825.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 16805
+    },
+    {
+      "nome": "ea5fd4b756192ebb858629b1e285421f.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 62603
+    },
+    {
+      "nome": "b3ac3b0ef2297002ad28a75edff1e1d4.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 105043
+    },
+    {
+      "nome": "649180d3a43433915708e86a4733b9a4.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 43698
+    },
+    {
+      "nome": "502ca38f11741508b983858048cf9f06.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 45253
+    },
+    {
+      "nome": "bae0715e2f70bdbd1af1431461dec987.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 273279
+    }
+  ]
+}

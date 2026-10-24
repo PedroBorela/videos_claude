@@ -1,0 +1,639 @@
+{
+  "id": "2026-10-21-como-escolher-flores-para-presentear-alg",
+  "titulo": "Um buquê a partir de 3 pistas",
+  "ambiente": "naturezaflores",
+  "status": "producao",
+  "criadoEm": "2026-10-21T22:08:41.004Z",
+  "atualizadoEm": "2026-10-21T22:26:57.120Z",
+  "briefing": {
+    "assunto": "Como escolher flores para presentear alguém quando você não sabe quais são as favoritas dela.",
+    "formato": "reel",
+    "fonteTexto": "Tema: Como escolher flores para presentear alguém quando você não sabe quais são as favoritas dela.\nÂngulo: Montagem de um presente a partir de três pistas sobre quem vai receber.\nGancho sugerido: ela gosta de cores suaves, tem pouco espaço em casa e adora plantas. O que você daria?\nFormato: Reel · objetivo: compartilhamentos\nPor que funciona: Resolve uma dúvida comum de quem quer presentear e mostra, com as mãos trabalhando, como cada pista orienta a escolha.\nBaseado em: Seleção de flores e folhagens no vídeo de @novaeradosbuques, com a razão de cada troca explicada durante a montagem. (análise de @novaeradosbuques: https://www.instagram.com/p/Defhg03xPqT/)"
+  },
+  "perguntas": null,
+  "ganchos": [
+    {
+      "texto": "Cores suaves, pouco espaço e amor por plantas. Que flores você escolheria?",
+      "formula": "IG9",
+      "porque": "As três pistas criam uma pergunta concreta no primeiro instante; a montagem entrega a resposta visualmente.",
+      "objetivo": "shares"
+    },
+    {
+      "texto": "Você não sabe a flor favorita dela. Comece por estas 3 pistas.",
+      "formula": "IG9",
+      "porque": "Parte de uma dúvida comum e promete um critério simples que cabe em um Reel curto.",
+      "objetivo": "shares"
+    },
+    {
+      "texto": "Ela gosta de plantas, mas mora num espaço pequeno. Olha o arranjo que eu montaria.",
+      "formula": "IG10",
+      "porque": "Antecipa o resultado e abre espaço para explicar cada escolha enquanto o presente toma forma.",
+      "objetivo": "saves"
+    }
+  ],
+  "ganchoEscolhido": 1,
+  "blocos": [],
+  "slides": [
+    {
+      "titulo": "Não sabe a flor favorita dela?",
+      "texto": "Comece por 3 pistas sobre quem vai receber.",
+      "nota": "Capa com flores e folhagens separadas sobre a bancada."
+    },
+    {
+      "titulo": "1. Quais cores ela costuma escolher?",
+      "texto": "Se ela gosta de cores suaves, comece por flores em tons claros.",
+      "nota": "Mostre as mãos escolhendo as flores para um único arranjo."
+    },
+    {
+      "titulo": "2. Quanto espaço ela tem?",
+      "texto": "Se mora num lugar pequeno, monte um arranjo compacto que caiba numa mesa.",
+      "nota": "Mostre as hastes sendo cortadas e reunidas."
+    },
+    {
+      "titulo": "3. Ela gosta de plantas?",
+      "texto": "Inclua algumas folhagens entre as flores, sem aumentar muito o volume.",
+      "nota": "Mostre poucas folhas entrando no mesmo arranjo."
+    },
+    {
+      "titulo": "E o papel de presente?",
+      "texto": "Escolha um papel que combine com as cores e deixe as flores aparecerem.",
+      "nota": "Mostre o arranjo antes e depois de envolver com papel liso."
+    },
+    {
+      "titulo": "As pistas ajudam a começar",
+      "texto": "A escolha final depende do gosto de quem vai receber.",
+      "nota": "Foto do presente pronto, com as flores visíveis."
+    }
+  ],
+  "legenda": "Não sabe qual é a flor favorita dela? Observe o que você já conhece sobre ela: as cores que usa, o espaço que tem em casa e se gosta de plantas.\n\nEssas pistas ajudam a montar um arranjo com a cara de quem vai receber. Até o papel de presente entra na escolha: ele pode acompanhar as flores sem escondê-las.\n\nManda pra quem sempre fica em dúvida na hora de presentear com flores.\n\n#buquepersonalizado #arranjocomfolhagens #dicasdefloricultura #presentearcomflores",
+  "cta": "Manda pra quem sempre fica em dúvida na hora de presentear com flores.",
+  "hashtags": [
+    {
+      "tag": "#buquepersonalizado",
+      "tamanho": "nicho"
+    },
+    {
+      "tag": "#arranjocomfolhagens",
+      "tamanho": "nicho"
+    },
+    {
+      "tag": "#dicasdefloricultura",
+      "tamanho": "medio"
+    },
+    {
+      "tag": "#presentearcomflores",
+      "tamanho": "medio"
+    }
+  ],
+  "auditoria": {
+    "correcoes": [
+      {
+        "antes": "“3 pistas para escolher flores”",
+        "depois": "\"3 pistas para escolher flores\"",
+        "regra": "Usar aspas retas no texto."
+      },
+      {
+        "antes": "Comenta PISTAS que eu te mando esse guia de 3 passos.",
+        "depois": "Comenta PISTAS que eu te mando as 3 pistas para escolher.",
+        "regra": "Manter o CTA pedido sem prometer um guia separado do conteúdo mostrado."
+      }
+    ],
+    "nota": 9
+  },
+  "conversa": [
+    {
+      "quem": "ia",
+      "texto": "Pedro, abre com as três pistas e monta um arranjo pequeno em cerca de 30 segundos. A cada flor ou folhagem, explica qual pista guiou a escolha. Fecha com o presente pronto e uma pergunta sobre o que a pessoa escolheria.",
+      "etapa": "referencias",
+      "em": "2026-10-21T22:09:25.639Z"
+    },
+    {
+      "quem": "ia",
+      "texto": "Pedro, os três ganchos cabem na abertura do Reel e levam à montagem de um único presente.",
+      "etapa": "ganchos",
+      "em": "2026-10-21T22:10:10.135Z"
+    },
+    {
+      "quem": "ia",
+      "texto": "Pedro, o roteiro monta um único arranjo em 30 segundos, com cada escolha ligada a uma pista sobre quem vai receber.",
+      "etapa": "roteiro",
+      "em": "2026-10-21T22:12:21.665Z"
+    },
+    {
+      "quem": "ia",
+      "texto": "Pedro, o roteiro já estava direto e concreto. Ajustei só as aspas e o CTA.",
+      "etapa": "auditoria",
+      "em": "2026-10-21T22:12:38.189Z"
+    },
+    {
+      "quem": "pedro",
+      "texto": "altere o cta pois nao tenho manychat",
+      "etapa": "ajuste",
+      "alvo": "tudo",
+      "em": "2026-10-21T22:14:13.375Z"
+    },
+    {
+      "quem": "ia",
+      "texto": "Pedro, ajustei o CTA para envio manual por mensagem, sem depender do Manychat.",
+      "etapa": "ajuste",
+      "em": "2026-10-21T22:14:25.355Z"
+    },
+    {
+      "quem": "pedro",
+      "texto": "não peça pra comentar uma palavra especifica",
+      "etapa": "ajuste",
+      "alvo": "tudo",
+      "em": "2026-10-21T22:15:42.809Z"
+    },
+    {
+      "quem": "ia",
+      "texto": "",
+      "etapa": "ajuste",
+      "em": "2026-10-21T22:15:52.435Z"
+    },
+    {
+      "quem": "pedro",
+      "texto": "altere o roteiro pra um carrossel",
+      "etapa": "ajuste",
+      "alvo": "tudo",
+      "em": "2026-10-21T22:26:26.046Z"
+    },
+    {
+      "quem": "ia",
+      "texto": "Pedro, adaptei a montagem para um carrossel com uma decisão por slide.",
+      "etapa": "ajuste",
+      "em": "2026-10-21T22:26:37.583Z"
+    }
+  ],
+  "origem": {
+    "videoia": "Defhg03xPqT"
+  },
+  "contexto": {
+    "comentariosDe": "novaeradosbuques",
+    "reels": [
+      "https://www.instagram.com/p/Defhg03xPqT/"
+    ]
+  },
+  "rev": 24,
+  "insightsRef": {
+    "aprendizados": [
+      "O melhor formato para este assunto é mostrar as mãos montando um único presente, com cada escolha ligada a uma das três pistas sobre quem vai receber.",
+      "O gancho pode começar com as três pistas e uma pergunta nos primeiros 1 a 3 segundos; a montagem precisa mostrar a resposta.",
+      "Um Reel de cerca de 30 segundos comporta três decisões claras: cor suave, tamanho adequado ao espaço e folhagem para quem gosta de plantas.",
+      "Os comentários mostram que gosto é pessoal: o que alguém chama de brega, outra pessoa acha clássico. Explique a escolha sem tratar uma flor como universalmente bonita ou feia.",
+      "A embalagem muda a percepção do presente. Mostre o arranjo pronto com papel discreto, sem deixar a apresentação esconder as flores."
+    ],
+    "ganchos": [
+      {
+        "texto": "Cores suaves, pouco espaço e amor por plantas. Que flores você escolheria?",
+        "formula": "IG9",
+        "porque": "As três pistas criam uma pergunta concreta no primeiro instante; a montagem entrega a resposta visualmente.",
+        "objetivo": "shares"
+      },
+      {
+        "texto": "Você não sabe a flor favorita dela. Comece por estas 3 pistas.",
+        "formula": "IG9",
+        "porque": "Parte de uma dúvida comum e promete um critério simples que cabe em um Reel curto.",
+        "objetivo": "shares"
+      },
+      {
+        "texto": "Ela gosta de plantas, mas mora num espaço pequeno. Olha o arranjo que eu montaria.",
+        "formula": "IG10",
+        "porque": "Antecipa o resultado e abre espaço para explicar cada escolha enquanto o presente toma forma.",
+        "objetivo": "saves"
+      }
+    ],
+    "perguntas": [
+      "Como escolher flores sem saber quais são as favoritas da pessoa?",
+      "Que pistas sobre alguém ajudam a montar um buquê?",
+      "O que dar para quem gosta de plantas, mas tem pouco espaço em casa?",
+      "Como escolher uma embalagem que combine com as flores?",
+      "Dá para incluir folhagens sem deixar o arranjo grande demais?"
+    ],
+    "palavras": [
+      "cores suaves",
+      "pouco espaço",
+      "plantas",
+      "flores",
+      "folhagens",
+      "arranjo",
+      "buquê",
+      "papel de presente",
+      "presentear"
+    ],
+    "evitar": [
+      "Copiar o pedido de comentário por palavra-chave para entrar em lives: ele era uma oferta da referência, não uma dúvida sobre flores.",
+      "Usar o Reel de 121,8 segundos como meta de duração para uma ideia que cabe em cerca de 30 segundos.",
+      "Dizer que uma flor ou um estilo é feio ou brega como se fosse consenso.",
+      "Inventar preço, economia ou resultado para dar força ao gancho.",
+      "Prometer que as três pistas garantem agradar qualquer pessoa."
+    ],
+    "em": "2026-10-21T22:09:25.639Z"
+  },
+  "versoes": [
+    {
+      "em": "2026-10-21T22:12:21.665Z",
+      "antesDe": "roteiro",
+      "titulo": "Como escolher flores para presentear alguém quando você não sabe quais são as favoritas de",
+      "perguntas": null,
+      "briefingOk": null,
+      "ganchos": [
+        {
+          "texto": "Cores suaves, pouco espaço e amor por plantas. Que flores você escolheria?",
+          "formula": "IG9",
+          "porque": "As três pistas criam uma pergunta concreta no primeiro instante; a montagem entrega a resposta visualmente.",
+          "objetivo": "shares"
+        },
+        {
+          "texto": "Você não sabe a flor favorita dela. Comece por estas 3 pistas.",
+          "formula": "IG9",
+          "porque": "Parte de uma dúvida comum e promete um critério simples que cabe em um Reel curto.",
+          "objetivo": "shares"
+        },
+        {
+          "texto": "Ela gosta de plantas, mas mora num espaço pequeno. Olha o arranjo que eu montaria.",
+          "formula": "IG10",
+          "porque": "Antecipa o resultado e abre espaço para explicar cada escolha enquanto o presente toma forma.",
+          "objetivo": "saves"
+        }
+      ],
+      "ganchoEscolhido": 1,
+      "blocos": [],
+      "slides": [],
+      "legenda": "",
+      "cta": "",
+      "hashtags": [],
+      "auditoria": null
+    },
+    {
+      "em": "2026-10-21T22:12:38.188Z",
+      "antesDe": "auditoria",
+      "titulo": "Um buquê a partir de 3 pistas",
+      "perguntas": null,
+      "briefingOk": null,
+      "ganchos": [
+        {
+          "texto": "Cores suaves, pouco espaço e amor por plantas. Que flores você escolheria?",
+          "formula": "IG9",
+          "porque": "As três pistas criam uma pergunta concreta no primeiro instante; a montagem entrega a resposta visualmente.",
+          "objetivo": "shares"
+        },
+        {
+          "texto": "Você não sabe a flor favorita dela. Comece por estas 3 pistas.",
+          "formula": "IG9",
+          "porque": "Parte de uma dúvida comum e promete um critério simples que cabe em um Reel curto.",
+          "objetivo": "shares"
+        },
+        {
+          "texto": "Ela gosta de plantas, mas mora num espaço pequeno. Olha o arranjo que eu montaria.",
+          "formula": "IG10",
+          "porque": "Antecipa o resultado e abre espaço para explicar cada escolha enquanto o presente toma forma.",
+          "objetivo": "saves"
+        }
+      ],
+      "ganchoEscolhido": 1,
+      "blocos": [
+        {
+          "fala": "Você não sabe a flor favorita dela. Comece por estas 3 pistas.",
+          "naTela": "Mãos sobre uma bancada vazia. Surge: “3 pistas para escolher flores”.",
+          "seg": 4
+        },
+        {
+          "fala": "Ela gosta de cores suaves? Eu começo por flores em tons claros.",
+          "naTela": "As mãos escolhem flores claras. Texto: “1. Cores suaves”.",
+          "seg": 5
+        },
+        {
+          "fala": "Tem pouco espaço em casa? Faço um arranjo pequeno, fácil de apoiar numa mesa.",
+          "naTela": "As hastes são cortadas e reunidas num arranjo compacto. Texto: “2. Pouco espaço”.",
+          "seg": 6
+        },
+        {
+          "fala": "E, se ela adora plantas, coloco algumas folhagens sem aumentar muito o volume.",
+          "naTela": "Entram poucas folhas entre as flores. Texto: “3. Gosta de plantas”.",
+          "seg": 6
+        },
+        {
+          "fala": "Pra fechar, um papel discreto que deixa as flores aparecerem.",
+          "naTela": "As mãos envolvem o arranjo com papel liso e mostram o presente pronto. Texto: “Deixe as flores aparecerem”.",
+          "seg": 5
+        },
+        {
+          "fala": "São pistas para começar a escolha. O gosto dela é que vale.",
+          "naTela": "Close no arranjo pronto. Texto: “Observe a pessoa que vai receber”.",
+          "seg": 4
+        }
+      ],
+      "slides": [],
+      "legenda": "Não sabe a flor favorita dela? Comece pelo que você já sabe sobre ela.\n\nCores suaves ajudam a escolher a paleta. Pouco espaço pede um arranjo compacto. Se ela gosta de plantas, algumas folhagens podem entrar sem aumentar o buquê.\n\nNa embalagem, prefira um papel que deixe as flores aparecerem. O gosto de quem recebe é o que guia a escolha.\n\nComenta PISTAS que eu te mando esse guia de 3 passos.\n\n#buquepersonalizado #arranjocomfolhagens #dicasdefloricultura #presentearcomflores",
+      "cta": "Comenta PISTAS que eu te mando esse guia de 3 passos.",
+      "hashtags": [
+        {
+          "tag": "#buquepersonalizado",
+          "tamanho": "nicho"
+        },
+        {
+          "tag": "#arranjocomfolhagens",
+          "tamanho": "nicho"
+        },
+        {
+          "tag": "#dicasdefloricultura",
+          "tamanho": "medio"
+        },
+        {
+          "tag": "#presentearcomflores",
+          "tamanho": "medio"
+        }
+      ],
+      "auditoria": null
+    },
+    {
+      "em": "2026-10-21T22:14:25.355Z",
+      "antesDe": "ajuste",
+      "titulo": "Um buquê a partir de 3 pistas",
+      "perguntas": null,
+      "briefingOk": null,
+      "ganchos": [
+        {
+          "texto": "Cores suaves, pouco espaço e amor por plantas. Que flores você escolheria?",
+          "formula": "IG9",
+          "porque": "As três pistas criam uma pergunta concreta no primeiro instante; a montagem entrega a resposta visualmente.",
+          "objetivo": "shares"
+        },
+        {
+          "texto": "Você não sabe a flor favorita dela. Comece por estas 3 pistas.",
+          "formula": "IG9",
+          "porque": "Parte de uma dúvida comum e promete um critério simples que cabe em um Reel curto.",
+          "objetivo": "shares"
+        },
+        {
+          "texto": "Ela gosta de plantas, mas mora num espaço pequeno. Olha o arranjo que eu montaria.",
+          "formula": "IG10",
+          "porque": "Antecipa o resultado e abre espaço para explicar cada escolha enquanto o presente toma forma.",
+          "objetivo": "saves"
+        }
+      ],
+      "ganchoEscolhido": 1,
+      "blocos": [
+        {
+          "fala": "Você não sabe a flor favorita dela. Comece por estas 3 pistas.",
+          "naTela": "Mãos sobre uma bancada vazia. Surge: \"3 pistas para escolher flores\".",
+          "seg": 4
+        },
+        {
+          "fala": "Ela gosta de cores suaves? Eu começo por flores em tons claros.",
+          "naTela": "As mãos escolhem flores claras. Texto: \"1. Cores suaves\".",
+          "seg": 5
+        },
+        {
+          "fala": "Tem pouco espaço em casa? Faço um arranjo pequeno, fácil de apoiar numa mesa.",
+          "naTela": "As hastes são cortadas e reunidas num arranjo compacto. Texto: \"2. Pouco espaço\".",
+          "seg": 6
+        },
+        {
+          "fala": "E, se ela adora plantas, coloco algumas folhagens sem aumentar muito o volume.",
+          "naTela": "Entram poucas folhas entre as flores. Texto: \"3. Gosta de plantas\".",
+          "seg": 6
+        },
+        {
+          "fala": "Pra fechar, um papel discreto que deixa as flores aparecerem.",
+          "naTela": "As mãos envolvem o arranjo com papel liso e mostram o presente pronto. Texto: \"Deixe as flores aparecerem\".",
+          "seg": 5
+        },
+        {
+          "fala": "São pistas para começar a escolha. O gosto dela é que vale.",
+          "naTela": "Close no arranjo pronto. Texto: \"Observe a pessoa que vai receber\".",
+          "seg": 4
+        }
+      ],
+      "slides": [],
+      "legenda": "Não sabe a flor favorita dela? Comece pelo que você já sabe sobre ela.\n\nCores suaves ajudam a escolher a paleta. Pouco espaço pede um arranjo compacto. Se ela gosta de plantas, algumas folhagens podem entrar sem aumentar o buquê.\n\nNa embalagem, prefira um papel que deixe as flores aparecerem. O gosto de quem recebe é o que guia a escolha.\n\nComenta PISTAS que eu te mando as 3 pistas para escolher.\n\n#buquepersonalizado #arranjocomfolhagens #dicasdefloricultura #presentearcomflores",
+      "cta": "Comenta PISTAS que eu te mando esse guia de 3 passos.",
+      "hashtags": [
+        {
+          "tag": "#buquepersonalizado",
+          "tamanho": "nicho"
+        },
+        {
+          "tag": "#arranjocomfolhagens",
+          "tamanho": "nicho"
+        },
+        {
+          "tag": "#dicasdefloricultura",
+          "tamanho": "medio"
+        },
+        {
+          "tag": "#presentearcomflores",
+          "tamanho": "medio"
+        }
+      ],
+      "auditoria": {
+        "correcoes": [
+          {
+            "antes": "“3 pistas para escolher flores”",
+            "depois": "\"3 pistas para escolher flores\"",
+            "regra": "Usar aspas retas no texto."
+          },
+          {
+            "antes": "Comenta PISTAS que eu te mando esse guia de 3 passos.",
+            "depois": "Comenta PISTAS que eu te mando as 3 pistas para escolher.",
+            "regra": "Manter o CTA pedido sem prometer um guia separado do conteúdo mostrado."
+          }
+        ],
+        "nota": 9
+      }
+    },
+    {
+      "em": "2026-10-21T22:15:52.435Z",
+      "antesDe": "ajuste",
+      "titulo": "Um buquê a partir de 3 pistas",
+      "perguntas": null,
+      "briefingOk": null,
+      "ganchos": [
+        {
+          "texto": "Cores suaves, pouco espaço e amor por plantas. Que flores você escolheria?",
+          "formula": "IG9",
+          "porque": "As três pistas criam uma pergunta concreta no primeiro instante; a montagem entrega a resposta visualmente.",
+          "objetivo": "shares"
+        },
+        {
+          "texto": "Você não sabe a flor favorita dela. Comece por estas 3 pistas.",
+          "formula": "IG9",
+          "porque": "Parte de uma dúvida comum e promete um critério simples que cabe em um Reel curto.",
+          "objetivo": "shares"
+        },
+        {
+          "texto": "Ela gosta de plantas, mas mora num espaço pequeno. Olha o arranjo que eu montaria.",
+          "formula": "IG10",
+          "porque": "Antecipa o resultado e abre espaço para explicar cada escolha enquanto o presente toma forma.",
+          "objetivo": "saves"
+        }
+      ],
+      "ganchoEscolhido": 1,
+      "blocos": [
+        {
+          "fala": "Você não sabe a flor favorita dela. Comece por estas 3 pistas.",
+          "naTela": "Mãos sobre uma bancada vazia. Surge: \"3 pistas para escolher flores\".",
+          "seg": 4
+        },
+        {
+          "fala": "Ela gosta de cores suaves? Eu começo por flores em tons claros.",
+          "naTela": "As mãos escolhem flores claras. Texto: \"1. Cores suaves\".",
+          "seg": 5
+        },
+        {
+          "fala": "Tem pouco espaço em casa? Faço um arranjo pequeno, fácil de apoiar numa mesa.",
+          "naTela": "As hastes são cortadas e reunidas num arranjo compacto. Texto: \"2. Pouco espaço\".",
+          "seg": 6
+        },
+        {
+          "fala": "E, se ela adora plantas, coloco algumas folhagens sem aumentar muito o volume.",
+          "naTela": "Entram poucas folhas entre as flores. Texto: \"3. Gosta de plantas\".",
+          "seg": 6
+        },
+        {
+          "fala": "Pra fechar, um papel discreto que deixa as flores aparecerem.",
+          "naTela": "As mãos envolvem o arranjo com papel liso e mostram o presente pronto. Texto: \"Deixe as flores aparecerem\".",
+          "seg": 5
+        },
+        {
+          "fala": "São pistas para começar a escolha. O gosto dela é que vale.",
+          "naTela": "Close no arranjo pronto. Texto: \"Observe a pessoa que vai receber\".",
+          "seg": 4
+        }
+      ],
+      "slides": [],
+      "legenda": "Não sabe a flor favorita dela? Comece pelo que você já sabe sobre ela.\n\nCores suaves ajudam a escolher a paleta. Pouco espaço pede um arranjo compacto. Se ela gosta de plantas, algumas folhagens podem entrar sem aumentar o buquê.\n\nNa embalagem, prefira um papel que deixe as flores aparecerem. O gosto de quem recebe é o que guia a escolha.\n\nComenta PISTAS que eu te mando por mensagem as 3 perguntas para começar a escolha.\n\n#buquepersonalizado #arranjocomfolhagens #dicasdefloricultura #presentearcomflores",
+      "cta": "Comenta PISTAS que eu te mando por mensagem as 3 perguntas para começar a escolha.",
+      "hashtags": [
+        {
+          "tag": "#buquepersonalizado",
+          "tamanho": "nicho"
+        },
+        {
+          "tag": "#arranjocomfolhagens",
+          "tamanho": "nicho"
+        },
+        {
+          "tag": "#dicasdefloricultura",
+          "tamanho": "medio"
+        },
+        {
+          "tag": "#presentearcomflores",
+          "tamanho": "medio"
+        }
+      ],
+      "auditoria": {
+        "correcoes": [
+          {
+            "antes": "“3 pistas para escolher flores”",
+            "depois": "\"3 pistas para escolher flores\"",
+            "regra": "Usar aspas retas no texto."
+          },
+          {
+            "antes": "Comenta PISTAS que eu te mando esse guia de 3 passos.",
+            "depois": "Comenta PISTAS que eu te mando as 3 pistas para escolher.",
+            "regra": "Manter o CTA pedido sem prometer um guia separado do conteúdo mostrado."
+          }
+        ],
+        "nota": 9
+      }
+    },
+    {
+      "em": "2026-10-21T22:26:37.583Z",
+      "antesDe": "ajuste",
+      "titulo": "Um buquê a partir de 3 pistas",
+      "perguntas": null,
+      "briefingOk": null,
+      "ganchos": [
+        {
+          "texto": "Cores suaves, pouco espaço e amor por plantas. Que flores você escolheria?",
+          "formula": "IG9",
+          "porque": "As três pistas criam uma pergunta concreta no primeiro instante; a montagem entrega a resposta visualmente.",
+          "objetivo": "shares"
+        },
+        {
+          "texto": "Você não sabe a flor favorita dela. Comece por estas 3 pistas.",
+          "formula": "IG9",
+          "porque": "Parte de uma dúvida comum e promete um critério simples que cabe em um Reel curto.",
+          "objetivo": "shares"
+        },
+        {
+          "texto": "Ela gosta de plantas, mas mora num espaço pequeno. Olha o arranjo que eu montaria.",
+          "formula": "IG10",
+          "porque": "Antecipa o resultado e abre espaço para explicar cada escolha enquanto o presente toma forma.",
+          "objetivo": "saves"
+        }
+      ],
+      "ganchoEscolhido": 1,
+      "blocos": [
+        {
+          "fala": "Você não sabe a flor favorita dela. Comece por estas 3 pistas.",
+          "naTela": "Mãos sobre uma bancada vazia. Surge: \"3 pistas para escolher flores\".",
+          "seg": 4
+        },
+        {
+          "fala": "Ela gosta de cores suaves? Eu começo por flores em tons claros.",
+          "naTela": "As mãos escolhem flores claras. Texto: \"1. Cores suaves\".",
+          "seg": 5
+        },
+        {
+          "fala": "Tem pouco espaço em casa? Faço um arranjo pequeno, fácil de apoiar numa mesa.",
+          "naTela": "As hastes são cortadas e reunidas num arranjo compacto. Texto: \"2. Pouco espaço\".",
+          "seg": 6
+        },
+        {
+          "fala": "E, se ela adora plantas, coloco algumas folhagens sem aumentar muito o volume.",
+          "naTela": "Entram poucas folhas entre as flores. Texto: \"3. Gosta de plantas\".",
+          "seg": 6
+        },
+        {
+          "fala": "Pra fechar, um papel discreto que deixa as flores aparecerem.",
+          "naTela": "As mãos envolvem o arranjo com papel liso e mostram o presente pronto. Texto: \"Deixe as flores aparecerem\".",
+          "seg": 5
+        },
+        {
+          "fala": "São pistas para começar a escolha. O gosto dela é que vale.",
+          "naTela": "Close no arranjo pronto. Texto: \"Observe a pessoa que vai receber\".",
+          "seg": 4
+        }
+      ],
+      "slides": [],
+      "legenda": "Não sabe a flor favorita dela? Comece pelo que você já sabe sobre ela.\n\nCores suaves ajudam a escolher a paleta. Pouco espaço pede um arranjo compacto. Se ela gosta de plantas, algumas folhagens podem entrar sem aumentar o buquê.\n\nNa embalagem, prefira um papel que deixe as flores aparecerem. O gosto de quem recebe é o que guia a escolha.\n\nManda pra quem sempre fica em dúvida na hora de presentear com flores.\n\n#buquepersonalizado #arranjocomfolhagens #dicasdefloricultura #presentearcomflores",
+      "cta": "Manda pra quem sempre fica em dúvida na hora de presentear com flores.",
+      "hashtags": [
+        {
+          "tag": "#buquepersonalizado",
+          "tamanho": "nicho"
+        },
+        {
+          "tag": "#arranjocomfolhagens",
+          "tamanho": "nicho"
+        },
+        {
+          "tag": "#dicasdefloricultura",
+          "tamanho": "medio"
+        },
+        {
+          "tag": "#presentearcomflores",
+          "tamanho": "medio"
+        }
+      ],
+      "auditoria": {
+        "correcoes": [
+          {
+            "antes": "“3 pistas para escolher flores”",
+            "depois": "\"3 pistas para escolher flores\"",
+            "regra": "Usar aspas retas no texto."
+          },
+          {
+            "antes": "Comenta PISTAS que eu te mando esse guia de 3 passos.",
+            "depois": "Comenta PISTAS que eu te mando as 3 pistas para escolher.",
+            "regra": "Manter o CTA pedido sem prometer um guia separado do conteúdo mostrado."
+          }
+        ],
+        "nota": 9
+      }
+    }
+  ]
+}

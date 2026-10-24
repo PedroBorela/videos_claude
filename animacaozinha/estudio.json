@@ -1,0 +1,29 @@
+{
+  "w": 1080,
+  "h": 1920,
+  "fps": 60,
+  "dur": 20,
+  "pagina": "index.html",
+  "audio": "out/score.wav",
+  "seletor": "",
+  "controles": {
+    "nomeDesigner": { "tipo": "texto", "rotulo": "Nome no balão (abertura e fim)", "valor": "Designer", "trecho": "0–1,8 s · 18,6–20 s" },
+    "falaDesigner": { "tipo": "texto", "rotulo": "Abertura · pedido do designer", "valor": "faz só uma animaçãozinha?", "trecho": "0–3,6 s" },
+    "legenda1": { "tipo": "texto", "rotulo": "Legenda · linha 1", "valor": "O DEV,", "trecho": "1,8–3,6 s" },
+    "legenda2": { "tipo": "texto", "rotulo": "Legenda · linha 2 (cor de destaque)", "valor": "3 SEMANAS", "trecho": "2,0–3,6 s" },
+    "legenda3": { "tipo": "texto", "rotulo": "Legenda · linha 3", "valor": "DEPOIS:", "trecho": "2,3–3,6 s" },
+    "anelEstrela": { "tipo": "texto", "rotulo": "Anel de texto em volta da estrela", "valor": "MOTION · 3D · WEB · DADOS · ", "trecho": "4,1–5,5 s" },
+    "anelGlobo": { "tipo": "texto", "rotulo": "Anel de texto do globo", "valor": "DO WEBHOOK AO PAINEL · ", "trecho": "6,5–9,1 s · 16,4–18,2 s" },
+    "fogo1": { "tipo": "texto", "rotulo": "Fogo · palavra de trás", "valor": "FULL", "trecho": "9,3–10,9 s" },
+    "fogo2": { "tipo": "texto", "rotulo": "Fogo · palavra da frente (destaque)", "valor": "STACK", "trecho": "9,5–10,9 s" },
+    "cubo": { "tipo": "texto", "rotulo": "Cubo · 4 palavras separadas por vírgula", "valor": "SITES,3D,DADOS,MOTION", "trecho": "10,9–12,7 s" },
+    "fimTitulo": { "tipo": "texto", "rotulo": "Fim · título (montado pelas partículas)", "valor": "pedroborela.dev", "trecho": "18,2–20 s" },
+    "fimLinha": { "tipo": "texto", "rotulo": "Fim · linha de status", "valor": "Agenda aberta para novos projetos", "trecho": "18,4–20 s" },
+    "falaFinal": { "tipo": "texto", "rotulo": "Fim · última fala do designer", "valor": "amei! só muda a cor?", "trecho": "18,6–20 s" },
+    "trocaCor": { "tipo": "booleano", "rotulo": "Fim · piada da troca de cor (verde → rosa)", "valor": true, "trecho": "19,3–20 s" },
+    "corDestaque": { "tipo": "cor", "rotulo": "Cor de destaque (estrela, globo, textos)", "valor": "#2EF56B", "trecho": "filme todo" },
+    "corTroca": { "tipo": "cor", "rotulo": "Cor da troca no final", "valor": "#FF4FB8", "trecho": "19,3–20 s" },
+    "corStatus": { "tipo": "cor", "rotulo": "Bolinha de status", "valor": "#22C55E", "trecho": "18,4–20 s" },
+    "corFundo": { "tipo": "cor", "rotulo": "Fundo do espaço", "valor": "#030504", "trecho": "filme todo" }
+  }
+}

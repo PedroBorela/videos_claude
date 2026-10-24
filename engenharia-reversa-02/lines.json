@@ -1,0 +1,17 @@
+[
+ { "id": "L1a", "gap": 0.25, "keys": ["13", "anos", "60", "milhões"], "text": "Eu fui atrás de entender como o Subway Surfers, mesmo 13 anos depois, ainda faz mais de 60 milhões de dólares por ano." },
+ { "id": "L1b", "gap": 0.45, "keys": ["engenharia", "reversa,", "muda", "você."], "text": "Segundo uma análise de engenharia reversa, o motivo é que o próprio jogo muda de acordo com a forma de ganhar dinheiro com você." },
+ { "id": "L2a", "gap": 0.2, "keys": ["regras", "158"], "text": "Pelo que essa análise mostra, o jogo roda um mecanismo de regras em cima do perfil do jogador, com até 158 informações:" },
+ { "id": "L2b", "gap": 0.45, "keys": ["pagou,", "gastou,", "anúncio", "jogos"], "text": "se você já pagou, quanto gastou, quantas horas faz desde o último anúncio e até se tem outros jogos da empresa instalados." },
+ { "id": "L3a", "gap": 0.25, "keys": ["preço", "anúncios,", "melhorias", "velocidade"], "text": "Essas regras definem o preço da loja, os anúncios, quais melhorias aparecem e quando, e até a velocidade máxima das corridas." },
+ { "id": "L3b", "gap": 0.45, "keys": ["JSON,", "servidor."], "text": "E elas chegam como arquivos JSON, baixados do servidor." },
+ { "id": "L4a", "gap": 0.25, "keys": ["qualquer", "momento."], "text": "Isso pode ser alterado para qualquer jogador, a qualquer momento." },
+ { "id": "L4b", "gap": 0.2, "keys": ["112"], "text": "Segundo o autor da análise, são 112 versões em teste agora," },
+ { "id": "L4c", "gap": 0.45, "keys": ["receita", "variante"], "text": "e cada anúncio que você vê é registrado com a receita e a variante do experimento." },
+ { "id": "L5a", "gap": 0.2, "keys": ["hoverboard", "três", "vezes"], "text": "Por exemplo: dependendo da variante, o mesmo hoverboard pode custar até três vezes mais moedas" },
+ { "id": "L5b", "gap": 0.35, "keys": ["perder", "anúncio."], "text": "e ainda perder a opção de pagar assistindo anúncio." },
+ { "id": "L5c", "gap": 0.3, "keys": ["conheceu."], "text": "Ou seja, não é só o jogo que você conheceu." },
+ { "id": "L5d", "gap": 0.45, "keys": ["anos,", "milhões", "cem", "versões"], "text": "Ele foi ajustado por anos, com milhões de jogadores e mais de cem versões ao mesmo tempo." },
+ { "id": "L6a", "gap": 0.35, "keys": ["tirar", "você."], "text": "Tudo para descobrir quanto o jogo consegue tirar de você." },
+ { "id": "L6b", "gap": 2.6, "keys": ["comentários"], "text": "Me conta nos comentários o que você quer ver a seguir." }
+]

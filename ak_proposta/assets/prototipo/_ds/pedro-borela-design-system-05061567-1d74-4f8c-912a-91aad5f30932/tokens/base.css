@@ -1,0 +1,9 @@
+/* Shared foundations across every Pedro Borela surface (Tailwind scale as used in all repos) */
+:root{
+--space-0-5:2px;--space-1:4px;--space-1-5:6px;--space-2:8px;--space-2-5:10px;--space-3:12px;--space-3-5:14px;--space-4:16px;--space-5:20px;--space-6:24px;--space-7:28px;--space-8:32px;--space-10:40px;--space-12:48px;--space-16:64px;--space-20:80px;--space-24:96px;--space-28:112px;--space-32:128px;--space-44:176px;
+--radius-sm:2px;--radius-md:6px;--radius-lg:8px;--radius-xl:12px;--radius-2xl:16px;--radius-3xl:24px;--radius-full:9999px;
+--text-xs:12px;--text-sm:14px;--text-base:16px;--text-lg:18px;--text-xl:20px;--text-2xl:24px;--text-3xl:30px;--text-4xl:36px;--text-5xl:48px;--text-6xl:60px;--text-7xl:72px;--text-8xl:96px;--text-9xl:128px;
+--shadow-sm:0 1px 2px 0 rgba(0,0,0,.05);--shadow-md:0 4px 6px -1px rgba(0,0,0,.1),0 2px 4px -2px rgba(0,0,0,.1);--shadow-lg:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1);--shadow-xl:0 20px 25px -5px rgba(0,0,0,.1),0 8px 10px -6px rgba(0,0,0,.1);--shadow-2xl:0 25px 50px -12px rgba(0,0,0,.25);
+--ease-out:cubic-bezier(0,0,.2,1);/* @kind other */--ease-in-out:cubic-bezier(.4,0,.2,1);/* @kind other */--ease-expo-out:cubic-bezier(.16,1,.3,1);/* @kind other */--ease-nav-underline:cubic-bezier(.65,.05,.36,1);/* @kind other */--ease-tooltip:cubic-bezier(.2,.8,.2,1);/* @kind other */
+--dur-fast:150ms;/* @kind other */--dur-base:200ms;/* @kind other */--dur-med:300ms;/* @kind other */--dur-slow:500ms;/* @kind other */--dur-reveal:600ms;/* @kind other */--dur-reveal-long:700ms;/* @kind other */
+}

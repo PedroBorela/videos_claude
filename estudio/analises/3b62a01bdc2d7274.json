@@ -1,0 +1,230 @@
+{
+  "plano": {
+    "titulo": "Duas falhas críticas no PHP: o que aconteceu",
+    "resumo": "Duas vulnerabilidades críticas no PHP levaram organizações a atualizar sistemas e, em alguns casos, a tirar serviços do ar preventivamente. O vídeo explica o risco sem tratar uma possibilidade de ataque como invasão confirmada. CTA: se você administra um sistema em PHP, confira os avisos oficiais e as atualizações aplicáveis.",
+    "idioma": "pt-BR",
+    "duracao": 110,
+    "falas": [
+      {
+        "inicio": 0,
+        "fim": 13,
+        "texto": "Duas falhas críticas no PHP, identificadas com ajuda de inteligência artificial, podem permitir a execução de código em servidores vulneráveis sem senha."
+      },
+      {
+        "inicio": 13,
+        "fim": 22,
+        "texto": "Na prática, isso pode abrir caminho para acesso indevido, roubo de informações e instalação de programas maliciosos."
+      },
+      {
+        "inicio": 22,
+        "fim": 39,
+        "texto": "O PHP é uma linguagem usada para fazer sites e aplicativos funcionarem. Por isso, uma falha nessa base merece atenção de quem mantém serviços na internet."
+      },
+      {
+        "inicio": 39,
+        "fim": 54,
+        "texto": "O impacto potencial é grande porque muitos sites dependem de PHP. Mas estar em PHP, por si só, não significa que um site foi invadido."
+      },
+      {
+        "inicio": 54,
+        "fim": 76,
+        "texto": "Segundo o alerta do CERT-EU, uma das falhas recebeu nota 9,2 de gravidade, numa escala até 10. A equipe de segurança do PHP publicou correções em 21 de outubro de 2026. A orientação é verificar as versões afetadas e atualizar os sistemas."
+      },
+      {
+        "inicio": 76,
+        "fim": 95,
+        "texto": "Na Holanda, o governo informou que alguns sites foram retirados do ar por precaução. Foi uma medida preventiva enquanto as equipes avaliavam e aplicavam as correções."
+      },
+      {
+        "inicio": 95,
+        "fim": 110,
+        "texto": "Se você administra um serviço em PHP, confira os avisos oficiais, identifique a versão em uso e aplique a atualização indicada. Os links das fontes ficam na legenda."
+      }
+    ],
+    "cenas": [
+      {
+        "inicio": 0,
+        "fim": 13,
+        "titulo": "O alerta",
+        "fala": "Duas falhas críticas no PHP, identificadas com ajuda de inteligência artificial, podem permitir a execução de código em servidores vulneráveis sem senha.",
+        "naTela": "Em 9:16, a frase “2 falhas críticas no PHP” entra em blocos tipográficos. Um servidor desenhado em linhas se abre para mostrar um fluxo de código abstrato. Destacar “podem” para preservar a condição.",
+        "efeitos": [
+          "swiss-grid",
+          "hairline",
+          "legendas-voz"
+        ],
+        "assets": [
+          {
+            "descricao": "Servidor, fluxo de código e tipografia feitos em HTML/canvas",
+            "acao": "criar"
+          }
+        ],
+        "transicao": "Corte no acento da última palavra."
+      },
+      {
+        "inicio": 13,
+        "fim": 22,
+        "titulo": "Risco potencial",
+        "fala": "Na prática, isso pode abrir caminho para acesso indevido, roubo de informações e instalação de programas maliciosos.",
+        "naTela": "Três cartões abstratos surgem em sequência: acesso, dados e software malicioso. Setas animadas mostram possibilidades, sem representar um ataque real.",
+        "efeitos": [
+          "checklist",
+          "hud-holograma",
+          "legendas-voz"
+        ],
+        "assets": [
+          {
+            "descricao": "Cartões e ícones abstratos de riscos",
+            "acao": "criar"
+          }
+        ],
+        "transicao": "A grade dos cartões se transforma na estrutura de um site."
+      },
+      {
+        "inicio": 22,
+        "fim": 39,
+        "titulo": "O que é PHP",
+        "fala": "O PHP é uma linguagem usada para fazer sites e aplicativos funcionarem. Por isso, uma falha nessa base merece atenção de quem mantém serviços na internet.",
+        "naTela": "Um diorama isométrico mostra navegador, servidor e banco de dados. O pedido sai do navegador, passa pelo servidor e volta como página pronta.",
+        "efeitos": [
+          "iso-engine",
+          "legendas-voz"
+        ],
+        "assets": [
+          {
+            "descricao": "Diorama genérico da arquitetura de um site",
+            "acao": "criar"
+          }
+        ],
+        "transicao": "A câmera recua e revela vários sites genéricos."
+      },
+      {
+        "inicio": 39,
+        "fim": 54,
+        "titulo": "Escala sem exagero",
+        "fala": "O impacto potencial é grande porque muitos sites dependem de PHP. Mas estar em PHP, por si só, não significa que um site foi invadido.",
+        "naTela": "Uma matriz de páginas genéricas se multiplica. A palavra “potencial” permanece fixa; um selo “invasão confirmada” não aparece. Nenhuma marca ou site real é mostrado.",
+        "efeitos": [
+          "swiss-grid",
+          "legendas-voz"
+        ],
+        "assets": [
+          {
+            "descricao": "Matriz de páginas fictícias",
+            "acao": "criar"
+          }
+        ],
+        "transicao": "Varredura de luz revela o cartão de dados."
+      },
+      {
+        "inicio": 54,
+        "fim": 76,
+        "titulo": "Gravidade e correção",
+        "fala": "Segundo o alerta do CERT-EU, uma das falhas recebeu nota 9,2 de gravidade, numa escala até 10. A equipe de segurança do PHP publicou correções em 21 de outubro de 2026. A orientação é verificar as versões afetadas e atualizar os sistemas.",
+        "naTela": "Cartão editorial com “9,2/10 — uma das falhas”, data “21 OUT 2026” e sequência visual “verificar versão → consultar aviso → atualizar”. Atribuição “Fonte: CERT-EU / equipe de segurança do PHP” fica legível.",
+        "efeitos": [
+          "swiss-grid",
+          "light-sweep",
+          "checklist",
+          "legendas-voz"
+        ],
+        "assets": [
+          {
+            "descricao": "Cartão de dados e fluxo de atualização",
+            "acao": "criar"
+          }
+        ],
+        "transicao": "Corte para mapa simplificado."
+      },
+      {
+        "inicio": 76,
+        "fim": 95,
+        "titulo": "Medida preventiva",
+        "fala": "Na Holanda, o governo informou que alguns sites foram retirados do ar por precaução. Foi uma medida preventiva enquanto as equipes avaliavam e aplicavam as correções.",
+        "naTela": "Mapa vetorial simplificado destaca a Holanda. Pequenos cartões de sites genéricos escurecem e recebem o rótulo “pausa preventiva”. A fonte governamental aparece no rodapé.",
+        "efeitos": [
+          "hairline",
+          "swiss-grid",
+          "legendas-voz"
+        ],
+        "assets": [
+          {
+            "descricao": "Mapa e cartões de sites fictícios desenhados em código",
+            "acao": "criar"
+          }
+        ],
+        "transicao": "Os cartões se reorganizam como uma lista de ações."
+      },
+      {
+        "inicio": 95,
+        "fim": 110,
+        "titulo": "O que fazer",
+        "fala": "Se você administra um serviço em PHP, confira os avisos oficiais, identifique a versão em uso e aplique a atualização indicada. Os links das fontes ficam na legenda.",
+        "naTela": "Checklist marca, no ritmo da voz: “Avisos oficiais”, “Versão em uso”, “Atualização aplicável”. Fecha com @borelacoding e “Fontes na legenda”.",
+        "efeitos": [
+          "checklist",
+          "legendas-voz"
+        ],
+        "assets": [
+          {
+            "descricao": "Checklist, créditos e encerramento da marca pessoal",
+            "acao": "criar"
+          }
+        ],
+        "transicao": "Fade curto para preto."
+      }
+    ],
+    "precisa": [
+      {
+        "item": "Gravar a narração em português",
+        "quem": "voce",
+        "tipo": "gravar",
+        "detalhe": "Gravar as sete falas na ordem; os tempos seguem os blocos do documento e serão refinados após o alinhamento da voz."
+      },
+      {
+        "item": "Confirmar a versão final dos avisos antes da publicação",
+        "quem": "claude",
+        "tipo": "verificar",
+        "detalhe": "Conferir versões afetadas, correções e eventuais atualizações nos avisos do PHP e do CERT-EU."
+      },
+      {
+        "item": "Criar o vídeo vertical e sincronizar legendas",
+        "quem": "claude",
+        "tipo": "criar",
+        "detalhe": "Composição 1080×1920 em HTML/canvas, renderizada quadro a quadro, com margens seguras para a interface do Instagram."
+      },
+      {
+        "item": "Criar trilha e mixar SFX discretos",
+        "quem": "claude",
+        "tipo": "criar",
+        "detalhe": "Trilha ambiente sintetizada, abaixo da voz; cliques leves apenas nas mudanças de informação."
+      },
+      {
+        "item": "Incluir links das fontes na legenda",
+        "quem": "voce",
+        "tipo": "criar",
+        "detalhe": "CERT-EU: https://cert.europa.eu/publications/security-advisories/2026-018/ ; ENISA: https://www.enisa.europa.eu/news/joint-statement-on-critical-php-vulnerabilities ; governo holandês: https://www.rijksoverheid.nl/actueel/nieuws/2026/10/21/aantal-websites-rijksoverheid-preventief-offline-na-kwetsbaarheden-php"
+      }
+    ],
+    "riscos": [
+      "O documento reúne duas notícias diferentes: PHP em português e Railway em inglês. Este plano usa a pauta em português, conforme a regra fornecida; a notícia da Railway exige um vídeo separado.",
+      "A nota 9,2 foi atribuída a uma das falhas no aviso do CERT-EU. Evitar dizer que ambas receberam essa nota sem confirmação.",
+      "As consequências descritas são possibilidades técnicas; não apresentá-las como ataques ou vazamentos confirmados.",
+      "Revalidar os avisos oficiais perto da publicação, pois orientações de segurança podem mudar.",
+      "Não usar telejornais, marcas, logos, capturas ou gameplay de terceiros sem licença. As telas propostas são ilustrações originais."
+    ],
+    "perguntas": [],
+    "estilo": "swiss-motion",
+    "trilha": "ambiente",
+    "sfx": [
+      "digital_click",
+      "open_ui",
+      "confirm"
+    ]
+  },
+  "nome": "texto colado",
+  "criadoEm": "2026-10-23T03:51:22.990Z",
+  "modelo": "gpt-6-sol",
+  "segundos": 55,
+  "custo": null
+}

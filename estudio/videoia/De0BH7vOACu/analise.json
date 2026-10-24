@@ -1,0 +1,167 @@
+{
+  "versao": 1,
+  "id": "De0BH7vOACu",
+  "projeto": "pedroborela",
+  "fonte": {
+    "id": "De0BH7vOACu",
+    "tipo": "referencia",
+    "audioUrl": "https://instagram.frtm1-2.fna.fbcdn.net/o1/v/t2/f2/m78/AQNQzlahGKXM36egRVs2wwBbzN-Ch03xBRx_RQDNUBxMf0Z2Q5ssvrqN0EuMy6gz1Mu7ejd0pwK4xSPn9M8IsIONZAE9r2_5TT4fvG8.mp4?_nc_cat=104&_nc_oc=AdqU5w2dCKVHoPUWKSfrISPd1JP0nMiL_rBQlYQcSR9hrahho6tNQ-wJKrS-6kOVlAA&_nc_sid=9ca052&_nc_ht=instagram.frtm1-2.fna.fbcdn.net&_nc_ohc=K_RCsjsG6_kQ7kNvwHe3Vmv&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmMyLUMzLmRhc2hfbG5faGVhYWNfdmJyM19hdWRpbyIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoyMDQ1ODUyNDg5NDUwNzMyLCJhc3NldF9hZ2VfZGF5cyI6MSwidmlfdXNlY2FzZV9pZCI6MTA4MjcsImR1cmF0aW9uX3MiOjEwLCJiaXRyYXRlIjo1ODMwMCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=95llrzLOF1ReZCguODzelQ&_nc_ss=7a20f&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQPcRnxe8kFMexyGTwZu1PHiQ4GGdCJVf1DunYOrGv6KKQ&oe=6ADDCE21",
+    "url": "https://www.instagram.com/p/De0BH7vOACu/",
+    "titulo": "PHP vulnerabilities, a critical GitLab flaw, an AI-powered hacking tool, and a compromised LiteLLM package — multiple cybersecurity incidents have raised alarms",
+    "legenda": "PHP vulnerabilities, a critical GitLab flaw, an AI-powered hacking tool, and a compromised LiteLLM package — multiple cybersecurity incidents have raised alarms.\n\nReports also point to exposed customer records, compromised servers, and weaknesses in digital certificate security.\n\nSome authorities have urged affected organizations to patch vulnerable systems or take them offline until they’re secured.\n\nWith millions of websites and developers potentially affected, these incidents show how quickly a single vulnerability or compromised software package can create widespread risks.\n\n⚠️ The details and impact vary by incident, so each claim should be checked against official advisories and security reports.\n#ai #ainews #php",
+    "data": "2026-10-22",
+    "views": 3759453,
+    "curtidas": 120443,
+    "comentarios": 867,
+    "dono": "neural_node",
+    "musica": "Original audio — neural_node"
+  },
+  "video": "estudio/videoia/De0BH7vOACu/video.mp4",
+  "dur": 10.15,
+  "cortes": [],
+  "transcricao": {
+    "idioma": "en",
+    "certeza": 0.514,
+    "segmentos": []
+  },
+  "dinamica": {
+    "dur": 10.2,
+    "cortes": 0,
+    "cortesPorMin": 0,
+    "planoMedio": 10.2,
+    "planoMaisLongo": 10.2,
+    "primeiroCorte": null,
+    "palavras": 0,
+    "palavrasPorMin": null,
+    "primeiraFala": null,
+    "fala": 0
+  },
+  "cenas": [
+    {
+      "n": 1,
+      "inicio": 0,
+      "fim": 3.38,
+      "corte": true,
+      "quadro": 1.69,
+      "arquivo": "estudio/videoia/De0BH7vOACu/quadros/c01.jpg",
+      "titulo": "Primeiros alertas",
+      "naTela": "Manchete branca sobre fundo preto; abaixo, mapa-múndi vermelho escuro com poucos pontos destacados e contador em 2 hits.",
+      "textoNaTela": "“7 MAJOR CYBERSECURITY ALERTS IN 48 HOURS.”; “48 HOURS OF HACKS”; “2 HITS”.",
+      "funcao": "Define tema, escala e janela de tempo; inicia a progressão numérica.",
+      "tecnica": "Composição vertical em camadas; tipografia de alto contraste, mapa como painel central e elementos animados dentro do mesmo plano.",
+      "fala": ""
+    },
+    {
+      "n": 2,
+      "inicio": 3.38,
+      "fim": 6.77,
+      "corte": false,
+      "quadro": 5.07,
+      "arquivo": "estudio/videoia/De0BH7vOACu/quadros/c02.jpg",
+      "titulo": "Mapa se enche",
+      "naTela": "A manchete permanece. Surgem mais marcadores, bandeiras e caixas de alerta nos Estados Unidos, Europa e Ásia; contador em 8 hits.",
+      "textoNaTela": "“8 HITS”; etiquetas de incidentes, incluindo “SBI: 3.07B RECORDS LEAKED” e “CERT KEY WAS…”.",
+      "funcao": "Amplia a percepção de alcance e mantém a curiosidade com novos pontos para ler.",
+      "tecnica": "Continuação do plano, sem corte; entradas sucessivas de ícones, chamadas e atualização do contador.",
+      "fala": ""
+    },
+    {
+      "n": 3,
+      "inicio": 6.77,
+      "fim": 10.15,
+      "corte": false,
+      "quadro": 8.46,
+      "arquivo": "estudio/videoia/De0BH7vOACu/quadros/c03.jpg",
+      "titulo": "Acúmulo final",
+      "naTela": "Mapa com ainda mais pontos e chamadas na Europa e na Ásia; contador em 13 hits. Manchete e identidade seguem fixas.",
+      "textoNaTela": "“13 HITS”; “GOV SITES TAKEN DOWN”; “NORTH KOREA HACKERS”.",
+      "funcao": "Entrega o pico visual da sequência e encerra na maior contagem exibida.",
+      "tecnica": "Mesmo enquadramento; densidade crescente de marcadores e etiquetas, com contador como referência contínua.",
+      "fala": ""
+    }
+  ],
+  "ia": {
+    "resumo": "Um mapa-múndi acumula alertas de cibersegurança em 48 horas, enquanto um contador de incidentes sobe de 2 para 13. A manchete fixa dá o contexto de imediato; as marcações que surgem no mapa criam expectativa pelo próximo alerta.",
+    "formato": "Motion design informativo vertical: manchete fixa, mapa animado, etiquetas de incidentes e contador progressivo; sem narração reconhecida.",
+    "gancho": {
+      "ate": 3.4,
+      "fala": "",
+      "naTela": "Identidade da Neural Node acima da manchete “7 MAJOR CYBERSECURITY ALERTS IN 48 HOURS.” Abaixo, mapa-múndi vermelho com marcadores e contador “48 HOURS OF HACKS” começando em 2 hits.",
+      "formula": "Número concreto + urgência temporal",
+      "porQueFunciona": "“7 alertas” e “48 horas” dimensionam o assunto imediatamente. O contador e o mapa prometem uma sequência visual de ocorrências."
+    },
+    "hooks": [
+      {
+        "inicio": 3.4,
+        "fim": 6.8,
+        "trecho": "O contador chega a “8 HITS” enquanto aparecem alertas distribuídos pelo mapa, incluindo “SBI: 3.07B RECORDS LEAKED” e “CERT KEY WAS…”.",
+        "porque": "A cifra de bilhões de registros e a expansão geográfica tornam a escala do problema mais concreta.",
+        "comoUsar": "Abrir com “3,07 bilhões de registros expostos?” sobre o mapa, depois revelar a sequência de alertas das últimas 48 horas."
+      },
+      {
+        "inicio": 6.8,
+        "fim": 10.2,
+        "trecho": "O contador chega a “13 HITS”; o mapa mostra novos marcadores e etiquetas como “GOV SITES TAKEN DOWN” e “NORTH KOREA HACKERS”.",
+        "porque": "O total crescente oferece uma revelação visual rápida e pode despertar curiosidade sobre como se chegou a ele.",
+        "comoUsar": "Começar pelo contador em “13 HITS” e perguntar na tela: “Como tantos alertas apareceram em 48 horas?”"
+      }
+    ],
+    "estrutura": [
+      {
+        "parte": "Gancho e contexto",
+        "de": 0,
+        "ate": 3.4,
+        "oQueFaz": "Apresenta a manchete com número e prazo; inicia o mapa e o contador."
+      },
+      {
+        "parte": "Escalada visual",
+        "de": 3.4,
+        "ate": 6.8,
+        "oQueFaz": "Acrescenta marcadores e etiquetas de incidentes; o contador chega a 8."
+      },
+      {
+        "parte": "Acúmulo final",
+        "de": 6.8,
+        "ate": 10.2,
+        "oQueFaz": "Adiciona mais alertas e encerra com 13 no contador, sem conclusão falada ou CTA visível."
+      }
+    ],
+    "ritmo": {
+      "leitura": "São 10,2 s sem cortes medidos: um único plano médio de 10,2 s, sem fala reconhecida. A atenção depende das mudanças dentro do quadro — contador de 2 para 8 e 13, novos pontos no mapa e etiquetas — distribuídas pelas três fases de 3,4 s.",
+      "observacoes": [
+        "A manchete permanece fixa enquanto o conteúdo do mapa muda.",
+        "O contador dá um motivo imediato para acompanhar a progressão.",
+        "As etiquetas pequenas exigem pausa ou revisão para leitura completa."
+      ]
+    },
+    "audio": {
+      "voz": "Sem fala reconhecida; fala em 0% do tempo.",
+      "musica": "O post credita “Original audio — neural_node”; os dados fornecidos não permitem descrever sua sonoridade.",
+      "efeitos": "Não identificáveis pelos quadros e pela transcrição fornecidos."
+    },
+    "cta": "Nenhum CTA visível nos quadros ou reconhecido no áudio.",
+    "padroes": [
+      {
+        "padrao": "Manchete com número e prazo",
+        "comoAplicar": "Abrir outro tema com uma quantidade verificável e uma janela curta, como “5 mudanças em 24 horas”."
+      },
+      {
+        "padrao": "Contador progressivo",
+        "comoAplicar": "Fazer a contagem crescer conforme exemplos entram, mantendo-a sempre no mesmo lugar da tela."
+      },
+      {
+        "padrao": "Base visual fixa com informação que se acumula",
+        "comoAplicar": "Usar mapa, diagrama, interface ou linha do tempo como palco contínuo; adicionar pontos e etiquetas sem trocar de plano."
+      },
+      {
+        "padrao": "Escala revelada por camadas",
+        "comoAplicar": "Começar com poucos casos e terminar com o quadro mais preenchido, reservando o maior número para o fim."
+      }
+    ]
+  },
+  "modelo": "gpt-6-sol",
+  "whisper": "medium",
+  "segundosIA": 28,
+  "criadoEm": "2026-10-23T22:58:57.530Z",
+  "transposicoes": []
+}

@@ -1,0 +1,507 @@
+{
+ "source": "voice events from timing.json (voz.py); SFX land on these",
+ "beats": [
+  0,
+  0.39,
+  2.84,
+  3.35,
+  4.89,
+  5.57,
+  6.37,
+  7.98,
+  8.7,
+  9.38,
+  10.08,
+  10.59,
+  11.48,
+  11.98,
+  12.28,
+  12.6,
+  13.34,
+  14.55,
+  15.59,
+  17.49,
+  18.25,
+  18.89,
+  19.84,
+  21.6,
+  23,
+  24.56,
+  25.76,
+  26.86
+ ],
+ "cues": [
+  {
+   "sound": "basscrack",
+   "t": 0.02,
+   "gain": 0.16,
+   "pan": 0
+  },
+  {
+   "sound": "woosh",
+   "t": 0.12,
+   "gain": 0.09,
+   "pan": -0.3
+  },
+  {
+   "sound": "deep_whoosh",
+   "t": 0.22,
+   "gain": 0.07,
+   "pan": 0.3
+  },
+  {
+   "sound": "snap_click",
+   "t": -0.08,
+   "gain": 0.05,
+   "pan": -0.3
+  },
+  {
+   "sound": "snap_click",
+   "t": -0.01,
+   "gain": 0.05,
+   "pan": -0.19999999999999998
+  },
+  {
+   "sound": "snap_click",
+   "t": 0.06,
+   "gain": 0.05,
+   "pan": -0.09999999999999998
+  },
+  {
+   "sound": "select",
+   "t": 0.59,
+   "gain": 0.07,
+   "pan": 0
+  },
+  {
+   "sound": "ui_pop",
+   "t": 0.75,
+   "gain": 0.06,
+   "pan": 0
+  },
+  {
+   "sound": "button_3",
+   "t": 1.22,
+   "gain": 0.07,
+   "pan": 0.35
+  },
+  {
+   "sound": "ui_pop",
+   "t": 1.01,
+   "gain": 0.05,
+   "pan": -0.35
+  },
+  {
+   "sound": "button_3",
+   "t": 1.77,
+   "gain": 0.07,
+   "pan": -0.35
+  },
+  {
+   "sound": "ui_pop",
+   "t": 1.56,
+   "gain": 0.05,
+   "pan": 0.35
+  },
+  {
+   "sound": "button_3",
+   "t": 2.32,
+   "gain": 0.07,
+   "pan": 0.35
+  },
+  {
+   "sound": "ui_pop",
+   "t": 2.11,
+   "gain": 0.05,
+   "pan": -0.35
+  },
+  {
+   "sound": "button_3",
+   "t": 2.87,
+   "gain": 0.07,
+   "pan": -0.35
+  },
+  {
+   "sound": "ui_pop",
+   "t": 2.66,
+   "gain": 0.05,
+   "pan": 0.35
+  },
+  {
+   "sound": "button_3",
+   "t": 3.42,
+   "gain": 0.07,
+   "pan": 0.35
+  },
+  {
+   "sound": "ui_pop",
+   "t": 3.21,
+   "gain": 0.05,
+   "pan": -0.35
+  },
+  {
+   "sound": "synth_sparkle",
+   "t": 2.89,
+   "gain": 0.06,
+   "pan": 0.3
+  },
+  {
+   "sound": "woosh",
+   "t": 3.35,
+   "gain": 0.14,
+   "pan": 0
+  },
+  {
+   "sound": "sub",
+   "t": 3.35,
+   "gain": 0.5,
+   "pan": 0
+  },
+  {
+   "sound": "glass",
+   "t": 3.55,
+   "gain": 0.06,
+   "pan": 0.1
+  },
+  {
+   "sound": "deep_whoosh",
+   "t": 4.84,
+   "gain": 0.1,
+   "pan": 0
+  },
+  {
+   "sound": "ripple_textures",
+   "t": 4.94,
+   "gain": 0.05,
+   "pan": 0
+  },
+  {
+   "sound": "woosh",
+   "t": 5.37,
+   "gain": 0.06,
+   "pan": -0.2
+  },
+  {
+   "sound": "pro_golf_hit",
+   "t": 5.64,
+   "gain": 0.11,
+   "pan": -0.3
+  },
+  {
+   "sound": "pro_golf_hit",
+   "t": 5.71,
+   "gain": 0.09,
+   "pan": 0.3
+  },
+  {
+   "sound": "crispy_click",
+   "t": 5.83,
+   "gain": 0.05,
+   "pan": 0
+  },
+  {
+   "sound": "glitch_transition",
+   "t": 6.39,
+   "gain": 0.11,
+   "pan": 0
+  },
+  {
+   "sound": "sub",
+   "t": 6.37,
+   "gain": 0.45,
+   "pan": 0
+  },
+  {
+   "sound": "open_ui",
+   "t": 6.57,
+   "gain": 0.07,
+   "pan": -0.1
+  },
+  {
+   "sound": "negative_glitch_1",
+   "t": 6.59,
+   "gain": 0.04,
+   "pan": -0.1
+  },
+  {
+   "sound": "notification",
+   "t": 6.87,
+   "gain": 0.05,
+   "pan": 0.2
+  },
+  {
+   "sound": "ui_pop",
+   "t": 7.17,
+   "gain": 0.07,
+   "pan": 0.35
+  },
+  {
+   "sound": "scitech",
+   "t": 6.67,
+   "gain": 0.04,
+   "pan": 0.2
+  },
+  {
+   "sound": "select",
+   "t": 7.47,
+   "gain": 0.05,
+   "pan": -0.2
+  },
+  {
+   "sound": "modern_shutter",
+   "t": 7.98,
+   "gain": 0.1,
+   "pan": 0
+  },
+  {
+   "sound": "data_loading",
+   "t": 8.13,
+   "gain": 0.04,
+   "pan": 0.15,
+   "max": 1.4
+  },
+  {
+   "sound": "negative_glitch_1",
+   "t": 8.72,
+   "gain": 0.07,
+   "pan": -0.35
+  },
+  {
+   "sound": "negative_glitch_2",
+   "t": 9.4,
+   "gain": 0.07,
+   "pan": 0.35
+  },
+  {
+   "sound": "negative_glitch_3",
+   "t": 10.1,
+   "gain": 0.07,
+   "pan": -0.2
+  },
+  {
+   "sound": "switch",
+   "t": 10.6,
+   "gain": 0.12,
+   "pan": 0
+  },
+  {
+   "sound": "chime",
+   "t": 10.71,
+   "gain": 0.07,
+   "pan": 0
+  },
+  {
+   "sound": "sub",
+   "t": 10.59,
+   "gain": 0.35,
+   "pan": 0
+  },
+  {
+   "sound": "reverse_suck_hit",
+   "t": 11.6,
+   "gain": 0.08,
+   "pan": 0.25
+  },
+  {
+   "sound": "glass",
+   "t": 11.58,
+   "gain": 0.08,
+   "pan": 0.3
+  },
+  {
+   "sound": "button_2",
+   "t": 11.46,
+   "gain": 0.06,
+   "pan": -0.2
+  },
+  {
+   "sound": "button_2",
+   "t": 12.01,
+   "gain": 0.07,
+   "pan": 0
+  },
+  {
+   "sound": "button_1",
+   "t": 12.31,
+   "gain": 0.08,
+   "pan": 0.2
+  },
+  {
+   "sound": "crispy_click",
+   "t": 12.65,
+   "gain": 0.07,
+   "pan": -0.35
+  },
+  {
+   "sound": "crispy_click",
+   "t": 12.74,
+   "gain": 0.07,
+   "pan": -0.35
+  },
+  {
+   "sound": "crispy_click",
+   "t": 12.83,
+   "gain": 0.07,
+   "pan": -0.35
+  },
+  {
+   "sound": "success_ui",
+   "t": 12.9,
+   "gain": 0.07,
+   "pan": 0.2
+  },
+  {
+   "sound": "deep_whoosh",
+   "t": 13.39,
+   "gain": 0.1,
+   "pan": 0
+  },
+  {
+   "sound": "ui_animations",
+   "t": 13.54,
+   "gain": 0.04,
+   "pan": 0.2,
+   "max": 1.2
+  },
+  {
+   "sound": "camera_click_ring",
+   "t": 14.55,
+   "gain": 0.09,
+   "pan": 0
+  },
+  {
+   "sound": "gleam",
+   "t": 14.7,
+   "gain": 0.07,
+   "pan": 0.2
+  },
+  {
+   "sound": "woosh",
+   "t": 15.53,
+   "gain": 0.07,
+   "pan": -0.2
+  },
+  {
+   "sound": "click",
+   "t": 17.51,
+   "gain": 0.1,
+   "pan": 0.3
+  },
+  {
+   "sound": "notification",
+   "t": 17.63,
+   "gain": 0.08,
+   "pan": 0.3
+  },
+  {
+   "sound": "confirm",
+   "t": 17.96,
+   "gain": 0.08,
+   "pan": 0.2
+  },
+  {
+   "sound": "ripple_textures",
+   "t": 18.27,
+   "gain": 0.1,
+   "pan": 0
+  },
+  {
+   "sound": "sub",
+   "t": 18.25,
+   "gain": 0.4,
+   "pan": 0
+  },
+  {
+   "sound": "combo",
+   "t": 18.94,
+   "gain": 0.1,
+   "pan": 0
+  },
+  {
+   "sound": "snap_click",
+   "t": 19.09,
+   "gain": 0.06,
+   "pan": 0
+  },
+  {
+   "sound": "ui_pop",
+   "t": 19.34,
+   "gain": 0.07,
+   "pan": -0.2
+  },
+  {
+   "sound": "synth_sparkle",
+   "t": 19.39,
+   "gain": 0.05,
+   "pan": 0.3
+  },
+  {
+   "sound": "crack_flash",
+   "t": 19.81,
+   "gain": 0.09,
+   "pan": 0
+  },
+  {
+   "sound": "macbook_keyboard",
+   "t": 19.89,
+   "gain": 0.07,
+   "pan": 0,
+   "max": 1.6600000000000015
+  },
+  {
+   "sound": "ui_animations",
+   "t": 20.04,
+   "gain": 0.05,
+   "pan": 0.25,
+   "max": 1.3
+  },
+  {
+   "sound": "select",
+   "t": 21.6,
+   "gain": 0.07,
+   "pan": -0.2
+  },
+  {
+   "sound": "button_2",
+   "t": 22.88,
+   "gain": 0.07,
+   "pan": 0.2
+  },
+  {
+   "sound": "glass",
+   "t": 24.61,
+   "gain": 0.11,
+   "pan": 0.2
+  },
+  {
+   "sound": "gleam",
+   "t": 24.86,
+   "gain": 0.08,
+   "pan": -0.1
+  },
+  {
+   "sound": "chime",
+   "t": 24.86,
+   "gain": 0.06,
+   "pan": 0
+  },
+  {
+   "sound": "crispy_click",
+   "t": 25.18,
+   "gain": 0.05,
+   "pan": -0.2
+  },
+  {
+   "sound": "sparkle",
+   "t": 25.46,
+   "gain": 0.06,
+   "pan": 0.3
+  },
+  {
+   "sound": "ripple_textures_2",
+   "t": 26.16,
+   "gain": 0.05,
+   "pan": 0
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+<!doctype html><html><head><meta charset="utf-8"><style>body{margin:0;background:#777}canvas{display:block}</style></head><body>
+<canvas id="o" width="2160" height="3840"></canvas>
+<script type="module">
+import { drawFigure, POSES } from './src/figure.js';
+import { BEAT } from './src/plan.js';
+const o = document.getElementById('o').getContext('2d');
+const tmp = document.createElement('canvas'); tmp.width = 720; tmp.height = 1280; const tg = tmp.getContext('2d');
+const names = new URLSearchParams(location.search).get('poses')?.split(',') || Object.keys(POSES);
+const times = [0, 0.11, 0.22, 0.33, 0.45, 0.6];
+names.forEach((n, r) => times.forEach((t, c) => {
+  drawFigure(tg, n, 3 + t, t);
+  o.drawImage(tmp, 0, 260, 720, 1020, c * 360, r * 640, 360, 510); if (window.zoom) o.drawImage(tmp, 120, 700, 400, 400, c * 360, r * 640 + 260, 360, 360);
+  o.fillStyle = '#fff'; o.font = '20px monospace'; o.fillText(n + ' t=' + t, c * 360 + 8, r * 640 + 24);
+}));
+window.ready = true;
+</script></body></html>

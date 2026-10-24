@@ -1,0 +1,410 @@
+{
+  "id": "2026-10-23-carrossel-na-estrutura-de-floresdamah",
+  "titulo": "A trajetória de uma flor até o buquê",
+  "ambiente": "naturezaflores",
+  "status": "producao",
+  "criadoEm": "2026-10-23T05:33:06.918Z",
+  "atualizadoEm": "2026-10-23T05:35:25.466Z",
+  "briefing": {
+    "assunto": "Carrossel na estrutura de @floresdamah",
+    "formato": "carrossel",
+    "fonteTexto": "Carrossel de @floresdamah (https://www.instagram.com/p/DehtEchlIrN/) · 18 slides · História visual de aniversário, contada com fotografias e frases curtas sobrepostas.\nO carrossel celebra o primeiro ano da Flores da Mah, mostrando a transformação da loja, seus produtos e os encontros que passaram a acontecer ali. A frase inicial, “É só mais uma floricultura em São Paulo...”, cria uma expectativa que os 17 slides seguintes ampliam até o fechamento sobre mulheres, histórias e criação coletiva.\n\nGANCHO (slide 1, Afirmação provocativa seguida de contradição): “É só mais uma floricultura em São Paulo...”\nABERTURA DE LOOP: Por que essa loja seria mais do que “só mais uma floricultura”? (fecha no slide 18)\n\n1. [Gancho] FLORES DA MAH\n“É só mais uma floricultura em São Paulo...” | layout: Foto vertical da fachada inteira; frase grande, branca e centralizada no terço inferior.\n2. [Virada] Mas não para elas... | layout: Selfie de duas mulheres ocupa o quadro; texto branco na parte inferior.\n3. [Contexto] “Que acreditam que tempo nos ensina a respeitar ciclos e florescer” | layout: Foto antiga da fachada em reforma; frase branca centralizada na metade inferior.\n4. [Desenvolvimento] flor tem alma que dança\n“As paredes contam histórias antigas e dançam com as novas...” | layout: Plano aberto do interior; pintura e frase da parede no alto, sobreposição branca grande no centro inferior.\n5. [Desenvolvimento] “Que presentear com fé, é abençoar duas vezes!” | layout: Close de peças artesanais; frase branca centralizada sobre os objetos.\n6. [Desenvolvimento] “Que são apaixonadas por arte brasileira, feita por mulheres “ | layout: Natureza-morta de planta e cerâmica; texto branco em três linhas no terço inferior.\n7. [Desenvolvimento] “Que o feito à mão é nosso maior luxo , e ter o trabalho manual de outras mulheres aqui é o que nos faz brilhar “ | layout: Vaso floral em close; bloco longo de texto branco distribuído na metade inferior.\n8. [Virada] FLORES DA MAH\n“Que podemos ir mais longe ainda!”\nFLORES DA MAH | layout: Carrinho de flores ocupa quase toda a foto; letreiro no alto e na base, frase branca sobre a parte inferior.\n9. [Prova] “Desenvolvemos uma coleção exclusiva de cerâmica ” | layout: Orquídeas e vasos em primeiro plano; frase branca centralizada sobre a peça principal.\n10. [Desenvolvimento] “Velas que iluminam a alma” | layout: Close de vela escultórica no centro; frase branca no alto.\n11. [Desenvolvimento] FLORES DA MAH\n“Que flor por flor se faz com amor”\nFLORES DA MAH\nBOUTIQUE | layout: Arranjo em formato de urso centralizado; texto branco no terço inferior.\n12. [Desenvolvimento] “Que cada ponto conta um conto “ | layout: Close frontal de urso de crochê cercado por flores; texto branco na base.\n13. [Virada] “Num espaço que queremos compartilhar tudo que mais amamos!” | layout: Plano aberto de oficina floral, com mesa em perspectiva; texto branco grande no terço inferior.\n14. [Desenvolvimento] “E ver outras mulheres florescendo e acreditando nos seus sonhos “ | layout: Flores e mãos em primeiro plano, participantes ao fundo; texto branco na metade inferior.\n15. [Desenvolvimento] Um lugar para pausar ... | layout: Foto externa de atividade de pausa; frase branca grande na parte inferior.\n16. [Payoff] “E relembrar que juntas florescemos “ | layout: Foto de cima de mulheres sentadas em círculo; texto branco na base.\n17. [Resumo] Unimos nossas forças! | layout: Enquadramento fechado da roda de buquês; frase branca grande na parte inferior.\n18. [Payoff] “E seguimos acreditando no sonho que florescem quando unimos mulheres que carregam histórias, mãos criativas e arte!” | layout: Frase branca extensa ocupa a metade superior; mulheres juntas aparecem diante da loja na metade inferior.\n\nCTA: \nLEGENDA: Contextualiza a sequência como celebração do primeiro ano da loja e reforça o desejo de que outras mulheres sigam acreditando nos seus sonhos.\n\nPADRÕES: Abrir com uma leitura redutora do próprio negócio → No slide 1, escrever uma frase que o público poderia dizer à primeira vista; no slide 2, mostrar as pessoas que a contradizem. · Contar transformação com evidência fotográfica → Usar uma imagem antiga, como no slide 3, seguida de uma imagem do presente, como no slide 4. · Traduzir valores em objetos → Depois de nomear um valor, dedicar slides de close a produtos ou detalhes que o tornem visível, como nos slides 6 a 12. · Ampliar do produto para a comunidade → Após mostrar o que é feito, abrir o enquadramento para quem participa e para o que acontece no espaço, como nos slides 13 a 17. · Voltar à imagem inicial com novo sentido → Repetir o lugar ou objeto de abertura no último slide, agora acompanhado da resposta construída ao longo da sequência.",
+    "objetivo": "shares",
+    "pilar": "engajamento",
+    "publico": "potenciais clientes na area de floricultura",
+    "notas": "Qual história do seu trabalho você quer contar usando essa estrutura? A trajetória da natureza em flores"
+  },
+  "perguntas": [
+    {
+      "campo": "outro",
+      "pergunta": "Qual história do seu trabalho você quer contar usando essa estrutura?",
+      "padrao": "A trajetória de um projeto de motion em código, do primeiro rascunho ao resultado final",
+      "opcoes": [
+        "Um projeto específico",
+        "Minha trajetória como criador",
+        "Um trabalho para cliente"
+      ]
+    },
+    {
+      "campo": "objetivo",
+      "pergunta": "Qual resultado você quer priorizar com o carrossel?",
+      "padrao": "saves",
+      "opcoes": [
+        "saves",
+        "shares",
+        "comments",
+        "follows"
+      ]
+    },
+    {
+      "campo": "pilar",
+      "pergunta": "Qual pilar deve guiar o roteiro?",
+      "padrao": "história",
+      "opcoes": [
+        "história",
+        "educativo",
+        "engajamento",
+        "promoção"
+      ]
+    },
+    {
+      "campo": "publico",
+      "pergunta": "Para quem você quer contar essa história?",
+      "padrao": "criadores e devs interessados em motion",
+      "opcoes": [
+        "criadores e devs",
+        "potenciais clientes",
+        "público geral"
+      ]
+    }
+  ],
+  "ganchos": [
+    {
+      "texto": "Parece só um buquê. Mas ele começou muito antes da floricultura.",
+      "formula": "IG7",
+      "porque": "A capa apresenta uma ideia comum para o carrossel revelar, em fotos, a trajetória da flor e de quem cuida dela.",
+      "objetivo": "shares"
+    },
+    {
+      "texto": "Do cultivo ao encontro: o caminho de uma flor até virar presente.",
+      "formula": "IG6",
+      "porque": "Mostra o destino da flor e abre espaço para voltar às etapas da trajetória antes de chegar a quem a recebe.",
+      "objetivo": "shares"
+    },
+    {
+      "texto": "Uma flor passa por quantas mãos antes de chegar às suas?",
+      "formula": "IG7",
+      "porque": "A pergunta convida a mostrar pessoas reais em cada etapa e dá ao público uma história para compartilhar.",
+      "objetivo": "shares"
+    }
+  ],
+  "ganchoEscolhido": 0,
+  "blocos": [],
+  "slides": [
+    {
+      "titulo": "1. Gancho",
+      "texto": "Parece só um buquê. Mas ele começou muito antes da floricultura.",
+      "nota": "Foto do buquê pronto, com o texto sobre uma área livre da imagem."
+    },
+    {
+      "titulo": "2. Virada",
+      "texto": "Antes das mãos de quem monta, houve tempo de crescer.",
+      "nota": "Mostre a flor ainda na planta, em contraste com o buquê da abertura."
+    },
+    {
+      "titulo": "3. Origem",
+      "texto": "Um botão se abre no seu próprio ritmo.",
+      "nota": "Close de um botão e de uma flor aberta, sem sugerir que sejam registros da mesma planta."
+    },
+    {
+      "titulo": "4. Escolha",
+      "texto": "Na floricultura, alguém escolhe o que vai junto.",
+      "nota": "Fotografe mãos selecionando flores e folhagens."
+    },
+    {
+      "titulo": "5. Composição",
+      "texto": "Cada haste muda o espaço entre as outras.",
+      "nota": "Close do arranjo durante a montagem, com espaço para ler a frase."
+    },
+    {
+      "titulo": "6. Encontro",
+      "texto": "Depois, o buquê sai das mãos de quem criou.",
+      "nota": "Abra o enquadramento para mostrar a entrega, se houver uma foto real desse momento."
+    },
+    {
+      "titulo": "7. Novo lugar",
+      "texto": "E passa a fazer parte da história de outra pessoa.",
+      "nota": "Mostre o buquê no ambiente de quem o recebeu, com autorização para usar a imagem."
+    },
+    {
+      "titulo": "8. Fechamento",
+      "texto": "Da planta às mãos, das mãos a alguém. Um buquê tem uma história antes da entrega.",
+      "nota": "Retome o enquadramento do slide 1. Deixe a frase bem legível."
+    }
+  ],
+  "legenda": "Parece só um buquê. A história dele começa antes de chegar à floricultura.\n\nTem o tempo da planta. A escolha de quem trabalha com as flores. As mãos que montam o arranjo. E a pessoa que vai recebê-lo.\n\nSe você trabalha com flores, essa trajetória pode orientar as fotos do seu próximo carrossel: comece pelo buquê pronto, volte à origem e termine com o encontro.\n\nManda para alguém de uma floricultura que vive procurando o que postar.\n\n#historiadeumbuque #conteudoparafloriculturas #marketingparafloriculturas #floricultura",
+  "cta": "Salve esta sequência para planejar seu próximo carrossel.",
+  "hashtags": [
+    {
+      "tag": "#historiadeumbuque",
+      "tamanho": "nicho"
+    },
+    {
+      "tag": "#conteudoparafloriculturas",
+      "tamanho": "nicho"
+    },
+    {
+      "tag": "#marketingparafloriculturas",
+      "tamanho": "medio"
+    },
+    {
+      "tag": "#floricultura",
+      "tamanho": "amplo"
+    }
+  ],
+  "auditoria": {
+    "correcoes": [
+      {
+        "antes": "Salve esta sequência para planejar esse post.",
+        "depois": "Manda para alguém de uma floricultura que vive procurando o que postar.",
+        "regra": "O objetivo do post é compartilhamentos; usar um único CTA específico, alinhado a esse objetivo."
+      },
+      {
+        "antes": "Da planta às mãos, das mãos a alguém. Salve esta sequência para contar a história de um buquê.",
+        "depois": "Da planta às mãos, das mãos a alguém. Um buquê tem uma história antes da entrega.",
+        "regra": "Manter um único CTA na legenda e deixar o último slide fechar a história."
+      }
+    ],
+    "nota": 8
+  },
+  "conversa": [
+    {
+      "quem": "ia",
+      "texto": "Pedro, a estrutura está clara. Falta escolher a história que vai dar sentido às imagens e definir para quem ela será contada.",
+      "etapa": "briefing",
+      "em": "2026-10-23T05:33:17.260Z"
+    },
+    {
+      "quem": "ia",
+      "texto": "Pedro, eu escolheria o terceiro: ele abre a trajetória da natureza até o presente e dá protagonismo a quem faz esse caminho acontecer.",
+      "etapa": "ganchos",
+      "em": "2026-10-23T05:34:15.468Z"
+    },
+    {
+      "quem": "ia",
+      "texto": "Pedro, montei um carrossel de 8 fotos que sai do buquê pronto, volta à planta e chega a quem recebe. Use imagens reais de cada etapa.",
+      "etapa": "roteiro",
+      "em": "2026-10-23T05:34:49.429Z"
+    },
+    {
+      "quem": "ia",
+      "texto": "Pedro, mantive a história visual e ajustei o CTA para compartilhamentos.",
+      "etapa": "auditoria",
+      "em": "2026-10-23T05:35:02.173Z"
+    }
+  ],
+  "origem": {
+    "videoia": "DehtEchlIrN"
+  },
+  "contexto": {
+    "analises": [
+      "DehtEchlIrN"
+    ]
+  },
+  "rev": 8,
+  "briefingOk": true,
+  "versoes": [
+    {
+      "em": "2026-10-23T05:34:49.428Z",
+      "antesDe": "roteiro",
+      "titulo": "Carrossel na estrutura de @floresdamah",
+      "perguntas": [
+        {
+          "campo": "outro",
+          "pergunta": "Qual história do seu trabalho você quer contar usando essa estrutura?",
+          "padrao": "A trajetória de um projeto de motion em código, do primeiro rascunho ao resultado final",
+          "opcoes": [
+            "Um projeto específico",
+            "Minha trajetória como criador",
+            "Um trabalho para cliente"
+          ]
+        },
+        {
+          "campo": "objetivo",
+          "pergunta": "Qual resultado você quer priorizar com o carrossel?",
+          "padrao": "saves",
+          "opcoes": [
+            "saves",
+            "shares",
+            "comments",
+            "follows"
+          ]
+        },
+        {
+          "campo": "pilar",
+          "pergunta": "Qual pilar deve guiar o roteiro?",
+          "padrao": "história",
+          "opcoes": [
+            "história",
+            "educativo",
+            "engajamento",
+            "promoção"
+          ]
+        },
+        {
+          "campo": "publico",
+          "pergunta": "Para quem você quer contar essa história?",
+          "padrao": "criadores e devs interessados em motion",
+          "opcoes": [
+            "criadores e devs",
+            "potenciais clientes",
+            "público geral"
+          ]
+        }
+      ],
+      "briefingOk": true,
+      "ganchos": [
+        {
+          "texto": "Parece só um buquê. Mas ele começou muito antes da floricultura.",
+          "formula": "IG7",
+          "porque": "A capa apresenta uma ideia comum para o carrossel revelar, em fotos, a trajetória da flor e de quem cuida dela.",
+          "objetivo": "shares"
+        },
+        {
+          "texto": "Do cultivo ao encontro: o caminho de uma flor até virar presente.",
+          "formula": "IG6",
+          "porque": "Mostra o destino da flor e abre espaço para voltar às etapas da trajetória antes de chegar a quem a recebe.",
+          "objetivo": "shares"
+        },
+        {
+          "texto": "Uma flor passa por quantas mãos antes de chegar às suas?",
+          "formula": "IG7",
+          "porque": "A pergunta convida a mostrar pessoas reais em cada etapa e dá ao público uma história para compartilhar.",
+          "objetivo": "shares"
+        }
+      ],
+      "ganchoEscolhido": 0,
+      "blocos": [],
+      "slides": [],
+      "legenda": "",
+      "cta": "",
+      "hashtags": [],
+      "auditoria": null
+    },
+    {
+      "em": "2026-10-23T05:35:02.173Z",
+      "antesDe": "auditoria",
+      "titulo": "A trajetória de uma flor até o buquê",
+      "perguntas": [
+        {
+          "campo": "outro",
+          "pergunta": "Qual história do seu trabalho você quer contar usando essa estrutura?",
+          "padrao": "A trajetória de um projeto de motion em código, do primeiro rascunho ao resultado final",
+          "opcoes": [
+            "Um projeto específico",
+            "Minha trajetória como criador",
+            "Um trabalho para cliente"
+          ]
+        },
+        {
+          "campo": "objetivo",
+          "pergunta": "Qual resultado você quer priorizar com o carrossel?",
+          "padrao": "saves",
+          "opcoes": [
+            "saves",
+            "shares",
+            "comments",
+            "follows"
+          ]
+        },
+        {
+          "campo": "pilar",
+          "pergunta": "Qual pilar deve guiar o roteiro?",
+          "padrao": "história",
+          "opcoes": [
+            "história",
+            "educativo",
+            "engajamento",
+            "promoção"
+          ]
+        },
+        {
+          "campo": "publico",
+          "pergunta": "Para quem você quer contar essa história?",
+          "padrao": "criadores e devs interessados em motion",
+          "opcoes": [
+            "criadores e devs",
+            "potenciais clientes",
+            "público geral"
+          ]
+        }
+      ],
+      "briefingOk": true,
+      "ganchos": [
+        {
+          "texto": "Parece só um buquê. Mas ele começou muito antes da floricultura.",
+          "formula": "IG7",
+          "porque": "A capa apresenta uma ideia comum para o carrossel revelar, em fotos, a trajetória da flor e de quem cuida dela.",
+          "objetivo": "shares"
+        },
+        {
+          "texto": "Do cultivo ao encontro: o caminho de uma flor até virar presente.",
+          "formula": "IG6",
+          "porque": "Mostra o destino da flor e abre espaço para voltar às etapas da trajetória antes de chegar a quem a recebe.",
+          "objetivo": "shares"
+        },
+        {
+          "texto": "Uma flor passa por quantas mãos antes de chegar às suas?",
+          "formula": "IG7",
+          "porque": "A pergunta convida a mostrar pessoas reais em cada etapa e dá ao público uma história para compartilhar.",
+          "objetivo": "shares"
+        }
+      ],
+      "ganchoEscolhido": 0,
+      "blocos": [],
+      "slides": [
+        {
+          "titulo": "1. Gancho",
+          "texto": "Parece só um buquê. Mas ele começou muito antes da floricultura.",
+          "nota": "Foto do buquê pronto, com o texto sobre uma área livre da imagem."
+        },
+        {
+          "titulo": "2. Virada",
+          "texto": "Antes das mãos de quem monta, houve tempo de crescer.",
+          "nota": "Mostre a flor ainda na planta, em contraste com o buquê da abertura."
+        },
+        {
+          "titulo": "3. Origem",
+          "texto": "Um botão se abre no seu próprio ritmo.",
+          "nota": "Close de um botão e de uma flor aberta, sem sugerir que sejam registros da mesma planta."
+        },
+        {
+          "titulo": "4. Escolha",
+          "texto": "Na floricultura, alguém escolhe o que vai junto.",
+          "nota": "Fotografe mãos selecionando flores e folhagens."
+        },
+        {
+          "titulo": "5. Composição",
+          "texto": "Cada haste muda o espaço entre as outras.",
+          "nota": "Close do arranjo durante a montagem, com espaço para ler a frase."
+        },
+        {
+          "titulo": "6. Encontro",
+          "texto": "Depois, o buquê sai das mãos de quem criou.",
+          "nota": "Abra o enquadramento para mostrar a entrega, se houver uma foto real desse momento."
+        },
+        {
+          "titulo": "7. Novo lugar",
+          "texto": "E passa a fazer parte da história de outra pessoa.",
+          "nota": "Mostre o buquê no ambiente de quem o recebeu, com autorização para usar a imagem."
+        },
+        {
+          "titulo": "8. Fechamento",
+          "texto": "Da planta às mãos, das mãos a alguém. Salve esta sequência para contar a história de um buquê.",
+          "nota": "Retome o enquadramento do slide 1. Deixe o resumo e o pedido bem legíveis."
+        }
+      ],
+      "legenda": "Parece só um buquê. A história dele começa antes de chegar à floricultura.\n\nTem o tempo da planta. A escolha de quem trabalha com as flores. As mãos que montam o arranjo. E a pessoa que vai recebê-lo.\n\nSe você trabalha com flores, essa trajetória pode orientar as fotos do seu próximo carrossel: comece pelo buquê pronto, volte à origem e termine com o encontro.\n\nSalve esta sequência para planejar esse post.\n\n#historiadeumbuque #conteudoparafloriculturas #marketingparafloriculturas #floricultura",
+      "cta": "Salve esta sequência para planejar seu próximo carrossel.",
+      "hashtags": [
+        {
+          "tag": "#historiadeumbuque",
+          "tamanho": "nicho"
+        },
+        {
+          "tag": "#conteudoparafloriculturas",
+          "tamanho": "nicho"
+        },
+        {
+          "tag": "#marketingparafloriculturas",
+          "tamanho": "medio"
+        },
+        {
+          "tag": "#floricultura",
+          "tamanho": "amplo"
+        }
+      ],
+      "auditoria": null
+    }
+  ]
+}

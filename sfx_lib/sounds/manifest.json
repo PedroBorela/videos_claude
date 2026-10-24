@@ -1,0 +1,1061 @@
+{
+ "source": "vários packs do Instagram (ver packs.json / campo source de cada som)",
+ "sr": 48000,
+ "note": "Ripados de streams HE-AAC ~14-70 kb/s: agudos lo-fi. Direitos dos criadores; ver packs.json.",
+ "sounds": [
+  {
+   "name": "cyber_shift",
+   "label": "Cyber shift",
+   "file": "cyber_shift.wav",
+   "cat": "glitch",
+   "uso": "Troca de cena tech/HUD, entrada de interface, corte para tela de código.",
+   "pack": "Ddt_04FMAb8",
+   "creator": "@ediitsan",
+   "source": "https://www.instagram.com/reel/Ddt_04FMAb8/",
+   "dur": 1.351,
+   "hit": 0.055,
+   "rms_db": -20.7,
+   "src_range": [
+    0.0,
+    1.385
+   ]
+  },
+  {
+   "name": "basscrack",
+   "label": "Basscrack",
+   "file": "basscrack.wav",
+   "cat": "impact",
+   "uso": "Corte seco no beat, texto pesado batendo na tela, divisão de tela.",
+   "pack": "Ddt_04FMAb8",
+   "creator": "@ediitsan",
+   "source": "https://www.instagram.com/reel/Ddt_04FMAb8/",
+   "dur": 0.72,
+   "hit": 0.011,
+   "rms_db": -11.8,
+   "src_range": [
+    1.4,
+    2.19
+   ]
+  },
+  {
+   "name": "cinestrike",
+   "label": "CineStrike",
+   "file": "cinestrike.wav",
+   "cat": "impact",
+   "uso": "Hook dos 2 primeiros segundos, revelação de título ou logo (impacto cai em 0,5 s).",
+   "pack": "Ddt_04FMAb8",
+   "creator": "@ediitsan",
+   "source": "https://www.instagram.com/reel/Ddt_04FMAb8/",
+   "dur": 1.356,
+   "hit": 0.499,
+   "rms_db": -13.5,
+   "src_range": [
+    2.19,
+    3.575
+   ]
+  },
+  {
+   "name": "ripple_textures",
+   "label": "Ripple textures",
+   "file": "ripple_textures.wav",
+   "cat": "texture",
+   "uso": "Transição suave/ondulada entre cenas, morph, entrada de bloco grande.",
+   "pack": "Ddt_04FMAb8",
+   "creator": "@ediitsan",
+   "source": "https://www.instagram.com/reel/Ddt_04FMAb8/",
+   "dur": 0.803,
+   "hit": 0.095,
+   "rms_db": -16.6,
+   "src_range": [
+    3.575,
+    4.465
+   ]
+  },
+  {
+   "name": "distortion_glitch",
+   "label": "Distortion Glitch",
+   "file": "distortion_glitch.wav",
+   "cat": "glitch",
+   "uso": "Whip pan agressivo, tela 'quebrando', erro. Muito alto: passa-alta 300 Hz e -6 dB.",
+   "pack": "Ddt_04FMAb8",
+   "creator": "@ediitsan",
+   "source": "https://www.instagram.com/reel/Ddt_04FMAb8/",
+   "dur": 1.384,
+   "hit": 0.052,
+   "rms_db": -4.3,
+   "src_range": [
+    4.465,
+    5.94
+   ]
+  },
+  {
+   "name": "ripple_textures_2",
+   "label": "Ripple textures2",
+   "file": "ripple_textures_2.wav",
+   "cat": "texture",
+   "uso": "Fecho/colapso de elementos, saída de cena, encerramento antes do CTA.",
+   "pack": "Ddt_04FMAb8",
+   "creator": "@ediitsan",
+   "source": "https://www.instagram.com/reel/Ddt_04FMAb8/",
+   "dur": 1.064,
+   "hit": 0.144,
+   "rms_db": -17.1,
+   "src_range": [
+    5.94,
+    7.105
+   ]
+  },
+  {
+   "name": "alienated_warps",
+   "label": "Alienated warps",
+   "file": "alienated_warps.wav",
+   "cat": "whoosh",
+   "uso": "Distorção/warp de tela, entrada de cena surreal, zoom-through (impacto em 0,46 s).",
+   "pack": "Ddt_04FMAb8",
+   "creator": "@ediitsan",
+   "source": "https://www.instagram.com/reel/Ddt_04FMAb8/",
+   "dur": 1.525,
+   "hit": 0.457,
+   "rms_db": -16.3,
+   "src_range": [
+    7.105,
+    8.715
+   ]
+  },
+  {
+   "name": "riser_whistle_sweep",
+   "label": "Riser (assobio subindo)",
+   "file": "riser_whistle_sweep.wav",
+   "cat": "riser",
+   "uso": "Build de tensão de ~2 s antes de uma revelação; termine o riser exatamente no corte.",
+   "pack": "DXuKAU3Ddty",
+   "creator": "@usmandesignsz",
+   "source": "https://www.instagram.com/reel/DXuKAU3Ddty/",
+   "dur": 2.4,
+   "hit": 0.042,
+   "rms_db": -28.3,
+   "src_range": [
+    0.025,
+    2.425
+   ]
+  },
+  {
+   "name": "sub_drop",
+   "label": "Sub drop",
+   "file": "sub_drop.wav",
+   "cat": "impact",
+   "uso": "Grave puro depois de um silêncio: drop, entrada de logo, reforço de kick no corte principal.",
+   "pack": "DXuKAU3Ddty",
+   "creator": "@usmandesignsz",
+   "source": "https://www.instagram.com/reel/DXuKAU3Ddty/",
+   "dur": 1.13,
+   "hit": 0.014,
+   "rms_db": -12.5,
+   "src_range": [
+    2.745,
+    3.875
+   ]
+  },
+  {
+   "name": "cinematic_boom",
+   "label": "Cinematic boom",
+   "file": "cinematic_boom.wav",
+   "cat": "impact",
+   "uso": "Abertura, troca de ato, número grande na tela (impacto em 0,23 s).",
+   "pack": "DXuKAU3Ddty",
+   "creator": "@usmandesignsz",
+   "source": "https://www.instagram.com/reel/DXuKAU3Ddty/",
+   "dur": 1.805,
+   "hit": 0.222,
+   "rms_db": -15.4,
+   "src_range": [
+    4.275,
+    6.08
+   ]
+  },
+  {
+   "name": "stutter_riser",
+   "label": "Stutter riser",
+   "file": "stutter_riser.wav",
+   "cat": "riser",
+   "uso": "Pulsos que aceleram: contagem regressiva, lista sendo montada, build antes do drop.",
+   "pack": "DXuKAU3Ddty",
+   "creator": "@usmandesignsz",
+   "source": "https://www.instagram.com/reel/DXuKAU3Ddty/",
+   "dur": 2.285,
+   "hit": 1.71,
+   "rms_db": -20.4,
+   "src_range": [
+    6.525,
+    8.81
+   ]
+  },
+  {
+   "name": "impact_ring",
+   "label": "Impact + ring",
+   "file": "impact_ring.wav",
+   "cat": "impact",
+   "uso": "Momento chocante/estatística surpreendente: hit com zumbido agudo de 1,8 kHz que sustenta.",
+   "pack": "DXuKAU3Ddty",
+   "creator": "@usmandesignsz",
+   "source": "https://www.instagram.com/reel/DXuKAU3Ddty/",
+   "dur": 2.245,
+   "hit": 0.221,
+   "rms_db": -11.5,
+   "src_range": [
+    9.4,
+    11.645
+   ]
+  },
+  {
+   "name": "ui_triple_beep",
+   "label": "Triple beep",
+   "file": "ui_triple_beep.wav",
+   "cat": "ui",
+   "uso": "Alerta, notificação, contador, três itens aparecendo em sequência.",
+   "pack": "DXuKAU3Ddty",
+   "creator": "@usmandesignsz",
+   "source": "https://www.instagram.com/reel/DXuKAU3Ddty/",
+   "dur": 0.32,
+   "hit": 0.036,
+   "rms_db": -14.4,
+   "src_range": [
+    12.0,
+    12.32
+   ]
+  },
+  {
+   "name": "reverse_suck_hit",
+   "label": "Reverse suck + hit",
+   "file": "reverse_suck_hit.wav",
+   "cat": "whoosh",
+   "uso": "Swell reverso até o hit: zoom-in num texto, entrada de título grande.",
+   "pack": "DXuKAU3Ddty",
+   "creator": "@usmandesignsz",
+   "source": "https://www.instagram.com/reel/DXuKAU3Ddty/",
+   "dur": 1.854,
+   "hit": 0.73,
+   "rms_db": -9.1,
+   "src_range": [
+    12.59,
+    14.445
+   ]
+  },
+  {
+   "name": "impact_stutter_tail",
+   "label": "Impact com cauda tremida",
+   "file": "impact_stutter_tail.wav",
+   "cat": "impact",
+   "uso": "Freeze frame, glitch-hit, punch-in com tremor.",
+   "pack": "DXuKAU3Ddty",
+   "creator": "@usmandesignsz",
+   "source": "https://www.instagram.com/reel/DXuKAU3Ddty/",
+   "dur": 2.265,
+   "hit": 0.207,
+   "rms_db": -11.2,
+   "src_range": [
+    14.725,
+    16.99
+   ]
+  },
+  {
+   "name": "snap_click",
+   "label": "Snap click",
+   "file": "snap_click.wav",
+   "cat": "ui",
+   "uso": "Pop de elemento pequeno, corte rápido, ícone surgindo.",
+   "pack": "DXuKAU3Ddty",
+   "creator": "@usmandesignsz",
+   "source": "https://www.instagram.com/reel/DXuKAU3Ddty/",
+   "dur": 0.21,
+   "hit": 0.013,
+   "rms_db": -12.3,
+   "src_range": [
+    17.19,
+    17.4
+   ]
+  },
+  {
+   "name": "static_power_off",
+   "label": "Estática + desligar",
+   "file": "static_power_off.wav",
+   "cat": "glitch",
+   "uso": "Desligar TV/CRT, ir para tela preta, fim de seção.",
+   "pack": "DXuKAU3Ddty",
+   "creator": "@usmandesignsz",
+   "source": "https://www.instagram.com/reel/DXuKAU3Ddty/",
+   "dur": 1.745,
+   "hit": 0.009,
+   "rms_db": -15.5,
+   "src_range": [
+    17.62,
+    19.365
+   ]
+  },
+  {
+   "name": "button_1",
+   "label": "Button 1",
+   "file": "button_1.wav",
+   "cat": "ui",
+   "uso": "Toque em botão/tela, seleção de item, cursor clicando.",
+   "pack": "DcMOQJpgxak",
+   "creator": "@zenixmotion.co",
+   "source": "https://www.instagram.com/reel/DcMOQJpgxak/",
+   "dur": 0.193,
+   "hit": 0.045,
+   "rms_db": -20.4,
+   "src_range": [
+    0.89,
+    1.085
+   ]
+  },
+  {
+   "name": "button_2",
+   "label": "Button 2",
+   "file": "button_2.wav",
+   "cat": "ui",
+   "uso": "Toque em botão (mais brilhante que o 1), toggle.",
+   "pack": "DcMOQJpgxak",
+   "creator": "@zenixmotion.co",
+   "source": "https://www.instagram.com/reel/DcMOQJpgxak/",
+   "dur": 0.217,
+   "hit": 0.013,
+   "rms_db": -16.3,
+   "src_range": [
+    2.585,
+    2.805
+   ]
+  },
+  {
+   "name": "button_3",
+   "label": "Button 3",
+   "file": "button_3.wav",
+   "cat": "ui",
+   "uso": "Toque em botão (mais macio/médio), confirmação leve.",
+   "pack": "DcMOQJpgxak",
+   "creator": "@zenixmotion.co",
+   "source": "https://www.instagram.com/reel/DcMOQJpgxak/",
+   "dur": 0.195,
+   "hit": 0.005,
+   "rms_db": -13.9,
+   "src_range": [
+    4.09,
+    4.285
+   ]
+  },
+  {
+   "name": "combo",
+   "label": "Combo",
+   "file": "combo.wav",
+   "cat": "impact",
+   "uso": "Clique + grave: ênfase em número, estatística ou palavra-chave.",
+   "pack": "DcMOQJpgxak",
+   "creator": "@zenixmotion.co",
+   "source": "https://www.instagram.com/reel/DcMOQJpgxak/",
+   "dur": 1.102,
+   "hit": 0.082,
+   "rms_db": -14.1,
+   "src_range": [
+    5.355,
+    6.46
+   ]
+  },
+  {
+   "name": "sparkle",
+   "label": "Sparkle",
+   "file": "sparkle.wav",
+   "cat": "texture",
+   "uso": "Brilho: aparição de estrela/ícone, 'novo', destaque mágico.",
+   "pack": "DcMOQJpgxak",
+   "creator": "@zenixmotion.co",
+   "source": "https://www.instagram.com/reel/DcMOQJpgxak/",
+   "dur": 1.215,
+   "hit": 0.43,
+   "rms_db": -20.8,
+   "src_range": [
+    6.725,
+    7.94
+   ]
+  },
+  {
+   "name": "deep_whoosh",
+   "label": "Deep Whoosh",
+   "file": "deep_whoosh.wav",
+   "cat": "whoosh",
+   "uso": "Whoosh grave: slide de painel grande, transição pesada, câmera passando.",
+   "pack": "DcMOQJpgxak",
+   "creator": "@zenixmotion.co",
+   "source": "https://www.instagram.com/reel/DcMOQJpgxak/",
+   "dur": 0.854,
+   "hit": 0.26,
+   "rms_db": -8.0,
+   "src_range": [
+    8.565,
+    9.42
+   ]
+  },
+  {
+   "name": "typing_short",
+   "label": "Typing",
+   "file": "typing_short.wav",
+   "cat": "foley",
+   "uso": "Rajada curta de teclado: uma palavra sendo digitada (repita para frases).",
+   "pack": "DcMOQJpgxak",
+   "creator": "@zenixmotion.co",
+   "source": "https://www.instagram.com/reel/DcMOQJpgxak/",
+   "dur": 0.11,
+   "hit": 0.03,
+   "rms_db": -21.6,
+   "src_range": [
+    10.29,
+    10.4
+   ]
+  },
+  {
+   "name": "switch",
+   "label": "Switch",
+   "file": "switch.wav",
+   "cat": "ui",
+   "uso": "Interruptor: ligar/desligar modo, dark/light, antes/depois.",
+   "pack": "DcwZp1xM7Gi",
+   "creator": "@piero.cesti",
+   "source": "https://www.instagram.com/reel/DcwZp1xM7Gi/",
+   "dur": 0.79,
+   "hit": 0.019,
+   "rms_db": -26.8,
+   "src_range": [
+    0.585,
+    1.375
+   ]
+  },
+  {
+   "name": "zap",
+   "label": "Zap",
+   "file": "zap.wav",
+   "cat": "glitch",
+   "uso": "Choque elétrico curto (2 pulsos): flash, energia, faísca num ícone.",
+   "pack": "DcwZp1xM7Gi",
+   "creator": "@piero.cesti",
+   "source": "https://www.instagram.com/reel/DcwZp1xM7Gi/",
+   "dur": 0.378,
+   "hit": 0.004,
+   "rms_db": -17.9,
+   "src_range": [
+    1.58,
+    1.96
+   ]
+  },
+  {
+   "name": "data_loading",
+   "label": "Data Loading",
+   "file": "data_loading.wav",
+   "cat": "ui",
+   "uso": "Barra de progresso, terminal rodando, dados carregando (pulsos a ~12 Hz).",
+   "pack": "DcwZp1xM7Gi",
+   "creator": "@piero.cesti",
+   "source": "https://www.instagram.com/reel/DcwZp1xM7Gi/",
+   "dur": 1.44,
+   "hit": 0.088,
+   "rms_db": -17.6,
+   "src_range": [
+    2.195,
+    3.635
+   ]
+  },
+  {
+   "name": "reverb_hit",
+   "label": "Reverb Hit",
+   "file": "reverb_hit.wav",
+   "cat": "impact",
+   "uso": "Revelação dramática com cauda longa: título, resultado final.",
+   "pack": "DcwZp1xM7Gi",
+   "creator": "@piero.cesti",
+   "source": "https://www.instagram.com/reel/DcwZp1xM7Gi/",
+   "dur": 1.34,
+   "hit": 0.01,
+   "rms_db": -16.0,
+   "src_range": [
+    3.74,
+    5.08
+   ]
+  },
+  {
+   "name": "glitch_transition",
+   "label": "Glitch Transition",
+   "file": "glitch_transition.wav",
+   "cat": "glitch",
+   "uso": "Transição glitch entre cenas, troca de tela com RGB split.",
+   "pack": "DcwZp1xM7Gi",
+   "creator": "@piero.cesti",
+   "source": "https://www.instagram.com/reel/DcwZp1xM7Gi/",
+   "dur": 1.81,
+   "hit": 0.582,
+   "rms_db": -23.2,
+   "src_range": [
+    5.08,
+    6.89
+   ]
+  },
+  {
+   "name": "gears",
+   "label": "Gears",
+   "file": "gears.wav",
+   "cat": "foley",
+   "uso": "Engrenagens/mecanismo: 'como funciona', processo, peças se encaixando.",
+   "pack": "DcwZp1xM7Gi",
+   "creator": "@piero.cesti",
+   "source": "https://www.instagram.com/reel/DcwZp1xM7Gi/",
+   "dur": 1.695,
+   "hit": 0.011,
+   "rms_db": -28.4,
+   "src_range": [
+    6.94,
+    8.635
+   ]
+  },
+  {
+   "name": "open_ui",
+   "label": "Open UI",
+   "file": "open_ui.wav",
+   "cat": "ui",
+   "uso": "Janela/modal/painel abrindo, menu expandindo.",
+   "pack": "DcwZp1xM7Gi",
+   "creator": "@piero.cesti",
+   "source": "https://www.instagram.com/reel/DcwZp1xM7Gi/",
+   "dur": 0.565,
+   "hit": 0.016,
+   "rms_db": -14.3,
+   "src_range": [
+    8.845,
+    9.41
+   ]
+  },
+  {
+   "name": "success_ui",
+   "label": "Success UI",
+   "file": "success_ui.wav",
+   "cat": "ui",
+   "uso": "Check verde, tarefa concluída, teste passou, deploy ok.",
+   "pack": "DcwZp1xM7Gi",
+   "creator": "@piero.cesti",
+   "source": "https://www.instagram.com/reel/DcwZp1xM7Gi/",
+   "dur": 0.925,
+   "hit": 0.004,
+   "rms_db": -18.8,
+   "src_range": [
+    9.83,
+    10.755
+   ]
+  },
+  {
+   "name": "negative_glitch_1",
+   "label": "Negative Glitch 1",
+   "file": "negative_glitch_1.wav",
+   "cat": "glitch",
+   "uso": "Erro/negação: X vermelho, 'não faça isso', bug.",
+   "pack": "DcwZp1xM7Gi",
+   "creator": "@piero.cesti",
+   "source": "https://www.instagram.com/reel/DcwZp1xM7Gi/",
+   "dur": 0.73,
+   "hit": 0.15,
+   "rms_db": -22.4,
+   "src_range": [
+    10.89,
+    11.62
+   ]
+  },
+  {
+   "name": "negative_glitch_2",
+   "label": "Negative Glitch 2",
+   "file": "negative_glitch_2.wav",
+   "cat": "glitch",
+   "uso": "Erro/negação (variação), mito sendo derrubado.",
+   "pack": "DcwZp1xM7Gi",
+   "creator": "@piero.cesti",
+   "source": "https://www.instagram.com/reel/DcwZp1xM7Gi/",
+   "dur": 0.685,
+   "hit": 0.124,
+   "rms_db": -19.7,
+   "src_range": [
+    11.75,
+    12.435
+   ]
+  },
+  {
+   "name": "negative_glitch_3",
+   "label": "Negative Glitch 3",
+   "file": "negative_glitch_3.wav",
+   "cat": "glitch",
+   "uso": "Erro/negação (variação mais longa), tela travando.",
+   "pack": "DcwZp1xM7Gi",
+   "creator": "@piero.cesti",
+   "source": "https://www.instagram.com/reel/DcwZp1xM7Gi/",
+   "dur": 1.129,
+   "hit": 0.104,
+   "rms_db": -19.1,
+   "src_range": [
+    12.54,
+    13.67
+   ]
+  },
+  {
+   "name": "macbook_keyboard",
+   "label": "Macbook Keyboard",
+   "file": "macbook_keyboard.wav",
+   "cat": "foley",
+   "uso": "Digitação real de notebook: cena de código, prompt sendo digitado no Claude Code.",
+   "pack": "DcwZp1xM7Gi",
+   "creator": "@piero.cesti",
+   "source": "https://www.instagram.com/reel/DcwZp1xM7Gi/",
+   "dur": 2.99,
+   "hit": 0.026,
+   "rms_db": -28.7,
+   "src_range": [
+    13.67,
+    16.66
+   ]
+  },
+  {
+   "name": "crack_flash",
+   "label": "Crack Flash",
+   "file": "crack_flash.wav",
+   "cat": "impact",
+   "uso": "Estalo + flash branco: corte em foto, flash de câmera, aparição súbita.",
+   "pack": "DeUkYUbgTB3",
+   "creator": "@byeyadsheta",
+   "source": "https://www.instagram.com/reel/DeUkYUbgTB3/",
+   "dur": 0.505,
+   "hit": 0.042,
+   "rms_db": -14.8,
+   "src_range": [
+    0.47,
+    0.975
+   ]
+  },
+  {
+   "name": "digital_click",
+   "label": "Digital Click",
+   "file": "digital_click.wav",
+   "cat": "ui",
+   "uso": "Clique digital agudo: cursor, seleção, highlight de palavra.",
+   "pack": "DeUkYUbgTB3",
+   "creator": "@byeyadsheta",
+   "source": "https://www.instagram.com/reel/DeUkYUbgTB3/",
+   "dur": 0.48,
+   "hit": 0.086,
+   "rms_db": -22.0,
+   "src_range": [
+    2.06,
+    2.54
+   ]
+  },
+  {
+   "name": "pro_golf_hit",
+   "label": "Pro Golf Hits",
+   "file": "pro_golf_hit.wav",
+   "cat": "impact",
+   "uso": "Tacada seca com brilho: número/preço aparecendo, 'acerto'.",
+   "pack": "DeUkYUbgTB3",
+   "creator": "@byeyadsheta",
+   "source": "https://www.instagram.com/reel/DeUkYUbgTB3/",
+   "dur": 1.008,
+   "hit": 0.086,
+   "rms_db": -29.1,
+   "src_range": [
+    3.85,
+    4.86
+   ]
+  },
+  {
+   "name": "scitech",
+   "label": "SciTech",
+   "file": "scitech.wav",
+   "cat": "ui",
+   "uso": "HUD sci-fi, scanner, dado técnico aparecendo.",
+   "pack": "DeUkYUbgTB3",
+   "creator": "@byeyadsheta",
+   "source": "https://www.instagram.com/reel/DeUkYUbgTB3/",
+   "dur": 0.415,
+   "hit": 0.179,
+   "rms_db": -21.8,
+   "src_range": [
+    5.58,
+    5.995
+   ]
+  },
+  {
+   "name": "synth_sparkle",
+   "label": "Synth Sparkle",
+   "file": "synth_sparkle.wav",
+   "cat": "texture",
+   "uso": "Brilho sintetizado: destaque mágico, partícula, 'feito por IA'.",
+   "pack": "DeUkYUbgTB3",
+   "creator": "@byeyadsheta",
+   "source": "https://www.instagram.com/reel/DeUkYUbgTB3/",
+   "dur": 0.67,
+   "hit": 0.051,
+   "rms_db": -20.9,
+   "src_range": [
+    7.04,
+    7.71
+   ]
+  },
+  {
+   "name": "lighter_ignite",
+   "label": "lighter + ignite",
+   "file": "lighter_ignite.wav",
+   "cat": "foley",
+   "uso": "Isqueiro acendendo: 'acender a ideia', fogo, começo de algo.",
+   "pack": "DeUkYUbgTB3",
+   "creator": "@byeyadsheta",
+   "source": "https://www.instagram.com/reel/DeUkYUbgTB3/",
+   "dur": 2.119,
+   "hit": 0.98,
+   "rms_db": -20.3,
+   "src_range": [
+    8.78,
+    10.9
+   ]
+  },
+  {
+   "name": "riser_click",
+   "label": "riser click",
+   "file": "riser_click.wav",
+   "cat": "riser",
+   "uso": "Riser curto que termina em clique: antes de mostrar print/resultado.",
+   "pack": "DeUkYUbgTB3",
+   "creator": "@byeyadsheta",
+   "source": "https://www.instagram.com/reel/DeUkYUbgTB3/",
+   "dur": 1.09,
+   "hit": 1.0,
+   "rms_db": -17.2,
+   "src_range": [
+    11.445,
+    12.535
+   ]
+  },
+  {
+   "name": "camera_click_ring",
+   "label": "camera click and ring",
+   "file": "camera_click_ring.wav",
+   "cat": "foley",
+   "uso": "Captura de tela/foto com ring tonal: screenshot, 'salve isso'.",
+   "pack": "DeUkYUbgTB3",
+   "creator": "@byeyadsheta",
+   "source": "https://www.instagram.com/reel/DeUkYUbgTB3/",
+   "dur": 1.6,
+   "hit": 0.028,
+   "rms_db": -30.8,
+   "src_range": [
+    13.56,
+    15.16
+   ]
+  },
+  {
+   "name": "gleam",
+   "label": "Gleam",
+   "file": "gleam.wav",
+   "cat": "texture",
+   "uso": "Shine sweep passando por logo ou texto, reflexo em vidro.",
+   "pack": "DeUkYUbgTB3",
+   "creator": "@byeyadsheta",
+   "source": "https://www.instagram.com/reel/DeUkYUbgTB3/",
+   "dur": 1.585,
+   "hit": 0.29,
+   "rms_db": -19.1,
+   "src_range": [
+    16.1,
+    17.685
+   ]
+  },
+  {
+   "name": "conjure_charge",
+   "label": "Conjure Charge",
+   "file": "conjure_charge.wav",
+   "cat": "riser",
+   "uso": "Carga mágica antes de um reveal, poder acumulando.",
+   "pack": "DeUkYUbgTB3",
+   "creator": "@byeyadsheta",
+   "source": "https://www.instagram.com/reel/DeUkYUbgTB3/",
+   "dur": 1.95,
+   "hit": 1.22,
+   "rms_db": -14.9,
+   "src_range": [
+    18.095,
+    20.045
+   ]
+  },
+  {
+   "name": "modern_shutter",
+   "label": "Modern Shutter",
+   "file": "modern_shutter.wav",
+   "cat": "foley",
+   "uso": "Obturador moderno: troca de foto, carrossel de imagens, snapshot.",
+   "pack": "DeUkYUbgTB3",
+   "creator": "@byeyadsheta",
+   "source": "https://www.instagram.com/reel/DeUkYUbgTB3/",
+   "dur": 0.805,
+   "hit": 0.068,
+   "rms_db": -29.7,
+   "src_range": [
+    21.095,
+    21.9
+   ]
+  },
+  {
+   "name": "logo_sting",
+   "label": "Logo sting (outro do reel)",
+   "file": "logo_sting.wav",
+   "cat": "sting",
+   "uso": "Assinatura de 3 s para logo/encerramento (é a vinheta do criador: usar só como referência).",
+   "pack": "DeUkYUbgTB3",
+   "creator": "@byeyadsheta",
+   "source": "https://www.instagram.com/reel/DeUkYUbgTB3/",
+   "dur": 3.21,
+   "hit": 0.722,
+   "rms_db": -18.1,
+   "src_range": [
+    21.9,
+    25.11
+   ]
+  },
+  {
+   "name": "chime",
+   "label": "Chime",
+   "file": "chime.wav",
+   "cat": "ui",
+   "uso": "Sino brilhante: ideia/insight, dica, aparição suave de card.",
+   "pack": "Dbsd60Ai7wm",
+   "creator": "@abdallah_ramadan88",
+   "source": "https://www.instagram.com/reel/Dbsd60Ai7wm/",
+   "dur": 0.635,
+   "hit": 0.006,
+   "rms_db": -17.6,
+   "src_range": [
+    0.02,
+    0.655
+   ]
+  },
+  {
+   "name": "click",
+   "label": "Click",
+   "file": "click.wav",
+   "cat": "ui",
+   "uso": "Clique com corpo: botão principal, play, seleção.",
+   "pack": "Dbsd60Ai7wm",
+   "creator": "@abdallah_ramadan88",
+   "source": "https://www.instagram.com/reel/Dbsd60Ai7wm/",
+   "dur": 0.85,
+   "hit": 0.041,
+   "rms_db": -15.2,
+   "src_range": [
+    1.45,
+    2.3
+   ]
+  },
+  {
+   "name": "confirm",
+   "label": "Confirm",
+   "file": "confirm.wav",
+   "cat": "ui",
+   "uso": "Confirmação tonal: aprovado, pagamento ok, formulário enviado.",
+   "pack": "Dbsd60Ai7wm",
+   "creator": "@abdallah_ramadan88",
+   "source": "https://www.instagram.com/reel/Dbsd60Ai7wm/",
+   "dur": 1.44,
+   "hit": 0.008,
+   "rms_db": -18.3,
+   "src_range": [
+    2.745,
+    4.185
+   ]
+  },
+  {
+   "name": "crispy_click",
+   "label": "Crispy click",
+   "file": "crispy_click.wav",
+   "cat": "ui",
+   "uso": "Clique crocante curtíssimo: checkbox, tecla, tick de lista.",
+   "pack": "Dbsd60Ai7wm",
+   "creator": "@abdallah_ramadan88",
+   "source": "https://www.instagram.com/reel/Dbsd60Ai7wm/",
+   "dur": 0.26,
+   "hit": 0.006,
+   "rms_db": -19.5,
+   "src_range": [
+    4.33,
+    4.59
+   ]
+  },
+  {
+   "name": "glass",
+   "label": "Glass",
+   "file": "glass.wav",
+   "cat": "ui",
+   "uso": "Vidro: card glassmorphism aparecendo, tilt de vidro, 'glass type'.",
+   "pack": "Dbsd60Ai7wm",
+   "creator": "@abdallah_ramadan88",
+   "source": "https://www.instagram.com/reel/Dbsd60Ai7wm/",
+   "dur": 1.585,
+   "hit": 0.3,
+   "rms_db": -16.2,
+   "src_range": [
+    5.35,
+    6.935
+   ]
+  },
+  {
+   "name": "notification",
+   "label": "Notification",
+   "file": "notification.wav",
+   "cat": "ui",
+   "uso": "Push/mensagem chegando, DM, comentário aparecendo.",
+   "pack": "Dbsd60Ai7wm",
+   "creator": "@abdallah_ramadan88",
+   "source": "https://www.instagram.com/reel/Dbsd60Ai7wm/",
+   "dur": 1.859,
+   "hit": 0.048,
+   "rms_db": -16.7,
+   "src_range": [
+    7.28,
+    9.14
+   ]
+  },
+  {
+   "name": "select",
+   "label": "Select",
+   "file": "select.wav",
+   "cat": "ui",
+   "uso": "Selecionar opção, troca de aba, hover.",
+   "pack": "Dbsd60Ai7wm",
+   "creator": "@abdallah_ramadan88",
+   "source": "https://www.instagram.com/reel/Dbsd60Ai7wm/",
+   "dur": 0.318,
+   "hit": 0.135,
+   "rms_db": -21.9,
+   "src_range": [
+    9.645,
+    9.965
+   ]
+  },
+  {
+   "name": "ui_pop",
+   "label": "UI Pop",
+   "file": "ui_pop.wav",
+   "cat": "ui",
+   "uso": "Pop de escala 0→1: emoji, badge, bolha de chat surgindo.",
+   "pack": "Dbsd60Ai7wm",
+   "creator": "@abdallah_ramadan88",
+   "source": "https://www.instagram.com/reel/Dbsd60Ai7wm/",
+   "dur": 0.135,
+   "hit": 0.015,
+   "rms_db": -11.3,
+   "src_range": [
+    10.91,
+    11.045
+   ]
+  },
+  {
+   "name": "typing_soft",
+   "label": "Typing",
+   "file": "typing_soft.wav",
+   "cat": "foley",
+   "uso": "Digitação suave e baixa: legenda sendo escrita, busca, chat.",
+   "pack": "Dd_EPp5RzRN",
+   "creator": "@aaun.ceo",
+   "source": "https://www.instagram.com/reel/Dd_EPp5RzRN/",
+   "dur": 1.153,
+   "hit": 0.006,
+   "rms_db": -26.5,
+   "src_range": [
+    0.71,
+    1.9
+   ]
+  },
+  {
+   "name": "ui_animations",
+   "label": "UI Animations",
+   "file": "ui_animations.wav",
+   "cat": "ui",
+   "uso": "Sequência de 5 micro-sons: cards/ícones entrando em stagger.",
+   "pack": "Dd_EPp5RzRN",
+   "creator": "@aaun.ceo",
+   "source": "https://www.instagram.com/reel/Dd_EPp5RzRN/",
+   "dur": 1.707,
+   "hit": 0.063,
+   "rms_db": -21.1,
+   "src_range": [
+    3.2,
+    4.91
+   ]
+  },
+  {
+   "name": "riser_long",
+   "label": "Riser",
+   "file": "riser_long.wav",
+   "cat": "riser",
+   "uso": "Riser de 3 s: build antes do drop/reveal principal.",
+   "pack": "Dd_EPp5RzRN",
+   "creator": "@aaun.ceo",
+   "source": "https://www.instagram.com/reel/Dd_EPp5RzRN/",
+   "dur": 3.105,
+   "hit": 2.86,
+   "rms_db": -21.0,
+   "src_range": [
+    5.16,
+    8.265
+   ]
+  },
+  {
+   "name": "finger_snap",
+   "label": "Finger Snap",
+   "file": "finger_snap.wav",
+   "cat": "foley",
+   "uso": "Estalo de dedo com cauda: troca instantânea de cena, 'num estalo'.",
+   "pack": "Dd_EPp5RzRN",
+   "creator": "@aaun.ceo",
+   "source": "https://www.instagram.com/reel/Dd_EPp5RzRN/",
+   "dur": 1.869,
+   "hit": 0.017,
+   "rms_db": -22.0,
+   "src_range": [
+    9.12,
+    10.99
+   ]
+  },
+  {
+   "name": "ui_riser",
+   "label": "UI Riser",
+   "file": "ui_riser.wav",
+   "cat": "riser",
+   "uso": "Riser tonal limpo: interface carregando até o reveal, gráfico subindo.",
+   "pack": "Dd_EPp5RzRN",
+   "creator": "@aaun.ceo",
+   "source": "https://www.instagram.com/reel/Dd_EPp5RzRN/",
+   "dur": 2.09,
+   "hit": 0.025,
+   "rms_db": -27.3,
+   "src_range": [
+    11.83,
+    13.92
+   ]
+  },
+  {
+   "name": "woosh",
+   "label": "Woosh",
+   "file": "woosh.wav",
+   "cat": "whoosh",
+   "uso": "Woosh grave e curto: whip pan, slide de foto, transição rápida.",
+   "pack": "Dd_EPp5RzRN",
+   "creator": "@aaun.ceo",
+   "source": "https://www.instagram.com/reel/Dd_EPp5RzRN/",
+   "dur": 1.13,
+   "hit": 0.42,
+   "rms_db": -10.4,
+   "src_range": [
+    14.74,
+    15.87
+   ]
+  }
+ ]
+}

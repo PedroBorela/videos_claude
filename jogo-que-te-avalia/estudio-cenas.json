@@ -1,0 +1,335 @@
+{
+  "versao": 1,
+  "video": "jogo-que-te-avalia/engenharia-reversa-01_upload.mp4",
+  "dur": 68.292,
+  "resumo": "O vídeo abre com um tabuleiro de blocos que se desfaz em glitch dentro de um terminal CRT e logo recua para uma sala pintada, onde o narrador Bit (um bloco amarelo com rosto) apresenta o episódio. Depois vêm os \"achados\" no terminal ASCII: ranking do aparelho, país e o modelo XGBoost. Em seguida entra a regra \"MultiClearBoostThenKill\", mostrada primeiro na sala, depois num tabuleiro com combos que termina em \"CONTINUAR? VER ANÚNCIO\". O fecho é a planilha de dados e o CTA \"PRÓXIMO ALVO\" com Bit, até o CRT desligar. Os tempos são estimados pelos quadros: não consegui ler scenes.js nem o timing.json, e o roteiro (58 s) está desatualizado em relação ao vídeo de 68 s.",
+  "cenas": [
+    {
+      "inicio": 0,
+      "fim": 3.5,
+      "titulo": "Gancho: tabuleiro que vira código",
+      "oQueFaz": "Prende o espectador. Um tabuleiro de Block Blast (SCORE 001680) rasga com glitch e se desfaz em caracteres, enquanto a voz diz que aquilo é um pedaço do código que dá nota ao celular.",
+      "como": "A cena roda dentro do terminal ASCII (term.js), com a tela cheia pelo CRT (makeCRT: curvatura, scanlines, glow, halo). O glitch é um deslocamento horizontal em faixas sobre os caracteres. A legenda 'VOZ >' fica numa faixa própria (strip) em STRIP_Y=1372, com CRT próprio e digitação palavra a palavra.",
+      "efeitos": [
+        "glitch em faixas",
+        "caracteres caindo",
+        "CRT âmbar com scanlines",
+        "legenda digitada com cursor"
+      ],
+      "som": "Voz de abertura ('Isso aqui é um pedaço do código…'), provavelmente com hit no rasgo do glitch.",
+      "quadro": 2.28
+    },
+    {
+      "inicio": 3.5,
+      "fim": 12.5,
+      "titulo": "Título + Bit apresenta (sala)",
+      "oQueFaz": "Apresenta o episódio e dá crédito. A câmera recua do vidro do CRT e mostra a sala pintada (mesa, janela noturna, estante). Bit aparece ao lado do monitor, acena e sorri, e o terminal digita 'ENGENHARIA REVERSA / EPISÓDIO 01 // BLOCK BLAST / fonte: @ayoships'.",
+      "como": "roomA(): camMix(pull*(1-back), 650, 880, 1.12) faz o pull-out de 1,5 s a partir do zoom ZFILL, em que a tela preenche o quadro. Depois um 'back' leva a câmera de volta ao vidro. A sala é pintada com p5.brush (paint/inkLine, boilSeed para o tremido de traço). O CRT é composto na área SCR pela mesma câmera (roomScreenRect), então o push-in é um movimento contínuo. Bit usa bitEmotions com keys presenting → happy (acena no crédito) → smug → curious, e a boca acompanha a fala por talkMouth.",
+      "efeitos": [
+        "pull-out do CRT para a sala",
+        "personagem pintado com ink boil",
+        "título digitado",
+        "grain multiply sobre a pintura",
+        "glow laranja da tela na parede"
+      ],
+      "som": "Voz: 'Engenharia Reversa, episódio um… quem abriu esse código foi o @ayoships'.",
+      "quadro": 6.83
+    },
+    {
+      "inicio": 12.5,
+      "fim": 22,
+      "titulo": "Achado 01: seu aparelho",
+      "oQueFaz": "Mostra o primeiro problema: o jogo identifica o celular e o coloca num ranking. Um celular em ASCII com 'MODELO: iPhone17,1' vira três aparelhos (iPad #3, iPhone #7, iPhone #140) com etiquetas de posição. No fim aparecem 'TOPO #7' e 'LÁ EMBAIXO #140' ao lado de uma régua de ranking.",
+      "como": "De volta ao terminal (a câmera mergulha no vidro). Os celulares são arte ASCII densa, os rótulos '#N' aparecem em vídeo inverso (fundo âmbar, texto preto) e a régua lateral de ranks (#1…#131) acompanha. O cabeçalho '> ACHADO 01' tem uma linha tracejada embaixo, e o cursor digita na batida.",
+      "efeitos": [
+        "ASCII art de celulares",
+        "etiquetas em vídeo inverso",
+        "régua de ranking",
+        "carimbo na batida"
+      ],
+      "som": "Voz explica 'cada modelo de celular tem uma posição'; hits no carimbo das etiquetas.",
+      "quadro": 15.93
+    },
+    {
+      "inicio": 22,
+      "fim": 26.5,
+      "titulo": "Achado 02: o país",
+      "oQueFaz": "Mesma lógica aplicada ao país: cada país ganha uma posição, e o 'PAÍS #???' fica pendente para a próxima etapa. Esta parte não aparece nos quadros que vi; é inferida do roteiro e da legenda 'PAÍS #???'.",
+      "como": "Não verificado no código (scenes.js não foi lido). O roteiro descreve um mapa-múndi em ASCII com países acendendo em sequência e um 'BR: ???' girando.",
+      "efeitos": [
+        "mapa ASCII (segundo o roteiro)",
+        "números por país"
+      ],
+      "som": "Voz: 'Depois, o país. Cada país do mundo também ganha uma posição.'",
+      "quadro": 20.49
+    },
+    {
+      "inicio": 26.5,
+      "fim": 36,
+      "titulo": "Achado 03: o modelo XGBoost",
+      "oQueFaz": "Junta as duas peças. Os dois rótulos 'APARELHO #7' e 'PAÍS #???' ficam no alto, e os números de cada um descem como fluxos e convergem numa árvore de decisão que se ramifica até virar uma floresta. Por fim aparecem 'modelo_xgboost.json (várias árvores de decisão)' e a barra 'SEU VALOR EM ANÚNCIO: [####] ALTO'.",
+      "como": "Fluxos de dígitos caem em colunas até o nó raiz '_____o_____'. A árvore é desenhada em ASCII com 'o', '/' e '\\' e cresce nível a nível no tempo. Depois entra a barra de progresso que enche e o selo 'ALTO' em vídeo inverso.",
+      "efeitos": [
+        "convergência de dois fluxos",
+        "árvore ASCII crescendo",
+        "barra de progresso que enche",
+        "selo em vídeo inverso"
+      ],
+      "som": "Voz: 'Aparelho e país entram num modelo de machine learning, um XGBoost, que calcula quanto você deve render em anúncio.'",
+      "quadro": 29.59
+    },
+    {
+      "inicio": 36,
+      "fim": 39,
+      "titulo": "Bit desconfia (sala, 'o pulo do gato')",
+      "oQueFaz": "Respiro dramático antes da revelação. A câmera fecha em Bit, que fica de olhos estreitos e desconfiado enquanto a voz diz 'Segundo ele…'. O tom muda do didático para o suspeito.",
+      "como": "roomB(): camMix(out, BITX-120, GROUND-210, 2.3) com close de 0,7 s e 'lean' em direção ao vidro. Bit passa de thinking para suspicious (eyes 'narrow', brow .55) e curious. No fim, uma 'whip' (easeIn de C.B_in0 a C.B_in1) lança a câmera de volta ao vidro, com smear: .6.",
+      "efeitos": [
+        "close-up de personagem",
+        "whip pan para dentro da tela",
+        "olhar estreito",
+        "motion smear"
+      ],
+      "som": "Voz: 'E aqui tá o pulo do gato. Segundo ele…'. A música/pulso provavelmente cai.",
+      "quadro": 36.42
+    },
+    {
+      "inicio": 39,
+      "fim": 46,
+      "titulo": "Revelação: MultiClearBoostThenKill",
+      "oQueFaz": "Mostra a regra suspeita. O nome 'MultiClearBoostThenKillTrait' é digitado numa linha só e depois se quebra em três palavras gigantes: MULTI CLEAR / BOOST (impulsiona) / THEN KILL, cada uma na batida.",
+      "como": "Digitação letra a letra com cursor de bloco e depois um split do texto em três linhas grandes, com a tradução 'impulsiona' em letra pequena sob BOOST. Segundo o roteiro, no 'mata' a tela dá um tranco e o som corta.",
+      "efeitos": [
+        "texto digitado",
+        "quebra em palavras gigantes",
+        "glitch/tranco no THEN KILL",
+        "tela quase vazia para dar peso"
+      ],
+      "som": "Voz: 'MultiClearBoostThenKill… Traduzindo: impulsiona com combo… depois mata.' Hit por palavra; o som corta no 'kill'.",
+      "quadro": 43.25
+    },
+    {
+      "inicio": 46,
+      "fim": 53,
+      "titulo": "Prova: combos subindo",
+      "oQueFaz": "Mostra o mecanismo na prática. Um tabuleiro ASCII com SCORE e COMBO x3 → x4 limpa linhas, enquanto a barra 'ALVO DO ALGORITMO' enche. Sugere que o jogo está bem, mas o algoritmo tem uma meta.",
+      "como": "O tabuleiro é uma grade de '[]' em ASCII dentro de uma moldura tracejada. Linhas completas piscam e somem com um letreiro grande 'COMBO x3', e o SCORE sobe (005720 → 006440 → 007540). A barra '[#####------]' cresce a cada combo, e uma peça '[]' solta fica no meio do tabuleiro, preparando o 'não cabe'.",
+      "efeitos": [
+        "contador de score",
+        "letreiro COMBO",
+        "barra de progresso do alvo",
+        "linhas piscando ao limpar"
+      ],
+      "som": "Voz: 'Você limpa linha atrás de linha, sente que tá jogando bem, até…'. Hits a cada limpeza de linha.",
+      "quadro": 47.8
+    },
+    {
+      "inicio": 53,
+      "fim": 58,
+      "titulo": "Virada: CONTINUAR? / VER ANÚNCIO",
+      "oQueFaz": "É o momento de virada. A barra chega ao fim com o selo 'ALVO ATINGIDO', o tabuleiro escurece e aparece 'CONTINUAR? > VER ANÚNCIO' em vídeo inverso. O jogador morre justamente quando o algoritmo quer.",
+      "como": "A barra de alvo completa e o selo 'ALVO ATINGIDO' acende em vídeo inverso. O tabuleiro é esmaecido (alpha baixo) e a caixa de diálogo ASCII com o botão '> VER ANÚNCIO' aparece no centro.",
+      "efeitos": [
+        "vídeo inverso no botão",
+        "esmaecimento do fundo",
+        "selo ALVO ATINGIDO",
+        "tabuleiro apagado"
+      ],
+      "som": "Voz: 'E a tela de continuar.'",
+      "quadro": 54.63
+    },
+    {
+      "inicio": 58,
+      "fim": 62,
+      "titulo": "Planilha: 'não é só sorte'",
+      "oQueFaz": "Fecha o argumento. Bit volta com cara de suspeita e a câmera sai do terminal, mostrando uma planilha rolando com APARELHO, PAÍS, VALOR e DIFIC. (+38%, -31%, +34%…). Mostra que há uma conta por trás de cada peça.",
+      "como": "O CRT recua para a sala (roomC, com pull de 1,6 s via camMix(pull, 650, 880, 1.12)). A tabela rola no terminal, e Bit aparece de olhos estreitos, apontando o braço para a tela.",
+      "efeitos": [
+        "pull-out do CRT",
+        "tabela rolando",
+        "dados em colunas",
+        "personagem pintado"
+      ],
+      "som": "Voz: 'Então não é só sorte… tem uma conta rodando por trás de cada peça que cai.' / 'Comenta…'",
+      "quadro": 61.46
+    },
+    {
+      "inicio": 62,
+      "fim": 68.29,
+      "titulo": "CTA: próximo alvo + desligamento",
+      "oQueFaz": "Chamada para ação. O terminal digita '> PRÓXIMO ALVO: _', 'comenta o nome do app', '@pedroborela.dev' e 'fonte: @ayoships'. Bit vai até o teclado, digita, vira para a câmera e acena sorrindo. O CRT desliga no fim.",
+      "como": "roomC(): Bit anda (stroll de BITX até x=740) e depois volta (stroll até 820), com emoções worried → determined → presenting → happy. No teclado, as teclas são pressionadas por hash(i*7+floor(t*9))>.9 enquanto ele digita (typing entre C.type0 e C.type1). O desligamento usa offK = seg(t, C.off0, C.off0+.6): screenOn cai a 0, o LED do monitor apaga, e um retângulo #06050A fecha em fade (washOp ate 255). O texto digitado tem cursor piscando.",
+      "efeitos": [
+        "personagem andando e digitando",
+        "teclas animadas",
+        "texto digitado com cursor",
+        "desligamento do CRT",
+        "fade a preto"
+      ],
+      "som": "Voz: 'Comenta qual app você quer que eu abra no próximo episódio. E segue o quadro.'",
+      "quadro": 66.02
+    }
+  ],
+  "quadros": [
+    {
+      "t": 0,
+      "arquivo": "jogo-que-te-avalia/out/estudio/cenas/q_0.00.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 2.28,
+      "arquivo": "jogo-que-te-avalia/out/estudio/cenas/q_2.28.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 4.55,
+      "arquivo": "jogo-que-te-avalia/out/estudio/cenas/q_4.55.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 6.83,
+      "arquivo": "jogo-que-te-avalia/out/estudio/cenas/q_6.83.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 9.11,
+      "arquivo": "jogo-que-te-avalia/out/estudio/cenas/q_9.11.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 11.38,
+      "arquivo": "jogo-que-te-avalia/out/estudio/cenas/q_11.38.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 13.66,
+      "arquivo": "jogo-que-te-avalia/out/estudio/cenas/q_13.66.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 15.93,
+      "arquivo": "jogo-que-te-avalia/out/estudio/cenas/q_15.93.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 18.21,
+      "arquivo": "jogo-que-te-avalia/out/estudio/cenas/q_18.21.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 20.49,
+      "arquivo": "jogo-que-te-avalia/out/estudio/cenas/q_20.49.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 22.76,
+      "arquivo": "jogo-que-te-avalia/out/estudio/cenas/q_22.76.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 25.04,
+      "arquivo": "jogo-que-te-avalia/out/estudio/cenas/q_25.04.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 27.32,
+      "arquivo": "jogo-que-te-avalia/out/estudio/cenas/q_27.32.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 29.59,
+      "arquivo": "jogo-que-te-avalia/out/estudio/cenas/q_29.59.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 31.87,
+      "arquivo": "jogo-que-te-avalia/out/estudio/cenas/q_31.87.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 34.15,
+      "arquivo": "jogo-que-te-avalia/out/estudio/cenas/q_34.15.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 36.42,
+      "arquivo": "jogo-que-te-avalia/out/estudio/cenas/q_36.42.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 38.7,
+      "arquivo": "jogo-que-te-avalia/out/estudio/cenas/q_38.70.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 40.98,
+      "arquivo": "jogo-que-te-avalia/out/estudio/cenas/q_40.98.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 43.25,
+      "arquivo": "jogo-que-te-avalia/out/estudio/cenas/q_43.25.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 45.53,
+      "arquivo": "jogo-que-te-avalia/out/estudio/cenas/q_45.53.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 47.8,
+      "arquivo": "jogo-que-te-avalia/out/estudio/cenas/q_47.80.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 50.08,
+      "arquivo": "jogo-que-te-avalia/out/estudio/cenas/q_50.08.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 52.36,
+      "arquivo": "jogo-que-te-avalia/out/estudio/cenas/q_52.36.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 54.63,
+      "arquivo": "jogo-que-te-avalia/out/estudio/cenas/q_54.63.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 56.91,
+      "arquivo": "jogo-que-te-avalia/out/estudio/cenas/q_56.91.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 59.19,
+      "arquivo": "jogo-que-te-avalia/out/estudio/cenas/q_59.19.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 61.46,
+      "arquivo": "jogo-que-te-avalia/out/estudio/cenas/q_61.46.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 63.74,
+      "arquivo": "jogo-que-te-avalia/out/estudio/cenas/q_63.74.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 66.02,
+      "arquivo": "jogo-que-te-avalia/out/estudio/cenas/q_66.02.jpg",
+      "fonte": "video"
+    }
+  ],
+  "fontes": [
+    "jogo-que-te-avalia/ROTEIRO.md",
+    "jogo-que-te-avalia/roteiro.md",
+    "jogo-que-te-avalia//src/kit/core.js",
+    "jogo-que-te-avalia//src/kit/emotes.js",
+    "jogo-que-te-avalia//src/bit.js",
+    "jogo-que-te-avalia//src/room.js"
+  ],
+  "geradoEm": "2026-10-21T23:19:39.144Z",
+  "modelo": "sonnet"
+}

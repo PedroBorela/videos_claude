@@ -1,0 +1,14 @@
+import { renderFilm, setLines, subs, buildEvents, measure, W, H, DUR } from './film.js';
+const cv = document.getElementById('c');
+cv.width = W; cv.height = H;
+const g = cv.getContext('2d');
+await Promise.all(['400', '500', '600', '700', '800'].map(w => document.fonts.load(`${w} 40px Jost`)));
+setLines(await (await fetch('lines.json')).json());
+measure(g);
+const Q = new URLSearchParams(location.search);
+window.DUR = DUR;
+window.EV = buildEvents();
+window.SUBS = subs();
+window.render = t => renderFilm(g, t, { nosub: Q.has('nosub') });
+window.TEXTS = t => renderFilm(g, t, { collect: true, nosub: true });
+window.READY = true;

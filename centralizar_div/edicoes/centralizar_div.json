@@ -1,0 +1,17 @@
+{
+  "entrada": 0,
+  "saida": 21.784,
+  "volume": 1,
+  "itens": [
+    {
+      "id": "svwi37g",
+      "tipo": "nota",
+      "ini": 0,
+      "fim": 1.5,
+      "texto": "inves de 1 ano, coloque 3 anos",
+      "_lane": 0
+    }
+  ],
+  "video": "centralizar_div/out/centralizar_div.mp4",
+  "salvoEm": "2026-10-21T01:33:03.899Z"
+}

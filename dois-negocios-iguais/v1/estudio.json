@@ -1,0 +1,145 @@
+{
+  "w": 1080,
+  "h": 1920,
+  "fps": 30,
+  "dur": 30,
+  "pagina": "index.html",
+  "audio": "out/mix.wav",
+  "controles": {
+    "titulo1": {
+      "tipo": "texto",
+      "valor": "Dois negócios iguais.",
+      "rotulo": "Dois negócios · gancho",
+      "trecho": [
+        0,
+        4
+      ]
+    },
+    "titulo2": {
+      "tipo": "texto",
+      "valor": "Qual você chamaria?",
+      "rotulo": "Pergunta · gancho",
+      "trecho": [
+        0,
+        4
+      ]
+    },
+    "preco": {
+      "tipo": "texto",
+      "valor": "R$ 99",
+      "rotulo": "Preço dos dois negócios",
+      "trecho": [
+        4,
+        22.3
+      ]
+    },
+    "produto": {
+      "tipo": "texto",
+      "valor": "Caixa de som",
+      "rotulo": "Produto dos dois negócios",
+      "trecho": [
+        4,
+        22.3
+      ]
+    },
+    "contato": {
+      "tipo": "texto",
+      "valor": "Quero pedir",
+      "rotulo": "Botão de contato",
+      "trecho": [
+        12.7,
+        22.3
+      ]
+    },
+    "nome": {
+      "tipo": "texto",
+      "valor": "Pedro Borela",
+      "rotulo": "Nome",
+      "trecho": [
+        22.3,
+        30
+      ]
+    },
+    "handle": {
+      "tipo": "texto",
+      "valor": "@pedroborela.dev",
+      "rotulo": "Perfil",
+      "trecho": [
+        22.3,
+        30
+      ]
+    },
+    "cta": {
+      "tipo": "texto",
+      "valor": "Comenta SITE",
+      "rotulo": "Chamada final",
+      "trecho": [
+        22.3,
+        30
+      ]
+    },
+    "oferta": {
+      "tipo": "texto",
+      "valor": "Checklist da primeira tela",
+      "rotulo": "Oferta",
+      "trecho": [
+        22.3,
+        30
+      ]
+    },
+    "rosa": {
+      "tipo": "cor",
+      "valor": "#f30789",
+      "rotulo": "Rosa",
+      "trecho": [
+        0,
+        30
+      ]
+    },
+    "lima": {
+      "tipo": "cor",
+      "valor": "#d5ff22",
+      "rotulo": "Lima",
+      "trecho": [
+        0,
+        30
+      ]
+    },
+    "legendas": {
+      "tipo": "booleano",
+      "valor": true,
+      "rotulo": "Legendas",
+      "trecho": [
+        0,
+        30
+      ]
+    },
+    "movimento": {
+      "tipo": "numero",
+      "valor": 1,
+      "rotulo": "Intensidade do movimento",
+      "trecho": [
+        0,
+        30
+      ]
+    },
+    "entrada_checklist": {
+      "tipo": "numero",
+      "valor": 2.2,
+      "rotulo": "Checklist: segundos após o início da cena 6",
+      "trecho": [
+        22.3,
+        30
+      ]
+    },
+    "entrada_confirmacao": {
+      "tipo": "numero",
+      "valor": 3.55,
+      "rotulo": "Confirmação: segundos após o início da cena 5",
+      "trecho": [
+        16.2,
+        22.3
+      ]
+    }
+  }
+}

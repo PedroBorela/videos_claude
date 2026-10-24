@@ -1,0 +1,653 @@
+{
+  "versao": 1,
+  "id": "Dezqp2BhUou",
+  "projeto": "pedroborela",
+  "fonte": {
+    "id": "Dezqp2BhUou",
+    "tipo": "referencia",
+    "audioUrl": "https://instagram.fkix1-2.fna.fbcdn.net/o1/v/t2/f2/m78/AQOpgz9xM-QG_9scDydTxzO3JXYDvtZ1eSblsikhDaTjkj2gGSQqt0ttryiTfReXL-YjVN9d7tDk1bMioOE6WoTaKs6uNv3biG8Ydtc.mp4?_nc_cat=1&_nc_oc=AdqIIOLlWEZdGKqMy4WLxTFljXtf7GsN9PubwE2AtQnkSUzcetpIDjur_XIqxbxUECiPZ7sxPkg-65JvqSXBFHpC&_nc_sid=9ca052&_nc_ht=instagram.fkix1-2.fna.fbcdn.net&_nc_ohc=dqmQaToGC2IQ7kNvwF8lljC&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmMyLUMzLmRhc2hfbG5faGVhYWNfdmJyM19hdWRpbyIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjo5NjA4NDM1MjMzMDU3NzgsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NzksImJpdHJhdGUiOjY1MDIwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=Wy0HyBDdIm94R1I6t4XGTg&_nc_ss=7a20f&_nc_zt=28&oh=00_AQNMbXsG_vIZobfFNXg0W26L-JwqphkYRQWuq-rW5VBHJA&oe=6ADCA1D2",
+    "url": "https://www.instagram.com/p/Dezqp2BhUou/",
+    "titulo": "What do you guys think about this?😳",
+    "legenda": "What do you guys think about this?😳",
+    "data": "2026-10-22",
+    "views": 742653,
+    "curtidas": 25947,
+    "comentarios": 303,
+    "dono": "dylanpage.ning",
+    "musica": "Original audio — dylanpage.ning"
+  },
+  "video": "estudio/videoia/Dezqp2BhUou/video.mp4",
+  "dur": 79.85,
+  "cortes": [
+    38.7387,
+    59.693,
+    70.9042
+  ],
+  "transcricao": {
+    "idioma": "en",
+    "certeza": 1,
+    "segmentos": [
+      {
+        "inicio": 0,
+        "fim": 3.6,
+        "texto": "Did AI just quietly save the internet?"
+      },
+      {
+        "inicio": 3.6,
+        "fim": 8.2,
+        "texto": "Yesterday, millions of websites around the world went dark, in what experts are calling"
+      },
+      {
+        "inicio": 8.2,
+        "fim": 13.32,
+        "texto": "the biggest cybersecurity threat in recent times, even triggering urgent warnings from"
+      },
+      {
+        "inicio": 13.32,
+        "fim": 16.6,
+        "texto": "cyber security officials in the US, Europe, and UK."
+      },
+      {
+        "inicio": 16.6,
+        "fim": 22.44,
+        "texto": "You see, this is PHP, a programming language which runs about 70% of all websites on"
+      },
+      {
+        "inicio": 22.44,
+        "fim": 23.44,
+        "texto": "the internet."
+      },
+      {
+        "inicio": 23.44,
+        "fim": 27.96,
+        "texto": "But yesterday we found out that they discovered two major flaws which could allow hackers"
+      },
+      {
+        "inicio": 27.96,
+        "fim": 33,
+        "texto": "to take control of a website's servers without even needing a password."
+      },
+      {
+        "inicio": 33,
+        "fim": 38.04,
+        "texto": "And once in, the NSA say hackers would have access to a website's files and customer"
+      },
+      {
+        "inicio": 38.04,
+        "fim": 39.04,
+        "texto": "information."
+      },
+      {
+        "inicio": 39.04,
+        "fim": 41.96,
+        "texto": "Keep in mind, companies like Facebook use PHP."
+      },
+      {
+        "inicio": 41.96,
+        "fim": 46.76,
+        "texto": "It's so serious that companies and even government websites were told if they can't"
+      },
+      {
+        "inicio": 46.76,
+        "fim": 50.76,
+        "texto": "update their systems right away with the latest security patch fixing these flaws,"
+      },
+      {
+        "inicio": 50.76,
+        "fim": 53.88,
+        "texto": "they need to take their websites down immediately."
+      },
+      {
+        "inicio": 53.88,
+        "fim": 58.44,
+        "texto": "And many were forced to do exactly that, including the governments like Belgium, Netherlands,"
+      },
+      {
+        "inicio": 58.44,
+        "fim": 59.96,
+        "texto": "Finland and Czech Republic."
+      },
+      {
+        "inicio": 59.96,
+        "fim": 61.56,
+        "texto": "But here's the craziest part."
+      },
+      {
+        "inicio": 61.56,
+        "fim": 67.32,
+        "texto": "One of these flaws has been hiding inside PHP for over 14 years and it was only discovered"
+      },
+      {
+        "inicio": 67.32,
+        "fim": 71.12,
+        "texto": "before catastrophe because of the use of AI."
+      },
+      {
+        "inicio": 71.12,
+        "fim": 75.4,
+        "texto": "Only problem is, the tools that saved us this time are also in the hands of the"
+      },
+      {
+        "inicio": 75.4,
+        "fim": 79.8,
+        "texto": "hackers that could be used to discover more vulnerabilities in the future."
+      }
+    ]
+  },
+  "dinamica": {
+    "dur": 79.9,
+    "cortes": 3,
+    "cortesPorMin": 2.3,
+    "planoMedio": 20,
+    "planoMaisLongo": 38.7,
+    "primeiroCorte": 38.7,
+    "palavras": 230,
+    "palavrasPorMin": 173,
+    "primeiraFala": 0,
+    "fala": 100
+  },
+  "cenas": [
+    {
+      "n": 1,
+      "inicio": 0,
+      "fim": 2.98,
+      "corte": true,
+      "quadro": 1.49,
+      "arquivo": "estudio/videoia/Dezqp2BhUou/quadros/c01.jpg",
+      "titulo": "Pergunta inicial",
+      "naTela": "Apresentador diante de laptop e letreiro neon “News Daddy”.",
+      "textoNaTela": "AI Saved The Internet😳🚨",
+      "funcao": "Apresentar a tese em uma frase de impacto.",
+      "tecnica": "Plano vertical frontal com tarja branca no alto.",
+      "fala": "Did AI just quietly save the internet?"
+    },
+    {
+      "n": 2,
+      "inicio": 2.98,
+      "fim": 5.96,
+      "corte": false,
+      "quadro": 4.47,
+      "arquivo": "estudio/videoia/Dezqp2BhUou/quadros/c02.jpg",
+      "titulo": "Alerta CNN",
+      "naTela": "Logo da CNN e manchete na metade superior; apresentador abaixo.",
+      "textoNaTela": "Websites shut down globally after AI finds cybersecurity flaw affecting 70% of the internet",
+      "funcao": "Dar escala imediata à história.",
+      "tecnica": "Composição em tela dividida; mesmo plano do apresentador.",
+      "fala": "Did AI just quietly save the internet? Yesterday, millions of websites around the world went dark, in what experts are calling"
+    },
+    {
+      "n": 3,
+      "inicio": 5.96,
+      "fim": 8.94,
+      "corte": false,
+      "quadro": 7.45,
+      "arquivo": "estudio/videoia/Dezqp2BhUou/quadros/c03.jpg",
+      "titulo": "Entrada Forbes",
+      "naTela": "Matéria da Forbes entra desfocada acima do apresentador.",
+      "textoNaTela": "Forbes; manchete ainda em movimento e pouco legível.",
+      "funcao": "Preparar outra referência visual para sustentar a narrativa.",
+      "tecnica": "Transição com desfoque e deslocamento na inserção superior.",
+      "fala": "Yesterday, millions of websites around the world went dark, in what experts are calling the biggest cybersecurity threat in recent times, even triggering urgent warnings from"
+    },
+    {
+      "n": 4,
+      "inicio": 8.94,
+      "fim": 11.92,
+      "corte": false,
+      "quadro": 10.43,
+      "arquivo": "estudio/videoia/Dezqp2BhUou/quadros/c04.jpg",
+      "titulo": "Manchete Forbes",
+      "naTela": "Logo e trecho de matéria da Forbes acima; apresentador gesticula abaixo.",
+      "textoNaTela": "OpenAI Says AI Found One Of The Biggest Web Weaknesses Ever",
+      "funcao": "Associar a descoberta de IA a uma falha grave.",
+      "tecnica": "Tela dividida com destaque vermelho na manchete.",
+      "fala": "the biggest cybersecurity threat in recent times, even triggering urgent warnings from"
+    },
+    {
+      "n": 5,
+      "inicio": 11.92,
+      "fim": 14.9,
+      "corte": false,
+      "quadro": 13.41,
+      "arquivo": "estudio/videoia/Dezqp2BhUou/quadros/c05.jpg",
+      "titulo": "Alerta BBC",
+      "naTela": "Logo BBC e texto sobre recomendações para vulnerabilidades PHP.",
+      "textoNaTela": "NSA Advisory: Critical Patches Recommended for PHP Vulnerabilities",
+      "funcao": "Ampliar a sensação de urgência com outra fonte.",
+      "tecnica": "Inserção superior escura; apresentador contínuo abaixo.",
+      "fala": "the biggest cybersecurity threat in recent times, even triggering urgent warnings from cyber security officials in the US, Europe, and UK."
+    },
+    {
+      "n": 6,
+      "inicio": 14.9,
+      "fim": 17.88,
+      "corte": false,
+      "quadro": 16.39,
+      "arquivo": "estudio/videoia/Dezqp2BhUou/quadros/c06.jpg",
+      "titulo": "Trechos destacados",
+      "naTela": "A mesma peça da BBC, agora com expressões marcadas em azul.",
+      "textoNaTela": "NSA Advisory; UK's National Cyber Security Centre",
+      "funcao": "Direcionar o olhar para autoridades citadas.",
+      "tecnica": "Realce azul progressivo sobre o texto.",
+      "fala": "cyber security officials in the US, Europe, and UK. You see, this is PHP, a programming language which runs about 70% of all websites on"
+    },
+    {
+      "n": 7,
+      "inicio": 17.88,
+      "fim": 20.86,
+      "corte": false,
+      "quadro": 19.37,
+      "arquivo": "estudio/videoia/Dezqp2BhUou/quadros/c07.jpg",
+      "titulo": "O que é PHP",
+      "naTela": "Logo do PHP ocupa a metade superior; apresentador explica abaixo.",
+      "textoNaTela": "php",
+      "funcao": "Introduzir visualmente o elemento técnico central.",
+      "tecnica": "Logo grande em fundo escuro, mantendo a tela dividida.",
+      "fala": "You see, this is PHP, a programming language which runs about 70% of all websites on"
+    },
+    {
+      "n": 8,
+      "inicio": 20.86,
+      "fim": 23.84,
+      "corte": false,
+      "quadro": 22.35,
+      "arquivo": "estudio/videoia/Dezqp2BhUou/quadros/c08.jpg",
+      "titulo": "Escala do PHP",
+      "naTela": "Logo Reuters e parágrafo sobre a presença do PHP em sites.",
+      "textoNaTela": "PHP runs nearly 70% of all websites",
+      "funcao": "Dar dimensão concreta ao risco citado na fala.",
+      "tecnica": "Trecho-chave destacado em azul; apresentador abaixo.",
+      "fala": "You see, this is PHP, a programming language which runs about 70% of all websites on the internet. But yesterday we found out that they discovered two major flaws which could allow hackers"
+    },
+    {
+      "n": 9,
+      "inicio": 23.84,
+      "fim": 26.82,
+      "corte": false,
+      "quadro": 25.33,
+      "arquivo": "estudio/videoia/Dezqp2BhUou/quadros/c09.jpg",
+      "titulo": "Duas falhas",
+      "naTela": "Marca circular e título técnico sobre PHP RCE; apresentador mostra dois dedos.",
+      "textoNaTela": "PHP2Shell: PHP RCE (CVE-2026-109618, CVE-2026-109619)",
+      "funcao": "Materializar as duas vulnerabilidades mencionadas.",
+      "tecnica": "Título branco sobre preto, códigos destacados em azul.",
+      "fala": "But yesterday we found out that they discovered two major flaws which could allow hackers"
+    },
+    {
+      "n": 10,
+      "inicio": 26.82,
+      "fim": 29.8,
+      "corte": false,
+      "quadro": 28.31,
+      "arquivo": "estudio/videoia/Dezqp2BhUou/quadros/c10.jpg",
+      "titulo": "Terminal de exploração",
+      "naTela": "Captura de terminal “PHP2SHELL” na parte superior; apresentador gesticula abaixo.",
+      "textoNaTela": "PHP2SHELL e linhas de execução no terminal",
+      "funcao": "Criar imagem concreta para o possível comprometimento do servidor.",
+      "tecnica": "Gravação de tela pequena em tela dividida.",
+      "fala": "But yesterday we found out that they discovered two major flaws which could allow hackers to take control of a website's servers without even needing a password."
+    },
+    {
+      "n": 11,
+      "inicio": 29.8,
+      "fim": 32.78,
+      "corte": false,
+      "quadro": 31.29,
+      "arquivo": "estudio/videoia/Dezqp2BhUou/quadros/c11.jpg",
+      "titulo": "Terminal avança",
+      "naTela": "O terminal exibe mais linhas e progresso; apresentador aponta.",
+      "textoNaTela": "PHP2SHELL; registros adicionais de execução",
+      "funcao": "Manter movimento visual durante a explicação técnica.",
+      "tecnica": "Atualização do conteúdo do terminal sobre o mesmo plano.",
+      "fala": "to take control of a website's servers without even needing a password."
+    },
+    {
+      "n": 12,
+      "inicio": 32.78,
+      "fim": 35.76,
+      "corte": false,
+      "quadro": 34.27,
+      "arquivo": "estudio/videoia/Dezqp2BhUou/quadros/c12.jpg",
+      "titulo": "Risco aos dados",
+      "naTela": "Logo The Guardian e citação sobre acesso a arquivos ou banco de dados.",
+      "textoNaTela": "“provide a direct path to the server’s file system or database”",
+      "funcao": "Traduzir a falha em risco para arquivos e informações.",
+      "tecnica": "Texto branco em fundo escuro na metade superior.",
+      "fala": "to take control of a website's servers without even needing a password. And once in, the NSA say hackers would have access to a website's files and customer"
+    },
+    {
+      "n": 13,
+      "inicio": 35.76,
+      "fim": 38.74,
+      "corte": false,
+      "quadro": 37.25,
+      "arquivo": "estudio/videoia/Dezqp2BhUou/quadros/c13.jpg",
+      "titulo": "Frase em destaque",
+      "naTela": "A mesma citação do Guardian com o trecho de consequência marcado.",
+      "textoNaTela": "“provide a direct path to the server’s file system or database”; “US National Security Agency”",
+      "funcao": "Fixar a consequência mais preocupante na leitura.",
+      "tecnica": "Realce azul acompanha o ponto da narração.",
+      "fala": "And once in, the NSA say hackers would have access to a website's files and customer information."
+    },
+    {
+      "n": 14,
+      "inicio": 38.74,
+      "fim": 41.73,
+      "corte": true,
+      "quadro": 40.24,
+      "arquivo": "estudio/videoia/Dezqp2BhUou/quadros/c14.jpg",
+      "titulo": "Exemplo Meta",
+      "naTela": "Imagem de Mark Zuckerberg diante de texto “Meta AI” acima; apresentador abaixo.",
+      "textoNaTela": "Meta AI",
+      "funcao": "Aproximar o tema de uma empresa reconhecível.",
+      "tecnica": "Troca da inserção superior no corte medido aos 38,7 s.",
+      "fala": "information. Keep in mind, companies like Facebook use PHP."
+    },
+    {
+      "n": 15,
+      "inicio": 41.73,
+      "fim": 44.73,
+      "corte": false,
+      "quadro": 43.23,
+      "arquivo": "estudio/videoia/Dezqp2BhUou/quadros/c15.jpg",
+      "titulo": "Aviso Al Jazeera",
+      "naTela": "Logo Al Jazeera e trecho de matéria entrando acima do apresentador.",
+      "textoNaTela": "ALJAZEERA",
+      "funcao": "Introduzir o alerta público e a recomendação de atualização.",
+      "tecnica": "Transição com texto inicialmente desfocado.",
+      "fala": "Keep in mind, companies like Facebook use PHP. It's so serious that companies and even government websites were told if they can't"
+    },
+    {
+      "n": 16,
+      "inicio": 44.73,
+      "fim": 47.72,
+      "corte": false,
+      "quadro": 46.22,
+      "arquivo": "estudio/videoia/Dezqp2BhUou/quadros/c16.jpg",
+      "titulo": "Recomendação urgente",
+      "naTela": "Trecho da Al Jazeera legível na metade superior.",
+      "textoNaTela": "NSA ... advised taking websites offline if they could not be updated immediately",
+      "funcao": "Explicar por que sites poderiam precisar sair do ar.",
+      "tecnica": "Texto editorial sobre fundo preto com pequeno realce azul.",
+      "fala": "It's so serious that companies and even government websites were told if they can't update their systems right away with the latest security patch fixing these flaws,"
+    },
+    {
+      "n": 17,
+      "inicio": 47.72,
+      "fim": 50.71,
+      "corte": false,
+      "quadro": 49.22,
+      "arquivo": "estudio/videoia/Dezqp2BhUou/quadros/c17.jpg",
+      "titulo": "Versões corrigidas",
+      "naTela": "Lista centralizada de versões do PHP sobre matéria desfocada.",
+      "textoNaTela": "Patched PHP Version; 8.2.35; 8.3.36; 8.4.27; 8.5.12",
+      "funcao": "Dar especificidade à solução mencionada.",
+      "tecnica": "Tipografia branca grande; fundo desfocado.",
+      "fala": "update their systems right away with the latest security patch fixing these flaws,"
+    },
+    {
+      "n": 18,
+      "inicio": 50.71,
+      "fim": 53.7,
+      "corte": false,
+      "quadro": 52.21,
+      "arquivo": "estudio/videoia/Dezqp2BhUou/quadros/c18.jpg",
+      "titulo": "Sites offline",
+      "naTela": "Retorno ao trecho da Al Jazeera com a instrução final marcada.",
+      "textoNaTela": "“advised taking websites offline if they could not be updated immediately”",
+      "funcao": "Reforçar a consequência para quem não atualizasse.",
+      "tecnica": "Realce azul sobre duas linhas de texto.",
+      "fala": "update their systems right away with the latest security patch fixing these flaws, they need to take their websites down immediately."
+    },
+    {
+      "n": 19,
+      "inicio": 53.7,
+      "fim": 56.7,
+      "corte": false,
+      "quadro": 55.2,
+      "arquivo": "estudio/videoia/Dezqp2BhUou/quadros/c19.jpg",
+      "titulo": "Lista de afetados",
+      "naTela": "Lista de países e serviços em fundo escuro; apresentador abaixo.",
+      "textoNaTela": "Finland; France; Germany; Belgium; Denmark; Czech Republic; Wikimedia and the Internet Archive",
+      "funcao": "Mostrar que a reação teria atingido várias organizações.",
+      "tecnica": "Lista vertical com rolagem ou deslocamento.",
+      "fala": "they need to take their websites down immediately. And many were forced to do exactly that, including the governments like Belgium, Netherlands,"
+    },
+    {
+      "n": 20,
+      "inicio": 56.7,
+      "fim": 59.69,
+      "corte": false,
+      "quadro": 58.2,
+      "arquivo": "estudio/videoia/Dezqp2BhUou/quadros/c20.jpg",
+      "titulo": "Países destacados",
+      "naTela": "A mesma lista, com nomes de países marcados.",
+      "textoNaTela": "Finland; France; Germany",
+      "funcao": "Ajudar o público a acompanhar os exemplos citados.",
+      "tecnica": "Realces azuis pontuais sobre a lista.",
+      "fala": "And many were forced to do exactly that, including the governments like Belgium, Netherlands, Finland and Czech Republic."
+    },
+    {
+      "n": 21,
+      "inicio": 59.69,
+      "fim": 62.49,
+      "corte": true,
+      "quadro": 61.09,
+      "arquivo": "estudio/videoia/Dezqp2BhUou/quadros/c21.jpg",
+      "titulo": "Pausa para virada",
+      "naTela": "Apresentador ocupa quase todo o quadro; laptop reaparece na base.",
+      "textoNaTela": "",
+      "funcao": "Marcar “But here's the craziest part” e preparar a revelação.",
+      "tecnica": "Retorno ao enquadramento cheio no corte medido aos 59,7 s.",
+      "fala": "Finland and Czech Republic. But here's the craziest part. One of these flaws has been hiding inside PHP for over 14 years and it was only discovered"
+    },
+    {
+      "n": 22,
+      "inicio": 62.49,
+      "fim": 65.3,
+      "corte": false,
+      "quadro": 63.9,
+      "arquivo": "estudio/videoia/Dezqp2BhUou/quadros/c22.jpg",
+      "titulo": "Falha antiga",
+      "naTela": "Logo Fortune e parágrafo sobre uma falha antiga no PHP; apresentador abaixo.",
+      "textoNaTela": "FORTUNE; trecho sobre falha presente no PHP por 14 anos",
+      "funcao": "Sustentar a virada dos 14 anos com uma peça editorial.",
+      "tecnica": "Tela dividida, texto pequeno sobre fundo escuro.",
+      "fala": "One of these flaws has been hiding inside PHP for over 14 years and it was only discovered"
+    },
+    {
+      "n": 23,
+      "inicio": 65.3,
+      "fim": 68.1,
+      "corte": false,
+      "quadro": 66.7,
+      "arquivo": "estudio/videoia/Dezqp2BhUou/quadros/c23.jpg",
+      "titulo": "Passagem para IA",
+      "naTela": "Logo e texto da Fortune saem com desfoque; apresentador aponta.",
+      "textoNaTela": "FORTUNE parcialmente visível",
+      "funcao": "Criar uma mudança visual antes da atribuição da descoberta à IA.",
+      "tecnica": "Deslocamento lateral com motion blur na inserção.",
+      "fala": "One of these flaws has been hiding inside PHP for over 14 years and it was only discovered before catastrophe because of the use of AI."
+    },
+    {
+      "n": 24,
+      "inicio": 68.1,
+      "fim": 70.9,
+      "corte": false,
+      "quadro": 69.5,
+      "arquivo": "estudio/videoia/Dezqp2BhUou/quadros/c24.jpg",
+      "titulo": "Crédito à IA",
+      "naTela": "Logo Wiz e trecho que cita modelos de IA usados na pesquisa.",
+      "textoNaTela": "We used Wiz Atlas, Gemini 4 Argon and GPT-5.6 Sol throughout this research.",
+      "funcao": "Entregar a explicação prometida no gancho.",
+      "tecnica": "Nomes dos modelos destacados em azul.",
+      "fala": "before catastrophe because of the use of AI."
+    },
+    {
+      "n": 25,
+      "inicio": 70.9,
+      "fim": 73.88,
+      "corte": true,
+      "quadro": 72.39,
+      "arquivo": "estudio/videoia/Dezqp2BhUou/quadros/c25.jpg",
+      "titulo": "Ressalva final",
+      "naTela": "Apresentador novamente em quadro cheio, com mão erguida.",
+      "textoNaTela": "",
+      "funcao": "Introduzir o problema de as mesmas ferramentas poderem ser usadas por invasores.",
+      "tecnica": "Corte medido aos 70,9 s; sem inserção superior.",
+      "fala": "before catastrophe because of the use of AI. Only problem is, the tools that saved us this time are also in the hands of the"
+    },
+    {
+      "n": 26,
+      "inicio": 73.88,
+      "fim": 76.87,
+      "corte": false,
+      "quadro": 75.38,
+      "arquivo": "estudio/videoia/Dezqp2BhUou/quadros/c26.jpg",
+      "titulo": "Ameaça futura",
+      "naTela": "Manchete da Fortune sobre IA e ciberataques acima do apresentador.",
+      "textoNaTela": "Powerful new AI models are fueling a growing wave of cyberattacks, experts say",
+      "funcao": "Apoiar visualmente a ressalva final.",
+      "tecnica": "Tela dividida com manchete grande em fundo escuro.",
+      "fala": "Only problem is, the tools that saved us this time are also in the hands of the hackers that could be used to discover more vulnerabilities in the future."
+    },
+    {
+      "n": 27,
+      "inicio": 76.87,
+      "fim": 79.85,
+      "corte": false,
+      "quadro": 78.36,
+      "arquivo": "estudio/videoia/Dezqp2BhUou/quadros/c27.jpg",
+      "titulo": "Fecho inquietante",
+      "naTela": "A mesma manchete da Fortune permanece; apresentador conclui com expressão séria.",
+      "textoNaTela": "Powerful new AI models are fueling a growing wave of cyberattacks, experts say",
+      "funcao": "Encerrar com uma ameaça em aberto, que convida à discussão.",
+      "tecnica": "Mantém a inserção e o plano até o fim.",
+      "fala": "hackers that could be used to discover more vulnerabilities in the future."
+    }
+  ],
+  "ia": {
+    "resumo": "O vídeo conta que falhas graves no PHP teriam levado sites a sair do ar e que o uso de IA ajudou a descobrir uma delas antes de um desastre. Segura pela pergunta inicial, pela escalada de consequências e pela virada aos 60 s: a tecnologia apresentada como solução também pode ajudar invasores.",
+    "formato": "Talking head vertical com inserções de manchetes, trechos de matérias, logos e terminal na metade superior; apresentador permanece na metade inferior.",
+    "gancho": {
+      "ate": 3.6,
+      "fala": "Did AI just quietly save the internet?",
+      "naTela": "Apresentador em estúdio com neon; tarja branca: “AI Saved The Internet😳🚨”.",
+      "formula": "Pergunta de alto impacto com resultado antes da explicação",
+      "porQueFunciona": "Promete uma consequência enorme e deixa em aberto como a IA teria conseguido isso."
+    },
+    "hooks": [
+      {
+        "inicio": 28,
+        "fim": 33,
+        "trecho": "Hackers could take control of a website's servers without even needing a password.",
+        "porque": "Traduz a falha técnica em uma ameaça fácil de entender.",
+        "comoUsar": "Abrir com: “Uma falha podia entregar o servidor de um site a invasores — sem senha.”"
+      },
+      {
+        "inicio": 50.8,
+        "fim": 53.9,
+        "trecho": "They need to take their websites down immediately.",
+        "porque": "A ordem de tirar sites do ar comunica urgência e consequência concreta.",
+        "comoUsar": "Abrir com: “Governos receberam um aviso: atualizem agora ou tirem seus sites do ar.”"
+      },
+      {
+        "inicio": 61.6,
+        "fim": 71.1,
+        "trecho": "One of these flaws has been hiding inside PHP for over 14 years ... discovered ... because of the use of AI.",
+        "porque": "Combina número concreto, mistério antigo e revelação ligada à IA.",
+        "comoUsar": "Abrir com: “Uma falha ficou escondida no PHP por mais de 14 anos. A IA ajudou a encontrá-la.”"
+      },
+      {
+        "inicio": 71.1,
+        "fim": 79.8,
+        "trecho": "The tools that saved us this time are also in the hands of the hackers.",
+        "porque": "Inverte a leitura otimista da história e cria uma pergunta sobre o futuro.",
+        "comoUsar": "Abrir com: “A IA ajudou a encontrar a falha. O problema: invasores têm acesso às mesmas ferramentas.”"
+      }
+    ],
+    "estrutura": [
+      {
+        "parte": "Gancho",
+        "de": 0,
+        "ate": 3.6,
+        "oQueFaz": "Pergunta se a IA salvou a internet e antecipa a tese na tarja."
+      },
+      {
+        "parte": "Escala e autoridade",
+        "de": 3.6,
+        "ate": 16.6,
+        "oQueFaz": "Afirma que milhões de sites saíram do ar e mostra marcas de veículos e alertas para ampliar a gravidade."
+      },
+      {
+        "parte": "Contexto técnico simplificado",
+        "de": 16.6,
+        "ate": 23.4,
+        "oQueFaz": "Apresenta o PHP e a escala de seu uso em sites."
+      },
+      {
+        "parte": "Ameaça e consequências",
+        "de": 23.4,
+        "ate": 60,
+        "oQueFaz": "Descreve duas falhas, possível acesso a servidores e dados, correções urgentes e sites retirados do ar."
+      },
+      {
+        "parte": "Virada: IA encontra a falha",
+        "de": 60,
+        "ate": 71.1,
+        "oQueFaz": "Revela que uma falha teria permanecido oculta por mais de 14 anos e liga sua descoberta ao uso de IA."
+      },
+      {
+        "parte": "Payoff ambivalente",
+        "de": 71.1,
+        "ate": 79.8,
+        "oQueFaz": "Fecha com a possibilidade de invasores usarem ferramentas semelhantes para encontrar novas falhas."
+      }
+    ],
+    "ritmo": {
+      "leitura": "Em 79,9 s há 3 cortes medidos (2,3/min), com plano médio de 20 s, o mais longo de 38,7 s e primeiro corte aos 38,7 s. A retenção depende menos de cortes de câmera e mais da troca frequente de inserções na metade superior: logos, manchetes, destaques azuis, terminal e lista. A fala começa em 0 s, ocupa 100% do tempo e soma 230 palavras, a 173 por minuto falado; não há pausa longa entre uma consequência e a próxima.",
+      "observacoes": [
+        "O rosto do apresentador permanece como âncora visual enquanto as referências mudam acima.",
+        "Os destaques azuis guiam a leitura para o trecho ligado à fala daquele momento.",
+        "O retorno ao quadro cheio por volta de 60 s sinaliza a virada antes da revelação sobre a IA."
+      ]
+    },
+    "audio": {
+      "voz": "Narração direta do apresentador, em inglês, desde 0 s e ao longo de todo o vídeo; entrega rápida e enfática.",
+      "musica": "O post identifica o áudio como “Original audio — dylanpage.ning”; os dados fornecidos não permitem caracterizar uma trilha musical separada.",
+      "efeitos": "Não é possível identificar efeitos sonoros específicos pelos quadros e pela transcrição."
+    },
+    "cta": "Não há pedido explícito de ação na fala. A pergunta da legenda — “What do you guys think about this?😳” — convida comentários sobre o dilema apresentado no final.",
+    "padroes": [
+      {
+        "padrao": "Pergunta grande antes da explicação",
+        "comoAplicar": "Abrir com uma consequência surpreendente em uma frase e só depois revelar causa e mecanismo."
+      },
+      {
+        "padrao": "Apresentador fixo com provas variáveis",
+        "comoAplicar": "Manter o rosto em parte do quadro e trocar, acima, uma imagem ou documento ligado a cada afirmação."
+      },
+      {
+        "padrao": "Destaque sincronizado com a fala",
+        "comoAplicar": "Marcar apenas a expressão do documento que o narrador está explicando naquele segundo."
+      },
+      {
+        "padrao": "Escalada do abstrato ao concreto",
+        "comoAplicar": "Sair do tema amplo, mostrar o mecanismo, depois consequências reconhecíveis e exemplos específicos."
+      },
+      {
+        "padrao": "Virada tardia com quadro limpo",
+        "comoAplicar": "Perto do fim, retirar as inserções por um instante, anunciar a revelação e voltar às evidências."
+      },
+      {
+        "padrao": "Fecho com tensão aberta",
+        "comoAplicar": "Depois de apresentar a solução, apontar uma implicação futura que sustente uma pergunta ao público."
+      }
+    ]
+  },
+  "modelo": "gpt-6-sol",
+  "whisper": "small",
+  "segundosIA": 61,
+  "criadoEm": "2026-10-23T04:15:18.558Z",
+  "transposicoes": []
+}

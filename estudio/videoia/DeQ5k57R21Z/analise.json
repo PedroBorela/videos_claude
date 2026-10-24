@@ -1,0 +1,730 @@
+{
+  "versao": 1,
+  "id": "DeQ5k57R21Z",
+  "fonte": {
+    "id": "DeQ5k57R21Z",
+    "tipo": "referencia",
+    "url": "https://www.instagram.com/p/DeQ5k57R21Z/",
+    "titulo": "Like and follow if you enjoyed the content",
+    "legenda": "Like and follow if you enjoyed the content\n\n[Dicero, habby, reverse engineer, decompile, mod]",
+    "data": "2026-10-09",
+    "views": 235056,
+    "curtidas": 8099,
+    "comentarios": 143,
+    "dono": "ayoships",
+    "musica": "Original audio — ayoships"
+  },
+  "video": "estudio/videoia/DeQ5k57R21Z/video.mp4",
+  "dur": 48.36,
+  "cortes": [
+    1.1,
+    1.9,
+    3.03333,
+    4.2,
+    5.46667,
+    9.63333,
+    13.4667,
+    16.0667,
+    17.8667,
+    19.3333,
+    25.2,
+    27.6667,
+    29.2667,
+    31.9,
+    36.5,
+    37.5333,
+    41.2,
+    42.9,
+    45.9667
+  ],
+  "transcricao": {
+    "idioma": "en",
+    "certeza": 0.999,
+    "segmentos": [
+      {
+        "inicio": 0,
+        "fim": 4.36,
+        "texto": "So I used AI to reverse engineer a mobile app that's making over $100,000 a day, and"
+      },
+      {
+        "inicio": 4.36,
+        "fim": 7.4,
+        "texto": "is gaming the ad algorithms in a way no other developer has talked about."
+      },
+      {
+        "inicio": 7.4,
+        "fim": 11.32,
+        "texto": "In the app, when someone makes a $40 purchase, the code actually sends 5 purchase signals"
+      },
+      {
+        "inicio": 11.32,
+        "fim": 15.24,
+        "texto": "to its ad trackers for that one sale, and since ads are optimized by signals instead"
+      },
+      {
+        "inicio": 15.24,
+        "fim": 18.92,
+        "texto": "of dollars, that one big spender counts 5 times, but that's just the tip of the"
+      },
+      {
+        "inicio": 18.92,
+        "fim": 19.92,
+        "texto": "iceberg."
+      },
+      {
+        "inicio": 19.92,
+        "fim": 22.52,
+        "texto": "It also separately sends signals for people who pay within a day of signing up, come"
+      },
+      {
+        "inicio": 22.52,
+        "fim": 25.64,
+        "texto": "back as a second day as paying users, or make a second purchase."
+      },
+      {
+        "inicio": 25.64,
+        "fim": 28.52,
+        "texto": "Combine this with their 9000 distinct ads, it's no wonder they're making so"
+      },
+      {
+        "inicio": 28.52,
+        "fim": 29.52,
+        "texto": "much money."
+      },
+      {
+        "inicio": 29.52,
+        "fim": 31.84,
+        "texto": "Apple also chooses who to ask for a public review."
+      },
+      {
+        "inicio": 31.84,
+        "fim": 34.72,
+        "texto": "It first shows its own rating screen, with 5 stars already selected."
+      },
+      {
+        "inicio": 34.72,
+        "fim": 38.08,
+        "texto": "So if you keep it at 5 and submit, then it opens the App Store modal, but pick anything"
+      },
+      {
+        "inicio": 38.08,
+        "fim": 41.12,
+        "texto": "lower than 5 stars, it just thanks you and keeps the score to itself."
+      },
+      {
+        "inicio": 41.12,
+        "fim": 44.44,
+        "texto": "Now Apple actually does not allow this pattern, but the timing is worth copying since it"
+      },
+      {
+        "inicio": 44.44,
+        "fim": 46.04,
+        "texto": "only asks after a win."
+      },
+      {
+        "inicio": 46.04,
+        "fim": 48.24,
+        "texto": "Tell me which app you want me to decompile next in the comments below."
+      }
+    ]
+  },
+  "dinamica": {
+    "dur": 48.4,
+    "cortes": 19,
+    "cortesPorMin": 23.6,
+    "planoMedio": 2.4,
+    "planoMaisLongo": 5.9,
+    "primeiroCorte": 1.1,
+    "palavras": 219,
+    "palavrasPorMin": 272,
+    "primeiraFala": 0,
+    "fala": 100
+  },
+  "cenas": [
+    {
+      "n": 1,
+      "inicio": 0,
+      "fim": 1.1,
+      "corte": true,
+      "quadro": 0.55,
+      "arquivo": "estudio/videoia/DeQ5k57R21Z/quadros/c01.jpg",
+      "titulo": "Confissão inicial",
+      "naTela": "Apresentador centralizado, segurando um microfone, contra fundo neutro.",
+      "textoNaTela": "SO I USED AI",
+      "funcao": "Apresenta a ferramenta da investigação e põe uma pessoa à frente da história.",
+      "tecnica": "Plano frontal fechado, legenda grande na parte inferior, “AI” em roxo.",
+      "fala": "So I used AI to reverse engineer a mobile app that's making over $100,000 a day, and"
+    },
+    {
+      "n": 2,
+      "inicio": 1.1,
+      "fim": 1.9,
+      "corte": true,
+      "quadro": 1.5,
+      "arquivo": "estudio/videoia/DeQ5k57R21Z/quadros/c02.jpg",
+      "titulo": "Código como pista",
+      "naTela": "Trecho de código JavaScript sobre fundo escuro.",
+      "textoNaTela": "TO REVERSE ENGINEER",
+      "funcao": "Dá uma amostra visual da investigação antes de revelar o app.",
+      "tecnica": "Corte seco para captura de código; legenda branca com palavra em roxo.",
+      "fala": "So I used AI to reverse engineer a mobile app that's making over $100,000 a day, and"
+    },
+    {
+      "n": 3,
+      "inicio": 1.9,
+      "fim": 3.03,
+      "corte": true,
+      "quadro": 2.47,
+      "arquivo": "estudio/videoia/DeQ5k57R21Z/quadros/c03.jpg",
+      "titulo": "Identificação do app",
+      "naTela": "Página do Dicero na App Store, com ícone, nota e capturas do jogo.",
+      "textoNaTela": "THAT’S MAKING",
+      "funcao": "Identifica o objeto da investigação e prepara a cifra prometida.",
+      "tecnica": "Captura de tela em quadro vertical, legenda sobreposta.",
+      "fala": "So I used AI to reverse engineer a mobile app that's making over $100,000 a day, and"
+    },
+    {
+      "n": 4,
+      "inicio": 3.03,
+      "fim": 4.2,
+      "corte": true,
+      "quadro": 3.62,
+      "arquivo": "estudio/videoia/DeQ5k57R21Z/quadros/c04.jpg",
+      "titulo": "Cifra e gráfico",
+      "naTela": "Gráfico pequeno no topo e apresentador ocupando a área central.",
+      "textoNaTela": "OVER $100,000 A DAY",
+      "funcao": "Concretiza a escala financeira anunciada no gancho.",
+      "tecnica": "Composição dividida, gráfico acima do talking head e legenda de alto contraste.",
+      "fala": "So I used AI to reverse engineer a mobile app that's making over $100,000 a day, and"
+    },
+    {
+      "n": 5,
+      "inicio": 4.2,
+      "fim": 5.47,
+      "corte": true,
+      "quadro": 4.84,
+      "arquivo": "estudio/videoia/DeQ5k57R21Z/quadros/c05.jpg",
+      "titulo": "Tese dos anúncios",
+      "naTela": "Apresentador olhando para a câmera com microfone na mão.",
+      "textoNaTela": "THE AD ALGORITHMS",
+      "funcao": "Define o mecanismo que será explicado em seguida.",
+      "tecnica": "Retorno ao plano frontal; destaque roxo em “ALGORITHMS”.",
+      "fala": "So I used AI to reverse engineer a mobile app that's making over $100,000 a day, and is gaming the ad algorithms in a way no other developer has talked about."
+    },
+    {
+      "n": 6,
+      "inicio": 5.47,
+      "fim": 9.63,
+      "corte": true,
+      "quadro": 7.55,
+      "arquivo": "estudio/videoia/DeQ5k57R21Z/quadros/c06.jpg",
+      "titulo": "Valores no código",
+      "naTela": "Apresentador ao centro entre faixas de código, incluindo um objeto com valores numéricos.",
+      "textoNaTela": "IN THEIR APP",
+      "funcao": "Liga a explicação falada ao material extraído do app.",
+      "tecnica": "Composição em camadas com código no topo e na base, talking head no meio.",
+      "fala": "is gaming the ad algorithms in a way no other developer has talked about. In the app, when someone makes a $40 purchase, the code actually sends 5 purchase signals"
+    },
+    {
+      "n": 7,
+      "inicio": 9.63,
+      "fim": 13.47,
+      "corte": true,
+      "quadro": 11.55,
+      "arquivo": "estudio/videoia/DeQ5k57R21Z/quadros/c07.jpg",
+      "titulo": "Eventos de compra",
+      "naTela": "Terminal com lista de eventos de compra; “purchase_m_1” aparece destacado várias vezes.",
+      "textoNaTela": "TO ITS AD TRACKERS",
+      "funcao": "Mostra os nomes dos sinais que sustentam a afirmação sobre rastreamento.",
+      "tecnica": "Captura de terminal em tela cheia, seleção azul para guiar o olhar.",
+      "fala": "In the app, when someone makes a $40 purchase, the code actually sends 5 purchase signals to its ad trackers for that one sale, and since ads are optimized by signals instead"
+    },
+    {
+      "n": 8,
+      "inicio": 13.47,
+      "fim": 16.07,
+      "corte": true,
+      "quadro": 14.77,
+      "arquivo": "estudio/videoia/DeQ5k57R21Z/quadros/c08.jpg",
+      "titulo": "Explicação dos sinais",
+      "naTela": "Apresentador centralizado contra o fundo neutro.",
+      "textoNaTela": "BY SIGNALS",
+      "funcao": "Traduz a evidência técnica em uma regra compreensível.",
+      "tecnica": "Corte seco de volta ao rosto; legenda curta com palavra-chave roxa.",
+      "fala": "to its ad trackers for that one sale, and since ads are optimized by signals instead of dollars, that one big spender counts 5 times, but that's just the tip of the"
+    },
+    {
+      "n": 9,
+      "inicio": 16.07,
+      "fim": 17.87,
+      "corte": true,
+      "quadro": 16.97,
+      "arquivo": "estudio/videoia/DeQ5k57R21Z/quadros/c09.jpg",
+      "titulo": "Tabela da multiplicação",
+      "naTela": "Tabela relacionando faixas de valor de compra à repetição de eventos; US$ 40–49,999 corresponde a 5×.",
+      "textoNaTela": "COUNTS FIVE TIMES",
+      "funcao": "Fecha a primeira demonstração com um número fácil de guardar.",
+      "tecnica": "Tabela em tela cheia e legenda posicionada abaixo dos dados.",
+      "fala": "of dollars, that one big spender counts 5 times, but that's just the tip of the"
+    },
+    {
+      "n": 10,
+      "inicio": 17.87,
+      "fim": 19.33,
+      "corte": true,
+      "quadro": 18.6,
+      "arquivo": "estudio/videoia/DeQ5k57R21Z/quadros/c10.jpg",
+      "titulo": "Ponta do iceberg",
+      "naTela": "Apresentador no mesmo enquadramento frontal.",
+      "textoNaTela": "THE TIP OF THE ICEBERG",
+      "funcao": "Cria uma virada para indicar que há mais descobertas.",
+      "tecnica": "Corte seco para talking head; legenda em duas linhas.",
+      "fala": "of dollars, that one big spender counts 5 times, but that's just the tip of the iceberg."
+    },
+    {
+      "n": 11,
+      "inicio": 19.33,
+      "fim": 22.27,
+      "corte": true,
+      "quadro": 20.8,
+      "arquivo": "estudio/videoia/DeQ5k57R21Z/quadros/c11.jpg",
+      "titulo": "Segmentos de compradores",
+      "naTela": "Lista de eventos com nomes ligados a compra, login diário e marcos de uso.",
+      "textoNaTela": "FOR PEOPLE WHO PAY",
+      "funcao": "Introduz a segmentação de compradores além do valor da compra.",
+      "tecnica": "Captura de lista em tela cheia, com texto técnico legível no centro.",
+      "fala": "iceberg. It also separately sends signals for people who pay within a day of signing up, come"
+    },
+    {
+      "n": 12,
+      "inicio": 22.27,
+      "fim": 25.2,
+      "corte": false,
+      "quadro": 23.74,
+      "arquivo": "estudio/videoia/DeQ5k57R21Z/quadros/c12.jpg",
+      "titulo": "Destaque dos eventos",
+      "naTela": "A mesma lista, agora com duas linhas superiores realçadas em azul.",
+      "textoNaTela": "AS PAYING USERS",
+      "funcao": "Direciona o olhar para eventos específicos enquanto a fala avança.",
+      "tecnica": "Continuação do mesmo plano, com realce azul em vez de novo corte.",
+      "fala": "It also separately sends signals for people who pay within a day of signing up, come back as a second day as paying users, or make a second purchase."
+    },
+    {
+      "n": 13,
+      "inicio": 25.2,
+      "fim": 27.67,
+      "corte": true,
+      "quadro": 26.44,
+      "arquivo": "estudio/videoia/DeQ5k57R21Z/quadros/c13.jpg",
+      "titulo": "Escala dos anúncios",
+      "naTela": "Apresentador ao centro; acima, captura da biblioteca de anúncios do Dicero com cerca de 4.600 resultados. Na base, nota de correção sobre a fala de 9.000.",
+      "textoNaTela": "9,000 DISTINCT ADS; CORRECTION: ~4,600 (Oct 8). It was ~9,000 at one point.",
+      "funcao": "Usa a quantidade de anúncios para ampliar a escala da história e corrige o número falado.",
+      "tecnica": "Composição dividida com captura no topo, rosto no meio e correção em tarja inferior.",
+      "fala": "back as a second day as paying users, or make a second purchase. Combine this with their 9000 distinct ads, it's no wonder they're making so"
+    },
+    {
+      "n": 14,
+      "inicio": 27.67,
+      "fim": 29.27,
+      "corte": true,
+      "quadro": 28.47,
+      "arquivo": "estudio/videoia/DeQ5k57R21Z/quadros/c14.jpg",
+      "titulo": "Fecho da primeira descoberta",
+      "naTela": "Apresentador em plano frontal.",
+      "textoNaTela": "SO MUCH MONEY",
+      "funcao": "Conclui o bloco sobre anúncios antes de mudar de assunto.",
+      "tecnica": "Corte seco; palavra “MONEY” em roxo.",
+      "fala": "Combine this with their 9000 distinct ads, it's no wonder they're making so much money."
+    },
+    {
+      "n": 15,
+      "inicio": 29.27,
+      "fim": 31.9,
+      "corte": true,
+      "quadro": 30.59,
+      "arquivo": "estudio/videoia/DeQ5k57R21Z/quadros/c15.jpg",
+      "titulo": "Nova frente: avaliações",
+      "naTela": "Página do Dicero na App Store, com nota 4,9 e capturas do jogo.",
+      "textoNaTela": "WHO TO ASK",
+      "funcao": "Reabre a curiosidade com uma segunda descoberta: quem recebe o pedido de avaliação.",
+      "tecnica": "Captura de tela em quadro vertical, com legenda na metade inferior.",
+      "fala": "much money. Apple also chooses who to ask for a public review. It first shows its own rating screen, with 5 stars already selected."
+    },
+    {
+      "n": 16,
+      "inicio": 31.9,
+      "fim": 34.2,
+      "corte": true,
+      "quadro": 33.05,
+      "arquivo": "estudio/videoia/DeQ5k57R21Z/quadros/c16.jpg",
+      "titulo": "Tela própria de estrelas",
+      "naTela": "Tela do jogo com personagem, caixa “Enjoying the game?” e cinco estrelas amarelas.",
+      "textoNaTela": "ITS OWN RATING SCREEN",
+      "funcao": "Mostra a etapa interna que antecede a avaliação pública.",
+      "tecnica": "Imagem do jogo em tela cheia; legenda sobre a parte inferior da caixa.",
+      "fala": "It first shows its own rating screen, with 5 stars already selected."
+    },
+    {
+      "n": 17,
+      "inicio": 34.2,
+      "fim": 36.5,
+      "corte": false,
+      "quadro": 35.35,
+      "arquivo": "estudio/videoia/DeQ5k57R21Z/quadros/c17.jpg",
+      "titulo": "Caminho das cinco estrelas",
+      "naTela": "Mesma tela do jogo, agora com bloco de código explicativo no topo: nota cinco chama o prompt da App Store.",
+      "textoNaTela": "AT FIVE AND SUBMIT",
+      "funcao": "Explica o primeiro ramo do fluxo de avaliação.",
+      "tecnica": "Continuação visual do plano anterior com sobreposição de código e setas textuais.",
+      "fala": "It first shows its own rating screen, with 5 stars already selected. So if you keep it at 5 and submit, then it opens the App Store modal, but pick anything"
+    },
+    {
+      "n": 18,
+      "inicio": 36.5,
+      "fim": 37.53,
+      "corte": true,
+      "quadro": 37.02,
+      "arquivo": "estudio/videoia/DeQ5k57R21Z/quadros/c18.jpg",
+      "titulo": "Modal da App Store",
+      "naTela": "Exemplo de modal nativo de avaliação, com cinco estrelas vazias e botão “Not Now”.",
+      "textoNaTela": "THE APP STORE MODAL",
+      "funcao": "Mostra o destino de quem envia cinco estrelas na tela interna.",
+      "tecnica": "Tela clara minimalista que contrasta com o visual escuro do jogo.",
+      "fala": "So if you keep it at 5 and submit, then it opens the App Store modal, but pick anything"
+    },
+    {
+      "n": 19,
+      "inicio": 37.53,
+      "fim": 41.2,
+      "corte": true,
+      "quadro": 39.37,
+      "arquivo": "estudio/videoia/DeQ5k57R21Z/quadros/c19.jpg",
+      "titulo": "Caminho da nota menor",
+      "naTela": "Tela do jogo com mensagem “Thanks for your feedback!”; código no topo indica que a nota é salva no servidor do app.",
+      "textoNaTela": "IT JUST THANKS YOU",
+      "funcao": "Revela a consequência diferente para avaliações abaixo de cinco estrelas.",
+      "tecnica": "Captura do jogo com sobreposição técnica no topo e legenda na base.",
+      "fala": "So if you keep it at 5 and submit, then it opens the App Store modal, but pick anything lower than 5 stars, it just thanks you and keeps the score to itself. Now Apple actually does not allow this pattern, but the timing is worth copying since it"
+    },
+    {
+      "n": 20,
+      "inicio": 41.2,
+      "fim": 42.9,
+      "corte": true,
+      "quadro": 42.05,
+      "arquivo": "estudio/videoia/DeQ5k57R21Z/quadros/c20.jpg",
+      "titulo": "Regra destacada",
+      "naTela": "Trecho de texto sobre diretrizes da App Store, com passagem realçada em amarelo.",
+      "textoNaTela": "DOESN’T ALLOW",
+      "funcao": "Sustenta a ressalva de que a prática mostrada não é permitida.",
+      "tecnica": "Documento em tela cheia, marcação amarela e legenda separada na parte inferior.",
+      "fala": "Now Apple actually does not allow this pattern, but the timing is worth copying since it"
+    },
+    {
+      "n": 21,
+      "inicio": 42.9,
+      "fim": 45.97,
+      "corte": true,
+      "quadro": 44.44,
+      "arquivo": "estudio/videoia/DeQ5k57R21Z/quadros/c21.jpg",
+      "titulo": "Momento do pedido",
+      "naTela": "Trecho de código com condições ligadas a capítulo, estágio e vitória na batalha.",
+      "textoNaTela": "SINCE IT ONLY ASKS",
+      "funcao": "Isola a lição sobre timing: pedir avaliação após uma vitória.",
+      "tecnica": "Código em fundo escuro, grande espaço negativo e legenda na base.",
+      "fala": "Now Apple actually does not allow this pattern, but the timing is worth copying since it only asks after a win."
+    },
+    {
+      "n": 22,
+      "inicio": 45.97,
+      "fim": 48.36,
+      "corte": true,
+      "quadro": 47.17,
+      "arquivo": "estudio/videoia/DeQ5k57R21Z/quadros/c22.jpg",
+      "titulo": "Convite ao próximo caso",
+      "naTela": "Apresentador retorna ao enquadramento frontal com microfone.",
+      "textoNaTela": "TO DECOMPILE NEXT",
+      "funcao": "Transforma a série de investigações em pergunta para os comentários.",
+      "tecnica": "Retorno ao talking head e legenda final com “DECOMPILE” em roxo.",
+      "fala": "only asks after a win. Tell me which app you want me to decompile next in the comments below."
+    }
+  ],
+  "ia": {
+    "resumo": "O criador usa IA para examinar o código do jogo Dicero e mostra como o app envia sinais de compra aos rastreadores de anúncios e direciona pedidos de avaliação. O vídeo segura pela promessa de revelar mecanismos ocultos, pela alternância entre rosto e evidências na tela e por uma segunda descoberta aos 29,5 s.",
+    "formato": "Talking head vertical com legendas destacadas em roxo, intercalado com código, terminal, capturas do app, tabela e telas de avaliação.",
+    "gancho": {
+      "ate": 4.2,
+      "fala": "Usei IA para fazer engenharia reversa de um app que ganha mais de US$ 100 mil por dia.",
+      "naTela": "O apresentador abre falando para a câmera; cortes rápidos mostram código, a página do Dicero na App Store e um gráfico. Legendas enfatizam “AI”, “reverse engineer” e “over $100,000 a day”.",
+      "formula": "Número concreto + bastidor oculto",
+      "porQueFunciona": "Combina uma cifra alta com a promessa de mostrar como o app funciona por dentro. Código, página do produto e gráfico aparecem antes da explicação, dando pistas visuais do que será investigado."
+    },
+    "hooks": [
+      {
+        "inicio": 7.4,
+        "fim": 13.5,
+        "trecho": "Uma compra de US$ 40 envia cinco sinais de compra aos rastreadores de anúncios.",
+        "porque": "É uma contradição simples, mensurável e visualmente demonstrável no código.",
+        "comoUsar": "“Uma venda de US$ 40 virou cinco compras para o algoritmo de anúncios. Olha o que encontrei no código.”"
+      },
+      {
+        "inicio": 16.1,
+        "fim": 19.3,
+        "trecho": "Um comprador grande conta cinco vezes — e isso é só a ponta do iceberg.",
+        "porque": "Entrega um resultado surpreendente e abre uma nova lacuna de curiosidade.",
+        "comoUsar": "“Este app faz um único comprador contar cinco vezes. E essa é só a primeira camada.”"
+      },
+      {
+        "inicio": 25.2,
+        "fim": 27.7,
+        "trecho": "A fala menciona 9.000 anúncios distintos; a imagem inclui uma correção para cerca de 4.600 em 8 de outubro.",
+        "porque": "A escala da operação chama atenção, enquanto a correção na própria tela dá contexto ao número.",
+        "comoUsar": "“Esse jogo chegou a ter cerca de 9 mil anúncios. Fui ao código entender o que alimenta essa operação.”"
+      },
+      {
+        "inicio": 31.9,
+        "fim": 41.2,
+        "trecho": "A tela interna começa com cinco estrelas selecionadas; cinco estrelas abrem a avaliação da App Store, enquanto uma nota menor recebe apenas um agradecimento.",
+        "porque": "O fluxo tem uma bifurcação fácil de entender e rende uma demonstração visual imediata.",
+        "comoUsar": "“Dê cinco estrelas e ele abre a App Store. Dê menos e ele guarda sua nota. Veja o fluxo.”"
+      }
+    ],
+    "estrutura": [
+      {
+        "parte": "Gancho: método, app e cifra",
+        "de": 0,
+        "ate": 4.2,
+        "oQueFaz": "Promete uma investigação com IA e associa o app a mais de US$ 100 mil por dia."
+      },
+      {
+        "parte": "Promessa do mecanismo oculto",
+        "de": 4.2,
+        "ate": 7.4,
+        "oQueFaz": "Afirma que o app manipula sinais usados por algoritmos de anúncios e prepara a demonstração."
+      },
+      {
+        "parte": "Primeira prova e explicação",
+        "de": 7.4,
+        "ate": 17.9,
+        "oQueFaz": "Mostra nomes de eventos e uma tabela para explicar como uma compra de US$ 40 gera cinco sinais."
+      },
+      {
+        "parte": "Virada e ampliação",
+        "de": 17.9,
+        "ate": 29.3,
+        "oQueFaz": "Usa “ponta do iceberg” para passar a outros eventos de compradores e à escala dos anúncios."
+      },
+      {
+        "parte": "Segunda descoberta: avaliações",
+        "de": 29.3,
+        "ate": 41.2,
+        "oQueFaz": "Mostra a tela de estrelas e compara o caminho de uma nota cinco com o de uma nota menor."
+      },
+      {
+        "parte": "Ressalva e lição aproveitável",
+        "de": 41.2,
+        "ate": 46,
+        "oQueFaz": "Diz que a Apple não permite esse padrão e destaca o momento do pedido de avaliação, após uma vitória."
+      },
+      {
+        "parte": "CTA",
+        "de": 46,
+        "ate": 48.4,
+        "oQueFaz": "Pede sugestões de outros apps para investigar nos comentários."
+      }
+    ],
+    "ritmo": {
+      "leitura": "São 48,4 s, 19 cortes (23,6 por minuto), plano médio de 2,4 s e primeiro corte em 1,1 s. A fala começa em 0 s, ocupa 100% do tempo e entrega 219 palavras (272 por minuto); os cortes entre rosto, código, tabela e interface dão novos pontos de atenção sem interromper a explicação.",
+      "observacoes": [
+        "O plano mais longo dura 5,9 s; realces e sobreposições ajudam a movimentar trechos de evidência que permanecem na tela.",
+        "A virada “ponta do iceberg” ocorre por volta de 18–19 s, e a mudança para avaliações começa em 29,3 s.",
+        "As cenas 11–12 e 16–17 continuam o mesmo plano com novos destaques, criando progressão visual sem depender de corte.",
+        "Legendas curtas, brancas e com termos roxos acompanham a fala rápida e marcam as palavras centrais."
+      ]
+    },
+    "audio": {
+      "voz": "Narração direta do próprio apresentador, em inglês, desde 0 s e ao longo de todo o vídeo; entrega rápida, de 272 palavras por minuto.",
+      "musica": "O post credita “Original audio — ayoships”; não há informação suficiente nos quadros e na transcrição para descrever uma trilha musical separada.",
+      "efeitos": "Não há efeitos sonoros identificáveis nos dados fornecidos."
+    },
+    "cta": "De 46,0 a 48,4 s, pede que o público diga nos comentários qual app ele deve descompilar em seguida. A legenda do post também pede curtida e follow.",
+    "padroes": [
+      {
+        "padrao": "Abrir com resultado concreto e método",
+        "comoAplicar": "Começar com uma cifra ou consequência verificável e, na mesma frase, dizer como ela foi descoberta."
+      },
+      {
+        "padrao": "Mostrar evidência antes de explicar tudo",
+        "comoAplicar": "Intercalar rosto e uma captura real do objeto investigado já nos primeiros segundos; voltar à captura quando fizer a afirmação específica."
+      },
+      {
+        "padrao": "Traduzir código em consequência simples",
+        "comoAplicar": "Destacar uma linha ou evento técnico e imediatamente explicar o que muda para uma pessoa, uma venda ou uma métrica."
+      },
+      {
+        "padrao": "Usar uma tabela para fechar uma conta",
+        "comoAplicar": "Depois da explicação verbal, mostrar uma relação curta de valores e repetições que permita conferir o número-chave de relance."
+      },
+      {
+        "padrao": "Abrir uma segunda descoberta no meio",
+        "comoAplicar": "Após resolver o primeiro mecanismo, usar uma frase de virada e apresentar outro comportamento do mesmo produto."
+      },
+      {
+        "padrao": "Demonstrar uma bifurcação de interface",
+        "comoAplicar": "Mostrar o que acontece com a opção A e com a opção B em telas sucessivas, com o resultado de cada caminho visível."
+      },
+      {
+        "padrao": "Distinguir achado de prática aproveitável",
+        "comoAplicar": "Se o caso inclui uma prática vedada, citar a restrição e apontar com precisão qual parte do timing ou da apresentação pode inspirar outro projeto."
+      },
+      {
+        "padrao": "Encerrar com escolha de próximo objeto",
+        "comoAplicar": "Pedir nos comentários uma sugestão específica para o próximo episódio da investigação."
+      }
+    ]
+  },
+  "modelo": "gpt-6-sol",
+  "whisper": "small",
+  "segundosIA": 71,
+  "criadoEm": "2026-10-21T15:56:16.907Z",
+  "transposicoes": [
+    {
+      "id": "mviaq5fv",
+      "alvo": {
+        "tipo": "tema",
+        "ref": null,
+        "titulo": "explicar utilizando a transcrição essa explicação sobre duolingo"
+      },
+      "ganchos": [
+        {
+          "fala": "O Duolingo tenta prever se você volta amanhã. A parte interessante é o que ele faz com essa previsão.",
+          "naTela": "Pedro em close; calendário com HOJE e AMANHÃ; um caminho se divide em duas possibilidades.",
+          "baseadoEm": "@ayoships, 8,9 s: previsão de retorno no dia seguinte.",
+          "formula": "Comportamento conhecido + mecanismo pouco visível",
+          "porque": "Abre uma pergunta concreta e prepara a demonstração visual."
+        },
+        {
+          "fala": "Eu achava que o lembrete do Duolingo era igual para todo mundo. A análise mostra uma escolha mais específica.",
+          "naTela": "Dois celulares lado a lado recebem lembretes diferentes, identificados como ilustrações.",
+          "baseadoEm": "@johnbucog, gancho de confissão; @ayoships, 39,7 s: convite para reativar notificações.",
+          "formula": "Confissão pessoal + descoberta",
+          "porque": "Soa natural para Pedro e conduz à consequência para quem usa o app."
+        },
+        {
+          "fala": "Desativei as notificações. Na análise do Duolingo, encontrei um detalhe sobre como o app tenta trazer a pessoa de volta.",
+          "naTela": "Chave de notificações vai para OFF; surge um cartão com a pergunta: COMO VOLTAR?",
+          "baseadoEm": "@ayoships, 39,7 s: fluxo após desativar notificações.",
+          "formula": "Ação comum + consequência inesperada",
+          "porque": "Parte de uma escolha que o público reconhece, sem prometer um efeito universal."
+        },
+        {
+          "fala": "Na análise do Duolingo, apareceu até um sinal ligado ao Wi-Fi. Por que isso entraria na experiência de aprender?",
+          "naTela": "Ícone de Wi-Fi entra num painel de sinais; a pergunta ocupa a tela.",
+          "baseadoEm": "@ayoships, 25,4 s: trecho sobre Wi-Fi.",
+          "formula": "Detalhe específico + pergunta aberta",
+          "porque": "Funciona como segunda descoberta, desde que a captura usada no vídeo sustente o achado."
+        }
+      ],
+      "estrutura": [
+        {
+          "parte": "Gancho: previsão de retorno",
+          "segundos": "0–4",
+          "fala": "O Duolingo tenta prever se você volta amanhã. E usa essa previsão para decidir o próximo convite.",
+          "naTela": "Pedro em close; calendário animado; captura identificada da análise aparece já no primeiro segundo.",
+          "ritmo": "Fala em 0 s; primeiro corte por volta de 1 s; alternância entre rosto e evidência."
+        },
+        {
+          "parte": "Promessa do mecanismo",
+          "segundos": "4–8",
+          "fala": "Pensa numa loja que lembra do que você olhou antes de chamar você de volta. Aqui, a lógica também depende de sinais.",
+          "naTela": "Vitrine simples vira um painel com três cartões: uso, chance de voltar, convite.",
+          "ritmo": "Uma analogia visual curta; retorno ao rosto para fechar a ideia."
+        },
+        {
+          "parte": "Primeira prova e explicação",
+          "segundos": "8–18",
+          "fala": "Na análise, aparece uma estimativa da chance de você voltar no dia seguinte. É um número usado para orientar quando e como tentar uma nova interação.",
+          "naTela": "Recorte legível da evidência disponível; destaque em CHANCE DE VOLTAR; tabela ilustrativa compara chance maior e menor, sem valores inventados.",
+          "ritmo": "Evidência, explicação e resumo visual em três planos."
+        },
+        {
+          "parte": "Virada e ampliação",
+          "segundos": "18–29",
+          "fala": "Mas a previsão é só uma parte. A análise também aponta um sinal ligado ao Wi-Fi. É mais uma pista de que o app considera o contexto, além do que você toca na tela.",
+          "naTela": "Pedro introduz a virada; cartão de Wi-Fi entra no painel; captura real sustenta o destaque.",
+          "ritmo": "Mudança clara de assunto perto de 19 s; manter o destaque na mesma cena antes de cortar."
+        },
+        {
+          "parte": "Segunda descoberta: notificações",
+          "segundos": "29–40",
+          "fala": "E tem outro caminho: se as notificações estão desligadas, o convite para ligá-las pode usar o interesse que o app identificou. Olha a diferença entre esses dois caminhos.",
+          "naTela": "Fluxo ilustrativo A: notificações ligadas. Fluxo B: desligadas, seguido de convite contextualizado. Mostrar separadamente a evidência da análise.",
+          "ritmo": "Corte para a nova frente aos 29 s; dois caminhos em telas sucessivas."
+        },
+        {
+          "parte": "Ressalva e lição aproveitável",
+          "segundos": "40–45",
+          "fala": "A lição para um vídeo é parecida: antes de pedir uma ação, mostre algo que a pessoa reconheça como relevante.",
+          "naTela": "Os dois caminhos se juntam numa sequência curta: contexto → mensagem → ação.",
+          "ritmo": "Reduzir a velocidade dos cortes para a ideia assentar."
+        },
+        {
+          "parte": "CTA",
+          "segundos": "45–48",
+          "fala": "Comenta MAPA que eu te mando o esquema visual desses caminhos.",
+          "naTela": "Pedro em close; MAPA em destaque e miniatura do esquema.",
+          "ritmo": "Plano final estável, com tempo para ler a palavra-chave."
+        }
+      ],
+      "ritmo": {
+        "duracaoAlvo": 48,
+        "cortesPorMin": 24,
+        "regras": [
+          "Cerca de 19 cortes no total, tomando os 23,6 cortes por minuto da referência como ponto de partida.",
+          "Primeira fala em 0 s e primeiro corte perto de 1 s.",
+          "Alternar rosto, evidência e tradução visual; cada captura deve provar a frase narrada naquele momento.",
+          "Abrir a segunda descoberta perto de 29 s.",
+          "Deixar cada frase na tela legível por pelo menos 1,2 s após completar a entrada.",
+          "Priorizar fala clara; reduzir palavras antes de acelerar a locução."
+        ]
+      },
+      "cenasEmCodigo": [
+        {
+          "ideia": "Previsão de amanhã",
+          "comoFazer": "Animar dois cartões de calendário e uma barra de probabilidade sem atribuir porcentagens ao Duolingo. Usar a captura da análise como evidência separada da ilustração."
+        },
+        {
+          "ideia": "Sinal vira consequência",
+          "comoFazer": "Destacar um trecho de captura com máscara e ampliar apenas a área relevante; em seguida, transformar o destaque em cartões com linguagem simples, sem exibir código."
+        },
+        {
+          "ideia": "Painel que cresce",
+          "comoFazer": "Adicionar cartões de previsão, Wi-Fi e notificações um por vez, reutilizando posições e cores para que a segunda descoberta pareça parte do mesmo mapa."
+        },
+        {
+          "ideia": "Dois caminhos de interface",
+          "comoFazer": "Criar dois fluxos lado a lado com estados ligados e desligados; animar uma seta por vez e identificar os fluxos como representação visual da explicação."
+        },
+        {
+          "ideia": "Legendas com destaque",
+          "comoFazer": "Usar legendas curtas em branco, com uma palavra de destaque em cor própria do Pedro; fazer o realce acompanhar a fala sem reproduzir a identidade roxa da referência."
+        }
+      ],
+      "legenda": "um lembrete parece uma mensagem simples. Na análise do Duolingo, o mais interessante é a decisão que vem antes dele: estimar a chance de alguém voltar e considerar o contexto para escolher o convite. No vídeo, desenhei esse caminho para ficar fácil de enxergar. Comenta MAPA que eu te mando o esquema visual.",
+      "cta": "Comenta MAPA que eu te mando o esquema visual desses caminhos.",
+      "evitar": [
+        "Repetir a abertura ou as frases de @ayoships.",
+        "Tratar a menção ao Wi-Fi como prova de localização ou de coleta de dados específicos que o material fornecido não demonstra.",
+        "Inventar porcentagens, telas internas ou resultados do Duolingo para preencher a tabela.",
+        "Usar código na tela, jargão de engenharia reversa ou IA como assunto central.",
+        "Prometer que qualquer app consegue aumentar retenção com o mesmo fluxo.",
+        "Copiar a cor roxa, a composição ou as capturas do criador de referência como identidade do vídeo do Pedro.",
+        "Pedir curtida e follow na legenda ou prometer uma série recorrente."
+      ],
+      "mensagem": "Pedro, a adaptação mantém a sequência que prende no original: uma previsão concreta, a evidência visual e uma segunda descoberta perto do meio. O vídeo traduz cada sinal em uma escolha de interface, com as afirmações limitadas ao que a análise apresentada consegue mostrar.",
+      "modelo": "gpt-6-sol",
+      "criadoEm": "2026-10-21T15:57:49.963Z"
+    }
+  ]
+}

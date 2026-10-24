@@ -1,0 +1,65 @@
+[
+  {
+    "fonte": "CNN",
+    "tempo": "00:04–00:07",
+    "print": "05_cnn_titulo_pt.jpg",
+    "url": "https://edition.cnn.com/2026/10/21/tech/php2shell-vulnerability-ai-intl",
+    "observacao": "Manchete correspondente, com redação atualizada na página."
+  },
+  {
+    "fonte": "Forbes",
+    "tempo": "00:07–00:11",
+    "print": "01_forbes_completo_pt.jpg",
+    "url": "https://www.forbes.com.au/news/innovation/openai-says-ai-found-one-of-the-biggest-web-weaknesses-ever/",
+    "observacao": "Mesma matéria de Thomas Brewster, publicada na edição australiana. Imagem reúne dois recortes reais: título e subtítulo."
+  },
+  {
+    "fonte": "BBC",
+    "tempo": "00:11–00:17",
+    "print": "10_bbc_whitehouse_pt.jpg",
+    "url": "https://www.bbc.co.uk/news/live/ckgel5xp2xv9t",
+    "observacao": "Declaração exata de Ollie Whitehouse, entrada de 22/10 às 09:24 conforme exibido na página. O título do comunicado da NSA usado no card do vídeo não é o título desta entrada da BBC."
+  },
+  {
+    "fonte": "Reuters",
+    "tempo": "00:20–00:24",
+    "print": "08_reuters_trecho_pt.jpg",
+    "url": "https://www.globalbankingandfinance.com/explainer-what-php-take-government-websites-offline/",
+    "observacao": "Texto de Leo Marchandon/Reuters, republicado pelo Global Banking & Finance Review. Correspondência do parágrafo sobre 70% e WordPress."
+  },
+  {
+    "fonte": "The Guardian",
+    "tempo": "00:33–00:39",
+    "print": "03_guardian_trecho_pt.jpg",
+    "url": "https://www.theguardian.com/technology/2026/oct/22/what-is-php-computer-language-flaw-causing-global-website-shutdowns",
+    "observacao": "Parágrafo correspondente na seção sobre a vulnerabilidade. A matéria recebeu atualizações desde o vídeo."
+  },
+  {
+    "fonte": "Al Jazeera",
+    "tempo": "00:43–00:54",
+    "print": "09_aljazeera_trecho_pt.jpg",
+    "url": "https://www.aljazeera.com/news/2026/10/22/world-leaders-warn-against-security-flaw-found-in-php-computer-programming",
+    "observacao": "Correspondência exata do parágrafo sobre o aviso da NSA e retirada de sites do ar."
+  },
+  {
+    "fonte": "Fortune — parágrafo",
+    "tempo": "01:01–01:07",
+    "print": "06_fortune_yahoo_trecho_pt.jpg",
+    "url": "https://tech.yahoo.com/cybersecurity/articles/ai-tools-discovered-php-vulnerability-184838783.html",
+    "observacao": "Republicação pública da matéria de Emily Forlini/Fortune no Yahoo Tech. A página Fortune exige cadastro para exibir o parágrafo. O tradutor transforma incorretamente o nome Calif em Califórnia; o print preserva a tradução do site."
+  },
+  {
+    "fonte": "Wiz",
+    "tempo": "01:07–01:11",
+    "print": "04_wiz_trecho_pt.jpg",
+    "url": "https://www.wiz.io/blog/php2shell-php-rce",
+    "observacao": "Correspondência do parágrafo que cita Wiz Atlas, Gemini 4 Argon e GPT-5.6 Sol."
+  },
+  {
+    "fonte": "Fortune — manchete",
+    "tempo": "01:14–01:19,85",
+    "print": "07_fortune_manchete_pt.jpg",
+    "url": "https://fortune.com/2026/10/21/powerful-new-ai-models-are-powering-a-growing-wave-of-cyber-attacks-experts-say/",
+    "observacao": "Manchete correspondente no site Fortune."
+  }
+]

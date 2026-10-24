@@ -1,0 +1,266 @@
+{
+  "w": 1080,
+  "h": 1350,
+  "fps": 30,
+  "dur": 82.5,
+  "pagina": "anim.html",
+  "audio": "out/anim/trilha.wav",
+  "seletor": "",
+  "controles": {
+    "capaLinha1": {
+      "tipo": "texto",
+      "rotulo": "Capa · título linha 1",
+      "valor": "seu site",
+      "trecho": "0–7,5 s"
+    },
+    "capaLinha2": {
+      "tipo": "texto",
+      "rotulo": "Capa · título linha 2",
+      "valor": "parece",
+      "trecho": "0–7,5 s"
+    },
+    "capaLinha3": {
+      "tipo": "texto",
+      "rotulo": "Capa · título linha 3 (com a caixa de seleção)",
+      "valor": "barato.",
+      "trecho": "0–7,5 s"
+    },
+    "capaPreco": {
+      "tipo": "texto",
+      "rotulo": "Capa · etiqueta de preço",
+      "valor": "R$9,90",
+      "trecho": "0–7,5 s"
+    },
+    "capaCausa": {
+      "tipo": "texto",
+      "rotulo": "Capa · frase digitada",
+      "valor": "por causa disso:",
+      "trecho": "0–7,5 s"
+    },
+    "capaAntes": {
+      "tipo": "texto",
+      "rotulo": "Capa · rótulo antes",
+      "valor": "antes",
+      "trecho": "0–7,5 s"
+    },
+    "capaDepois": {
+      "tipo": "texto",
+      "rotulo": "Capa · rótulo depois",
+      "valor": "depois",
+      "trecho": "0–7,5 s"
+    },
+    "e1Titulo1": {
+      "tipo": "texto",
+      "rotulo": "Efeito 1 · título linha 1",
+      "valor": "texto que sobe",
+      "trecho": "7,5–15 s"
+    },
+    "e1Titulo2": {
+      "tipo": "texto",
+      "rotulo": "Efeito 1 · título linha 2",
+      "valor": "da máscara.",
+      "trecho": "7,5–15 s"
+    },
+    "e1Linha1": {
+      "tipo": "texto",
+      "rotulo": "Efeito 1 · linha grande 1",
+      "valor": "eu faço",
+      "trecho": "7,5–15 s"
+    },
+    "e1Linha2": {
+      "tipo": "texto",
+      "rotulo": "Efeito 1 · linha grande 2",
+      "valor": "sites que",
+      "trecho": "7,5–15 s"
+    },
+    "e1Linha3": {
+      "tipo": "texto",
+      "rotulo": "Efeito 1 · linha grande 3",
+      "valor": "vendem.",
+      "trecho": "7,5–15 s"
+    },
+    "e1Texto": {
+      "tipo": "texto",
+      "rotulo": "Efeito 1 · texto",
+      "valor": "Cada linha sobe de dentro da própria máscara, uma logo atrás da outra. Parece abertura de filme.",
+      "trecho": "7,5–15 s"
+    },
+    "atrasoLinhas": {
+      "tipo": "numero",
+      "rotulo": "Efeito 1 · atraso entre linhas (s)",
+      "valor": 0.08,
+      "trecho": "7,5–15 s",
+      "passo": 0.01
+    },
+    "cameraLenta": {
+      "tipo": "numero",
+      "rotulo": "Efeito 1 · velocidade da câmera lenta (×)",
+      "valor": 0.3,
+      "trecho": "7,5–15 s",
+      "passo": 0.05
+    },
+    "c1Texto1": {
+      "tipo": "texto",
+      "rotulo": "Código 1 · texto linha 1",
+      "valor": "O SplitText ficou grátis no GSAP 3.13.",
+      "trecho": "15–30 s"
+    },
+    "c1Texto2": {
+      "tipo": "texto",
+      "rotulo": "Código 1 · texto linha 2",
+      "valor": "Cola, troca o seletor e pronto.",
+      "trecho": "15–30 s"
+    },
+    "c1Nota1": {
+      "tipo": "texto",
+      "rotulo": "Código 1 · nota 1 (<br> quebra a linha)",
+      "valor": "uma máscara<br>por linha",
+      "trecho": "15–30 s"
+    },
+    "c1Nota2": {
+      "tipo": "texto",
+      "rotulo": "Código 1 · nota 2",
+      "valor": "atraso entre<br>as linhas",
+      "trecho": "15–30 s"
+    },
+    "e2Titulo1": {
+      "tipo": "texto",
+      "rotulo": "Efeito 2 · título linha 1",
+      "valor": "imagem que abre",
+      "trecho": "30–37,5 s"
+    },
+    "e2Titulo2": {
+      "tipo": "texto",
+      "rotulo": "Efeito 2 · título linha 2",
+      "valor": "no scroll.",
+      "trecho": "30–37,5 s"
+    },
+    "e2Texto": {
+      "tipo": "texto",
+      "rotulo": "Efeito 2 · texto",
+      "valor": "A foto nasce de uma fresta e abre enquanto a pessoa rola a página.",
+      "trecho": "30–37,5 s"
+    },
+    "c2Texto1": {
+      "tipo": "texto",
+      "rotulo": "Código 2 · texto linha 1",
+      "valor": "O ScrollTrigger liga o progresso da",
+      "trecho": "37,5–52,5 s"
+    },
+    "c2Texto2": {
+      "tipo": "texto",
+      "rotulo": "Código 2 · texto linha 2",
+      "valor": "animação à posição do scroll.",
+      "trecho": "37,5–52,5 s"
+    },
+    "c2Nota1": {
+      "tipo": "texto",
+      "rotulo": "Código 2 · nota 1",
+      "valor": "a fresta<br>inicial",
+      "trecho": "37,5–52,5 s"
+    },
+    "c2Nota2": {
+      "tipo": "texto",
+      "rotulo": "Código 2 · nota 2",
+      "valor": "segue o dedo, com<br>1s de suavidade",
+      "trecho": "37,5–52,5 s"
+    },
+    "e3Titulo1": {
+      "tipo": "texto",
+      "rotulo": "Efeito 3 · título linha 1",
+      "valor": "botão que puxa",
+      "trecho": "52,5–60 s"
+    },
+    "e3Titulo2": {
+      "tipo": "texto",
+      "rotulo": "Efeito 3 · título linha 2",
+      "valor": "o cursor.",
+      "trecho": "52,5–60 s"
+    },
+    "e3Botao": {
+      "tipo": "texto",
+      "rotulo": "Efeito 3 · texto do botão",
+      "valor": "vamos conversar",
+      "trecho": "52,5–60 s"
+    },
+    "e3Texto": {
+      "tipo": "texto",
+      "rotulo": "Efeito 3 · texto",
+      "valor": "Quando o mouse chega perto, o botão vai atrás. Quando sai, ele volta pro lugar.",
+      "trecho": "52,5–60 s"
+    },
+    "forcaIma": {
+      "tipo": "numero",
+      "rotulo": "Efeito 3 · força do ímã (0 a 1)",
+      "valor": 0.4,
+      "trecho": "52,5–60 s",
+      "passo": 0.05
+    },
+    "c3Texto1": {
+      "tipo": "texto",
+      "rotulo": "Código 3 · texto linha 1",
+      "valor": "O quickTo cria a animação uma vez e só",
+      "trecho": "60–75 s"
+    },
+    "c3Texto2": {
+      "tipo": "texto",
+      "rotulo": "Código 3 · texto linha 2",
+      "valor": "troca o destino. Leve até em celular fraco.",
+      "trecho": "60–75 s"
+    },
+    "c3Nota1": {
+      "tipo": "texto",
+      "rotulo": "Código 3 · nota 1",
+      "valor": "força do ímã<br>(0 a 1)",
+      "trecho": "60–75 s"
+    },
+    "c3Nota2": {
+      "tipo": "texto",
+      "rotulo": "Código 3 · nota 2",
+      "valor": "quando sai, volta<br>pro centro",
+      "trecho": "60–75 s"
+    },
+    "ctaLinha1": {
+      "tipo": "texto",
+      "rotulo": "CTA · linha 1",
+      "valor": "manda pra quem",
+      "trecho": "75–82,5 s"
+    },
+    "ctaLinha2": {
+      "tipo": "texto",
+      "rotulo": "CTA · linha 2",
+      "valor": "tá fazendo o",
+      "trecho": "75–82,5 s"
+    },
+    "ctaPalavra1": {
+      "tipo": "texto",
+      "rotulo": "CTA · palavra grande 1",
+      "valor": "primeiro",
+      "trecho": "75–82,5 s"
+    },
+    "ctaPalavra2": {
+      "tipo": "texto",
+      "rotulo": "CTA · palavra grande 2",
+      "valor": "portfólio.",
+      "trecho": "75–82,5 s"
+    },
+    "arroba": {
+      "tipo": "texto",
+      "rotulo": "CTA · arroba",
+      "valor": "@pedroborela.dev",
+      "trecho": "75–82,5 s"
+    },
+    "ctaTexto": {
+      "tipo": "texto",
+      "rotulo": "CTA · texto",
+      "valor": "salva pra testar no seu próximo projeto.",
+      "trecho": "75–82,5 s"
+    },
+    "corDestaque": {
+      "tipo": "cor",
+      "rotulo": "Cor de destaque (vermelho)",
+      "valor": "#CC1D11",
+      "trecho": "0–82,5 s"
+    }
+  }
+}

@@ -1,0 +1,408 @@
+{
+  "id": "2026-10-22-quero-fazer-um-video-que-pode-ser-viral",
+  "titulo": "Flores numa terça-feira?",
+  "ambiente": "naturezaflores",
+  "status": "rascunho",
+  "criadoEm": "2026-10-22T13:10:00.711Z",
+  "atualizadoEm": "2026-10-22T21:36:46.698Z",
+  "briefing": {
+    "assunto": "quero fazer um video que pode ser viral na area de floricultura",
+    "formato": "reel",
+    "objetivo": "shares",
+    "pilar": "engajamento",
+    "publico": "pessoas que querem surpreender alguém com flores",
+    "duracao": 30
+  },
+  "perguntas": [
+    {
+      "campo": "objetivo",
+      "pergunta": "Qual é o principal objetivo deste reel?",
+      "padrao": "shares",
+      "opcoes": [
+        "shares",
+        "comments",
+        "saves",
+        "follows"
+      ]
+    },
+    {
+      "campo": "pilar",
+      "pergunta": "Qual pilar deve guiar o vídeo?",
+      "padrao": "engajamento",
+      "opcoes": [
+        "engajamento",
+        "história",
+        "promoção",
+        "educativo"
+      ]
+    },
+    {
+      "campo": "publico",
+      "pergunta": "Quem você quer atingir com este reel?",
+      "padrao": "pessoas que querem surpreender alguém com flores",
+      "opcoes": [
+        "quem quer presentear",
+        "mulheres que gostam de flores",
+        "clientes da floricultura",
+        "casais"
+      ]
+    },
+    {
+      "campo": "duracao",
+      "pergunta": "Qual deve ser a duração do reel, em segundos?",
+      "padrao": "12 segundos",
+      "opcoes": [
+        "10 segundos",
+        "12 segundos",
+        "15 segundos",
+        "30 segundos"
+      ]
+    }
+  ],
+  "ganchos": [
+    {
+      "texto": "Tela: “flores numa terça-feira?”\nFala: “a melhor surpresa não espera uma data especial.”",
+      "formula": "IG9",
+      "porque": "Quebra a expectativa ao escolher um dia comum e abre espaço para mostrar a reação de quem recebe.",
+      "objetivo": "shares"
+    },
+    {
+      "texto": "Tela: “pra quem você daria esse buquê hoje?”\nFala: “pensa em uma pessoa antes de ver a entrega.”",
+      "formula": "IG9",
+      "porque": "Faz o público lembrar imediatamente de alguém específico, aumentando a vontade de enviar o Reel para essa pessoa.",
+      "objetivo": "shares"
+    },
+    {
+      "texto": "Tela: “ela achou que era uma entrega comum..”\nFala: “até ler o nome no cartão.”",
+      "formula": "IG9",
+      "porque": "Cria uma história incompleta nos primeiros segundos e segura a atenção até a revelação da surpresa.",
+      "objetivo": "shares"
+    }
+  ],
+  "ganchoEscolhido": 0,
+  "blocos": [
+    {
+      "fala": "a melhor surpresa não espera uma data especial.",
+      "naTela": "\"flores numa terça-feira?\" aparece sobre um buquê sendo preparado; a palavra \"terça-feira\" entra como anotação de calendário.",
+      "seg": 4
+    },
+    {
+      "fala": "porque em aniversários ou comemorações, a pessoa já espera alguma coisa.",
+      "naTela": "Datas marcadas surgem em um calendário e pequenos ícones de presente aparecem sobre elas.",
+      "seg": 6
+    },
+    {
+      "fala": "mas numa terça comum, sem aviso, as flores dizem uma coisa diferente:",
+      "naTela": "O calendário perde destaque; o buquê atravessa a tela e muda a cena para uma entrega na porta.",
+      "seg": 5
+    },
+    {
+      "fala": "\"eu pensei em você no meio da minha rotina.\"",
+      "naTela": "A frase aparece em duas linhas enquanto a pessoa recebe as flores e sorri.",
+      "seg": 5
+    },
+    {
+      "fala": "e talvez seja isso que fique na memória: o momento inesperado, mesmo com um buquê simples.",
+      "naTela": "Close em um buquê simples; fotos do momento se organizam como lembranças sobre a tela.",
+      "seg": 6
+    },
+    {
+      "fala": "manda este vídeo para quem merece flores numa terça-feira qualquer.",
+      "naTela": "Aparece: \"quem merece essa surpresa?\" com um avião de papel levando uma flor até o nome @pedroborela.dev.",
+      "seg": 4
+    }
+  ],
+  "slides": [],
+  "legenda": "Flores numa terça-feira podem ser mais marcantes do que flores numa data especial.\n\nEm uma comemoração, o presente já faz parte da expectativa.\n\nNum dia comum, ele chega com outra mensagem: \"pensei em você no meio da minha rotina\".\n\nO buquê pode ser simples. O que fica na memória é o momento que ninguém esperava.\n\nManda este Reel para quem merece receber flores numa terça-feira qualquer.\n\n#surpresacomflores #floressemdata #buquedeflores #floricultura",
+  "cta": "Manda este Reel para quem merece receber flores numa terça-feira qualquer.",
+  "hashtags": [
+    {
+      "tag": "#surpresacomflores",
+      "tamanho": "nicho"
+    },
+    {
+      "tag": "#floressemdata",
+      "tamanho": "nicho"
+    },
+    {
+      "tag": "#buquedeflores",
+      "tamanho": "medio"
+    },
+    {
+      "tag": "#floricultura",
+      "tamanho": "amplo"
+    }
+  ],
+  "auditoria": {
+    "correcoes": [
+      {
+        "antes": "porque no aniversário, no namoro ou numa comemoração, a pessoa já espera alguma coisa.",
+        "depois": "porque em aniversários ou comemorações, a pessoa já espera alguma coisa.",
+        "regra": "Corrige \"no namoro\", que soa impreciso, e elimina uma enumeração redundante."
+      },
+      {
+        "antes": "e talvez seja isso que fique na memória, não o tamanho do buquê, mas o momento que ninguém esperava.",
+        "depois": "e talvez seja isso que fique na memória: o momento inesperado, mesmo com um buquê simples.",
+        "regra": "Remove o paralelismo negativo \"não X, mas Y\", marcado pelo humanizer."
+      },
+      {
+        "antes": "Não precisa ser o maior buquê. A surpresa mora no momento que ninguém esperava.",
+        "depois": "O buquê pode ser simples. O que fica na memória é o momento que ninguém esperava.",
+        "regra": "Troca a oposição negativa por duas afirmações diretas e preserva a ideia original."
+      },
+      {
+        "antes": "Aspas curvas em falas e textos na tela.",
+        "depois": "Aspas retas em falas e textos na tela.",
+        "regra": "O scrub estrito pede a conversão de aspas curvas para retas."
+      }
+    ],
+    "nota": 9
+  },
+  "conversa": [
+    {
+      "quem": "ia",
+      "texto": "Pedro, faltam essas 4 definições para eu criar um roteiro com potencial de compartilhamento.",
+      "etapa": "briefing",
+      "em": "2026-10-22T13:10:17.247Z"
+    },
+    {
+      "quem": "ia",
+      "texto": "Pedro, foquei em surpresa, identificação e curiosidade, os três caminhos mais alinhados às referências e ao objetivo de compartilhamento.",
+      "etapa": "ganchos",
+      "em": "2026-10-22T21:36:03.620Z"
+    },
+    {
+      "quem": "ia",
+      "texto": "Pedro, foquei na surpresa fora de data e usei um CTA de compartilhamento, alinhado ao objetivo do Reel.",
+      "etapa": "roteiro",
+      "em": "2026-10-22T21:36:28.237Z"
+    },
+    {
+      "quem": "ia",
+      "texto": "Roteiro forte e bem focado em compartilhamentos. Corrigi o paralelismo negativo, uma frase imprecisa e as aspas.",
+      "etapa": "auditoria",
+      "em": "2026-10-22T21:36:46.698Z"
+    }
+  ],
+  "contexto": {
+    "analiseRef": null,
+    "analiseCom": null,
+    "comentariosDe": null,
+    "reels": [
+      "https://www.instagram.com/p/DekbV8TtL4H/",
+      "https://www.instagram.com/p/DdrXADJRLI8/",
+      "https://www.instagram.com/p/Dc3qZJLviSq/",
+      "https://www.instagram.com/p/Der-yAFScps/"
+    ]
+  },
+  "rev": 7,
+  "briefingOk": true,
+  "versoes": [
+    {
+      "em": "2026-10-22T21:36:28.237Z",
+      "antesDe": "roteiro",
+      "titulo": "quero fazer um video que pode ser viral na area de floricultura",
+      "perguntas": [
+        {
+          "campo": "objetivo",
+          "pergunta": "Qual é o principal objetivo deste reel?",
+          "padrao": "shares",
+          "opcoes": [
+            "shares",
+            "comments",
+            "saves",
+            "follows"
+          ]
+        },
+        {
+          "campo": "pilar",
+          "pergunta": "Qual pilar deve guiar o vídeo?",
+          "padrao": "engajamento",
+          "opcoes": [
+            "engajamento",
+            "história",
+            "promoção",
+            "educativo"
+          ]
+        },
+        {
+          "campo": "publico",
+          "pergunta": "Quem você quer atingir com este reel?",
+          "padrao": "pessoas que querem surpreender alguém com flores",
+          "opcoes": [
+            "quem quer presentear",
+            "mulheres que gostam de flores",
+            "clientes da floricultura",
+            "casais"
+          ]
+        },
+        {
+          "campo": "duracao",
+          "pergunta": "Qual deve ser a duração do reel, em segundos?",
+          "padrao": "12 segundos",
+          "opcoes": [
+            "10 segundos",
+            "12 segundos",
+            "15 segundos",
+            "30 segundos"
+          ]
+        }
+      ],
+      "briefingOk": true,
+      "ganchos": [
+        {
+          "texto": "Tela: “flores numa terça-feira?”\nFala: “a melhor surpresa não espera uma data especial.”",
+          "formula": "IG9",
+          "porque": "Quebra a expectativa ao escolher um dia comum e abre espaço para mostrar a reação de quem recebe.",
+          "objetivo": "shares"
+        },
+        {
+          "texto": "Tela: “pra quem você daria esse buquê hoje?”\nFala: “pensa em uma pessoa antes de ver a entrega.”",
+          "formula": "IG9",
+          "porque": "Faz o público lembrar imediatamente de alguém específico, aumentando a vontade de enviar o Reel para essa pessoa.",
+          "objetivo": "shares"
+        },
+        {
+          "texto": "Tela: “ela achou que era uma entrega comum..”\nFala: “até ler o nome no cartão.”",
+          "formula": "IG9",
+          "porque": "Cria uma história incompleta nos primeiros segundos e segura a atenção até a revelação da surpresa.",
+          "objetivo": "shares"
+        }
+      ],
+      "ganchoEscolhido": 0,
+      "blocos": [],
+      "slides": [],
+      "legenda": "",
+      "cta": "",
+      "hashtags": [],
+      "auditoria": null
+    },
+    {
+      "em": "2026-10-22T21:36:46.698Z",
+      "antesDe": "auditoria",
+      "titulo": "Flores numa terça-feira?",
+      "perguntas": [
+        {
+          "campo": "objetivo",
+          "pergunta": "Qual é o principal objetivo deste reel?",
+          "padrao": "shares",
+          "opcoes": [
+            "shares",
+            "comments",
+            "saves",
+            "follows"
+          ]
+        },
+        {
+          "campo": "pilar",
+          "pergunta": "Qual pilar deve guiar o vídeo?",
+          "padrao": "engajamento",
+          "opcoes": [
+            "engajamento",
+            "história",
+            "promoção",
+            "educativo"
+          ]
+        },
+        {
+          "campo": "publico",
+          "pergunta": "Quem você quer atingir com este reel?",
+          "padrao": "pessoas que querem surpreender alguém com flores",
+          "opcoes": [
+            "quem quer presentear",
+            "mulheres que gostam de flores",
+            "clientes da floricultura",
+            "casais"
+          ]
+        },
+        {
+          "campo": "duracao",
+          "pergunta": "Qual deve ser a duração do reel, em segundos?",
+          "padrao": "12 segundos",
+          "opcoes": [
+            "10 segundos",
+            "12 segundos",
+            "15 segundos",
+            "30 segundos"
+          ]
+        }
+      ],
+      "briefingOk": true,
+      "ganchos": [
+        {
+          "texto": "Tela: “flores numa terça-feira?”\nFala: “a melhor surpresa não espera uma data especial.”",
+          "formula": "IG9",
+          "porque": "Quebra a expectativa ao escolher um dia comum e abre espaço para mostrar a reação de quem recebe.",
+          "objetivo": "shares"
+        },
+        {
+          "texto": "Tela: “pra quem você daria esse buquê hoje?”\nFala: “pensa em uma pessoa antes de ver a entrega.”",
+          "formula": "IG9",
+          "porque": "Faz o público lembrar imediatamente de alguém específico, aumentando a vontade de enviar o Reel para essa pessoa.",
+          "objetivo": "shares"
+        },
+        {
+          "texto": "Tela: “ela achou que era uma entrega comum..”\nFala: “até ler o nome no cartão.”",
+          "formula": "IG9",
+          "porque": "Cria uma história incompleta nos primeiros segundos e segura a atenção até a revelação da surpresa.",
+          "objetivo": "shares"
+        }
+      ],
+      "ganchoEscolhido": 0,
+      "blocos": [
+        {
+          "fala": "a melhor surpresa não espera uma data especial.",
+          "naTela": "“flores numa terça-feira?” aparece sobre um buquê sendo preparado; a palavra “terça-feira” entra como anotação de calendário.",
+          "seg": 4
+        },
+        {
+          "fala": "porque no aniversário, no namoro ou numa comemoração, a pessoa já espera alguma coisa.",
+          "naTela": "Datas marcadas surgem em um calendário e pequenos ícones de presente aparecem sobre elas.",
+          "seg": 6
+        },
+        {
+          "fala": "mas numa terça comum, sem aviso, as flores dizem uma coisa diferente:",
+          "naTela": "O calendário perde destaque; o buquê atravessa a tela e muda a cena para uma entrega na porta.",
+          "seg": 5
+        },
+        {
+          "fala": "“eu pensei em você no meio da minha rotina.”",
+          "naTela": "A frase aparece em duas linhas enquanto a pessoa recebe as flores e sorri.",
+          "seg": 5
+        },
+        {
+          "fala": "e talvez seja isso que fique na memória, não o tamanho do buquê, mas o momento que ninguém esperava.",
+          "naTela": "Close em um buquê simples; fotos do momento se organizam como lembranças sobre a tela.",
+          "seg": 6
+        },
+        {
+          "fala": "manda este vídeo para quem merece flores numa terça-feira qualquer.",
+          "naTela": "Aparece: “quem merece essa surpresa?” com um avião de papel levando uma flor até o nome @pedroborela.dev.",
+          "seg": 4
+        }
+      ],
+      "slides": [],
+      "legenda": "Flores numa terça-feira podem ser mais marcantes do que flores numa data especial.\n\nEm uma comemoração, o presente já faz parte da expectativa.\n\nNum dia comum, ele chega com outra mensagem: “pensei em você no meio da minha rotina”.\n\nNão precisa ser o maior buquê. A surpresa mora no momento que ninguém esperava.\n\nManda este Reel para quem merece receber flores numa terça-feira qualquer.\n\n#surpresacomflores #floressemdata #buquedeflores #floricultura",
+      "cta": "Manda este Reel para quem merece receber flores numa terça-feira qualquer.",
+      "hashtags": [
+        {
+          "tag": "#surpresacomflores",
+          "tamanho": "nicho"
+        },
+        {
+          "tag": "#floressemdata",
+          "tamanho": "nicho"
+        },
+        {
+          "tag": "#buquedeflores",
+          "tamanho": "medio"
+        },
+        {
+          "tag": "#floricultura",
+          "tamanho": "amplo"
+        }
+      ],
+      "auditoria": null
+    }
+  ]
+}

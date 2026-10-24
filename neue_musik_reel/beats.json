@@ -1,0 +1,8 @@
+{
+  "bpm": 124.002,
+  "period": 0.483862,
+  "offset": 15.4874,
+  "matched": 32,
+  "residualRmsMs": 0.76,
+  "gridDriftMs": 3.5
+}

@@ -1,0 +1,228 @@
+{
+  "versao": 1,
+  "id": "DeZBiHxiibR",
+  "fonte": {
+    "id": "DeZBiHxiibR",
+    "tipo": "referencia",
+    "url": "https://www.instagram.com/p/DeZBiHxiibR/",
+    "titulo": "Кому отправить такой букетик?",
+    "legenda": "Кому отправить такой букетик?",
+    "data": "2026-10-12",
+    "views": 1127194,
+    "curtidas": 71797,
+    "comentarios": 169,
+    "dono": "astraflo.ru",
+    "musica": "Original audio — astraflo.ru"
+  },
+  "video": "estudio/videoia/DeZBiHxiibR/video.mp4",
+  "dur": 14.6,
+  "cortes": [
+    14.4667
+  ],
+  "transcricao": {
+    "idioma": "ru",
+    "certeza": 0.987,
+    "segmentos": [
+      {
+        "inicio": 0,
+        "fim": 3.5,
+        "texto": "Мир забыл от боли, что такое просто то"
+      },
+      {
+        "inicio": 3.5,
+        "fim": 7.5,
+        "texto": "Я не погибал, спасало твоя красота"
+      },
+      {
+        "inicio": 7.5,
+        "fim": 11,
+        "texto": "Рисовал из кизы, помнишь ты мой почер?"
+      },
+      {
+        "inicio": 11,
+        "fim": 14.5,
+        "texto": "Так а я готов, ты заменяла ночи"
+      }
+    ]
+  },
+  "dinamica": {
+    "dur": 14.6,
+    "cortes": 0,
+    "cortesPorMin": 0,
+    "planoMedio": 14.6,
+    "planoMaisLongo": 14.6,
+    "primeiroCorte": null,
+    "palavras": 28,
+    "palavrasPorMin": 116,
+    "primeiraFala": 0,
+    "fala": 99
+  },
+  "cenas": [
+    {
+      "n": 1,
+      "inicio": 0,
+      "fim": 2.92,
+      "corte": true,
+      "quadro": 1.46,
+      "arquivo": "estudio/videoia/DeZBiHxiibR/quadros/c01.jpg",
+      "titulo": "Buquê fechado",
+      "naTela": "Mulher de suéter branco segura um pequeno buquê com o fundo do papel voltado para a câmera; fitas rosadas pendem abaixo.",
+      "textoNaTela": "",
+      "funcao": "Esconde as flores e abre uma pergunta visual.",
+      "tecnica": "Plano médio vertical, câmera fixa, movimento do objeto dentro do quadro.",
+      "fala": "Мир забыл от боли, что такое просто то"
+    },
+    {
+      "n": 2,
+      "inicio": 2.92,
+      "fim": 5.84,
+      "corte": false,
+      "quadro": 4.38,
+      "arquivo": "estudio/videoia/DeZBiHxiibR/quadros/c02.jpg",
+      "titulo": "Giro começa",
+      "naTela": "Ela aproxima o embrulho do rosto e continua girando o buquê; as flores ainda não aparecem.",
+      "textoNaTela": "",
+      "funcao": "Prolonga a expectativa antes da revelação.",
+      "tecnica": "Continuação do mesmo plano, sem corte.",
+      "fala": "Мир забыл от боли, что такое просто то Я не погибал, спасало твоя красота"
+    },
+    {
+      "n": 3,
+      "inicio": 5.84,
+      "fim": 8.76,
+      "corte": false,
+      "quadro": 7.3,
+      "arquivo": "estudio/videoia/DeZBiHxiibR/quadros/c03.jpg",
+      "titulo": "Rosas reveladas",
+      "naTela": "A frente do arranjo aparece, preenchida por rosas rosa-escuro dentro do papel branco.",
+      "textoNaTela": "",
+      "funcao": "Entrega a resposta visual prometida na abertura.",
+      "tecnica": "Revelação feita pelo giro manual, sem transição de edição.",
+      "fala": "Я не погибал, спасало твоя красота Рисовал из кизы, помнишь ты мой почер?"
+    },
+    {
+      "n": 4,
+      "inicio": 8.76,
+      "fim": 11.68,
+      "corte": false,
+      "quadro": 10.22,
+      "arquivo": "estudio/videoia/DeZBiHxiibR/quadros/c04.jpg",
+      "titulo": "Vista frontal",
+      "naTela": "Ela mantém as rosas voltadas para a câmera e inclina levemente o buquê.",
+      "textoNaTela": "",
+      "funcao": "Dá tempo para apreciar a quantidade de flores e os detalhes do arranjo.",
+      "tecnica": "Mesmo plano, com pequena variação de ângulo do produto.",
+      "fala": "Рисовал из кизы, помнишь ты мой почер? Так а я готов, ты заменяла ночи"
+    },
+    {
+      "n": 5,
+      "inicio": 11.68,
+      "fim": 14.6,
+      "corte": false,
+      "quadro": 13.14,
+      "arquivo": "estudio/videoia/DeZBiHxiibR/quadros/c05.jpg",
+      "titulo": "Perfil e embalagem",
+      "naTela": "Ela gira o arranjo de lado; aparecem o papel branco, uma marca discreta, o volume compacto e as fitas pendentes.",
+      "textoNaTela": "Marca discreta impressa na embalagem.",
+      "funcao": "Fecha com outra vista do produto e evidencia o acabamento.",
+      "tecnica": "Continuação do plano único; giro do objeto substitui o corte.",
+      "fala": "Так а я готов, ты заменяла ночи"
+    }
+  ],
+  "ia": {
+    "resumo": "Em um plano contínuo, uma mulher gira um pequeno buquê embrulhado em papel branco e revela rosas rosa-escuro para a câmera. A curiosidade sobre o que há dentro do embrulho sustenta a abertura; a revelação chega por volta de 5,8 s.",
+    "formato": "Vídeo vertical de produto em plano médio único, com música e revelação visual do buquê.",
+    "gancho": {
+      "ate": 2.9,
+      "fala": "Áudio musical em russo; a transcrição automática começa com “Мир забыл от боли…”.",
+      "naTela": "A mulher segura diante do rosto um buquê ainda fechado, com o fundo do embrulho voltado para a câmera. Não há texto sobreposto visível.",
+      "formula": "Curiosidade visual / produto oculto",
+      "porQueFunciona": "O objeto ocupa o centro do quadro, mas as flores ficam escondidas. O giro promete revelar o que está dentro."
+    },
+    "hooks": [
+      {
+        "inicio": 5.8,
+        "fim": 8.8,
+        "trecho": "O buquê vira para a câmera e revela as rosas rosa-escuro.",
+        "porque": "Entrega imediatamente a imagem mais forte do vídeo.",
+        "comoUsar": "Abrir com as rosas em close e, em seguida, mostrar o embrulho fechado antes de repetir a revelação."
+      },
+      {
+        "inicio": 11.7,
+        "fim": 14.6,
+        "trecho": "Ela mostra o perfil do buquê, com o papel branco, a marca e as fitas pendentes.",
+        "porque": "A forma compacta do arranjo e o acabamento podem despertar curiosidade sobre a vista frontal.",
+        "comoUsar": "Abrir pelo perfil com a frase na tela “Olha o que cabe nesse buquê” e girá-lo para revelar as rosas."
+      }
+    ],
+    "estrutura": [
+      {
+        "parte": "Gancho: objeto oculto",
+        "de": 0,
+        "ate": 2.9,
+        "oQueFaz": "Apresenta o buquê pelo fundo do embrulho e cria expectativa pelo giro."
+      },
+      {
+        "parte": "Preparação da revelação",
+        "de": 2.9,
+        "ate": 5.8,
+        "oQueFaz": "Mantém o mesmo enquadramento enquanto ela ajusta e vira o arranjo."
+      },
+      {
+        "parte": "Payoff visual",
+        "de": 5.8,
+        "ate": 8.8,
+        "oQueFaz": "Mostra pela primeira vez a frente cheia de rosas."
+      },
+      {
+        "parte": "Exibição do produto",
+        "de": 8.8,
+        "ate": 11.7,
+        "oQueFaz": "Sustenta a vista frontal para observar cor, volume e embalagem."
+      },
+      {
+        "parte": "Fechamento",
+        "de": 11.7,
+        "ate": 14.6,
+        "oQueFaz": "Gira para o perfil e destaca o formato do embrulho, a marca e as fitas."
+      }
+    ],
+    "ritmo": {
+      "leitura": "São 14,6 s sem cortes (0/min), em um único plano médio de 14,6 s. A mudança que prende é interna ao quadro: fundo do embrulho até 5,8 s, revelação das rosas entre 5,8 e 8,8 s e perfil final a partir de 11,7 s. O áudio começa em 0 s e ocupa 99% do tempo, mas a transcrição de 28 palavras parece ser letra musical em russo, não uma fala explicativa confiável.",
+      "observacoes": [
+        "As cinco cenas fornecidas são fases do mesmo plano, não cinco tomadas.",
+        "O primeiro corte não ocorre; o movimento do buquê cria as mudanças visuais.",
+        "A revelação fica aproximadamente no meio do vídeo, após alguns segundos de espera."
+      ]
+    },
+    "audio": {
+      "voz": "Não há narração identificável; o Whisper transcreve palavras em russo no áudio original, possivelmente cantadas.",
+      "musica": "Original audio — astraflo.ru; acompanha praticamente todo o vídeo.",
+      "efeitos": "Nenhum efeito sonoro isolado identificável nos dados fornecidos."
+    },
+    "cta": "Sem CTA explícito no vídeo visível. A legenda pergunta em russo “Para quem enviar um buquezinho desses?”, convidando a imaginar ou marcar alguém.",
+    "padroes": [
+      {
+        "padrao": "Esconder e revelar o objeto",
+        "comoAplicar": "Começar com o lado menos informativo de um projeto visual e girar ou deslocar até mostrar o resultado por volta da metade do vídeo."
+      },
+      {
+        "padrao": "Criar progressão dentro de um plano fixo",
+        "comoAplicar": "Mudar o estado ou o ângulo do elemento principal em etapas, mesmo sem cortes de câmera."
+      },
+      {
+        "padrao": "Dar tempo ao payoff",
+        "comoAplicar": "Depois da revelação, manter o resultado visível por alguns segundos antes de mostrar detalhes secundários."
+      },
+      {
+        "padrao": "Fechar com uma segunda perspectiva",
+        "comoAplicar": "Após a vista principal, mostrar perfil, acabamento ou escala do trabalho para acrescentar informação visual."
+      }
+    ]
+  },
+  "modelo": "gpt-6-sol",
+  "whisper": "small",
+  "segundosIA": 24,
+  "criadoEm": "2026-10-21T21:52:35.730Z",
+  "transposicoes": []
+}

@@ -1,0 +1,396 @@
+{
+  "id": "2026-10-21-0036",
+  "resumo": "Amostra de 160 comentários (de 293) em reels de 5 contas (ayoships, johnbucog, raycfu, kallawaymarketing, markbrazil). O sinal mais forte de curtida vem dos reels de \"engenharia reversa\" de apps do ayoships: o público pede o próximo app (Tinder/Bumble/Hinge 18.810 curtidas, Clash Royale 13.150), ri dos dados que aparecem na tela (\"right swipe received ratio, could be null\", 5.097) e fica indignado com o que o algoritmo faz (\"How is this legal??\", 326). Nos reels de edição do johnbucog o pedido é de tutorial (\"how do you edit\", 97). A maior parte da repetição (Launch, Motion, Auto, Blueprint, Make, Effort, LLM, Hft, Time, Storytelling) é efeito de CTA, não opinião. As objeções mais curtidas são de credibilidade: \"He didn't reverse engineer shit\" (695) e \"$0 in 7 days\" (273). Para o Pedro, isso quer dizer o seguinte: o público gosta de ver por dentro dos apps que usa, mas cobra prova. E quem gosta de edição quer ver o processo.",
+  "temas": [
+    {
+      "tema": "Pedidos do próximo app para abrir por dentro (apps de namoro e jogos mobile)",
+      "peso": "~15 comentários, ~36.900 curtidas somadas (Tinder/Bumble/Hinge 18.810, Clash Royale 13.150, Gardenscapes 1.306, Clash of Clans 1.052, Bumble 925, Brawl Stars 513+272, Pokémon Go 171+55+48+27)",
+      "exemplos": [
+        {
+          "texto": "Do Tinder, Bumble, and Hinge next",
+          "curtidas": 18810,
+          "url": "https://www.instagram.com/p/DenaJb2xyW-/"
+        },
+        {
+          "texto": "Clash royale!! I have my own theories.",
+          "curtidas": 13150,
+          "url": "https://www.instagram.com/p/DenaJb2xyW-/"
+        },
+        {
+          "texto": "Sir, great job on your videos. Mind doing Pokemon go? Any game bought for 2 billion def deserves attention.",
+          "curtidas": 171,
+          "url": "https://www.instagram.com/p/DenaJb2xyW-/"
+        }
+      ]
+    },
+    {
+      "tema": "Humor com os dados e campos que aparecem na tela",
+      "peso": "3 comentários, ~5.460 curtidas",
+      "exemplos": [
+        {
+          "texto": "\"right swipe received ratio, could be null\"🥀🥀",
+          "curtidas": 5097,
+          "url": "https://www.instagram.com/p/DeuN3vGRrMV/"
+        },
+        {
+          "texto": "But who is JSON? Why does he have files?",
+          "curtidas": 325,
+          "url": "https://www.instagram.com/p/DenaJb2xyW-/"
+        },
+        {
+          "texto": "So i need to be shirtless, outside, posing in a mirror, while wearing sunglasses to get an algorithm boost?",
+          "curtidas": 40,
+          "url": "https://www.instagram.com/p/DeuN3vGRrMV/"
+        }
+      ]
+    },
+    {
+      "tema": "Indignação: o app manipula o usuário (jogo 'rigged', namoro 'creepy')",
+      "peso": "~9 comentários, ~5.800 curtidas",
+      "exemplos": [
+        {
+          "texto": "man thats a shame. this whole time i thought it was actually a game.",
+          "curtidas": 2698,
+          "url": "https://www.instagram.com/p/DenaJb2xyW-/"
+        },
+        {
+          "texto": "Men with darker skin getting less love as if we didn’t  already know the world doesn’t like us 😔",
+          "curtidas": 1471,
+          "url": "https://www.instagram.com/p/DeuN3vGRrMV/"
+        },
+        {
+          "texto": "How is this legal??",
+          "curtidas": 326,
+          "url": "https://www.instagram.com/p/DenaJb2xyW-/"
+        }
+      ]
+    },
+    {
+      "tema": "Quero o tutorial da edição e das legendas",
+      "peso": "5 comentários, 227 curtidas",
+      "exemplos": [
+        {
+          "texto": "brother how do you edit...i need the tutorial",
+          "curtidas": 97,
+          "url": "https://www.instagram.com/p/Dc3mgNJO73W/"
+        },
+        {
+          "texto": "So no one is gonna ask how to make these captions?",
+          "curtidas": 49,
+          "url": "https://www.instagram.com/p/DePG8Iquotn/"
+        },
+        {
+          "texto": "Damn! I need a tutorial full walkthrough of this edit ! Please! 🥺🙏",
+          "curtidas": 25,
+          "url": "https://www.instagram.com/p/Dc3mgNJO73W/"
+        }
+      ]
+    },
+    {
+      "tema": "Respostas a CTA (palavra repetida)",
+      "peso": "~170 comentários, curtidas baixas (Motion 14, Time 13, Blueprint 11, Auto 8, Launch 1)",
+      "exemplos": [
+        {
+          "texto": "Motion",
+          "curtidas": 10,
+          "url": "https://www.instagram.com/p/DeZRVmkvhiR/"
+        },
+        {
+          "texto": "Launch",
+          "curtidas": 0,
+          "url": "https://www.instagram.com/p/DeaG6ajs8Mf/"
+        },
+        {
+          "texto": "BLUEPRINT 👏",
+          "curtidas": 3,
+          "url": "https://www.instagram.com/p/DerhiiUNdTx/"
+        }
+      ]
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Como você edita esse vídeo? Tem tutorial?",
+      "vezes": 3,
+      "exemplos": [
+        {
+          "texto": "brother how do you edit...i need the tutorial",
+          "curtidas": 97,
+          "url": "https://www.instagram.com/p/Dc3mgNJO73W/"
+        },
+        {
+          "texto": "Brooo we need an edit tutorial for ur time video",
+          "curtidas": 13,
+          "url": "https://www.instagram.com/p/Dc3mgNJO73W/"
+        }
+      ]
+    },
+    {
+      "pergunta": "Como faz essas legendas? Foi a IA que editou o vídeo?",
+      "vezes": 2,
+      "exemplos": [
+        {
+          "texto": "So no one is gonna ask how to make these captions?",
+          "curtidas": 49,
+          "url": "https://www.instagram.com/p/DePG8Iquotn/"
+        },
+        {
+          "texto": "did it edit this video???",
+          "curtidas": 43,
+          "url": "https://www.instagram.com/p/DePG8Iquotn/"
+        }
+      ]
+    },
+    {
+      "pergunta": "Como você conseguiu abrir o app ou o código dele?",
+      "vezes": 3,
+      "exemplos": [
+        {
+          "texto": "How were you able to decompile the app?",
+          "curtidas": 5,
+          "url": "https://www.instagram.com/p/DeQ5k57R21Z/"
+        },
+        {
+          "texto": "how did you get the source code of this apps?",
+          "curtidas": 3,
+          "url": "https://www.instagram.com/p/DeQ5k57R21Z/"
+        }
+      ]
+    },
+    {
+      "pergunta": "Isso é legal? Então o usuário é o produto?",
+      "vezes": 2,
+      "exemplos": [
+        {
+          "texto": "How is this legal??",
+          "curtidas": 326,
+          "url": "https://www.instagram.com/p/DenaJb2xyW-/"
+        },
+        {
+          "texto": "I never been on a dating site never downloaded one. So, people are the product? Not like for love but for these companies? That’s so creepy",
+          "curtidas": 11,
+          "url": "https://www.instagram.com/p/DeuN3vGRrMV/"
+        }
+      ]
+    },
+    {
+      "pergunta": "Que ferramenta você usa para gravar as sessões dos usuários (session replay)?",
+      "vezes": 1,
+      "exemplos": [
+        {
+          "texto": "What are you using for session replays",
+          "curtidas": 13,
+          "url": "https://www.instagram.com/p/DeNKjDeyYIl/"
+        }
+      ]
+    },
+    {
+      "pergunta": "Todo mundo vai acabar com o mesmo editor de IA?",
+      "vezes": 1,
+      "exemplos": [
+        {
+          "texto": "So is everyone going to have the same ai editor",
+          "curtidas": 2,
+          "url": "https://www.instagram.com/p/DePG8Iquotn/"
+        }
+      ]
+    }
+  ],
+  "elogios": [
+    {
+      "o_que": "O formato de investigação (abrir um app e mostrar o que ele faz)",
+      "exemplos": [
+        {
+          "texto": "bravo this is great a investigation! 👏🏿 Disappointed to know how it works but not surprised 🙄",
+          "curtidas": 70,
+          "url": "https://www.instagram.com/p/DeuN3vGRrMV/"
+        },
+        {
+          "texto": "I love this format, I will follow the next",
+          "curtidas": 13,
+          "url": "https://www.instagram.com/p/DeQ5k57R21Z/"
+        },
+        {
+          "texto": "You are doing great work sir",
+          "curtidas": 29,
+          "url": "https://www.instagram.com/p/DeuN3vGRrMV/"
+        }
+      ]
+    },
+    {
+      "o_que": "Qualidade da edição e do visual",
+      "exemplos": [
+        {
+          "texto": "Bro you’re nailing it 🔥🔥🔥🔥🔥🔥Time ⏱️",
+          "curtidas": 19,
+          "url": "https://www.instagram.com/p/Dc3mgNJO73W/"
+        },
+        {
+          "texto": "Bro that’s dope 🔥🔥🔥",
+          "curtidas": 11,
+          "url": "https://www.instagram.com/p/DePG8Iquotn/"
+        }
+      ]
+    },
+    {
+      "o_que": "A volta do conteúdo cinematográfico e caprichado",
+      "exemplos": [
+        {
+          "texto": "I’ve literally been saying this guys😭😭 history ALWAYS repeats itself…cinematic content is so back.",
+          "curtidas": 22,
+          "url": "https://www.instagram.com/p/DeMSNPixWZm/"
+        }
+      ]
+    }
+  ],
+  "objecoes": [
+    {
+      "o_que": "Duvidam que houve engenharia reversa de verdade",
+      "exemplos": [
+        {
+          "texto": "He didn't reverse engineer shit😂",
+          "curtidas": 695,
+          "url": "https://www.instagram.com/p/DenaJb2xyW-/"
+        },
+        {
+          "texto": "Rage bait!",
+          "curtidas": 52,
+          "url": "https://www.instagram.com/p/Dd-o8qwRHYh/"
+        }
+      ]
+    },
+    {
+      "o_que": "Promessa de resultado que não se repete",
+      "exemplos": [
+        {
+          "texto": "Tried the same thing…$0 in 7 days.",
+          "curtidas": 273,
+          "url": "https://www.instagram.com/p/DdhxWmIvDAA/"
+        }
+      ]
+    },
+    {
+      "o_que": "Críticas técnicas e de design ao que foi mostrado",
+      "exemplos": [
+        {
+          "texto": "Never use red for CTA, except for warning, kid. 😂😂😂😂😂",
+          "curtidas": 180,
+          "url": "https://www.instagram.com/p/Dd-o8qwRHYh/"
+        },
+        {
+          "texto": "It would take a lot of unnecessary computation power and time for this to be implemented in an application. No user is wheeling to wait ages for their uploaded image to be cut out. And not all uploaded images are good for cutouts and background removal",
+          "curtidas": 58,
+          "url": "https://www.instagram.com/p/Dd-o8qwRHYh/"
+        },
+        {
+          "texto": "Eh AB testing isn’t new and didn’t really go anywhere one big tech dropped it. Like yes obviously people use it but the outcomes aren’t clearly better",
+          "curtidas": 4,
+          "url": "https://www.instagram.com/p/DeNKjDeyYIl/"
+        }
+      ]
+    },
+    {
+      "o_que": "Cansaço de ter que agradar o algoritmo",
+      "exemplos": [
+        {
+          "texto": "Anyone else miss the days when we could just post stuff and our followers would actually see our content and we didn’t have to make a job out of trying to impress the algorithm just to try and get some views?",
+          "curtidas": 18,
+          "url": "https://www.instagram.com/p/DedJoRVumq-/"
+        }
+      ]
+    }
+  ],
+  "palavras": [
+    "do X next (\"faz o Tinder agora\")",
+    "reverse engineer",
+    "rigged (\"esse jogo é roubado\")",
+    "I have my own theories",
+    "could be null",
+    "who is JSON",
+    "creepy / predatory",
+    "how is this legal",
+    "people are the product",
+    "algorithm boost",
+    "i need the tutorial",
+    "full walkthrough",
+    "rage bait",
+    "cinematic content is so back",
+    "high effort era",
+    "nailing it",
+    "dope",
+    "this is insane",
+    "MCP / agentic",
+    "decompile",
+    "session replay"
+  ],
+  "ctas": [
+    {
+      "cta": "Comment LAUNCH (kallawaymarketing: desafio e lista de espera do programa)",
+      "efeito": "34 comentários \"Launch\" em 3 reels, 93–100% dos comentários de DedJoRVumq- e DeaG6ajs8Mf, quase sem curtida (1 no total). Volume sem conversa."
+    },
+    {
+      "cta": "Palavra \"Motion\" (raycfu, estúdio de motion design)",
+      "efeito": "22 comentários (92% do reel DeZRVmkvhiR), 14 curtidas somadas. Mesmo reel tem \"I’m literally abt to try this rn\" (47)."
+    },
+    {
+      "cta": "Palavra \"Auto\" (raycfu, agente que 'transformou $50 em $5000')",
+      "efeito": "21 comentários (91%). O comentário mais curtido do reel é a objeção \"$0 in 7 days\" (273): promessa de dinheiro atrai a palavra e também o desmentido."
+    },
+    {
+      "cta": "Comment “BLUEPRINT” for the new episode (markbrazil)",
+      "efeito": "15 comentários, 100% do reel DerhiiUNdTx, 11 curtidas somadas."
+    },
+    {
+      "cta": "Palavra \"Time\" (johnbucog, reel de edição)",
+      "efeito": "10 comentários (67%). O resto do reel são pedidos espontâneos de tutorial com mais curtida (97, 25, 13): a demanda real é o passo a passo."
+    },
+    {
+      "cta": "Palavras Make, Effort, LLM, Hft, Storytelling (vários reels)",
+      "efeito": "Entre 9 e 15 comentários cada, 64–100% do reel, curtidas perto de zero."
+    },
+    {
+      "cta": "Sem CTA de palavra: \"Like and follow if you enjoyed\" (ayoships)",
+      "efeito": "Dá os comentários mais curtidos da amostra (pedidos de próximo app, piadas, indignação). \"Pokemon Go 🙌\" repetido 3x em 2 reels somou 77 curtidas por vontade própria."
+    }
+  ],
+  "sugestoes": [
+    {
+      "assunto": "O que acontece com o seu perfil depois do swipe: abrir por dentro a interface de um app de namoro (ou de um jogo mobile) com o que dá para ver de fato",
+      "formato": "reel",
+      "formula": "Gancho com um campo de dados real na tela (estilo \"could be null\") → 3 telas do app recriadas em código mostrando onde cada dado aparece → separar com clareza o que foi observado do que é hipótese → CTA \"Comenta FILA que eu te mando o mapa das telas\"",
+      "objetivo": "comments",
+      "porque": "Pedir o próximo app foi o tema mais curtido (Tinder/Bumble/Hinge 18.810, Clash Royale 13.150), mas a objeção \"He didn't reverse engineer shit\" (695) mostra que o público cobra prova. Mostrar a evidência e assumir o limite é o que separa o Pedro dos outros (tem até \"There is a Brazilian guy copying your videos\"). Sem prometer continuação."
+    },
+    {
+      "assunto": "Afinal, quem é o JSON? Explicado como uma ficha de cadastro",
+      "formato": "reel",
+      "formula": "~30 s, sem código na tela: abre com a piada \"quem é JSON e por que ele tem arquivos\" → analogia da ficha de cadastro (campo: valor) → um campo vazio vira \"null\" → fecha mostrando que todo app guarda você assim",
+      "objetivo": "shares",
+      "porque": "\"But who is JSON? Why does he have files?\" teve 325 curtidas e \"could be null\" 5.097: o público reage aos termos técnicos que aparece na tela e não entende. Conceito simples com analogia do dia a dia é o terreno do Pedro."
+    },
+    {
+      "assunto": "Bastidor de um efeito de motion do Pedro, da referência ao render",
+      "formato": "carrossel",
+      "formula": "Slide 1: frame final + \"como saiu esse efeito\" → 4–5 slides com cada etapa (referência, rascunho, ajuste de tempo, legenda, export) com um número concreto em cada (ex.: quantos frames, quantas versões) → último slide: CTA \"Comenta PASSO que eu te mando o checklist\"",
+      "objetivo": "saves",
+      "porque": "Os pedidos espontâneos de tutorial (97, 49, 43, 25 curtidas) curtiram mais que a palavra do CTA no mesmo reel (Time, 13). A IA aparece como uma das ferramentas do processo, não como o assunto."
+    }
+  ],
+  "limites": [
+    "Só comentários públicos de topo: 160 de 293 coletados, mais curtidos primeiro, sem as respostas (campo \"respostas\" vazio ou 0).",
+    "Curtidas null querem dizer que o robô não conseguiu ler, não que são zero. Aqui quase todas foram lidas.",
+    "A amostra é dominada por uma conta (ayoships), com reels de 1,1 mi de views. As curtidas altas refletem o alcance desse perfil, não só o tema.",
+    "Reels com CTA de palavra inflam a repetição: Launch, Motion, Auto etc. medem a resposta ao CTA, não interesse no assunto.",
+    "Público majoritariamente anglófono. Não mostra se o público brasileiro do Pedro reage igual.",
+    "Não dá para saber saves, compartilhamentos, retenção nem quantos seguiram, só o que foi escrito.",
+    "O reel do Muse (6,8 mi views) só tem emojis na amostra, então não dá para tirar opinião dele.",
+    "Não dá para confirmar a quem se refere \"There is a Brazilian guy copying your videos\" (1 curtida)."
+  ],
+  "comentarios": 160,
+  "filtro": {
+    "dono": null,
+    "reel": null
+  },
+  "modelo": "opus",
+  "criadoEm": "2026-10-21T03:36:45.795Z"
+}

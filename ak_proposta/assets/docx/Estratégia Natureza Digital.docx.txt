@@ -1,0 +1,137 @@
+Natureza Digital — estratégia e decisões
+Oct 3, 2026 · @Borela
+Você é o único desenvolvedor, e isso define tudo: prazo, preço e quantos clientes a Natureza Digital aguenta. A AK deve ser tratada como o cliente fundador de um produto imobiliário, não como mais um projeto sob medida.
+1. Capacidade real
+Sozinho, a 25 horas por semana, o pacote principal (1.020 horas) leva cerca de 41 semanas: de outubro de 2026 a agosto de 2027. O &quot;3 a 6 meses&quot; dito na reunião só seria possível com outro programador, então a proposta já foi escrita com agosto de 2027.
+O pico é agora. A Fase 1 (160 horas) em 5 semanas exige cerca de 32 horas semanais, somadas ao estágio, às aulas e ao TCC. Bloqueie essas horas na agenda antes de assinar; se não couberem, empurre a data da IA, não a qualidade.
+Seu ERP é um acelerador. O sistema que você mostrou na reunião já tem login, dashboard, financeiro e cobrança por WhatsApp. Reaproveite a base (é exatamente o direito de reuso que você quer garantir) e use agentes de código para o trabalho repetitivo. Não abata isso do preço: é a sua margem de segurança.
+Nenhum projeto novo até a Fase 2 ser aceita. Um segundo cliente sob medida agora compromete a entrega que vai virar o seu case.
+Atraso se avisa na entrega mensal, não no prazo final. Cada aceite mensal é o momento de recalibrar com a AK.
+Meça as horas reais desde o primeiro dia. Compare com o catálogo depois da Fase 1; é esse número que vai precificar o segundo cliente.
+2. Decisão de preço
+Minha recomendação firme é manter R$ 48 mil no pacote principal. Fica abaixo da âncora do cliente (R$ 54 mil em 5 anos), paga cerca de R$ 4,4 mil por mês durante 11 meses e deixa espaço para negociar sem mexer no valor-hora.
+Opção
+Valor-hora
+Bruto por mês (11 meses)
+Risco principal
+R$ 42 mil
+R$ 41
+R$ 3.800
+Sem folga: se as horas estourarem 20%, você trabalha por R$ 34 a hora
+R$ 48 mil (recomendado)
+R$ 47
+R$ 4.400
+Equilibrado; com estouro de 20%, ainda fica em R$ 39 a hora
+R$ 55 mil
+R$ 54
+R$ 5.000
+Passa da âncora; o cliente tende a comparar com seguir alugando
+Os valores mensais são brutos; o Simples Nacional leva cerca de 6% se o Fator R estiver acertado.
+Como apresentar na segunda:
+Ancore pelo total. Mostre primeiro o sistema inteiro (R$ 57 mil com o complementar) e depois o pacote principal como o núcleo da operação. R$ 48 mil parece razoável depois de R$ 57 mil.
+Ofereça a Fase 1 como porta de entrada. R$ 7.600 para resolver a dor mais urgente, abatidos do pacote se ele fechar em 30 dias. Isso reduz o risco percebido e acelera o &quot;sim&quot;.
+Posicione a AK como cliente fundador. É verdade e justifica as duas coisas: um preço abaixo do que a Natureza Digital vai cobrar dos próximos clientes e o direito de reaproveitar a solução.
+Concessões permitidas: desconto à vista de até 10%; abatimento da Fase 1; trocar módulos de pacote. Concessões proibidas: baixar o valor-hora, encurtar prazo em troca de preço, incluir módulo complementar sem cobrar.
+Para decidirmos juntos:
+☐ Qual é a renda mensal mínima que este projeto precisa te dar? Se for acima de R$ 4,4 mil, o problema é prazo ou escopo, não preço.
+☐ Mostrar o pacote complementar já na segunda ou guardar para depois da Fase 2?
+☐ Oferecer a opção à vista? Recebe-se mais cedo, mas cria a obrigação de entregar tudo com o dinheiro já gasto.
+2.1 Como descobrir quanto o projeto precisa render
+Você não precisa saber esse número de cabeça. São quatro valores que dá para levantar em uma hora com o extrato bancário, e uma conta simples.
+Custo de vida (C): a média do que você gastou por mês nos últimos 3 meses (moradia, alimentação, transporte, celular, faculdade, lazer).
+Renda que continua (R): a bolsa do estágio e outras rendas fixas que seguem durante o projeto.
+Custos da empresa (E): contabilidade online (cerca de R$ 100 a R$ 250), INSS de 11% sobre o pró-labore exigido pelo Fator R (cerca de R$ 140 com R$ 4.400 de faturamento) e ferramentas (assinaturas de IA, GitHub, domínio, reserva para trocar o computador).
+Reserva (%): quanto você quer guardar ou reinvestir. Sugestão: 20%.
+\text{Mínimo mensal} = \frac{(C - R + E) \times (1 + \text{reserva})}{1 - 0{,}06}
+O 0,06 é o Simples Nacional no Anexo III. Exemplo com números ilustrativos, só para mostrar a conta: custo de vida R$ 2.500, estágio R$ 1.200, custos da empresa R$ 450 e reserva de 20% dão (2.500 − 1.200 + 450) × 1,2 ÷ 0,94, ou seja, cerca de R$ 2.250 por mês.
+Como ler o resultado contra os R$ 4.400 por mês do pacote de R$ 48 mil:
+Seu mínimo mensal
+O que significa
+O que fazer
+Até R$ 3.000
+R$ 48 mil é confortável e absorve até 30% de estouro de horas
+Manter o preço; guardar a folga como reserva da empresa
+De R$ 3.000 a R$ 4.400
+Aceitável, sem margem para erro
+Manter o preço e proteger o escopo com rigor
+Acima de R$ 4.400
+O projeto sozinho não te sustenta
+Manter o estágio e vender a IA de atendimento a outra imobiliária antes de abrir mão de renda
+Segundo teste, o valor da sua hora: R$ 4.400 ÷ 95 horas por mês dá cerca de R$ 46 por hora. Divida a bolsa do estágio pelas horas que ele toma no mês e compare. Se a Natureza Digital pagar várias vezes mais por hora, vale reavaliar a carga do estágio, mas só depois do aceite da Fase 2, quando você tiver horas reais medidas e o case da AK funcionando.
+☐ Levantar C, R e E no extrato e calcular o mínimo mensal.
+☐ Dividir a bolsa do estágio pelas horas mensais dele.
+☐ Trazer os dois números para decidirmos o preço final.
+Resultado com as suas faixas (04/10). Custo de vida de R$ 1.500 a R$ 2.500, estágio de R$ 1.000 a R$ 1.500, custos da empresa de cerca de R$ 450 e reserva de 10%:
+Cenário
+Conta
+Mínimo mensal
+Mais apertado (gasto alto, estágio baixo)
+(2.500 − 1.000 + 550) × 1,1 ÷ 0,94
+cerca de R$ 2.400
+Intermediário
+(2.000 − 1.250 + 450) × 1,1 ÷ 0,94
+cerca de R$ 1.400
+Mais folgado (gasto baixo, estágio alto)
+(1.500 − 1.500 + 350) × 1,1 ÷ 0,94
+cerca de R$ 400
+Decisão: mesmo no cenário mais apertado, o pacote de R$ 48 mil (R$ 4.400 por mês) paga quase o dobro do mínimo. O preço não é questão de sobrevivência, e por isso não há motivo para subir acima da âncora do cliente nem para descer do piso de R$ 42 mil. Fica mantido R$ 48 mil.
+Para onde vai a folga de R$ 2.000 a R$ 4.000 por mês:
+Reserva da Natureza Digital até cobrir 6 meses dos seus custos: protege contra atraso de aceite ou desistência do cliente, já que o pagamento é por entrega.
+Comissão do Allan, combinada antes de segunda.
+Equipamento e ferramentas que aumentem a sua produtividade.
+O restante na sua reserva de 10%.
+O estágio continua até o aceite da Fase 2. Ele dá estabilidade enquanto a Natureza Digital ainda depende de um único cliente.
+3. Papel do Allan
+O Allan conduz a relação e o enquadramento comercial; você é o único que fala de prazo, escopo técnico e preço abaixo da tabela. Essa divisão evita que se repita o &quot;3 a 6 meses&quot; dito na reunião.
+Antes de segunda, alinhem:
+O Allan abre a reunião, retoma as dores do cliente e apresenta a lógica de cliente fundador.
+Você mostra a demo, o escopo e o cronograma, e corrige o prazo como &quot;resultado do planejamento detalhado&quot;, sem desmentir ninguém.
+Na conversa de preço, o Allan negocia dentro das concessões permitidas (seção 2). Fora delas, a resposta é &quot;vamos avaliar e retornamos amanhã&quot;.
+Formalizem a relação, mesmo entre irmãos. Três caminhos:
+Modelo
+Como funciona
+Quando faz sentido
+Assessor com comissão (recomendado para começar)
+Percentual sobre contratos que ele ajudar a fechar, por contrato simples de prestação de serviços
+Agora: remunera o esforço sem amarrar a empresa
+Sócio minoritário
+Participação na Natureza Digital, com regras de decisão e saída
+Depois de 12 meses, se ele seguir ativo no comercial
+Ajuda informal
+Sem remuneração nem contrato
+Evite: é o modelo que mais gera atrito quando o negócio cresce
+Definam o percentual antes de segunda, para que nenhum dos dois negocie com dúvida sobre o que ganha.
+4. Natureza Digital: formalização
+A empresa precisa existir antes da primeira nota fiscal, não antes da reunião. Comece a abertura na segunda e deixe o primeiro faturamento para quando o CNPJ sair.
+☐ Verificar o nome. &quot;Natureza Digital&quot; é um nome comum. Pesquise no INPI (marcas de serviços de software) e na Junta Comercial de MG antes de gastar com logo e domínio. Se houver conflito, use uma variação como nome fantasia.
+☐ Abrir a empresa como sociedade limitada unipessoal, só no seu nome, no Simples Nacional, com CNAE principal 6201-5/01. A contabilidade online define os secundários e o pró-labore para o Fator R.
+☐ Conta PJ, domínio e e-mail profissional no nome da empresa. A proposta já sai como Natureza Digital.
+☐ Se o CNPJ não sair até o aceite: assine com uma cláusula prevendo a transferência do contrato para a empresa e emita a primeira nota só depois da abertura. Confirme esse arranjo com a contabilidade e o advogado.
+☐ Conferir o termo de estágio da Origenow: exclusividade, não concorrência e carga horária.
+☐ Contrato padrão da Natureza Digital. O contrato da AK (próxima iteração) vira o modelo para os próximos clientes.
+5. Do projeto ao produto
+A Natureza Digital cresce se a AK virar o primeiro cliente de uma linha imobiliária; ela trava se cada cliente novo for outro ERP do zero. Cada etapa só começa quando o resultado da anterior estiver provado.
+direção do negócio · 3 etapas, 2 portões
+Direções firmes:
+Construa pensando em produto desde o primeiro commit. Cadastros, financeiro e IA genéricos; regras da AK como configuração. Isso custa pouco agora e define se o segundo cliente leva semanas ou meses.
+A IA de atendimento é o produto de entrada. É a parte mais fácil de vender a outras imobiliárias da região: dor universal, resultado visível em dias e implantação curta. Ofereça a partir de março de 2027, com a AK como referência.
+O &quot;sem mensalidade&quot; é condição de cliente fundador. Para os próximos, venda implantação mais um plano opcional de evolução e suporte. Receita recorrente é o que permite contratar o primeiro desenvolvedor parceiro.
+Uma vertical por vez. A gestão de floricultura (o seu TCC e o ERP da família) pode virar uma segunda linha, mas só depois do segundo cliente imobiliário pagante.
+Peça o depoimento e os números da AK no aceite da Fase 1. Tempo de primeira resposta e quantidade de leads atendidos pela IA são o seu material de vendas.
+6. O que mudou nas outras abas
+Com você como único desenvolvedor, quatro pontos das abas anteriores foram substituídos pela proposta enviada à AK. Onde houver divergência, vale a proposta.
+Tema
+Antes
+Agora
+IA atendendo clientes
+6 de novembro
+13 de novembro (teste interno no fim de outubro)
+Sistema completo
+Junho de 2027
+Agosto de 2027
+Pagamento do pacote principal
+12 entregas quinzenais de R$ 4.000
+10 parcelas de R$ 4.800, por entrega aprovada
+Controle de chaves no sistema
+Fase 2
+Início da Fase 3 (o Trello segue em uso até lá)

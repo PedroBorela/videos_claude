@@ -1,0 +1,370 @@
+AK Soluções Imobiliárias — Planejamento de Arquitetura, Projeto e Proteção Legal
+Oct 2, 2026 · @Borela
+Resumo executivo
+A proposta da AK é, na prática, um ERP imobiliário completo (17 áreas funcionais) e não deve ser vendida nem construída como um projeto único. A recomendação é entregar em 7 módulos fechados ao longo de 10 a 14 meses, começando pelo problema que a própria AK declara como principal: a demora no primeiro atendimento.
+Três pontos definem o sucesso ou o fracasso deste projeto:
+O valor imediato está na IA + WhatsApp + cadastro de imóveis. O item 18 da proposta diz que o problema central é o atendimento lento. Esse módulo pode estar no ar em 6 a 8 semanas e já paga parte do projeto.
+O financeiro de locação é o coração e o maior risco. Repasse a proprietário envolve dinheiro de terceiros. Um erro de cálculo vira problema jurídico para a AK e, por tabela, para você. Ele exige escopo fechado, homologação com dados reais e cláusula de limitação de responsabilidade.
+Pagamentos de saída (Pix e boleto pagos pelo sistema) são a maior armadilha técnica. Exigem API bancária com certificado, aprovação de crédito/compliance do banco e dupla autorização. Devem ficar para a última fase, com cláusula de &quot;conforme viabilidade&quot; já prevista no próprio documento da AK (itens 1.1 e 5).
+O que fica fora do escopo construído: emissão de nota fiscal (a contabilidade segue responsável, item 4) e os condomínios grandes que já usam sistema especializado (item 2). O módulo fiscal vira apenas um relatório exportável.
+Um alerta de mercado: existem SaaS imobiliários maduros no Brasil (Superlógica, Imobzi, Kenlo, Jetimob). Vale perguntar à AK por que eles não atendem. A resposta costuma revelar os requisitos que realmente diferenciam o seu sistema e protege você de competir em funcionalidades genéricas.
+1. Mapeamento de funcionalidades
+Core é o que a AK precisa para operar locação no sistema sem voltar a planilhas, Trello e WhatsApp manual. Nice-to-have melhora a operação, mas a AK sobrevive sem ele no primeiro ano. A referência entre parênteses aponta o item da proposta original.
+Área
+Core (essencial)
+Nice-to-have (secundário)
+Base transversal
+Usuários, papéis e permissões por setor (9); log de auditoria por alteração (10); anexos vinculados a qualquer cadastro (14); tarefas com responsável, prazo e status (13)
+Dashboards personalizáveis por usuário; etiquetas e filtros estilo Trello; agenda visual por usuário
+Imóveis
+Cadastro completo com fotos, características, IPTU, seguro, taxas (1.2); status configurável integrado ao site e à IA (1.2, 15)
+Indicadores de pintura, placa e divulgação (12)
+Atendimento IA
+IA no WhatsApp oficial respondendo com base nos imóveis disponíveis, enviando fotos e qualificando lead (8, 17, 18); transbordo para humano
+Transcrição de áudio recebido; campanhas e comunicados; mensagens de aniversário
+Contratos
+Cadastro de partes (proprietário, locatário, fiador); geração por modelo com campos; criação automática dos lançamentos a receber (1.2)
+Aditamentos, distratos e confissões de dívida por modelo
+Checklist de locação
+Etapas e pendências por contrato (1.4)
+Etapas configuráveis pelo próprio usuário
+Financeiro de locação
+Contas a receber; emissão de boleto/Pix via API; baixa automática por webhook; repasse com bruto, descontos e líquido; relatório de inadimplência; alertas de vencimento (1.1)
+Régua de cobrança conduzida pela IA (8); pagamento de contas pelo sistema (diferencial 1.1)
+Vistorias
+Checklist mobile com fotos/vídeos; laudo em PDF; vínculo ao contrato (1.3)
+Vídeo com compressão no navegador; comparação entrada × saída
+Manutenções
+Chamado com prioridade, fornecedor, orçamento, custo; desconto automático no próximo repasse (1.1, 11)
+Abertura pelo inquilino com fotos na Área do Cliente
+Chaves e visitas
+Cadastro, status, empréstimo com responsável e prazo (7)
+Agendamento de visitas integrado à IA
+Áreas do cliente
+Área do Inquilino: 2ª via, contrato, vistoria (16)
+Área do Proprietário com demonstrativos; assinatura eletrônica (1.5)
+Financeiro do escritório
+Contas a pagar com alertas (5)
+Conciliação bancária multibanco via Open Finance; pagamento pelo sistema
+Condomínios pequenos
+Despesas do prédio e rateio por unidade (2)
+Particularidades por empreendimento
+Limpeza e portaria
+—
+Estoque de produtos, escalas, checklist de execução (3)
+Vendas e CRM
+—
+Imóveis à venda, corretor, histórico de negociação (6)
+Fiscal
+—
+Relatório exportável para a contabilidade (4)
+O setor de limpeza e portaria e o CRM de vendas ficam inteiros como nice-to-have. A própria proposta diz que o foco estratégico é locação (item 18) e que vendas não precisa de complexidade agora (item 6).
+2. Stack e serviços
+A base recomendada é Next.js + Supabase + Vercel, a mesma stack que você já domina, com serviços brasileiros especializados para banco e assinatura. Todo serviço pago fica em conta e cartão da AK (ver seção 6).
+Funcionalidade
+Serviço recomendado
+Custo de entrada
+Observação
+Aplicação web (painel interno, Área do Cliente)
+Next.js (App Router) na Vercel Pro
+US$ 20/mês por membro
+O plano Hobby da Vercel não permite uso comercial; não use em produção paga
+Banco, autenticação, permissões, arquivos, filas
+Supabase Pro: Postgres, Auth, Row Level Security, Storage, pg_cron, Edge Functions
+US$ 25/mês (Free para desenvolvimento)
+Free pausa o projeto após 7 dias sem uso e não serve para produção; Pro não pausa e inclui 8 GB de banco
+Fotos e vídeos de vistoria
+Cloudflare R2 (ou Supabase Storage enquanto o volume for pequeno)
+Gratuito até ~10 GB; sem taxa de saída
+Vídeo de vistoria cresce rápido; R2 evita surpresa de egress
+WhatsApp oficial
+WhatsApp Cloud API direto da Meta
+Sem mensalidade; paga por mensagem entregue
+Evite APIs não oficiais (Baileys, Evolution): risco de banimento do número, e a própria AK pediu integração oficial
+IA de atendimento
+LLM via API (Claude ou OpenAI) com ferramentas que consultam o banco de imóveis em tempo real; pgvector no Supabase para regras e FAQ da AK
+Centavos por conversa (aproximado)
+A IA consulta o status do imóvel no banco a cada pergunta; nunca responde de memória
+Áudio recebido no WhatsApp
+API de transcrição (Whisper / gpt-4o-transcribe ou equivalente)
+Frações de centavo por minuto (aproximado)
+Transcreve e entrega o texto à IA
+Cobrança (boleto + Pix, baixa automática)
+API do banco da AK, se tiver: Banco Inter PJ, BB, Itaú, Sicoob. Sem API no banco atual: Efí ou Asaas
+Tarifa por boleto liquidado, negociada pela AK
+Webhook de pagamento substitui remessa/retorno CNAB
+Pagamento de contas e Pix de saída
+Inter API Banking (pagamento por código de barras e Pix) ou Efí API Pagamento de Contas
+Tarifas bancárias da AK
+Fase final; exige certificado digital da conta, dupla aprovação e limites
+Conciliação multibanco
+Fase 1: importação de extrato OFX. Fase 2: agregador Open Finance (Pluggy ou Belvo)
+OFX gratuito; agregador com mensalidade por conexão
+Leitura apenas, sem risco de movimentação
+Assinatura eletrônica
+Autentique API ou ZapSign
+Autentique: grátis até 10 documentos/mês via API; depois cerca de R$ 0,06 por documento + envio
+Validade jurídica pela MP 2.200-2/2001; ICP-Brasil só se a AK exigir
+Geração de contratos e laudos
+docxtemplater (modelos .docx da AK) + conversão para PDF; React-PDF para laudos
+Gratuito (open source)
+A AK mantém os próprios modelos em Word
+E-mail transacional
+Resend ou Amazon SES
+Free tier cobre o início
+Lembretes e 2ª via por e-mail como canal de reserva ao WhatsApp
+Monitoramento de erros
+Sentry (plano gratuito)
+Gratuito
+Essencial para rotinas financeiras agendadas
+Uso no celular (vistoria, visitas)
+PWA instalável a partir do próprio Next.js
+Gratuito
+App nativo só se a AK exigir uso offline pesado
+Custo fixo estimado de infraestrutura, pago pela AK: cerca de US$ 45 a 70 por mês (Vercel + Supabase) no início, mais o variável de WhatsApp, IA, boletos e assinaturas. Valores em dólar são aproximados; confirme nas páginas oficiais antes de enviar a proposta.
+3. Integrações e gargalos
+O servidor Next.js é a única porta: site, WhatsApp, banco e assinatura falam com ele, e só ele lê e grava no Supabase. Isso mantém as chaves de API fora do navegador e concentra validação e auditoria num só lugar.
+arquitetura de integrações · 3 tipos de usuário, 5 serviços externos
+Os fluxos que geram valor cruzam vários serviços: um lead entra pelo WhatsApp, o webhook chega ao servidor, a IA consulta os imóveis disponíveis no banco e responde; um boleto pago dispara webhook do banco, que baixa o título e atualiza o repasse do proprietário.
+Gargalo
+Onde aparece
+Solução
+Webhook duplicado ou fora de ordem
+Banco, Meta e assinatura reenviam eventos
+Tabela de eventos com chave única por ID externo; processamento idempotente
+Tempo limite de função serverless
+IA + transcrição de áudio numa mesma chamada
+Responder 200 ao webhook na hora e processar em fila (Supabase Queues ou Edge Function)
+Janela de 24 horas do WhatsApp
+Lembretes e cobranças fora de uma conversa aberta
+Só templates aprovados pela Meta; aprovar os modelos de cobrança logo na Fase 0 e revisar a categoria de cada um
+Vídeos de vistoria pesados
+Upload pelo celular em campo
+Upload direto do navegador para o R2 com URL assinada, sem passar pelo servidor; compressão antes do envio
+Certificado do banco
+APIs bancárias exigem certificado digital e credenciais da conta PJ
+Certificado no Vault, alerta de vencimento, renovação feita pela AK
+Fechamento do repasse
+Manutenção lançada depois do repasse calculado
+Cálculo em transação; mês fechado fica bloqueado; ajustes viram lançamento no mês seguinte
+Site atual da AK
+Tecnologia e fornecedor do site ainda desconhecidos
+Pergunta aberta para a Fase 0: o sistema expõe uma API ou feed; quem mantém o site faz a leitura
+Política da Meta para IA
+Chatbots de uso geral têm regras próprias na plataforma
+Manter a IA restrita a assuntos da AK (imóveis, locação, cobrança) e sempre com transbordo para humano
+4. Faseamento modular: escopo e prazo
+O núcleo (Fase 0 + Módulos 1 a 6) soma cerca de 850 a 1.100 horas, o que dá de 8 a 10 meses com dedicação de 25 horas semanais, ou 10 a 14 meses com folga para homologação. Os prazos abaixo assumem esse ritmo; se você mantiver o estágio e a faculdade em paralelo, confirme sua disponibilidade real antes de prometer datas.
+Cada módulo é um contrato de escopo fechado com aceite próprio. A ordem segue o valor para a AK: primeiro o atendimento (dor declarada no item 18), depois o fluxo de dinheiro.
+Fase 0 — Descoberta e especificação (1 a 2 semanas, 20 a 30 h). Entrevistas com cada setor, coleta de modelos de contrato, regras de repasse e cobrança, telas em protótipo. Entregável: especificação funcional assinada. Tudo que não estiver nela é orçamento novo.
+Módulo 1 — Fundação + Imóveis + IA no WhatsApp (6 a 8 semanas). Login, papéis e permissões, log de auditoria, anexos; cadastro de pessoas (proprietário, inquilino, fiador, fornecedor) e imóveis com fotos e status; endpoint ou feed para o site exibir apenas imóveis disponíveis; IA no WhatsApp oficial que apresenta imóveis, envia fotos, qualifica o lead e transfere para um atendente; painel de conversas para o humano assumir.
+Fora do escopo: campanhas, aniversários, transcrição de áudio (entra no Módulo 5).
+Módulo 2 — Contratos + Checklist + Tarefas (5 a 6 semanas). Contrato com partes e garantias; geração a partir dos modelos .docx da AK; criação automática dos lançamentos previstos; checklist de conclusão da locação; gestor de tarefas vinculado a qualquer cadastro; dashboard inicial com vencimentos, reajustes e pendências.
+Módulo 3 — Financeiro de locação (8 a 10 semanas). Contas a receber; emissão de boleto/Pix via API de um banco; baixa automática por webhook; lembretes e envio do boleto pelo WhatsApp; repasse ao proprietário com bruto, descontos (manutenções, taxas) e líquido; relatórios de inadimplência, recebimentos e repasses; alertas.
+Fora do escopo: segundo banco, pagamentos de saída, conciliação multibanco.
+Homologação obrigatória: dois ciclos mensais rodando em paralelo com o controle atual da AK antes do aceite.
+Módulo 4 — Vistorias + Manutenções + Chaves (5 a 6 semanas). Vistoria mobile com checklist, fotos e vídeos, laudo em PDF; manutenções com fornecedor, orçamento e custo lançado no repasse; controle de chaves e visitas substituindo o Trello.
+Módulo 5 — Áreas do Cliente + Assinatura + Cobrança por IA (5 a 6 semanas). Área do Inquilino (2ª via, contrato, vistoria, abertura de manutenção com fotos); Área do Proprietário (demonstrativos de repasse, documentos); assinatura eletrônica via API; régua de cobrança conduzida pela IA dentro das regras aprovadas pela AK; transcrição de áudio.
+Módulo 6 — Financeiro do escritório + Condomínios pequenos (5 a 6 semanas). Contas a pagar com alertas; importação de extrato OFX e conferência diária de saldo; despesas por prédio e rateio entre unidades; relatório mensal para a contabilidade.
+Módulo 7 — Pagamentos pelo sistema (3 a 4 semanas, opcional). Pagamento de boleto e Pix a fornecedores cadastrados via API bancária, com dupla aprovação e limite diário. Só inicia após o banco liberar o acesso à API de pagamentos para a conta da AK.
+Módulo 8 — Expansões (4 a 6 semanas, opcional). Limpeza e portaria (estoque, escalas, checklist), CRM de vendas, campanhas e aniversários, dashboards personalizáveis, publicação em portais.
+5. Orçamento por módulo
+O núcleo completo (Fase 0 + Módulos 1 a 6) fica entre R$ 68 mil e R$ 87 mil, cobrado em parcelas por módulo aceito. A referência é R$ 80 por hora, valor de desenvolvedor full-stack pleno freelancer; ajuste para cima se o mercado local aceitar, e nunca para baixo sem cortar escopo.
+Entrega
+Horas estimadas
+Preço sugerido (R$)
+Forma de pagamento
+Fase 0 — Descoberta e especificação
+20–30
+2.000–2.500
+100% antecipado; abatido do Módulo 1 se a AK seguir
+Módulo 1 — Fundação + Imóveis + IA WhatsApp
+160–200
+13.000–16.000
+40% na assinatura, 60% no aceite
+Módulo 2 — Contratos + Checklist + Tarefas
+120–150
+9.500–12.000
+40% / 60%
+Módulo 3 — Financeiro de locação
+200–260
+16.000–21.000
+30% na assinatura, 30% na entrega para homologação, 40% no aceite
+Módulo 4 — Vistorias + Manutenções + Chaves
+120–150
+9.500–12.000
+40% / 60%
+Módulo 5 — Áreas do Cliente + Assinatura + Cobrança IA
+120–150
+9.500–12.000
+40% / 60%
+Módulo 6 — Financeiro do escritório + Condomínios
+110–140
+9.000–11.000
+40% / 60%
+Módulo 7 — Pagamentos pelo sistema (opcional)
+60–90
+5.000–7.000
+40% / 60%
+Módulo 8 — Expansões (opcional)
+100–140
+8.000–11.000
+Orçado por item ao final
+Regras de precificação que protegem sua margem:
+Horas não aparecem na proposta enviada à AK. Venda preço fechado por módulo; as horas são sua conta interna.
+Inclua 15% a 20% de margem de risco já embutida nas faixas acima; ela cobre retrabalho de homologação, não mudanças de escopo.
+Mudança de escopo tem preço por hora explícito no contrato (sugestão: R$ 100/h), para desestimular pedidos pequenos e contínuos.
+Desconto por pacote, não por pressão. Se a AK fechar os Módulos 1 a 3 juntos, um desconto de 5% a 8% é razoável em troca de pagamento antecipado de parte do valor.
+Se o valor total assustar a AK, a alternativa honesta é reduzir o escopo (por exemplo, M1 + M3 primeiro), não o preço por hora. Mesmo sem mensalidade agora, inclua na proposta um valor de referência de suporte pós-garantia por hora, para que a conversa sobre manutenção já exista quando a garantia vencer.
+6. Modelo de repasse dos custos variáveis
+Toda conta de produção nasce no CNPJ da AK, com e-mail corporativo da AK e cartão da AK; você entra apenas como membro convidado. Assim você não intermedia dinheiro, não paga imposto sobre reembolso e não responde por picos de consumo.
+Princípio de titularidade. Crie um e-mail técnico da AK (por exemplo, ti@dominio-da-ak) que seja dono de todas as contas. A AK guarda a senha e o segundo fator. Você recebe convite com papel de desenvolvedor ou administrador, nunca de proprietário da conta.
+Serviço
+Titular e pagador
+Seu papel
+Trava de custo
+Domínio (registro.br)
+AK (CNPJ)
+Nenhum; a AK aponta o DNS ou delega a você
+—
+Vercel
+Time criado pela AK
+Membro do time
+Alertas de uso; spend management
+Supabase
+Organização da AK
+Developer ou Admin
+Spend cap ativado (padrão no Pro)
+Meta Business Manager e WhatsApp
+Portfólio empresarial da AK, verificado com o CNPJ
+Parceiro ou admin; system user para o token
+Revisão da categoria de cada template; sem campanhas sem aprovação
+API de IA (Claude ou OpenAI)
+Organização da AK
+Membro com permissão de criar chaves
+Limite mensal de gasto configurado no console
+Banco (API de cobrança e pagamentos)
+Conta PJ da AK
+Nenhum acesso ao internet banking
+A AK gera as credenciais e o certificado e os cadastra no cofre do sistema
+Assinatura eletrônica
+Conta da AK
+Usuário convidado
+Plano fixo escolhido pela AK
+Repositório de código
+Depende da cláusula de propriedade intelectual (seção 7)
+Owner ou colaborador
+—
+Como a arquitetura reforça isso:
+Segredos fora do código. Chaves de API e certificado bancário ficam nas variáveis de ambiente da Vercel e no Vault do Supabase, cadastradas pela AK ou na frente dela. A AK pode trocar qualquer chave sem depender de você.
+Painel de consumo dentro do sistema. Registre cada mensagem de WhatsApp enviada (com a categoria cobrada, que vem no webhook de status) e cada chamada de IA (tokens). Uma tela mensal mostra à AK o que gera custo, antes da fatura chegar.
+Limites no próprio software. Teto de mensagens da IA por conversa, teto diário de envios em massa e bloqueio de templates de marketing sem aprovação de um usuário com permissão.
+Ambiente de desenvolvimento seu, produção deles. Durante o desenvolvimento use free tiers e sandboxes em contas suas; no go-live do Módulo 1, migre para as contas da AK seguindo um checklist assinado.
+Atenção ao WhatsApp a partir de outubro de 2026. Desde 1º de outubro, a Meta passou a cobrar mensagens de serviço (respostas dentro da janela de 24 horas, inclusive as de chatbot de terceiros) após 1.000 gratuitas por número por mês, e também templates utilitários enviados dentro da janela (Meta; SendPulse). Para números brasileiros faturados em reais, a referência é cerca de R$ 0,32 por mensagem de marketing e R$ 0,035 por mensagem utilitária ou de serviço (FlowCall); confirme na tabela BRL oficial da Meta. Um atendimento de IA com 15 respostas custa centavos, mas isso precisa estar no contrato como custo da AK.
+Saída limpa. Se a relação terminar, você remove o próprio acesso e entrega o manual de credenciais. Nada para de funcionar, e isso é um argumento de venda: a AK não fica refém de você.
+7. Cláusulas essenciais do contrato
+Use um contrato-mãe de prestação de serviços de desenvolvimento de software por escopo fechado, com um anexo (ordem de serviço) para cada módulo. Este é um roteiro de tópicos, não um contrato pronto: peça a revisão de um advogado antes da primeira assinatura, porque o Módulo 3 envolve dinheiro de terceiros.
+Cláusula
+O que deve dizer
+Por que protege você
+Objeto e escopo
+O escopo de cada módulo é exclusivamente o da especificação anexa; o que não está escrito não está incluído
+Elimina o &quot;achei que vinha junto&quot;
+Aceite
+Prazo de homologação de 10 dias úteis após a entrega; silêncio ou uso em produção equivale a aceite
+Impede módulo eternamente &quot;em teste&quot; sem pagamento final
+Controle de mudanças
+Toda alteração após o aceite, ou fora da especificação, exige pedido escrito e orçamento novo, com valor-hora definido
+Transforma pedido informal em receita
+Dependências da contratante
+Prazos ficam suspensos enquanto a AK não fornecer modelos, dados, credenciais bancárias, verificação da Meta ou validações
+Atrasos da AK não viram multa sua
+Pagamento
+Parcelas por módulo; multa de 2% e juros de 1% ao mês; trabalho suspenso após 15 dias de atraso
+Garante fluxo de caixa e alavanca de cobrança
+Serviços de terceiros
+WhatsApp, bancos, IA, hospedagem e assinatura são contratados e pagos diretamente pela AK; mudanças de preço, política, API ou indisponibilidade desses serviços não são responsabilidade do prestador; adaptações viram orçamento novo
+Isola você de decisões da Meta, de bancos e de provedores
+Garantia
+90 dias por módulo, cobrindo apenas defeitos no código entregue frente à especificação; exclui mudanças de terceiros, uso fora do especificado, dados incorretos e alterações feitas por outros
+Garantia não vira manutenção gratuita
+Limitação de responsabilidade
+Teto de indenização igual ao valor pago pelo módulo em questão; exclusão de lucros cessantes e danos indiretos. Contratos empresariais presumem-se paritários (art. 421-A do Código Civil), o que favorece essa alocação de risco
+Um erro não pode custar mais do que você recebeu
+Operações financeiras
+O sistema é ferramenta de apoio; conferência e autorização de repasses, cobranças e pagamentos são da AK; pagamentos de saída exigem aprovação de usuário autorizado
+O dinheiro de proprietários e inquilinos é responsabilidade da imobiliária, não do desenvolvedor
+Uso de IA
+Respostas geradas por IA podem conter erros; a AK define regras, base de conhecimento e supervisiona; a IA não fecha contratos, não concede descontos nem faz promessas vinculantes
+Evita que uma resposta errada da IA vire obrigação sua
+Propriedade intelectual
+Pela Lei do Software (Lei 9.609/1998, art. 4º), sem cláusula em contrário os direitos ficam com quem contratou. Defina: cessão do código específico da AK somente após quitação total; você mantém componentes genéricos e preexistentes, com licença de uso perpétua para a AK
+Preserva seu código reutilizável e condiciona a cessão ao pagamento
+LGPD
+AK é controladora; você é operador. Acordo de tratamento de dados: uso só para o serviço, sigilo, aviso de incidente em até 48 h, eliminação ao fim do contrato
+Define seu papel legal e limita sua exposição
+Confidencialidade e portfólio
+Sigilo mútuo; direito de citar a AK como cliente, sem expor dados
+Protege os dois lados e mantém seu portfólio
+Suporte pós-garantia
+Sob demanda, por hora, sem SLA, salvo contrato de manutenção separado
+Deixa a porta aberta para receita recorrente futura
+Rescisão
+Aviso prévio de 30 dias; pagamento proporcional ao trabalho já executado no módulo em curso
+Você recebe pelo que fez mesmo se a AK desistir
+Foro e assinatura
+Foro da comarca do prestador; assinatura eletrônica válida
+Evita litigar em outra cidade
+8. Estrutura de negócio e LGPD
+Abra uma ME no Simples Nacional antes de assinar o primeiro módulo. A orientação que você já tem está correta: o CNAE 6201-5/01 (desenvolvimento sob encomenda) não é permitido no MEI, e como pessoa física a renda deste projeto cairia na faixa de 27,5% do carnê-leão.
+Fator R é o que garante a alíquota inicial de 6%. Desenvolvimento de software fica no Anexo III só se a folha (incluindo seu pró-labore) for pelo menos 28% da receita bruta dos últimos 12 meses. Abaixo disso, a atividade vai para o Anexo V, começando em 15,5%. Combine o pró-labore com a contabilidade logo na abertura.
+Contabilidade online (Contabilizei, Agilize ou equivalente) resolve abertura, Fator R e emissão de nota a custo baixo. Peça também orientação sobre os efeitos da reforma tributária (CBS/IBS) a partir de 2027.
+Estágio e CNPJ convivem. Estágio não gera vínculo empregatício, mas confira no seu termo de compromisso com a Origenow se há cláusula de exclusividade ou de não concorrência para clientes de software.
+Nota fiscal por parcela. Emita NFS-e a cada pagamento de módulo; nunca receba na conta pessoa física.
+LGPD no próprio sistema. A AK vai guardar CPF, renda, documentos e dados bancários de inquilinos, fiadores e proprietários. Isso impõe requisitos técnicos que já entram no Módulo 1:
+Projeto Supabase na região de São Paulo; Row Level Security em todas as tabelas; documentos em bucket privado com URLs assinadas de curta duração.
+Log de auditoria imutável (quem viu ou alterou o quê), já pedido no item 10 da proposta.
+Backups diários (incluídos no Supabase Pro) e um teste de restauração documentado por módulo.
+Nunca enviar CPF, documentos ou dados bancários ao modelo de IA. A IA só recebe dados de imóveis e regras públicas da AK. Isso reduz risco de vazamento e de transferência internacional de dados sensíveis.
+A política de privacidade da AK deve citar o uso de WhatsApp, IA e provedores no exterior; isso é obrigação da AK como controladora, mas vale entregar um rascunho junto com o Módulo 1.
+9. Riscos e próximos passos
+O maior risco não é técnico: é aceitar o documento da AK como escopo de um projeto só. Os riscos abaixo estão ordenados do mais provável ao menos provável.
+Risco
+Impacto
+Mitigação
+Escopo cresce durante o desenvolvimento
+Prazo e margem estouram
+Fase 0 com especificação assinada; controle de mudanças com valor-hora
+Sua disponibilidade (estágio + faculdade) não comporta 25 h/semana
+Atrasos e desgaste com o cliente
+Prazos em semanas de calendário com folga; não comprometer mais de um módulo por vez
+Erro em cálculo de repasse ou cobrança
+Prejuízo a proprietários e conflito jurídico
+Testes automatizados nas regras financeiras; dois ciclos em paralelo; cláusula de conferência pela AK
+Banco da AK sem API adequada ou com aprovação lenta
+Módulo 3 ou 7 travado
+Confirmar na Fase 0; plano B com Efí ou Asaas
+Mudança de preço ou política da Meta no WhatsApp
+Custo maior ou bloqueio do número
+Uso oficial da Cloud API; IA restrita a assuntos da AK; painel de consumo
+IA responde algo errado ao cliente
+Dano à reputação da AK
+IA consulta dados ao vivo, transfere para humano em dúvida, regras aprovadas pela AK
+Dependência de você como único desenvolvedor
+AK insegura para contratar
+Código e contas no nome da AK, documentação técnica entregue por módulo
+Próximos passos, nesta ordem:
+☐ Perguntar à AK por que os sistemas imobiliários prontos não atendem e qual banco ela usa hoje.
+☐ Abrir a ME no Simples Nacional e acertar o pró-labore para o Fator R.
+☐ Enviar proposta comercial da Fase 0 (paga) + visão dos módulos com faixas de preço.
+☐ Levar o contrato-mãe a um advogado antes da primeira assinatura.
+☐ Na Fase 0: confirmar API do banco, iniciar a verificação do portfólio da AK na Meta e coletar os modelos de contrato.
+☐ Iniciar o Módulo 1 somente após especificação assinada e primeira parcela paga.
+Fontes
+Meta — Pricing on the WhatsApp Business Platform
+SendPulse — WhatsApp service message pricing changes, outubro de 2026
+FlowCall — WhatsApp Business API pricing por país (tarifa BRL)
+Supabase — Pricing
+Inter Empresas — API Banking
+Efí Bank — APIs de pagamento
+Autentique — Preços para uso via API

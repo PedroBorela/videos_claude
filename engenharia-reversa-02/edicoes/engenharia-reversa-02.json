@@ -1,0 +1,17 @@
+{
+  "entrada": 0,
+  "saida": 90.933333,
+  "volume": 1,
+  "itens": [
+    {
+      "id": "gxp40b9",
+      "tipo": "nota",
+      "ini": 89.4,
+      "fim": 90.9,
+      "texto": "meu @ não é mais borelacoding e sim pedroborela.dev\n",
+      "_lane": 0
+    }
+  ],
+  "video": "engenharia-reversa-02/engenharia-reversa-02.mp4",
+  "salvoEm": "2026-10-19T04:59:28.454Z"
+}

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>sua marca - reel</title>
+<style>
+  @font-face { font-family: Arch; src: url(fonts/archivo-var.woff2) format('woff2'); font-weight: 100 900; font-stretch: 62% 125%; }
+  @font-face { font-family: JB; font-weight: 400; src: url(fonts/jetbrains-mono-latin-400-normal.woff2); }
+  @font-face { font-family: JB; font-weight: 700; src: url(fonts/jetbrains-mono-latin-700-normal.woff2); }
+  html, body { margin: 0; background: #000; }
+  #stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+  #stage > * { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+  #hair { border: 0; background: transparent; pointer-events: none; }
+  #paint canvas { display: block; }
+  #txt { overflow: hidden; }
+  #grain { mix-blend-mode: overlay; opacity: .13; pointer-events: none; }
+</style>
+<script src="node_modules/p5/lib/p5.min.js"></script>
+<script src="node_modules/p5.brush/dist/p5.brush.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+  <filter id="onlyR"><feColorMatrix type="matrix" values="1 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0"/></filter>
+  <filter id="onlyC"><feColorMatrix type="matrix" values="0 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 1 0"/></filter>
+</svg>
+<div id="stage">
+  <canvas id="bg" width="1080" height="1920"></canvas>
+  <iframe id="hair" src="hair.html"></iframe>
+  <div id="paint"></div>
+  <div id="txt"></div>
+  <canvas id="fx" width="1080" height="1920"></canvas>
+  <canvas id="grain" width="1080" height="1920"></canvas>
+</div>
+<script src="src/config.js"></script>
+<script src="vendor/core.js"></script>
+<script src="vendor/clawd.js"></script>
+<script src="vendor/timeline.js"></script>
+<script src="src/engine.js"></script>
+<script src="src/scenes.js"></script>
+</body>
+</html>

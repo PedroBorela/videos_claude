@@ -1,0 +1,14 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Quicksand:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap");
+
+/* Portfolio — General Sans (self-hosted, fetched from fonts.cdnfonts.com as referenced by portfolio-ThreeJS/src/index.css) */
+@font-face{font-family:"General Sans";font-weight:400;src:url("../fonts/GeneralSans-Regular.woff") format("woff");font-display:swap}
+@font-face{font-family:"General Sans";font-weight:500;src:url("../fonts/GeneralSans-Medium.woff") format("woff");font-display:swap}
+@font-face{font-family:"General Sans";font-weight:600;src:url("../fonts/GeneralSans-Semibold.woff") format("woff");font-display:swap}
+@font-face{font-family:"General Sans";font-weight:700 900;src:url("../fonts/GeneralSans-Bold.woff") format("woff");font-display:swap}
+
+/* GSAP Motion Lab (curso_Gsap) — self-hosted binaries copied from public/fonts */
+@font-face{font-family:"zentry";src:url("../fonts/zentry-regular.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"general";src:url("../fonts/general.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"circular-web";src:url("../fonts/circularweb-book.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"robert-medium";src:url("../fonts/robert-medium.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"robert-regular";src:url("../fonts/robert-regular.woff2") format("woff2");font-display:swap}

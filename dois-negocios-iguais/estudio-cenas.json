@@ -1,0 +1,366 @@
+{
+  "versao": 1,
+  "video": "dois-negocios-iguais/out/dois-negocios-iguais.mp4",
+  "dur": 27.167,
+  "resumo": "Gancho com duas lojas 3D idênticas e a pergunta \"qual você chamaria?\", depois \"mesmo produto, mesmo preço\". Em seguida, o contraste: o site bagunçado, em que é preciso procurar, e o site limpo, que se entende de relance. Fecha com \"o site é a vitrine\" e a apresentação do Pedro Borela, terminando num blob de vidro com a marca. Tudo é função pura do tempo (`window.seek(t)`), sincronizada com as palavras da narração.",
+  "cenas": [
+    {
+      "inicio": 0,
+      "fim": 3.35,
+      "titulo": "Gancho: duas lojas iguais",
+      "oQueFaz": "Prende com o dilema: duas fachadas idênticas (LOJA A e LOJA B) e o título \"Dois negócios iguais. Qual você chamaria?\". Um cursor hesita entre as duas lojas, com chips \"?\".",
+      "como": "`s1`: fundo em shader (`LOOK.hook`, imagem halftone com warp fbm e gradient-map rosa) + papéis rasgados (`torn`) + palco three.js com câmera em perspectiva, sombras reais e `M.storefront`. As lojas entram deslizando e girando (`out3`). O título cai palavra por palavra com overshoot (`headline`, `back`), a palavra \"chamaria?\" ganha marca-texto lima, e um `scribble` é revelado da esquerda para a direita. O cursor alterna entre as lojas com `inout`.",
+      "efeitos": [
+        "shader de fundo com gradient-map",
+        "papel rasgado",
+        "headline palavra a palavra",
+        "cursor hesitante + chip ?",
+        "sparkles"
+      ],
+      "som": "Voz: \"Vou te mostrar como a apresentação no site muda essa escolha.\" Legendas em blocos de 3 palavras com a palavra ativa em lima.",
+      "quadro": 2.4
+    },
+    {
+      "inicio": 3.35,
+      "fim": 6.37,
+      "titulo": "Mesmo produto, mesmo preço",
+      "oQueFaz": "Estabelece a premissa: um produto (caixa de som) gira sozinho num pedestal, se divide em dois idênticos e etiquetas de preço caem do teto.",
+      "como": "`s2`: whip-push de entrada (transição 1→2 com rastros de movimento). Câmera em perspectiva recua (`sp=inout(...)`) quando o produto se divide em dois pedestais. As etiquetas `M.priceTag` caem com `out3` em \"mesmo preço\" e balançam com um seno amortecido. Títulos \"Mesmo produto.\" e \"Mesmo preço.\" entram nas palavras da voz (`EV.produto`, `EV.mesmo2`).",
+      "efeitos": [
+        "whip pan com streaks",
+        "produto se duplicando",
+        "etiquetas pendulares",
+        "fundo shader `twins`"
+      ],
+      "som": "Voz: \"Imagina duas lojas com o mesmo produto e o mesmo preço.\"",
+      "quadro": 4.4
+    },
+    {
+      "inicio": 6.37,
+      "fim": 7.93,
+      "titulo": "Site bagunçado no notebook",
+      "oQueFaz": "Mostra a primeira loja: um notebook cujo site é um caos (banner de promoção, carrossel, popups de newsletter, cookies e chat empilhando). Um cursor com orb se perde na tela.",
+      "como": "`s3` (primeira parte): transição de glitch de TV (faixas deslocadas, canal screen e sticker `cut_tv`). A tela do notebook é um canvas 2D (`messySite`) usado como textura three.js, redesenhado a cada frame só a partir do tempo. Os popups entram em sequência com `back`. Câmera em dolly lento. Orb do `engine.es.js` (`ORB.paintFrame`) segue o cursor.",
+      "efeitos": [
+        "glitch TV",
+        "tela de notebook como CanvasTexture",
+        "popups empilhando",
+        "cursor + orb lima"
+      ],
+      "som": "Voz: \"Na primeira, você entra e precisa procurar…\"",
+      "quadro": 7
+    },
+    {
+      "inicio": 7.93,
+      "fim": 10.59,
+      "titulo": "B-roll: procurar no celular",
+      "oQueFaz": "Ilustra a dor de procurar: uma mão rola uma página interminável e poluída no celular, e as três dúvidas aparecem como chips.",
+      "como": "`s3` (b-roll, a partir de `EV.procurar`): flash branco de corte, fundo `phone` roxo/escuro. O feed (`feed` canvas) é mapeado na tela do recorte da mão por `onQuad` e rola com `scroll`. Chips lima \"O que vende?\", \"Quanto custa?\" e \"Como pedir?\" entram em cada palavra (`EV.vende/custa/pedir`) com `back`. O texto \"procurar…\" fica fixo e um `scribble` sublinha \"Como pedir?\".",
+      "efeitos": [
+        "flash branco",
+        "feed rolando em quad",
+        "chips pop",
+        "scribble"
+      ],
+      "som": "Voz lista \"o que vende, quanto custa e como pedir\"; cada chip entra na palavra.",
+      "quadro": 8.7
+    },
+    {
+      "inicio": 10.59,
+      "fim": 13.34,
+      "titulo": "Site limpo: bate o olho",
+      "oQueFaz": "É o contraste, a segunda loja: um site limpo mostra produto, preço e botão de contato de uma vez. A caixa de som salta da tela e checks lima confirmam \"tudo isso\".",
+      "como": "`s4`: abertura em íris circular com anel lima (clip por `arc`, raio `inout(u)*1200`). `cleanSite` desenha no canvas da tela os itens (produto, preço, \"Quero pedir ↗\") que sobem e aparecem em `bate/olho/entende`. `popSpk` sai da tela com `back` (z -300→300). Os checks aparecem em \"tudo isso\". Fundo `clean` rosa-claro, em contraste com o escuro anterior.",
+      "efeitos": [
+        "iris wipe com anel lima",
+        "UI limpa surgindo em cascata",
+        "produto 3D saindo da tela",
+        "checks pop"
+      ],
+      "som": "Voz: \"Na segunda, você bate o olho e já entende tudo isso.\"",
+      "quadro": 12.28
+    },
+    {
+      "inicio": 13.34,
+      "fim": 14.51,
+      "titulo": "A vitrine: dois celulares",
+      "oQueFaz": "Introduz a metáfora \"Seu site é a vitrine\": dois celulares de vidro, o da LOJA A escuro e confuso e o da LOJA B claro, com produto, preço e botão.",
+      "como": "`s5` (palco de celulares): câmera recua (`pull=inout(ramp(l,0,1.1))`), a LOJA B escala de 1.3 a .86 e a LOJA A entra da esquerda. Corpo em `RoundedBoxGeometry` cromado e vidro `MeshPhysicalMaterial` com transmissão e dispersão. Telas via `texPlane` e sombras falsas (`shadow`). Headline \"Seu site é a sua vitrine.\" com marca-texto em \"vitrine\".",
+      "efeitos": [
+        "pull-back reveal",
+        "vidro com dispersão",
+        "headline com highlight",
+        "bob suave"
+      ],
+      "som": "Voz: \"O site funciona como a vitrine da loja…\"",
+      "quadro": 13.34
+    },
+    {
+      "inicio": 14.51,
+      "fim": 15.53,
+      "titulo": "B-roll: computador-vitrine",
+      "oQueFaz": "Corte rápido para um computador com uma loja de toldo listrado na tela, reforçando a ideia de \"vitrine\".",
+      "como": "`s5` (b-roll, `EV.vitrine-.04` a `EV.ele-.06`): flash branco, fundo `computer`. A tela da loja é desenhada no canvas e mapeada com `onQuad(CSCREEN…)` sobre o recorte `cut_computer`, com zoom e rotação leves. Entram o `scribble`, sparkles e a palavra \"vitrine\" em grande.",
+      "efeitos": [
+        "flash branco",
+        "tela mapeada em quad",
+        "scribble",
+        "sparkles"
+      ],
+      "som": "Na palavra \"vitrine\".",
+      "quadro": 15
+    },
+    {
+      "inicio": 15.53,
+      "fim": 18.25,
+      "titulo": "Toque no contato",
+      "oQueFaz": "Prova a função do site: um cursor toca o botão de contato no celular claro e abre a conversa (\"Oi! Quero fazer um pedido\" → \"Conversa iniciada ✓\").",
+      "como": "`s5` (de volta aos celulares, a partir de `EV.ele`): cursor percorre com `inout` até o botão. Em `EV.contato5` há um ripple de clique lima, o balão de mensagem entra com `back` e um chip lima confirma. O fundo `vitrine` mantém parte da imagem (`keep:.28`).",
+      "efeitos": [
+        "cursor com ripple de clique",
+        "balão de chat pop",
+        "chip de confirmação"
+      ],
+      "som": "Voz: \"…ajuda a pessoa a decidir se vale entrar em contato.\"",
+      "quadro": 17.49
+    },
+    {
+      "inicio": 18.25,
+      "fim": 19.8,
+      "titulo": "Apresentação: Pedro Borela",
+      "oQueFaz": "Passa para a autoria: \"Eu sou o Pedro Borela\" em tipografia gigante, com a pílula lima do @pedroborela.dev.",
+      "como": "`s6`: transição \"papel preto rasgado\" varrendo a tela (`torn` de x -900 a 1980). Headlines palavra a palavra: \"Eu sou o\" pequeno e \"Pedro\" / \"Borela\" a 210 px (branco e preto). A pílula do handle entra com `back` e há `scribble` e sparkles. Fundo `outro` com shards.",
+      "efeitos": [
+        "torn paper wipe",
+        "tipografia gigante",
+        "pílula do handle",
+        "scribble"
+      ],
+      "som": "Voz: \"Eu sou o Pedro Borela.\"",
+      "quadro": 18.89
+    },
+    {
+      "inicio": 19.8,
+      "fim": 21.52,
+      "titulo": "B-roll: criando sites",
+      "oQueFaz": "Mostra o trabalho: sobre mãos digitando, uma janela de navegador de vidro monta um site (blocos, preço e contato) com o nome e o handle ainda visíveis.",
+      "como": "`s6` (b-roll, `EV.crio`): flash branco e fundo `keyboard` com zoom lento. A janela (`rr` translúcida com barra e URL pedroborela.dev) entra com `back` e os blocos aparecem em cascata (`out3(ramp(b,.15+k*.2…))`); \"R$ 99\" e \"Quero pedir\" entram depois. Texto \"Crio sites\" a 110 px.",
+      "efeitos": [
+        "flash branco",
+        "janela de site montando",
+        "fundo de teclado em gradient-map"
+      ],
+      "som": "Voz: \"Crio sites que ajudam…\"",
+      "quadro": 21
+    },
+    {
+      "inicio": 21.52,
+      "fim": 24.56,
+      "titulo": "O que os sites fazem",
+      "oQueFaz": "Volta ao lockup do nome e resume o valor: chips \"o que você oferece\" e \"↗ primeiro contato\".",
+      "como": "`s6` (`EV.mostrar-.08` em diante): flash de corte e volta ao fundo `outro`. Nome, handle e `scribble_00` permanecem. Os chips entram com `back` nas palavras \"mostrar\" e \"facilitar\" (branco e lima, rotações opostas).",
+      "efeitos": [
+        "chips pop",
+        "flash branco",
+        "papéis rasgados",
+        "sparkle"
+      ],
+      "som": "Voz: \"…mostrar o que oferecem e facilitar o primeiro contato.\"",
+      "quadro": 23
+    },
+    {
+      "inicio": 24.56,
+      "fim": 27.17,
+      "titulo": "Fecho de marca",
+      "oQueFaz": "Encerramento, depois que a voz termina: um blob de vidro iridescente sobe ao lado do nome e aparece a linha \"dev full-stack · sites para negócios\".",
+      "como": "`s6` com `fin` (`EV.final=voEnd-.2`): flash branco e fundo `final`. O blob é uma `SphereGeometry` deformada por senos, reconstruída a cada seek (`blobAt`), com material de transmissão, dispersão e iridescência. Escala com `back`, gira e flutua. A linha de marca sobe com fade e um `scribble_10` a sublinha, sem estado entre frames.",
+      "efeitos": [
+        "blob de vidro deformado",
+        "flash branco",
+        "fade-up do tagline",
+        "scribble",
+        "sparkles"
+      ],
+      "som": "Sem voz (a narração termina em ~24.76 s); só o fim do áudio.",
+      "quadro": 26.86
+    }
+  ],
+  "quadros": [
+    {
+      "t": 0,
+      "arquivo": "dois-negocios-iguais/out/sheet/b00.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 0.39,
+      "arquivo": "dois-negocios-iguais/out/sheet/b01.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 1,
+      "arquivo": "dois-negocios-iguais/out/estudio/cenas/q_1.00.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 2.4,
+      "arquivo": "dois-negocios-iguais/out/still_2.40.png",
+      "fonte": "still"
+    },
+    {
+      "t": 2.84,
+      "arquivo": "dois-negocios-iguais/out/sheet/b02.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 3.35,
+      "arquivo": "dois-negocios-iguais/out/sheet/b03.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 4.4,
+      "arquivo": "dois-negocios-iguais/out/still_4.40.png",
+      "fonte": "still"
+    },
+    {
+      "t": 4.89,
+      "arquivo": "dois-negocios-iguais/out/sheet/b04.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 5.57,
+      "arquivo": "dois-negocios-iguais/out/sheet/b05.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 6.1,
+      "arquivo": "dois-negocios-iguais/out/still_6.10.png",
+      "fonte": "still"
+    },
+    {
+      "t": 6.37,
+      "arquivo": "dois-negocios-iguais/out/sheet/b06.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 7,
+      "arquivo": "dois-negocios-iguais/out/estudio/cenas/q_7.00.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 7.98,
+      "arquivo": "dois-negocios-iguais/out/sheet/b07.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 8.7,
+      "arquivo": "dois-negocios-iguais/out/sheet/b08.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 9.38,
+      "arquivo": "dois-negocios-iguais/out/sheet/b09.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 10.08,
+      "arquivo": "dois-negocios-iguais/out/sheet/b10.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 10.59,
+      "arquivo": "dois-negocios-iguais/out/sheet/b11.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 11.48,
+      "arquivo": "dois-negocios-iguais/out/sheet/b12.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 11.98,
+      "arquivo": "dois-negocios-iguais/out/sheet/b13.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 12.28,
+      "arquivo": "dois-negocios-iguais/out/sheet/b14.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 12.6,
+      "arquivo": "dois-negocios-iguais/out/sheet/b15.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 13.34,
+      "arquivo": "dois-negocios-iguais/out/sheet/b16.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 14.55,
+      "arquivo": "dois-negocios-iguais/out/sheet/b17.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 15.59,
+      "arquivo": "dois-negocios-iguais/out/sheet/b18.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 17.49,
+      "arquivo": "dois-negocios-iguais/out/sheet/b19.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 18.25,
+      "arquivo": "dois-negocios-iguais/out/sheet/b20.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 18.89,
+      "arquivo": "dois-negocios-iguais/out/sheet/b21.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 19.84,
+      "arquivo": "dois-negocios-iguais/out/sheet/b22.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 21,
+      "arquivo": "dois-negocios-iguais/out/estudio/cenas/q_21.00.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 21.6,
+      "arquivo": "dois-negocios-iguais/out/sheet/b23.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 23,
+      "arquivo": "dois-negocios-iguais/out/sheet/b24.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 24.56,
+      "arquivo": "dois-negocios-iguais/out/sheet/b25.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 25.76,
+      "arquivo": "dois-negocios-iguais/out/sheet/b26.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 26.86,
+      "arquivo": "dois-negocios-iguais/out/sheet/b27.png",
+      "fonte": "sheet"
+    }
+  ],
+  "fontes": [
+    "dois-negocios-iguais/timing.js",
+    "dois-negocios-iguais/film.js"
+  ],
+  "geradoEm": "2026-10-21T12:50:43.720Z",
+  "modelo": "sonnet"
+}

@@ -1,0 +1,804 @@
+{
+  "plugins": [
+    "react",
+    "import"
+  ],
+  "rules": {
+    "react/forbid-elements": [
+      "warn",
+      {
+        "forbid": []
+      }
+    ],
+    "no-restricted-imports": [
+      "warn",
+      {
+        "patterns": [
+          {
+            "group": [
+              "components/campanha/**",
+              "components/flori/**",
+              "components/gsap/**",
+              "components/mindloop/**",
+              "components/portfolio/**",
+              "ui_kits/_shared/**",
+              "ui_kits/campanha/**",
+              "ui_kits/flori-erp/**",
+              "ui_kits/flori-shop/**",
+              "ui_kits/gsap/**",
+              "ui_kits/mindloop/**",
+              "ui_kits/portfolio/**"
+            ],
+            "message": "Import design-system components from 'index.js', not component internals."
+          }
+        ]
+      }
+    ],
+    "no-restricted-syntax": [
+      "warn",
+      {
+        "selector": "Literal[value=/#[0-9a-fA-F]{3,8}\\b/]",
+        "message": "Raw hex color — use a design-system color token via var()."
+      },
+      {
+        "selector": "Literal[value=/\\b\\d+px\\b/]",
+        "message": "Raw px value — use a design-system spacing token via var()."
+      },
+      {
+        "selector": "Literal[value=/font-family\\s*:\\s*(?!['\\\"]?(?:General Sans|zentry|general|circular-web|robert-medium|robert-regular|Inter|Instrument Serif|Quicksand|Plus Jakarta Sans|Outfit))/i]",
+        "message": "Font not provided by the design system. Available: General Sans, zentry, general, circular-web, robert-medium, robert-regular, Inter, Instrument Serif, Quicksand, Plus Jakarta Sans, Outfit."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='CpButton'] > JSXAttribute > JSXIdentifier[name!=/^(?:children|variant|size|icon|href|onClick|style|key|ref|className|style|children)$/]",
+        "message": "<CpButton> doesn't accept that prop. Declared props: children, variant, size, icon, href, onClick, style."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='CpButton'] > JSXAttribute[name.name='variant'] > Literal[value!=/^(?:yellow|green|outline|card)$/]",
+        "message": "<CpButton> variant must be one of 'yellow' | 'green' | 'outline' | 'card'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='CpButton'] > JSXAttribute[name.name='size'] > Literal[value!=/^(?:sm|md)$/]",
+        "message": "<CpButton> size must be one of 'sm' | 'md'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='CpMaterialCard'] > JSXAttribute > JSXIdentifier[name!=/^(?:number|title|description|linkLabel|icon|href|key|ref|className|style|children)$/]",
+        "message": "<CpMaterialCard> doesn't accept that prop. Declared props: number, title, description, linkLabel, icon, href."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='CpNavLink'] > JSXAttribute > JSXIdentifier[name!=/^(?:children|href|key|ref|className|style|children)$/]",
+        "message": "<CpNavLink> doesn't accept that prop. Declared props: children, href."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='CpProposalCard'] > JSXAttribute > JSXIdentifier[name!=/^(?:category|title|summary|color|image|cta|icon|onClick|key|ref|className|style|children)$/]",
+        "message": "<CpProposalCard> doesn't accept that prop. Declared props: category, title, summary, color, image, cta, icon, onClick."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='CpProposalCard'] > JSXAttribute[name.name='color'] > Literal[value!=/^(?:blue|green|yellow)$/]",
+        "message": "<CpProposalCard> color must be one of 'blue' | 'green' | 'yellow'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='CpSectionHeading'] > JSXAttribute > JSXIdentifier[name!=/^(?:eyebrow|title|tone|children|style|key|ref|className|style|children)$/]",
+        "message": "<CpSectionHeading> doesn't accept that prop. Declared props: eyebrow, title, tone, children, style."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='CpSectionHeading'] > JSXAttribute[name.name='tone'] > Literal[value!=/^(?:dark|light)$/]",
+        "message": "<CpSectionHeading> tone must be one of 'dark' | 'light'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='CpSocialLink'] > JSXAttribute > JSXIdentifier[name!=/^(?:src|label|href|key|ref|className|style|children)$/]",
+        "message": "<CpSocialLink> doesn't accept that prop. Declared props: src, label, href."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='FeButton'] > JSXAttribute > JSXIdentifier[name!=/^(?:children|variant|square|disabled|icon|type|onClick|style|key|ref|className|style|children)$/]",
+        "message": "<FeButton> doesn't accept that prop. Declared props: children, variant, square, disabled, icon, type, onClick, style."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='FeButton'] > JSXAttribute[name.name='variant'] > Literal[value!=/^(?:primary|secondary)$/]",
+        "message": "<FeButton> variant must be one of 'primary' | 'secondary'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='FeButton'] > JSXAttribute[name.name='type'] > Literal[value!=/^(?:button|submit)$/]",
+        "message": "<FeButton> type must be one of 'button' | 'submit'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='FeField'] > JSXAttribute > JSXIdentifier[name!=/^(?:label|as|square|options|placeholder|value|defaultValue|type|rows|onChange|children|key|ref|className|style|children)$/]",
+        "message": "<FeField> doesn't accept that prop. Declared props: label, as, square, options, placeholder, value, defaultValue, type, rows, onChange, children."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='FeField'] > JSXAttribute[name.name='as'] > Literal[value!=/^(?:input|select|textarea)$/]",
+        "message": "<FeField> as must be one of 'input' | 'select' | 'textarea'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='FeModal'] > JSXAttribute > JSXIdentifier[name!=/^(?:open|onClose|title|size|contained|children|key|ref|className|style|children)$/]",
+        "message": "<FeModal> doesn't accept that prop. Declared props: open, onClose, title, size, contained, children."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='FeModal'] > JSXAttribute[name.name='size'] > Literal[value!=/^(?:sm|md|lg|xl|2xl|3xl)$/]",
+        "message": "<FeModal> size must be one of 'sm' | 'md' | 'lg' | 'xl' | '2xl' | '3xl'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='FeOrderCard'] > JSXAttribute > JSXIdentifier[name!=/^(?:codigo|cliente|telefone|status|valor|tipo|data|impresso|vendedor|pago|atrasado|hoje|criadoEm|onClick|key|ref|className|style|children)$/]",
+        "message": "<FeOrderCard> doesn't accept that prop. Declared props: codigo, cliente, telefone, status, valor, tipo, data, impresso, vendedor, pago, atrasado, hoje, criadoEm, onClick."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='FeOrderCard'] > JSXAttribute[name.name='status'] > Literal[value!=/^(?:pendente|em_preparo|pronto|saiu_entrega|entregue|retirado|vendido|cancelado)$/]",
+        "message": "<FeOrderCard> status must be one of 'pendente' | 'em_preparo' | 'pronto' | 'saiu_entrega' | 'entregue' | 'retirado' | 'vendido' | 'cancelado'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='FeOrderCard'] > JSXAttribute[name.name='tipo'] > Literal[value!=/^(?:entrega|retirada|balcao)$/]",
+        "message": "<FeOrderCard> tipo must be one of 'entrega' | 'retirada' | 'balcao'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='FeProductCard'] > JSXAttribute > JSXIdentifier[name!=/^(?:name|price|originalPrice|image|badge|badgeSubtext|entrega|onClick|key|ref|className|style|children)$/]",
+        "message": "<FeProductCard> doesn't accept that prop. Declared props: name, price, originalPrice, image, badge, badgeSubtext, entrega, onClick."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='FeSectionCard'] > JSXAttribute > JSXIdentifier[name!=/^(?:title|children|square|style|key|ref|className|style|children)$/]",
+        "message": "<FeSectionCard> doesn't accept that prop. Declared props: title, children, square, style."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='FeStatusBadge'] > JSXAttribute > JSXIdentifier[name!=/^(?:status|key|ref|className|style|children)$/]",
+        "message": "<FeStatusBadge> doesn't accept that prop. Declared props: status."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='FeStatusBadge'] > JSXAttribute[name.name='status'] > Literal[value!=/^(?:pendente|em_preparo|pronto|saiu_entrega|entregue|retirado|vendido|cancelado)$/]",
+        "message": "<FeStatusBadge> status must be one of 'pendente' | 'em_preparo' | 'pronto' | 'saiu_entrega' | 'entregue' | 'retirado' | 'vendido' | 'cancelado'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='FeTimeline'] > JSXAttribute > JSXIdentifier[name!=/^(?:steps|current|key|ref|className|style|children)$/]",
+        "message": "<FeTimeline> doesn't accept that prop. Declared props: steps, current."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='FeToast'] > JSXAttribute > JSXIdentifier[name!=/^(?:type|message|onClose|key|ref|className|style|children)$/]",
+        "message": "<FeToast> doesn't accept that prop. Declared props: type, message, onClose."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='FeToast'] > JSXAttribute[name.name='type'] > Literal[value!=/^(?:success|error|warning)$/]",
+        "message": "<FeToast> type must be one of 'success' | 'error' | 'warning'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='GsAnimatedTitle'] > JSXAttribute > JSXIdentifier[name!=/^(?:title|color|fontSize|align|play|key|ref|className|style|children)$/]",
+        "message": "<GsAnimatedTitle> doesn't accept that prop. Declared props: title, color, fontSize, align, play."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='GsAnimatedTitle'] > JSXAttribute[name.name='align'] > Literal[value!=/^(?:center|left)$/]",
+        "message": "<GsAnimatedTitle> align must be one of 'center' | 'left'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='GsAudioIndicator'] > JSXAttribute > JSXIdentifier[name!=/^(?:active|onClick|key|ref|className|style|children)$/]",
+        "message": "<GsAudioIndicator> doesn't accept that prop. Declared props: active, onClick."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='GsBentoCard'] > JSXAttribute > JSXIdentifier[name!=/^(?:title|description|image|video|background|titleColor|children|key|ref|className|style|children)$/]",
+        "message": "<GsBentoCard> doesn't accept that prop. Declared props: title, description, image, video, background, titleColor, children."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='GsBentoTilt'] > JSXAttribute > JSXIdentifier[name!=/^(?:children|bordered|style|key|ref|className|style|children)$/]",
+        "message": "<GsBentoTilt> doesn't accept that prop. Declared props: children, bordered, style."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='GsButton'] > JSXAttribute > JSXIdentifier[name!=/^(?:title|leftIcon|rightIcon|tone|onClick|style|key|ref|className|style|children)$/]",
+        "message": "<GsButton> doesn't accept that prop. Declared props: title, leftIcon, rightIcon, tone, onClick, style."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='GsLoader'] > JSXAttribute > JSXIdentifier[name!=/^(?:size|color|speed|key|ref|className|style|children)$/]",
+        "message": "<GsLoader> doesn't accept that prop. Declared props: size, color, speed."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='GsNavLink'] > JSXAttribute > JSXIdentifier[name!=/^(?:children|href|dark|key|ref|className|style|children)$/]",
+        "message": "<GsNavLink> doesn't accept that prop. Declared props: children, href, dark."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='MlButton'] > JSXAttribute > JSXIdentifier[name!=/^(?:children|variant|shape|onClick|style|key|ref|className|style|children)$/]",
+        "message": "<MlButton> doesn't accept that prop. Declared props: children, variant, shape, onClick, style."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='MlButton'] > JSXAttribute[name.name='variant'] > Literal[value!=/^(?:solid|glass)$/]",
+        "message": "<MlButton> variant must be one of 'solid' | 'glass'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='MlButton'] > JSXAttribute[name.name='shape'] > Literal[value!=/^(?:pill|rounded)$/]",
+        "message": "<MlButton> shape must be one of 'pill' | 'rounded'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='MlEmailCapture'] > JSXAttribute > JSXIdentifier[name!=/^(?:placeholder|cta|onSubmit|key|ref|className|style|children)$/]",
+        "message": "<MlEmailCapture> doesn't accept that prop. Declared props: placeholder, cta, onSubmit."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='MlEyebrow'] > JSXAttribute > JSXIdentifier[name!=/^(?:children|key|ref|className|style|children)$/]",
+        "message": "<MlEyebrow> doesn't accept that prop. Declared props: children."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='MlGlass'] > JSXAttribute > JSXIdentifier[name!=/^(?:children|radius|padding|as|style|key|ref|className|style|children)$/]",
+        "message": "<MlGlass> doesn't accept that prop. Declared props: children, radius, padding, as, style."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='MlLogo'] > JSXAttribute > JSXIdentifier[name!=/^(?:size|withText|key|ref|className|style|children)$/]",
+        "message": "<MlLogo> doesn't accept that prop. Declared props: size, withText."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='MlLogo'] > JSXAttribute[name.name='size'] > Literal[value!=/^(?:md|lg)$/]",
+        "message": "<MlLogo> size must be one of 'md' | 'lg'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='PfArrowButton'] > JSXAttribute > JSXIdentifier[name!=/^(?:iconSrc|label|onClick|key|ref|className|style|children)$/]",
+        "message": "<PfArrowButton> doesn't accept that prop. Declared props: iconSrc, label, onClick."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='PfButton'] > JSXAttribute > JSXIdentifier[name!=/^(?:children|beam|fullWidth|onClick|style|key|ref|className|style|children)$/]",
+        "message": "<PfButton> doesn't accept that prop. Declared props: children, beam, fullWidth, onClick, style."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='PfField'] > JSXAttribute > JSXIdentifier[name!=/^(?:label|multiline|rows|placeholder|value|name|type|onChange|key|ref|className|style|children)$/]",
+        "message": "<PfField> doesn't accept that prop. Declared props: label, multiline, rows, placeholder, value, name, type, onChange."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='PfFieldButton'] > JSXAttribute > JSXIdentifier[name!=/^(?:children|iconSrc|disabled|type|onClick|key|ref|className|style|children)$/]",
+        "message": "<PfFieldButton> doesn't accept that prop. Declared props: children, iconSrc, disabled, type, onClick."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='PfFieldButton'] > JSXAttribute[name.name='type'] > Literal[value!=/^(?:submit|button)$/]",
+        "message": "<PfFieldButton> type must be one of 'submit' | 'button'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='PfGridCard'] > JSXAttribute > JSXIdentifier[name!=/^(?:image|imageHeight|imageFit|title|children|style|key|ref|className|style|children)$/]",
+        "message": "<PfGridCard> doesn't accept that prop. Declared props: image, imageHeight, imageFit, title, children, style."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='PfGridCard'] > JSXAttribute[name.name='imageFit'] > Literal[value!=/^(?:contain|cover)$/]",
+        "message": "<PfGridCard> imageFit must be one of 'contain' | 'cover'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='PfSocialIcon'] > JSXAttribute > JSXIdentifier[name!=/^(?:src|label|href|key|ref|className|style|children)$/]",
+        "message": "<PfSocialIcon> doesn't accept that prop. Declared props: src, label, href."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='PfTechLogo'] > JSXAttribute > JSXIdentifier[name!=/^(?:src|alt|key|ref|className|style|children)$/]",
+        "message": "<PfTechLogo> doesn't accept that prop. Declared props: src, alt."
+      }
+    ]
+  },
+  "overrides": [
+    {
+      "files": [
+        "**/index.js"
+      ],
+      "rules": {
+        "no-restricted-imports": "off"
+      }
+    }
+  ],
+  "x-omelette": {
+    "components": {
+      "CpButton": {
+        "replaces": []
+      },
+      "CpMaterialCard": {
+        "replaces": []
+      },
+      "CpNavLink": {
+        "replaces": []
+      },
+      "CpProposalCard": {
+        "replaces": []
+      },
+      "CpSectionHeading": {
+        "replaces": []
+      },
+      "CpSocialLink": {
+        "replaces": []
+      },
+      "FeButton": {
+        "replaces": []
+      },
+      "FeField": {
+        "replaces": []
+      },
+      "FeModal": {
+        "replaces": []
+      },
+      "FeOrderCard": {
+        "replaces": []
+      },
+      "FeProductCard": {
+        "replaces": []
+      },
+      "FeSectionCard": {
+        "replaces": []
+      },
+      "FeStatusBadge": {
+        "replaces": []
+      },
+      "FeTimeline": {
+        "replaces": []
+      },
+      "FeToast": {
+        "replaces": []
+      },
+      "GsAnimatedTitle": {
+        "replaces": []
+      },
+      "GsAudioIndicator": {
+        "replaces": []
+      },
+      "GsBentoCard": {
+        "replaces": []
+      },
+      "GsBentoTilt": {
+        "replaces": []
+      },
+      "GsButton": {
+        "replaces": []
+      },
+      "GsLoader": {
+        "replaces": []
+      },
+      "GsNavLink": {
+        "replaces": []
+      },
+      "MlButton": {
+        "replaces": []
+      },
+      "MlEmailCapture": {
+        "replaces": []
+      },
+      "MlEyebrow": {
+        "replaces": []
+      },
+      "MlGlass": {
+        "replaces": []
+      },
+      "MlLogo": {
+        "replaces": []
+      },
+      "PfArrowButton": {
+        "replaces": []
+      },
+      "PfButton": {
+        "replaces": []
+      },
+      "PfField": {
+        "replaces": []
+      },
+      "PfFieldButton": {
+        "replaces": []
+      },
+      "PfGridCard": {
+        "replaces": []
+      },
+      "PfSocialIcon": {
+        "replaces": []
+      },
+      "PfTechLogo": {
+        "replaces": []
+      }
+    },
+    "tokens": [
+      "--cp-action-primary",
+      "--cp-action-secondary",
+      "--cp-blue",
+      "--cp-blue-dark",
+      "--cp-font",
+      "--cp-green",
+      "--cp-hero-overlay",
+      "--cp-ink",
+      "--cp-materials-overlay",
+      "--cp-nav-height",
+      "--cp-shadow-green",
+      "--cp-shadow-lift",
+      "--cp-shadow-material",
+      "--cp-shadow-yellow",
+      "--cp-surface",
+      "--cp-surface-page",
+      "--cp-text-body",
+      "--cp-text-title",
+      "--cp-tracking-eyebrow",
+      "--cp-white",
+      "--cp-yellow",
+      "--dur-base",
+      "--dur-fast",
+      "--dur-med",
+      "--dur-reveal",
+      "--dur-reveal-long",
+      "--dur-slow",
+      "--ease-expo-out",
+      "--ease-in-out",
+      "--ease-nav-underline",
+      "--ease-out",
+      "--ease-tooltip",
+      "--fe-action-primary",
+      "--fe-action-primary-hover",
+      "--fe-border-card",
+      "--fe-border-input",
+      "--fe-emerald-50",
+      "--fe-emerald-600",
+      "--fe-focus-ring",
+      "--fe-font-erp",
+      "--fe-font-shop-body",
+      "--fe-font-shop-title",
+      "--fe-forest",
+      "--fe-gray-100",
+      "--fe-gray-200",
+      "--fe-gray-300",
+      "--fe-gray-400",
+      "--fe-gray-50",
+      "--fe-gray-500",
+      "--fe-gray-600",
+      "--fe-gray-700",
+      "--fe-gray-800",
+      "--fe-gray-900",
+      "--fe-green-100",
+      "--fe-green-50",
+      "--fe-green-600",
+      "--fe-green-700",
+      "--fe-green-800",
+      "--fe-green-900",
+      "--fe-ink",
+      "--fe-ivory",
+      "--fe-ivory-2",
+      "--fe-orange-brand",
+      "--fe-pulse",
+      "--fe-sale",
+      "--fe-st-cancelado-bg",
+      "--fe-st-cancelado-fg",
+      "--fe-st-entregue-bg",
+      "--fe-st-entregue-fg",
+      "--fe-st-pendente-bg",
+      "--fe-st-pendente-fg",
+      "--fe-st-preparo-bg",
+      "--fe-st-preparo-fg",
+      "--fe-st-pronto-bg",
+      "--fe-st-pronto-fg",
+      "--fe-st-saiu-bg",
+      "--fe-st-saiu-fg",
+      "--fe-st-vendido-bg",
+      "--fe-st-vendido-fg",
+      "--fe-surface-card",
+      "--fe-surface-page",
+      "--fe-text-body",
+      "--fe-text-muted",
+      "--fe-text-title",
+      "--fe-toast-error",
+      "--fe-toast-success",
+      "--fe-toast-warning",
+      "--fe-white",
+      "--gs-accent",
+      "--gs-accent-2",
+      "--gs-black",
+      "--gs-blue-100",
+      "--gs-blue-200",
+      "--gs-blue-300",
+      "--gs-blue-50",
+      "--gs-blue-75",
+      "--gs-border-hsla",
+      "--gs-font-body",
+      "--gs-font-display",
+      "--gs-font-robert",
+      "--gs-font-robert-medium",
+      "--gs-font-ui",
+      "--gs-loader",
+      "--gs-neutral-800",
+      "--gs-surface-dark",
+      "--gs-surface-page",
+      "--gs-violet-300",
+      "--gs-yellow-100",
+      "--gs-yellow-300",
+      "--ml-accent",
+      "--ml-background",
+      "--ml-border",
+      "--ml-card",
+      "--ml-font-sans",
+      "--ml-font-serif",
+      "--ml-foreground",
+      "--ml-glass-bg",
+      "--ml-glass-inset",
+      "--ml-glass-rim",
+      "--ml-glow-md",
+      "--ml-glow-sm",
+      "--ml-hero-subtitle",
+      "--ml-input",
+      "--ml-muted",
+      "--ml-muted-foreground",
+      "--ml-ring",
+      "--ml-secondary",
+      "--ml-secondary-foreground",
+      "--ml-surface-page",
+      "--ml-text-body",
+      "--ml-text-strong",
+      "--ml-tracking-display",
+      "--ml-tracking-eyebrow",
+      "--ml-tracking-mission",
+      "--ml-zinc-700",
+      "--pf-beam",
+      "--pf-beam-ring",
+      "--pf-black",
+      "--pf-black-100",
+      "--pf-black-200",
+      "--pf-black-300",
+      "--pf-black-500",
+      "--pf-black-600",
+      "--pf-border",
+      "--pf-font",
+      "--pf-gradient-arrow",
+      "--pf-gradient-text",
+      "--pf-neutral-400",
+      "--pf-surface-card",
+      "--pf-surface-page",
+      "--pf-surface-raised",
+      "--pf-text-body",
+      "--pf-text-muted",
+      "--pf-text-nav",
+      "--pf-text-strong",
+      "--pf-white",
+      "--pf-white-500",
+      "--pf-white-600",
+      "--pf-white-700",
+      "--pf-white-800",
+      "--radius-2xl",
+      "--radius-3xl",
+      "--radius-full",
+      "--radius-lg",
+      "--radius-md",
+      "--radius-sm",
+      "--radius-xl",
+      "--shadow-2xl",
+      "--shadow-lg",
+      "--shadow-md",
+      "--shadow-sm",
+      "--shadow-xl",
+      "--space-0-5",
+      "--space-1",
+      "--space-1-5",
+      "--space-10",
+      "--space-12",
+      "--space-16",
+      "--space-2",
+      "--space-2-5",
+      "--space-20",
+      "--space-24",
+      "--space-28",
+      "--space-3",
+      "--space-3-5",
+      "--space-32",
+      "--space-4",
+      "--space-44",
+      "--space-5",
+      "--space-6",
+      "--space-7",
+      "--space-8",
+      "--text-2xl",
+      "--text-3xl",
+      "--text-4xl",
+      "--text-5xl",
+      "--text-6xl",
+      "--text-7xl",
+      "--text-8xl",
+      "--text-9xl",
+      "--text-base",
+      "--text-lg",
+      "--text-sm",
+      "--text-xl",
+      "--text-xs"
+    ],
+    "tokenKinds": {
+      "--space-0-5": "spacing",
+      "--space-1": "spacing",
+      "--space-1-5": "spacing",
+      "--space-2": "spacing",
+      "--space-2-5": "spacing",
+      "--space-3": "spacing",
+      "--space-3-5": "spacing",
+      "--space-4": "spacing",
+      "--space-5": "spacing",
+      "--space-6": "spacing",
+      "--space-7": "spacing",
+      "--space-8": "spacing",
+      "--space-10": "spacing",
+      "--space-12": "spacing",
+      "--space-16": "spacing",
+      "--space-20": "spacing",
+      "--space-24": "spacing",
+      "--space-28": "spacing",
+      "--space-32": "spacing",
+      "--space-44": "spacing",
+      "--radius-sm": "radius",
+      "--radius-md": "radius",
+      "--radius-lg": "radius",
+      "--radius-xl": "radius",
+      "--radius-2xl": "radius",
+      "--radius-3xl": "radius",
+      "--radius-full": "radius",
+      "--text-xs": "font",
+      "--text-sm": "font",
+      "--text-base": "font",
+      "--text-lg": "font",
+      "--text-xl": "font",
+      "--text-2xl": "font",
+      "--text-3xl": "font",
+      "--text-4xl": "font",
+      "--text-5xl": "font",
+      "--text-6xl": "font",
+      "--text-7xl": "font",
+      "--text-8xl": "font",
+      "--text-9xl": "font",
+      "--shadow-sm": "shadow",
+      "--shadow-md": "shadow",
+      "--shadow-lg": "shadow",
+      "--shadow-xl": "shadow",
+      "--shadow-2xl": "shadow",
+      "--ease-out": "other",
+      "--ease-in-out": "other",
+      "--ease-expo-out": "other",
+      "--ease-nav-underline": "other",
+      "--ease-tooltip": "other",
+      "--dur-fast": "other",
+      "--dur-base": "other",
+      "--dur-med": "other",
+      "--dur-slow": "other",
+      "--dur-reveal": "other",
+      "--dur-reveal-long": "other",
+      "--pf-black": "color",
+      "--pf-black-100": "color",
+      "--pf-black-200": "color",
+      "--pf-black-300": "color",
+      "--pf-black-500": "color",
+      "--pf-black-600": "color",
+      "--pf-white": "color",
+      "--pf-white-800": "color",
+      "--pf-white-700": "color",
+      "--pf-white-600": "color",
+      "--pf-white-500": "color",
+      "--pf-neutral-400": "color",
+      "--pf-beam": "color",
+      "--pf-beam-ring": "color",
+      "--pf-gradient-text": "other",
+      "--pf-gradient-arrow": "other",
+      "--pf-font": "font",
+      "--pf-surface-page": "color",
+      "--pf-surface-card": "color",
+      "--pf-surface-raised": "color",
+      "--pf-border": "color",
+      "--pf-text-strong": "font",
+      "--pf-text-body": "font",
+      "--pf-text-muted": "font",
+      "--pf-text-nav": "font",
+      "--ml-background": "color",
+      "--ml-foreground": "color",
+      "--ml-card": "color",
+      "--ml-secondary": "color",
+      "--ml-secondary-foreground": "color",
+      "--ml-muted": "color",
+      "--ml-muted-foreground": "color",
+      "--ml-accent": "color",
+      "--ml-border": "color",
+      "--ml-input": "color",
+      "--ml-ring": "color",
+      "--ml-hero-subtitle": "color",
+      "--ml-zinc-700": "color",
+      "--ml-font-sans": "font",
+      "--ml-font-serif": "font",
+      "--ml-tracking-display": "other",
+      "--ml-tracking-mission": "other",
+      "--ml-tracking-eyebrow": "other",
+      "--ml-glass-bg": "color",
+      "--ml-glass-inset": "spacing",
+      "--ml-glass-rim": "other",
+      "--ml-glow-sm": "shadow",
+      "--ml-glow-md": "shadow",
+      "--ml-surface-page": "color",
+      "--ml-text-strong": "font",
+      "--ml-text-body": "font",
+      "--gs-blue-50": "color",
+      "--gs-blue-75": "color",
+      "--gs-blue-100": "color",
+      "--gs-blue-200": "color",
+      "--gs-blue-300": "color",
+      "--gs-violet-300": "color",
+      "--gs-yellow-100": "color",
+      "--gs-yellow-300": "color",
+      "--gs-loader": "color",
+      "--gs-black": "color",
+      "--gs-neutral-800": "color",
+      "--gs-font-display": "font",
+      "--gs-font-ui": "font",
+      "--gs-font-body": "font",
+      "--gs-font-robert": "font",
+      "--gs-font-robert-medium": "font",
+      "--gs-border-hsla": "other",
+      "--gs-surface-page": "color",
+      "--gs-surface-dark": "color",
+      "--gs-accent": "color",
+      "--gs-accent-2": "color",
+      "--fe-forest": "color",
+      "--fe-green-900": "color",
+      "--fe-green-800": "color",
+      "--fe-green-700": "color",
+      "--fe-green-600": "color",
+      "--fe-green-100": "color",
+      "--fe-green-50": "color",
+      "--fe-emerald-600": "color",
+      "--fe-emerald-50": "color",
+      "--fe-orange-brand": "color",
+      "--fe-ivory": "color",
+      "--fe-ivory-2": "color",
+      "--fe-white": "color",
+      "--fe-ink": "color",
+      "--fe-gray-50": "color",
+      "--fe-gray-100": "color",
+      "--fe-gray-200": "color",
+      "--fe-gray-300": "color",
+      "--fe-gray-400": "color",
+      "--fe-gray-500": "color",
+      "--fe-gray-600": "color",
+      "--fe-gray-700": "color",
+      "--fe-gray-800": "color",
+      "--fe-gray-900": "color",
+      "--fe-sale": "color",
+      "--fe-st-pendente-bg": "color",
+      "--fe-st-pendente-fg": "color",
+      "--fe-st-preparo-bg": "color",
+      "--fe-st-preparo-fg": "color",
+      "--fe-st-pronto-bg": "color",
+      "--fe-st-pronto-fg": "color",
+      "--fe-st-saiu-bg": "color",
+      "--fe-st-saiu-fg": "color",
+      "--fe-st-entregue-bg": "color",
+      "--fe-st-entregue-fg": "color",
+      "--fe-st-vendido-bg": "color",
+      "--fe-st-vendido-fg": "color",
+      "--fe-st-cancelado-bg": "color",
+      "--fe-st-cancelado-fg": "color",
+      "--fe-toast-success": "color",
+      "--fe-toast-error": "color",
+      "--fe-toast-warning": "color",
+      "--fe-pulse": "color",
+      "--fe-font-erp": "font",
+      "--fe-font-shop-body": "font",
+      "--fe-font-shop-title": "font",
+      "--fe-surface-page": "color",
+      "--fe-surface-card": "color",
+      "--fe-border-card": "color",
+      "--fe-border-input": "color",
+      "--fe-text-title": "font",
+      "--fe-text-body": "font",
+      "--fe-text-muted": "font",
+      "--fe-action-primary": "color",
+      "--fe-action-primary-hover": "color",
+      "--fe-focus-ring": "color",
+      "--cp-blue": "color",
+      "--cp-blue-dark": "color",
+      "--cp-green": "color",
+      "--cp-yellow": "color",
+      "--cp-surface": "color",
+      "--cp-ink": "color",
+      "--cp-white": "color",
+      "--cp-font": "font",
+      "--cp-tracking-eyebrow": "other",
+      "--cp-nav-height": "other",
+      "--cp-shadow-lift": "shadow",
+      "--cp-shadow-yellow": "shadow",
+      "--cp-shadow-green": "shadow",
+      "--cp-shadow-material": "shadow",
+      "--cp-hero-overlay": "other",
+      "--cp-materials-overlay": "other",
+      "--cp-surface-page": "color",
+      "--cp-text-title": "font",
+      "--cp-text-body": "font",
+      "--cp-action-primary": "color",
+      "--cp-action-secondary": "color"
+    },
+    "fontFamilies": [
+      "General Sans",
+      "Instrument Serif",
+      "Inter",
+      "Outfit",
+      "Plus Jakarta Sans",
+      "Quicksand",
+      "circular-web",
+      "general",
+      "robert-medium",
+      "robert-regular",
+      "zentry"
+    ]
+  }
+}

@@ -1,0 +1,960 @@
+{
+  "titulo": "O que o Duolingo observa para tentar trazer você de volta",
+  "ambiente": "pedroborela",
+  "tipo": "reel",
+  "formato": "9:16",
+  "duracao": 52,
+  "duracaoLivre": false,
+  "brief": "Recriação de @ayoships (https://www.instagram.com/p/DeUlQTQxv5O/): o mesmo vídeo refeito em código, em PT-BR, com as mesmas cenas e o mesmo ritmo (52.2 s, 19 cenas, 17.2 cortes/min).\n\nPedro mostra trechos atribuídos ao código do Duolingo e explica como sinais de uso podem alimentar previsões de retorno e lembretes. O vídeo alterna rosto, interface e dados destacados, seguindo os 19 cortes e os 52,2 segundos da referência. No fim, pergunta qual aplicativo o público gostaria de ver analisado.\n\nLegenda:\num lembrete pode parecer espontâneo, mas o momento e o assunto dele podem ser escolhidos a partir de sinais de uso. No caso do Duolingo, os trechos mostrados levantam essa possibilidade. Qual app você quer que eu analise depois?\n\nCTA: Comente qual aplicativo você quer ver analisado.\n\nAnálise: estudio/videoia/DeUlQTQxv5O/analise.json",
+  "paleta": "",
+  "estilo": "living-screencast",
+  "efeitos": [
+    "legendas-voz",
+    "digital-zoom",
+    "frame-break",
+    "ui-world",
+    "zoom-through-cut",
+    "pull-back-reveal"
+  ],
+  "trilha": "sem",
+  "sons": [],
+  "voz": "vou-gravar",
+  "assets": [],
+  "web": [],
+  "roteiro": {
+    "fonte": "Recriação de @ayoships (https://www.instagram.com/p/DeUlQTQxv5O/)",
+    "titulo": "O que o Duolingo observa para tentar trazer você de volta",
+    "texto": "Eu examinei o Duolingo para entender como ele mantém\n\n50 milhões de pessoas usando o app.\n\nTudo começa numa pasta chamada churn. Ali, eles calculam um número sobre você todo dia.\n\nA chance de voltar amanhã.\n\nPara estimar isso, o Duolingo reúne estes sinais:\n\nSe você abriu por notificação, widget ou ícone, quantas lições fez hoje,\n\nquantas respostas errou\n\ne se o app falhou desde a última vez que você abriu.\n\nMas prever essa chance só importa se eles puderem agir.\n\nOu seja: falar com você na hora certa.\n\nO material também mostra um gatilho ligado ao Wi-Fi, com registros das redes usadas\n\ne de quantos dias cada uma apareceu. Isso pode ajudar a estimar\n\nse você está em casa antes de certos lembretes.\n\nAlém disso, há um registro do modo do celular: silencioso, normal ou vibração quando chega a notificação.\n\nE se você desliga as notificações,\n\no app pode sugerir que você as ligue de novo, usando temas\n\nque parecem importantes para você: o progresso de um amigo,\n\nsua posição no ranking ou sua sequência de dias.\n\nEssa atenção é planejada. Qual app você quer que eu analise depois? Comenta aqui.",
+    "blocos": [
+      {
+        "tempo": "0:00–0:03",
+        "fala": "Eu examinei o Duolingo para entender como ele mantém",
+        "tela": "“DUOLINGO” · Pedro em plano médio vertical, olhando para a câmera e segurando um microfone pequeno. Legenda grande na parte baixa; “DUOLINGO” recebe destaque roxo."
+      },
+      {
+        "tempo": "0:03–0:04",
+        "fala": "50 milhões de pessoas usando o app.",
+        "tela": "“50 MILHÕES DE PESSOAS” · Captura da página do Duolingo ocupa a faixa superior; Pedro permanece abaixo. O número aparece em roxo na legenda."
+      },
+      {
+        "tempo": "0:04–0:09",
+        "fala": "Tudo começa numa pasta chamada churn. Ali, eles calculam um número sobre você todo dia.",
+        "tela": "“CALCULAM UM NÚMERO” · Fundo quase preto, texto monoespaçado claro e comentário verde “data/churn/a.java”. Campos ligados à probabilidade de retorno entram no centro; legenda baixa."
+      },
+      {
+        "tempo": "0:09–0:10",
+        "fala": "A chance de voltar amanhã.",
+        "tela": "“VOLTAR AMANHÃ” · Tela vertical clara do Duolingo, com Duo, chama e balão de incentivo. Legenda curta sobreposta na região inferior."
+      },
+      {
+        "tempo": "0:10–0:13",
+        "fala": "Para estimar isso, o Duolingo reúne estes sinais:",
+        "tela": "“DUOLINGO REÚNE” · Pedro volta ao mesmo plano médio e à mesma luz. A palavra “REÚNE” acende em roxo."
+      },
+      {
+        "tempo": "0:13–0:17",
+        "fala": "Se você abriu por notificação, widget ou ícone, quantas lições fez hoje,",
+        "tela": "“NOTIFICAÇÃO, WIDGET OU ÍCONE” · Trecho escuro com opções “shortcut”, “widget”, “notification” e “launcher”. Uma seleção azul passa pelos termos citados."
+      },
+      {
+        "tempo": "0:17–0:18",
+        "fala": "quantas respostas errou",
+        "tela": "“RESPOSTAS ERRADAS” · Exercício do Duolingo em tela cheia; alternativa incorreta marcada e correção visível. Legenda acompanha a parte inferior."
+      },
+      {
+        "tempo": "0:18–0:21",
+        "fala": "e se o app falhou desde a última vez que você abriu.",
+        "tela": "“O APP FALHOU?” · Campos de sessões, erros e falha desde a última abertura aparecem sobre fundo escuro. A seleção azul desce até “crashed_since_last_open”."
+      },
+      {
+        "tempo": "0:21–0:24",
+        "fala": "Mas prever essa chance só importa se eles puderem agir.",
+        "tela": "“PREVER SÓ IMPORTA SE AGIREM” · Pedro em plano médio, sem elementos extras além da legenda; a composição respira após os dados."
+      },
+      {
+        "tempo": "0:24–0:25",
+        "fala": "Ou seja: falar com você na hora certa.",
+        "tela": "“NA HORA CERTA” · Tela clara do Duolingo, Duo ao lado da chama e balão de lembrete. A legenda entra abaixo do personagem."
+      },
+      {
+        "tempo": "0:25–0:29",
+        "fala": "O material também mostra um gatilho ligado ao Wi-Fi, com registros das redes usadas",
+        "tela": "“GATILHO DE WI-FI” · Fundo escuro, comentário “Wi-Fi reminder worker” e “TriggerType.WIFI” destacado em azul."
+      },
+      {
+        "tempo": "0:29–0:32",
+        "fala": "e de quantos dias cada uma apareceu. Isso pode ajudar a estimar",
+        "tela": "“DIAS EM CADA REDE” · Linhas sobre identificação da rede e “NetworkSightingRecord”; seleção azul passa pelo hash e pelo campo “daysSeen”."
+      },
+      {
+        "tempo": "0:32–0:35",
+        "fala": "se você está em casa antes de certos lembretes.",
+        "tela": "“ANTES DE ENVIAR” · Pedro retoma o plano médio com microfone. A legenda enfatiza o momento anterior ao envio."
+      },
+      {
+        "tempo": "0:35–0:39",
+        "fala": "Além disso, há um registro do modo do celular: silencioso, normal ou vibração quando chega a notificação.",
+        "tela": "“MODO SILENCIOSO” · Dados monoespaçados mostram os estados “silent”, “normal” e “vibrate” sobre fundo escuro. O estado silencioso recebe destaque."
+      },
+      {
+        "tempo": "0:39–0:41",
+        "fala": "E se você desliga as notificações,",
+        "tela": "“NOTIFICAÇÕES DESLIGADAS” · Pedro aparece por um instante no mesmo enquadramento. A legenda ocupa a parte baixa."
+      },
+      {
+        "tempo": "0:41–0:43",
+        "fala": "o app pode sugerir que você as ligue de novo, usando temas",
+        "tela": "“LIGAR DE NOVO” · Trecho de categorias de notificação; “FRIEND_STREAK” e “STREAK_FREEZE” recebem seleção azul."
+      },
+      {
+        "tempo": "0:43–0:46",
+        "fala": "que parecem importantes para você: o progresso de um amigo,",
+        "tela": "“O QUE IMPORTA PARA VOCÊ” · O mesmo trecho permanece. O destaque azul muda para “STREAK_EXTENDED”, “LEADERBOARD” e a expressão de rotação."
+      },
+      {
+        "tempo": "0:46–0:49",
+        "fala": "sua posição no ranking ou sua sequência de dias.",
+        "tela": "“RANKING OU SEQUÊNCIA” · Mensagens de lembrete sobre amigos, ranking e sequência aparecem em linhas claras. Palavras correspondentes são selecionadas em azul."
+      },
+      {
+        "tempo": "0:49–0:52",
+        "fala": "Essa atenção é planejada. Qual app você quer que eu analise depois? Comenta aqui.",
+        "tela": "“QUAL APP EU ANALISO DEPOIS?” · Pedro volta ao plano médio com microfone. A frase final acompanha a voz, terminando com a pergunta em destaque roxo."
+      }
+    ],
+    "palavras": 193,
+    "wpm": 150,
+    "durEstimada": 85
+  },
+  "wpm": 150,
+  "entrega": "video",
+  "slides": [],
+  "rascunhoId": "g15hp7mo8",
+  "quadros": [
+    {
+      "cena": 0,
+      "tempo": "0:00–0:03",
+      "escolha": "assets",
+      "copia": null,
+      "extra": ""
+    },
+    {
+      "cena": 1,
+      "tempo": "0:03–0:04",
+      "escolha": "assets",
+      "copia": null,
+      "extra": ""
+    },
+    {
+      "cena": 2,
+      "tempo": "0:04–0:09",
+      "escolha": "assets",
+      "copia": null,
+      "extra": ""
+    },
+    {
+      "cena": 3,
+      "tempo": "0:09–0:10",
+      "escolha": "assets",
+      "copia": null,
+      "extra": ""
+    },
+    {
+      "cena": 4,
+      "tempo": "0:10–0:13",
+      "escolha": "assets",
+      "copia": null,
+      "extra": ""
+    },
+    {
+      "cena": 5,
+      "tempo": "0:13–0:17",
+      "escolha": "assets",
+      "copia": null,
+      "extra": ""
+    },
+    {
+      "cena": 6,
+      "tempo": "0:17–0:18",
+      "escolha": "assets",
+      "copia": null,
+      "extra": ""
+    },
+    {
+      "cena": 7,
+      "tempo": "0:18–0:21",
+      "escolha": "assets",
+      "copia": null,
+      "extra": ""
+    },
+    {
+      "cena": 8,
+      "tempo": "0:21–0:24",
+      "escolha": "assets",
+      "copia": null,
+      "extra": ""
+    },
+    {
+      "cena": 9,
+      "tempo": "0:24–0:25",
+      "escolha": "assets",
+      "copia": null,
+      "extra": ""
+    },
+    {
+      "cena": 10,
+      "tempo": "0:25–0:29",
+      "escolha": "assets",
+      "copia": null,
+      "extra": ""
+    },
+    {
+      "cena": 11,
+      "tempo": "0:29–0:32",
+      "escolha": "assets",
+      "copia": null,
+      "extra": ""
+    },
+    {
+      "cena": 12,
+      "tempo": "0:32–0:35",
+      "escolha": "assets",
+      "copia": null,
+      "extra": ""
+    },
+    {
+      "cena": 13,
+      "tempo": "0:35–0:39",
+      "escolha": "assets",
+      "copia": null,
+      "extra": ""
+    },
+    {
+      "cena": 14,
+      "tempo": "0:39–0:41",
+      "escolha": "assets",
+      "copia": null,
+      "extra": ""
+    },
+    {
+      "cena": 15,
+      "tempo": "0:41–0:43",
+      "escolha": "assets",
+      "copia": null,
+      "extra": ""
+    },
+    {
+      "cena": 16,
+      "tempo": "0:43–0:46",
+      "escolha": "assets",
+      "copia": null,
+      "extra": ""
+    },
+    {
+      "cena": 17,
+      "tempo": "0:46–0:49",
+      "escolha": "assets",
+      "copia": null,
+      "extra": ""
+    },
+    {
+      "cena": 18,
+      "tempo": "0:49–0:52",
+      "escolha": "assets",
+      "copia": null,
+      "extra": ""
+    }
+  ],
+  "plano": {
+    "plano": {
+      "titulo": "O que o Duolingo observa para tentar trazer você de volta",
+      "resumo": "Pedro mostra trechos atribuídos ao código do Duolingo e explica como sinais de uso podem alimentar previsões de retorno e lembretes. O vídeo alterna rosto, interface e dados destacados, seguindo os 19 cortes e os 52,2 segundos da referência. No fim, pergunta qual aplicativo o público gostaria de ver analisado.",
+      "idioma": "pt-BR",
+      "duracao": 52.2,
+      "falas": [
+        {
+          "inicio": 0,
+          "fim": 2.73,
+          "texto": "Eu examinei o Duolingo para entender como ele mantém"
+        },
+        {
+          "inicio": 2.73,
+          "fim": 4.4,
+          "texto": "50 milhões de pessoas usando o app."
+        },
+        {
+          "inicio": 4.4,
+          "fim": 8.77,
+          "texto": "Tudo começa numa pasta chamada churn. Ali, eles calculam um número sobre você todo dia."
+        },
+        {
+          "inicio": 8.77,
+          "fim": 10.17,
+          "texto": "A chance de voltar amanhã."
+        },
+        {
+          "inicio": 10.17,
+          "fim": 12.93,
+          "texto": "Para estimar isso, o Duolingo reúne estes sinais:"
+        },
+        {
+          "inicio": 12.93,
+          "fim": 16.93,
+          "texto": "Se você abriu por notificação, widget ou ícone, quantas lições fez hoje,"
+        },
+        {
+          "inicio": 16.93,
+          "fim": 18.37,
+          "texto": "quantas respostas errou"
+        },
+        {
+          "inicio": 18.37,
+          "fim": 20.8,
+          "texto": "e se o app falhou desde a última vez que você abriu."
+        },
+        {
+          "inicio": 20.8,
+          "fim": 23.53,
+          "texto": "Mas prever essa chance só importa se eles puderem agir."
+        },
+        {
+          "inicio": 23.53,
+          "fim": 25.3,
+          "texto": "Ou seja: falar com você na hora certa."
+        },
+        {
+          "inicio": 25.3,
+          "fim": 28.69,
+          "texto": "O material também mostra um gatilho ligado ao Wi-Fi, com registros das redes usadas"
+        },
+        {
+          "inicio": 28.69,
+          "fim": 32.07,
+          "texto": "e de quantos dias cada uma apareceu. Isso pode ajudar a estimar"
+        },
+        {
+          "inicio": 32.07,
+          "fim": 35.07,
+          "texto": "se você está em casa antes de certos lembretes."
+        },
+        {
+          "inicio": 35.07,
+          "fim": 39.23,
+          "texto": "Além disso, há um registro do modo do celular: silencioso, normal ou vibração quando chega a notificação."
+        },
+        {
+          "inicio": 39.23,
+          "fim": 40.87,
+          "texto": "E se você desliga as notificações,"
+        },
+        {
+          "inicio": 40.87,
+          "fim": 43.45,
+          "texto": "o app pode sugerir que você as ligue de novo, usando temas"
+        },
+        {
+          "inicio": 43.45,
+          "fim": 46.02,
+          "texto": "que parecem importantes para você: o progresso de um amigo,"
+        },
+        {
+          "inicio": 46.02,
+          "fim": 48.6,
+          "texto": "sua posição no ranking ou sua sequência de dias."
+        },
+        {
+          "inicio": 48.6,
+          "fim": 52.22,
+          "texto": "Essa atenção é planejada. Qual app você quer que eu analise depois? Comenta aqui."
+        }
+      ],
+      "cenas": [
+        {
+          "inicio": 0,
+          "fim": 2.73,
+          "titulo": "Promessa direta | 0,0–2,7 s",
+          "fala": "Eu examinei o Duolingo para entender como ele mantém",
+          "naTela": "Pedro em plano médio vertical, olhando para a câmera e segurando um microfone pequeno. Legenda grande na parte baixa; “DUOLINGO” recebe destaque roxo. · Texto na tela: “DUOLINGO”",
+          "efeitos": [
+            "legendas-voz"
+          ],
+          "assets": [
+            {
+              "descricao": "Pedro falando à câmera com microfone",
+              "acao": "gravar"
+            },
+            {
+              "descricao": "Legenda tipográfica",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Corte seco; a imagem de Pedro passa à faixa inferior."
+        },
+        {
+          "inicio": 2.73,
+          "fim": 4.4,
+          "titulo": "Escala do app | 2,7–4,4 s",
+          "fala": "50 milhões de pessoas usando o app.",
+          "naTela": "Captura da página do Duolingo ocupa a faixa superior; Pedro permanece abaixo. O número aparece em roxo na legenda. · Texto na tela: “50 MILHÕES DE PESSOAS” · criar: Composição dividida entre captura e apresentador — Montar duas regiões retangulares em HTML/canvas e enquadrar a captura no topo, preservando Pedro na metade inferior.",
+          "efeitos": [],
+          "assets": [
+            {
+              "descricao": "Continuação da gravação de Pedro",
+              "acao": "gravar"
+            },
+            {
+              "descricao": "Página oficial do Duolingo",
+              "acao": "capturar"
+            },
+            {
+              "descricao": "Legenda com número destacado",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Corte seco para o trecho técnico em fundo escuro."
+        },
+        {
+          "inicio": 4.4,
+          "fim": 8.77,
+          "titulo": "Pasta churn | 4,4–8,8 s",
+          "fala": "Tudo começa numa pasta chamada churn. Ali, eles calculam um número sobre você todo dia.",
+          "naTela": "Fundo quase preto, texto monoespaçado claro e comentário verde “data/churn/a.java”. Campos ligados à probabilidade de retorno entram no centro; legenda baixa. · Texto na tela: “CALCULAM UM NÚMERO” · criar: Recorte de dados técnicos com leitura guiada — Diagramar o trecho verificado em HTML com fonte monoespaçada, comentário verde e leve deslocamento vertical sincronizado à narração.",
+          "efeitos": [],
+          "assets": [
+            {
+              "descricao": "Trecho verificado do material técnico sobre churn, com dados sensíveis ocultados",
+              "acao": "capturar"
+            },
+            {
+              "descricao": "Fundo escuro e legenda",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Corte seco para a interface clara do aplicativo."
+        },
+        {
+          "inicio": 8.77,
+          "fim": 10.17,
+          "titulo": "Voltar amanhã | 8,8–10,2 s",
+          "fala": "A chance de voltar amanhã.",
+          "naTela": "Tela vertical clara do Duolingo, com Duo, chama e balão de incentivo. Legenda curta sobreposta na região inferior. · Texto na tela: “VOLTAR AMANHÃ”",
+          "efeitos": [
+            "legendas-voz"
+          ],
+          "assets": [
+            {
+              "descricao": "Tela real do Duolingo com mensagem de retorno",
+              "acao": "capturar"
+            },
+            {
+              "descricao": "Legenda",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Corte seco de volta ao rosto de Pedro."
+        },
+        {
+          "inicio": 10.17,
+          "fim": 12.93,
+          "titulo": "Lista de sinais | 10,2–12,9 s",
+          "fala": "Para estimar isso, o Duolingo reúne estes sinais:",
+          "naTela": "Pedro volta ao mesmo plano médio e à mesma luz. A palavra “REÚNE” acende em roxo. · Texto na tela: “DUOLINGO REÚNE”",
+          "efeitos": [
+            "legendas-voz"
+          ],
+          "assets": [
+            {
+              "descricao": "Pedro falando à câmera",
+              "acao": "gravar"
+            },
+            {
+              "descricao": "Legenda",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Corte seco para dados de origem da abertura."
+        },
+        {
+          "inicio": 12.93,
+          "fim": 16.93,
+          "titulo": "Origem da abertura | 12,9–16,9 s",
+          "fala": "Se você abriu por notificação, widget ou ícone, quantas lições fez hoje,",
+          "naTela": "Trecho escuro com opções “shortcut”, “widget”, “notification” e “launcher”. Uma seleção azul passa pelos termos citados. · Texto na tela: “NOTIFICAÇÃO, WIDGET OU ÍCONE” · criar: Seleção azul guiando a leitura de dados — Renderizar linhas monoespaçadas e animar retângulos azuis atrás dos termos no instante correspondente à voz.",
+          "efeitos": [],
+          "assets": [
+            {
+              "descricao": "Trecho técnico verificado sobre origem da abertura",
+              "acao": "capturar"
+            },
+            {
+              "descricao": "Seleções e legenda",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Corte seco para um exercício dentro do aplicativo."
+        },
+        {
+          "inicio": 16.93,
+          "fim": 18.37,
+          "titulo": "Resposta errada | 16,9–18,4 s",
+          "fala": "quantas respostas errou",
+          "naTela": "Exercício do Duolingo em tela cheia; alternativa incorreta marcada e correção visível. Legenda acompanha a parte inferior. · Texto na tela: “RESPOSTAS ERRADAS”",
+          "efeitos": [
+            "legendas-voz"
+          ],
+          "assets": [
+            {
+              "descricao": "Exercício real do Duolingo com erro e correção",
+              "acao": "capturar"
+            },
+            {
+              "descricao": "Legenda",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Corte seco para os dados de sessão."
+        },
+        {
+          "inicio": 18.37,
+          "fim": 20.8,
+          "titulo": "Sessão e falha | 18,4–20,8 s",
+          "fala": "e se o app falhou desde a última vez que você abriu.",
+          "naTela": "Campos de sessões, erros e falha desde a última abertura aparecem sobre fundo escuro. A seleção azul desce até “crashed_since_last_open”. · Texto na tela: “O APP FALHOU?” · criar: Destaque progressivo em linhas específicas — Animar blocos azuis atrás de cada campo, mantendo o texto claro e estável para leitura.",
+          "efeitos": [],
+          "assets": [
+            {
+              "descricao": "Trecho técnico verificado sobre sessão, erros e falhas",
+              "acao": "capturar"
+            },
+            {
+              "descricao": "Destaques e legenda",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Corte seco para Pedro."
+        },
+        {
+          "inicio": 20.8,
+          "fim": 23.53,
+          "titulo": "Virada causal | 20,8–23,5 s",
+          "fala": "Mas prever essa chance só importa se eles puderem agir.",
+          "naTela": "Pedro em plano médio, sem elementos extras além da legenda; a composição respira após os dados. · Texto na tela: “PREVER SÓ IMPORTA SE AGIREM”",
+          "efeitos": [
+            "legendas-voz"
+          ],
+          "assets": [
+            {
+              "descricao": "Pedro falando à câmera",
+              "acao": "gravar"
+            },
+            {
+              "descricao": "Legenda",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Corte seco para a mensagem do aplicativo."
+        },
+        {
+          "inicio": 23.53,
+          "fim": 25.3,
+          "titulo": "Momento de contato | 23,5–25,3 s",
+          "fala": "Ou seja: falar com você na hora certa.",
+          "naTela": "Tela clara do Duolingo, Duo ao lado da chama e balão de lembrete. A legenda entra abaixo do personagem. · Texto na tela: “NA HORA CERTA”",
+          "efeitos": [
+            "legendas-voz"
+          ],
+          "assets": [
+            {
+              "descricao": "Tela real do Duolingo com lembrete",
+              "acao": "capturar"
+            },
+            {
+              "descricao": "Legenda",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Corte seco para o trecho sobre Wi-Fi."
+        },
+        {
+          "inicio": 25.3,
+          "fim": 28.69,
+          "titulo": "Gatilho de Wi-Fi | 25,3–28,7 s",
+          "fala": "O material também mostra um gatilho ligado ao Wi-Fi, com registros das redes usadas",
+          "naTela": "Fundo escuro, comentário “Wi-Fi reminder worker” e “TriggerType.WIFI” destacado em azul. · Texto na tela: “GATILHO DE WI-FI” · criar: Termo técnico destacado em azul — Desenhar a seleção atrás do identificador, com entrada rápida e quadro estável para leitura.",
+          "efeitos": [],
+          "assets": [
+            {
+              "descricao": "Trecho técnico verificado sobre gatilho de Wi-Fi",
+              "acao": "capturar"
+            },
+            {
+              "descricao": "Fundo, seleção e legenda",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Corte seco para outro trecho do mesmo tema."
+        },
+        {
+          "inicio": 28.69,
+          "fim": 32.07,
+          "titulo": "Impressão da rede | 28,7–32,1 s",
+          "fala": "e de quantos dias cada uma apareceu. Isso pode ajudar a estimar",
+          "naTela": "Linhas sobre identificação da rede e “NetworkSightingRecord”; seleção azul passa pelo hash e pelo campo “daysSeen”. · Texto na tela: “DIAS EM CADA REDE” · criar: Continuação visual com novos destaques — Manter a grade tipográfica da cena anterior e mover o destaque azul entre os campos citados.",
+          "efeitos": [],
+          "assets": [
+            {
+              "descricao": "Trecho técnico verificado sobre registro de redes",
+              "acao": "capturar"
+            },
+            {
+              "descricao": "Seleções e legenda",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Corte seco para Pedro concluir a inferência."
+        },
+        {
+          "inicio": 32.07,
+          "fim": 35.07,
+          "titulo": "Inferência de casa | 32,1–35,1 s",
+          "fala": "se você está em casa antes de certos lembretes.",
+          "naTela": "Pedro retoma o plano médio com microfone. A legenda enfatiza o momento anterior ao envio. · Texto na tela: “ANTES DE ENVIAR”",
+          "efeitos": [
+            "legendas-voz"
+          ],
+          "assets": [
+            {
+              "descricao": "Pedro falando à câmera",
+              "acao": "gravar"
+            },
+            {
+              "descricao": "Legenda",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Corte seco para os estados de som do telefone."
+        },
+        {
+          "inicio": 35.07,
+          "fim": 39.23,
+          "titulo": "Modo silencioso | 35,1–39,2 s",
+          "fala": "Além disso, há um registro do modo do celular: silencioso, normal ou vibração quando chega a notificação.",
+          "naTela": "Dados monoespaçados mostram os estados “silent”, “normal” e “vibrate” sobre fundo escuro. O estado silencioso recebe destaque. · Texto na tela: “MODO SILENCIOSO” · criar: Recorte técnico estável com seleção de estado — Exibir apenas o trecho verificado e animar o destaque azul de acordo com os estados mencionados.",
+          "efeitos": [],
+          "assets": [
+            {
+              "descricao": "Trecho técnico verificado sobre o modo do celular",
+              "acao": "capturar"
+            },
+            {
+              "descricao": "Fundo, seleção e legenda",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Corte seco para Pedro."
+        },
+        {
+          "inicio": 39.23,
+          "fim": 40.87,
+          "titulo": "Notificações desligadas | 39,2–40,9 s",
+          "fala": "E se você desliga as notificações,",
+          "naTela": "Pedro aparece por um instante no mesmo enquadramento. A legenda ocupa a parte baixa. · Texto na tela: “NOTIFICAÇÕES DESLIGADAS”",
+          "efeitos": [
+            "legendas-voz"
+          ],
+          "assets": [
+            {
+              "descricao": "Pedro falando à câmera",
+              "acao": "gravar"
+            },
+            {
+              "descricao": "Legenda",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Corte seco para as categorias de lembrete."
+        },
+        {
+          "inicio": 40.87,
+          "fim": 43.45,
+          "titulo": "Tipos de lembrete | 40,9–43,5 s",
+          "fala": "o app pode sugerir que você as ligue de novo, usando temas",
+          "naTela": "Trecho de categorias de notificação; “FRIEND_STREAK” e “STREAK_FREEZE” recebem seleção azul. · Texto na tela: “LIGAR DE NOVO” · criar: Seleção azul em identificadores técnicos — Destacar cada categoria sobre o fundo escuro sem trocar o enquadramento.",
+          "efeitos": [],
+          "assets": [
+            {
+              "descricao": "Trecho técnico verificado sobre categorias de notificação",
+              "acao": "capturar"
+            },
+            {
+              "descricao": "Seleções e legenda",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Continuação no mesmo enquadramento técnico, com novos destaques."
+        },
+        {
+          "inicio": 43.45,
+          "fim": 46.02,
+          "titulo": "Escolha do apelo | 43,5–46,0 s",
+          "fala": "que parecem importantes para você: o progresso de um amigo,",
+          "naTela": "O mesmo trecho permanece. O destaque azul muda para “STREAK_EXTENDED”, “LEADERBOARD” e a expressão de rotação. · Texto na tela: “O QUE IMPORTA PARA VOCÊ” · criar: Mudança de seleção sem mudar o plano — Mover retângulos de destaque entre identificadores na mesma composição.",
+          "efeitos": [],
+          "assets": [
+            {
+              "descricao": "Continuação do trecho técnico verificado sobre categorias",
+              "acao": "capturar"
+            },
+            {
+              "descricao": "Seleções e legenda",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Corte seco para os textos dos lembretes."
+        },
+        {
+          "inicio": 46.02,
+          "fim": 48.6,
+          "titulo": "Textos das notificações | 46,0–48,6 s",
+          "fala": "sua posição no ranking ou sua sequência de dias.",
+          "naTela": "Mensagens de lembrete sobre amigos, ranking e sequência aparecem em linhas claras. Palavras correspondentes são selecionadas em azul. · Texto na tela: “RANKING OU SEQUÊNCIA” · criar: Palavras-chave selecionadas em texto de interface — Diagramar apenas as mensagens verificadas e alternar os destaques conforme a narração.",
+          "efeitos": [],
+          "assets": [
+            {
+              "descricao": "Textos reais de lembretes do Duolingo, se confirmados na versão capturada",
+              "acao": "capturar"
+            },
+            {
+              "descricao": "Fundo, seleção e legenda",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Corte seco para a conclusão de Pedro."
+        },
+        {
+          "inicio": 48.6,
+          "fim": 52.22,
+          "titulo": "Conclusão e comentário | 48,6–52,2 s",
+          "fala": "Essa atenção é planejada. Qual app você quer que eu analise depois? Comenta aqui.",
+          "naTela": "Pedro volta ao plano médio com microfone. A frase final acompanha a voz, terminando com a pergunta em destaque roxo. · Texto na tela: “QUAL APP EU ANALISO DEPOIS?”",
+          "efeitos": [
+            "legendas-voz"
+          ],
+          "assets": [
+            {
+              "descricao": "Pedro falando à câmera",
+              "acao": "gravar"
+            },
+            {
+              "descricao": "Legenda final",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Fim em corte seco."
+        }
+      ],
+      "precisa": [
+        {
+          "item": "Gravar Pedro em plano médio vertical com microfone",
+          "quem": "voce",
+          "tipo": "gravar",
+          "detalhe": "Gravar toda a fala com a mesma luz e posição para os retornos ao rosto."
+        },
+        {
+          "item": "Capturar telas reais do Duolingo",
+          "quem": "voce",
+          "tipo": "capturar",
+          "detalhe": "Página do app, tela de retorno, lembrete e exercício com resposta incorreta."
+        },
+        {
+          "item": "Verificar os trechos técnicos antes de exibi-los",
+          "quem": "voce",
+          "tipo": "verificar",
+          "detalhe": "Confirmar origem, versão, contexto e permissão de uso dos trechos atribuídos ao Duolingo."
+        },
+        {
+          "item": "Verificar o número de 50 milhões",
+          "quem": "voce",
+          "tipo": "verificar",
+          "detalhe": "Definir qual métrica, período e fonte sustentam o número; ajustar a fala se não for confirmado."
+        },
+        {
+          "item": "Montar as 19 cenas e sincronizar as legendas",
+          "quem": "claude",
+          "tipo": "criar",
+          "detalhe": "Preservar os cortes em 2,7; 4,4; 8,8; 10,2; 12,9; 16,9; 18,4; 20,8; 23,5; 25,3; 28,7; 32,1; 35,1; 39,2; 40,9; 43,5; 46,0; 48,6 e 52,2 s."
+        }
+      ],
+      "riscos": [
+        "Logo, personagem Duo, interface e textos do Duolingo são material de terceiro; usar capturas contextualizadas e verificar os direitos aplicáveis antes da publicação.",
+        "O número de 50 milhões precisa de fonte e definição da métrica antes de ser afirmado como dado atual.",
+        "Os trechos mostrados, mesmo se autênticos, não comprovam sozinhos quando cada sinal é usado para escolher ou enviar uma notificação. A fala deve preservar essa distinção.",
+        "Aparência e disponibilidade das telas do aplicativo podem variar conforme versão, idioma e conta."
+      ],
+      "perguntas": [],
+      "estilo": "living-screencast",
+      "trilha": "sem",
+      "sfx": []
+    },
+    "nome": "Recriação de @ayoships (https://www.instagram.com/p/DeUlQTQxv5O/)",
+    "modelo": "gpt-6-sol",
+    "segundos": 68,
+    "criadoEm": "2026-10-21T23:45:04.086Z",
+    "videoia": "DeUlQTQxv5O"
+  },
+  "origem": {
+    "videoia": "DeUlQTQxv5O",
+    "recriacao": "mvirf0pf"
+  },
+  "usoAssets": "logo da natureza em flores e icones tambem\n",
+  "rascunho": "g15hp7mo8",
+  "arquivosMeta": [
+    {
+      "arquivo": "estudio/rascunhos/g15hp7mo8/assets/unnamed.png",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/g15hp7mo8/assets/cover_why-is-duolingo-free-1.png",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/g15hp7mo8/assets/apps.37014.9007199267003607.7941b044-3e31-4473-b117-4719728189d2.png",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/g15hp7mo8/assets/Duolingo-explica-uso-de-IA-e-garante-que-nao-fara-demissoes.webp",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/g15hp7mo8/assets/49427945-80f1-411b-b42e-6a6c626c5cb7_1000x1000.png",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/g15hp7mo8/assets/image1-11.png",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/g15hp7mo8/assets/8bd65ab420e51f0a9706fffa96d9f54d.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/g15hp7mo8/assets/80966591bb62c9444f0fcd7bf23fbc2f.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/g15hp7mo8/assets/3042f80c3e462313d0bad51b5e9f6198.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/g15hp7mo8/assets/c66b209f97e8f7f136b2857b98acf8e7.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/g15hp7mo8/assets/ea7165d0847b924e16af7d7a23e26593.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/g15hp7mo8/assets/WhatsApp Video 2026-10-21 at 21.08.54s.mp4",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/g15hp7mo8/assets/WhatsApp Video 2026-10-21 at 21.08.41.mp4",
+      "tipo": "assets",
+      "nota": ""
+    }
+  ],
+  "criadoEm": "2026-10-22T00:10:00.257Z",
+  "status": "novo",
+  "anexos": [
+    {
+      "nome": "unnamed.png",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 32744
+    },
+    {
+      "nome": "cover_why-is-duolingo-free-1.png",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 340238
+    },
+    {
+      "nome": "apps.37014.9007199267003607.7941b044-3e31-4473-b117-4719728189d2.png",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 15651
+    },
+    {
+      "nome": "Duolingo-explica-uso-de-IA-e-garante-que-nao-fara-demissoes.webp",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 93074
+    },
+    {
+      "nome": "49427945-80f1-411b-b42e-6a6c626c5cb7_1000x1000.png",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 124419
+    },
+    {
+      "nome": "image1-11.png",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 8480
+    },
+    {
+      "nome": "8bd65ab420e51f0a9706fffa96d9f54d.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 199424
+    },
+    {
+      "nome": "80966591bb62c9444f0fcd7bf23fbc2f.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 41789
+    },
+    {
+      "nome": "3042f80c3e462313d0bad51b5e9f6198.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 271354
+    },
+    {
+      "nome": "c66b209f97e8f7f136b2857b98acf8e7.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 130134
+    },
+    {
+      "nome": "ea7165d0847b924e16af7d7a23e26593.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 75190
+    },
+    {
+      "nome": "WhatsApp Video 2026-10-21 at 21.08.54s.mp4",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 12750492
+    },
+    {
+      "nome": "WhatsApp Video 2026-10-21 at 21.08.41.mp4",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 12313379
+    }
+  ]
+}

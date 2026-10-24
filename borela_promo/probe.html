@@ -1,0 +1,35 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>@font-face{font-family:GS;src:url(fonts/GeneralSans-700.woff2);font-weight:700}
+body{margin:0;background:#E4E4E6}canvas{display:block}</style></head><body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script src="lib/brush.js"></script>
+<script type="module">
+import * as orb from './lib/engine.es.js';
+const c = document.getElementById('c'), ctx = c.getContext('2d');
+ctx.fillStyle = '#0E0E10'; ctx.fillRect(0, 0, 1080, 960);
+const modes = Object.keys(orb.MODE_DRAWS);
+const states = ['working','searching','solving','listening','connecting','weaving','composing','breathing','shaping'];
+console.log('modes', modes.join(','));
+states.forEach((s, i) => {
+  const r = orb.resolvePreset(s, 64);
+  const S = 300;
+  ctx.save(); ctx.translate((i % 3) * 360 + 30, Math.floor(i / 3) * 310 + 10);
+  orb.MODE_DRAWS[r.mode](ctx, S, 1.7 * r.speed, true, r.opts);
+  ctx.fillStyle = '#888'; ctx.font = '20px monospace'; ctx.fillText(s + ' / ' + r.mode, 10, 295);
+  ctx.restore();
+});
+// brush test (standalone build) on a WebGL2 canvas, composited below
+const ink = document.createElement('canvas'); ink.width = 1080; ink.height = 960;
+brush.load(ink);
+brush.scaleBrushes(5);
+brush.clear();
+brush.push(); brush.translate(-540, -480);
+const names = ['2B','HB','2H','cpencil','pen','rotring','spray','marker','charcoal'];
+names.forEach((n, i) => { brush.seed(7); brush.set(n, '#121214', 1.5); brush.spline([[60, 60 + i * 95], [400, 30 + i * 95], [700, 90 + i * 95], [1020, 50 + i * 95]], 0.5); });
+brush.noStroke(); brush.seed(3); brush.fill('#121214', 220); brush.fillBleed(0.3); brush.circle(850, 700, 120);
+brush.pop();
+brush.render();
+ctx.drawImage(ink, 0, 960);
+ctx.fillStyle = '#121214'; ctx.font = '700 90px GS'; await document.fonts.load('700 90px GS'); ctx.fillText('isso aqui · código', 40, 1900);
+window.ready = true;
+</script></body></html>

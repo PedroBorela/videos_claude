@@ -1,0 +1,7 @@
+Por onde começar um projeto de site com o cliente? Antes de desenhar qualquer coisa, faça esta pergunta no briefing.
+
+Num projeto meu, o rascunho era só uma lista de páginas. Mudou quando eu perguntei o que o cliente queria que a pessoa fizesse ao abrir o site.
+
+Dali em diante, cada página virou um passo até essa ação, e o que não levava a ela saiu ou virou seção.
+
+O resumo está no último slide. Salva para quando for começar o próximo site.

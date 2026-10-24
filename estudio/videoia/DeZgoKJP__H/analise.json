@@ -1,0 +1,1602 @@
+{
+  "versao": 1,
+  "id": "DeZgoKJP__H",
+  "fonte": {
+    "id": "DeZgoKJP__H",
+    "tipo": "referencia",
+    "url": "https://www.instagram.com/p/DeZgoKJP__H/",
+    "titulo": "I had 40+ saved folders I never opened. Iris, my agent in @Muse, sorted them out for me.",
+    "legenda": "I had 40+ saved folders I never opened. Iris, my agent in @Muse, sorted them out for me.\n\n@muse @meta #MetaPartner\n\nBusinesses and products shown are generated suggestions, not sponsored by, endorsed by, or affiliated with Meta.",
+    "data": "2026-10-12",
+    "views": 6874400,
+    "curtidas": 12056,
+    "comentarios": 229,
+    "dono": "johnbucog",
+    "musica": "Original audio — johnbucog"
+  },
+  "video": "estudio/videoia/DeZgoKJP__H/video.mp4",
+  "dur": 33.83,
+  "cortes": [
+    2.04167,
+    3.625,
+    3.70833,
+    4.20833,
+    5.25,
+    6.29167,
+    7.45833,
+    8.79167,
+    9.95833,
+    11.25,
+    12.25,
+    13,
+    13.8333,
+    14.75,
+    16.7917,
+    19.4167,
+    21.5,
+    23.0833,
+    25.125,
+    26.2917,
+    28.3333,
+    30.1667,
+    31.2917,
+    33.6667
+  ],
+  "transcricao": {
+    "idioma": "en",
+    "certeza": 0.992,
+    "segmentos": [
+      {
+        "inicio": 0,
+        "fim": 3.68,
+        "texto": "I have over 40 save folders on Instagram and I never opened a single one."
+      },
+      {
+        "inicio": 3.68,
+        "fim": 6.4,
+        "texto": "So, I use the new Muse app from Meta to actually fix it."
+      },
+      {
+        "inicio": 6.4,
+        "fim": 8.72,
+        "texto": "You get to build your own personal agent inside Muse."
+      },
+      {
+        "inicio": 8.72,
+        "fim": 9.92,
+        "texto": "I name mine Iris."
+      },
+      {
+        "inicio": 9.92,
+        "fim": 11.92,
+        "texto": "Hey Iris, my saves are scattered everywhere."
+      },
+      {
+        "inicio": 11.92,
+        "fim": 14.64,
+        "texto": "From film inspo's, edit examples, and audios."
+      },
+      {
+        "inicio": 14.64,
+        "fim": 16.72,
+        "texto": "Call them all to one place I'll actually use."
+      },
+      {
+        "inicio": 16.72,
+        "fim": 19.52,
+        "texto": "And give me a second page with similar content I've already saved."
+      },
+      {
+        "inicio": 19.52,
+        "fim": 21.52,
+        "texto": "Then, Iris asks me before touching anything."
+      },
+      {
+        "inicio": 21.52,
+        "fim": 23.04,
+        "texto": "Once approved, Iris got to work."
+      },
+      {
+        "inicio": 23.04,
+        "fim": 25.2,
+        "texto": "Now, every save folder lives in one dashboard."
+      },
+      {
+        "inicio": 25.2,
+        "fim": 28.56,
+        "texto": "Muse keeps me updated and even flags the old ones I never went back to."
+      },
+      {
+        "inicio": 28.56,
+        "fim": 30.08,
+        "texto": "There's no more digging and searching."
+      },
+      {
+        "inicio": 30.08,
+        "fim": 31.2,
+        "texto": "Muse just handles it."
+      },
+      {
+        "inicio": 31.2,
+        "fim": 33.6,
+        "texto": "Download Muse from Meta and build your own agent today."
+      }
+    ]
+  },
+  "dinamica": {
+    "dur": 33.8,
+    "cortes": 23,
+    "cortesPorMin": 40.8,
+    "planoMedio": 1.4,
+    "planoMaisLongo": 2.6,
+    "primeiroCorte": 2,
+    "palavras": 137,
+    "palavrasPorMin": 245,
+    "primeiraFala": 0,
+    "fala": 99
+  },
+  "cenas": [
+    {
+      "n": 1,
+      "inicio": 0,
+      "fim": 2.04,
+      "corte": true,
+      "quadro": 1.02,
+      "arquivo": "estudio/videoia/DeZgoKJP__H/quadros/c01.jpg",
+      "titulo": "40 pastas",
+      "naTela": "Criador sentado com o celular; cartões de posts flutuam ao redor.",
+      "textoNaTela": "“saved”, “40”, “never”; pequenos rótulos nos cartões.",
+      "funcao": "Materializa o excesso de salvos e abre a dor.",
+      "tecnica": "Colagem de cartões inclinados e tipografia gigante sobre plano aberto.",
+      "fala": "I have over 40 save folders on Instagram and I never opened a single one."
+    },
+    {
+      "n": 2,
+      "inicio": 2.04,
+      "fim": 3.63,
+      "corte": true,
+      "quadro": 2.84,
+      "arquivo": "estudio/videoia/DeZgoKJP__H/quadros/c02.jpg",
+      "titulo": "Nunca abriu",
+      "naTela": "Perfil do criador contra uma janela clara.",
+      "textoNaTela": "“opened”, “never”, “a”, “I and”.",
+      "funcao": "Completa a confissão do gancho.",
+      "tecnica": "Close lateral com palavras dispersas em camadas.",
+      "fala": "I have over 40 save folders on Instagram and I never opened a single one."
+    },
+    {
+      "n": 3,
+      "inicio": 3.63,
+      "fim": 4.21,
+      "corte": true,
+      "quadro": 3.92,
+      "arquivo": "estudio/videoia/DeZgoKJP__H/quadros/c03.jpg",
+      "titulo": "Virada",
+      "naTela": "Fundo branco com “SO” azul ocupando quase todo o quadro.",
+      "textoNaTela": "“SO”.",
+      "funcao": "Marca a passagem do problema para a solução.",
+      "tecnica": "Cartela tipográfica de alto contraste.",
+      "fala": "I have over 40 save folders on Instagram and I never opened a single one. So, I use the new Muse app from Meta to actually fix it."
+    },
+    {
+      "n": 4,
+      "inicio": 4.21,
+      "fim": 5.25,
+      "corte": true,
+      "quadro": 4.73,
+      "arquivo": "estudio/videoia/DeZgoKJP__H/quadros/c04.jpg",
+      "titulo": "Apresenta Muse",
+      "naTela": "Mãos usando o celular diante de uma cortina.",
+      "textoNaTela": "“I use the NEW Muse”.",
+      "funcao": "Nomeia o produto enquanto mostra o uso.",
+      "tecnica": "Plano detalhe do celular com texto grande sobreposto.",
+      "fala": "So, I use the new Muse app from Meta to actually fix it."
+    },
+    {
+      "n": 5,
+      "inicio": 5.25,
+      "fim": 6.29,
+      "corte": true,
+      "quadro": 5.77,
+      "arquivo": "estudio/videoia/DeZgoKJP__H/quadros/c05.jpg",
+      "titulo": "Resolver de verdade",
+      "naTela": "Close do criador olhando para o celular em ambiente quente.",
+      "textoNaTela": "“from Meta to actually fix”.",
+      "funcao": "Promete uma solução prática para a dor inicial.",
+      "tecnica": "Close dramático com tipografia alternando azul e branco.",
+      "fala": "So, I use the new Muse app from Meta to actually fix it."
+    },
+    {
+      "n": 6,
+      "inicio": 6.29,
+      "fim": 7.46,
+      "corte": true,
+      "quadro": 6.88,
+      "arquivo": "estudio/videoia/DeZgoKJP__H/quadros/c06.jpg",
+      "titulo": "Agente próprio",
+      "naTela": "Criador fala à câmera; caixas de texto simulam sugestões e conversa.",
+      "textoNaTela": "“You get to”; sugestões de agentes em pequenos balões.",
+      "funcao": "Explica que o usuário pode criar um agente pessoal.",
+      "tecnica": "Talking head com interface flutuante.",
+      "fala": "So, I use the new Muse app from Meta to actually fix it. You get to build your own personal agent inside Muse."
+    },
+    {
+      "n": 7,
+      "inicio": 7.46,
+      "fim": 8.79,
+      "corte": true,
+      "quadro": 8.13,
+      "arquivo": "estudio/videoia/DeZgoKJP__H/quadros/c07.jpg",
+      "titulo": "Dentro do Muse",
+      "naTela": "Criador sentado, usando o celular; símbolo circular aparece ao fundo.",
+      "textoNaTela": "“inside”, “AGENT”, “personal”.",
+      "funcao": "Reforça a ideia central do produto.",
+      "tecnica": "Tipografia cinética em primeiro plano e elemento gráfico luminoso.",
+      "fala": "You get to build your own personal agent inside Muse. I name mine Iris."
+    },
+    {
+      "n": 8,
+      "inicio": 8.79,
+      "fim": 9.96,
+      "corte": true,
+      "quadro": 9.38,
+      "arquivo": "estudio/videoia/DeZgoKJP__H/quadros/c08.jpg",
+      "titulo": "Iris",
+      "naTela": "Avatar circular de personagem claro sobre fundo escuro.",
+      "textoNaTela": "“named mine: Iris”.",
+      "funcao": "Dá identidade ao agente antes da demonstração.",
+      "tecnica": "Cartela de interface com foco no avatar.",
+      "fala": "I name mine Iris. Hey Iris, my saves are scattered everywhere."
+    },
+    {
+      "n": 9,
+      "inicio": 9.96,
+      "fim": 11.25,
+      "corte": true,
+      "quadro": 10.61,
+      "arquivo": "estudio/videoia/DeZgoKJP__H/quadros/c09.jpg",
+      "titulo": "Chama o agente",
+      "naTela": "Criador segura o celular de frente; campo de mensagem aparece sobre a imagem.",
+      "textoNaTela": "“Hey Iris”; mensagem começando com “Hey Iris. My…”.",
+      "funcao": "Inicia a demonstração do comando.",
+      "tecnica": "Talking head com balão de chat sobreposto.",
+      "fala": "Hey Iris, my saves are scattered everywhere."
+    },
+    {
+      "n": 10,
+      "inicio": 11.25,
+      "fim": 12.25,
+      "corte": true,
+      "quadro": 11.75,
+      "arquivo": "estudio/videoia/DeZgoKJP__H/quadros/c10.jpg",
+      "titulo": "Salvos espalhados",
+      "naTela": "Close extremo de uma tela escura com trecho de mensagem.",
+      "textoNaTela": "Fragmento de “scattered everywhere” e da frase seguinte.",
+      "funcao": "Destaca o problema descrito ao agente.",
+      "tecnica": "Corte para detalhe ampliado da interface.",
+      "fala": "Hey Iris, my saves are scattered everywhere. From film inspo's, edit examples, and audios."
+    },
+    {
+      "n": 11,
+      "inicio": 12.25,
+      "fim": 13,
+      "corte": true,
+      "quadro": 12.63,
+      "arquivo": "estudio/videoia/DeZgoKJP__H/quadros/c11.jpg",
+      "titulo": "Referências de filme",
+      "naTela": "Mesa vista de cima, teclado e mosaico de imagens.",
+      "textoNaTela": "“From film inspos”; balão com o pedido em construção.",
+      "funcao": "Mostra a primeira categoria de material salvo.",
+      "tecnica": "Vista superior com colagem visual e palavras grandes.",
+      "fala": "From film inspo's, edit examples, and audios."
+    },
+    {
+      "n": 12,
+      "inicio": 13,
+      "fim": 13.83,
+      "corte": true,
+      "quadro": 13.42,
+      "arquivo": "estudio/videoia/DeZgoKJP__H/quadros/c12.jpg",
+      "titulo": "Exemplos de edição",
+      "naTela": "Pessoa de óculos usando o celular em uma mesa.",
+      "textoNaTela": "“edit examples”; balão da conversa.",
+      "funcao": "Amplia a variedade de referências guardadas.",
+      "tecnica": "Corte para outro personagem e texto sobreposto.",
+      "fala": "From film inspo's, edit examples, and audios."
+    },
+    {
+      "n": 13,
+      "inicio": 13.83,
+      "fim": 14.75,
+      "corte": true,
+      "quadro": 14.29,
+      "arquivo": "estudio/videoia/DeZgoKJP__H/quadros/c13.jpg",
+      "titulo": "Áudios",
+      "naTela": "Criador de perfil com fones de ouvido.",
+      "textoNaTela": "“and audios”; balão com o pedido.",
+      "funcao": "Fecha a lista de tipos de salvos.",
+      "tecnica": "Close lateral com palavra azul inclinada.",
+      "fala": "From film inspo's, edit examples, and audios. Call them all to one place I'll actually use."
+    },
+    {
+      "n": 14,
+      "inicio": 14.75,
+      "fim": 16.79,
+      "corte": true,
+      "quadro": 15.77,
+      "arquivo": "estudio/videoia/DeZgoKJP__H/quadros/c14.jpg",
+      "titulo": "Um lugar só",
+      "naTela": "Criador sorri olhando o celular; pedido completo aparece em uma caixa.",
+      "textoNaTela": "“place”, “one”, “into”, “all”, “them”, “Pull”.",
+      "funcao": "Define o primeiro resultado esperado: reunir os salvos.",
+      "tecnica": "Tipografia espalhada acompanhando a fala e caixa de chat.",
+      "fala": "Call them all to one place I'll actually use. And give me a second page with similar content I've already saved."
+    },
+    {
+      "n": 15,
+      "inicio": 16.79,
+      "fim": 19.42,
+      "corte": true,
+      "quadro": 18.11,
+      "arquivo": "estudio/videoia/DeZgoKJP__H/quadros/c15.jpg",
+      "titulo": "Segunda página",
+      "naTela": "Outro enquadramento do celular e do criador; mensagem ocupa parte inferior.",
+      "textoNaTela": "Palavras como “second” e “page”; pedido de uma página com conteúdo similar.",
+      "funcao": "Adiciona uma tarefa específica ao agente.",
+      "tecnica": "Texto grande em camadas sobre close do celular.",
+      "fala": "And give me a second page with similar content I've already saved."
+    },
+    {
+      "n": 16,
+      "inicio": 19.42,
+      "fim": 21.5,
+      "corte": true,
+      "quadro": 20.46,
+      "arquivo": "estudio/videoia/DeZgoKJP__H/quadros/c16.jpg",
+      "titulo": "Pede aprovação",
+      "naTela": "Criador fala à câmera; balões mostram o pedido e a resposta do agente.",
+      "textoNaTela": "“Then, Iris asked…”; resposta dizendo que vai organizar e verificar o painel.",
+      "funcao": "Cria uma pausa antes da execução e mostra a confirmação.",
+      "tecnica": "Talking head com caixas de conversa e tipografia lateral.",
+      "fala": "And give me a second page with similar content I've already saved. Then, Iris asks me before touching anything."
+    },
+    {
+      "n": 17,
+      "inicio": 21.5,
+      "fim": 23.08,
+      "corte": true,
+      "quadro": 22.29,
+      "arquivo": "estudio/videoia/DeZgoKJP__H/quadros/c17.jpg",
+      "titulo": "Aprovado",
+      "naTela": "Mão segura o celular em ambiente escuro.",
+      "textoNaTela": "“Once approved, Iris”.",
+      "funcao": "Marca o início da ação do agente.",
+      "tecnica": "Plano detalhe com letras enormes cruzando a imagem.",
+      "fala": "Then, Iris asks me before touching anything. Once approved, Iris got to work. Now, every save folder lives in one dashboard."
+    },
+    {
+      "n": 18,
+      "inicio": 23.08,
+      "fim": 25.13,
+      "corte": true,
+      "quadro": 24.1,
+      "arquivo": "estudio/videoia/DeZgoKJP__H/quadros/c18.jpg",
+      "titulo": "Painel único",
+      "naTela": "Criador com o celular; cartões coloridos de categorias flutuam à frente.",
+      "textoNaTela": "“now, every save folder lives…”; cartões como “Ads”, “Talk Head” e “Shot ideas”.",
+      "funcao": "Entrega uma representação visual do resultado.",
+      "tecnica": "Mockup de interface flutuante combinado a tipografia cinética.",
+      "fala": "Now, every save folder lives in one dashboard."
+    },
+    {
+      "n": 19,
+      "inicio": 25.13,
+      "fim": 26.29,
+      "corte": true,
+      "quadro": 25.71,
+      "arquivo": "estudio/videoia/DeZgoKJP__H/quadros/c19.jpg",
+      "titulo": "Atualizações",
+      "naTela": "Criador volta a olhar para o celular.",
+      "textoNaTela": "“Muse keeps me…” em azul e branco.",
+      "funcao": "Introduz o benefício de acompanhamento.",
+      "tecnica": "Retorno ao plano de uso com texto atravessando o quadro.",
+      "fala": "Now, every save folder lives in one dashboard. Muse keeps me updated and even flags the old ones I never went back to."
+    },
+    {
+      "n": 20,
+      "inicio": 26.29,
+      "fim": 28.33,
+      "corte": true,
+      "quadro": 27.31,
+      "arquivo": "estudio/videoia/DeZgoKJP__H/quadros/c20.jpg",
+      "titulo": "Salvos antigos",
+      "naTela": "Criador fala à câmera.",
+      "textoNaTela": "“and even flags the old”.",
+      "funcao": "Acrescenta o benefício de recuperar conteúdos esquecidos.",
+      "tecnica": "Talking head com palavras de destaque no lado esquerdo.",
+      "fala": "Muse keeps me updated and even flags the old ones I never went back to."
+    },
+    {
+      "n": 21,
+      "inicio": 28.33,
+      "fim": 30.17,
+      "corte": true,
+      "quadro": 29.25,
+      "arquivo": "estudio/videoia/DeZgoKJP__H/quadros/c21.jpg",
+      "titulo": "Sem procurar",
+      "naTela": "Silhueta usando o celular junto à janela.",
+      "textoNaTela": "“There’s no more digging”.",
+      "funcao": "Resume a fricção eliminada.",
+      "tecnica": "Plano aberto de respiro com tipografia no espaço vazio.",
+      "fala": "Muse keeps me updated and even flags the old ones I never went back to. There's no more digging and searching. Muse just handles it."
+    },
+    {
+      "n": 22,
+      "inicio": 30.17,
+      "fim": 31.29,
+      "corte": true,
+      "quadro": 30.73,
+      "arquivo": "estudio/videoia/DeZgoKJP__H/quadros/c22.jpg",
+      "titulo": "Resolve por você",
+      "naTela": "Close do criador falando.",
+      "textoNaTela": "“Muse just handles”.",
+      "funcao": "Fecha a promessa em uma frase curta.",
+      "tecnica": "Close direto com texto azul e branco ao lado do rosto.",
+      "fala": "Muse just handles it. Download Muse from Meta and build your own agent today."
+    },
+    {
+      "n": 23,
+      "inicio": 31.29,
+      "fim": 33.83,
+      "corte": true,
+      "quadro": 32.56,
+      "arquivo": "estudio/videoia/DeZgoKJP__H/quadros/c23.jpg",
+      "titulo": "Baixe o Muse",
+      "naTela": "Criador fala à câmera no cenário inicial; marca pequena no canto inferior.",
+      "textoNaTela": "“Download Muse from Meta”.",
+      "funcao": "Converte a demonstração em chamada para baixar o aplicativo.",
+      "tecnica": "Talking head final com tipografia grande e marca.",
+      "fala": "Download Muse from Meta and build your own agent today."
+    }
+  ],
+  "ia": {
+    "resumo": "O criador diz que acumulou mais de 40 pastas de posts salvos no Instagram sem voltar a abri-las e mostra um agente pessoal no Muse organizando esse material. O vídeo segura pela dor específica, pela demonstração progressiva do pedido ao agente e pela promessa visual de um painel único.",
+    "formato": "Publicidade em formato de depoimento, com talking head, cenas de uso do celular, interface sobreposta e tipografia cinética em azul e branco.",
+    "gancho": {
+      "ate": 3.7,
+      "fala": "Tenho mais de 40 pastas de salvos no Instagram e nunca abri nenhuma.",
+      "naTela": "Criador no celular cercado por cartões de referências; palavras grandes e fragmentadas, como “saved”, “40” e “never”, avançam sobre o quadro.",
+      "formula": "Número concreto + confissão de hábito",
+      "porQueFunciona": "“Mais de 40” dá escala ao problema, enquanto “nunca abri” cria uma contradição reconhecível para quem salva referências e não as usa."
+    },
+    "hooks": [
+      {
+        "inicio": 23,
+        "fim": 25.2,
+        "trecho": "Agora, todas as pastas de salvos vivem em um único painel.",
+        "porque": "Abre pelo resultado visível e provoca a pergunta sobre como ele chegou ali.",
+        "comoUsar": "“Minhas 40 pastas de salvos viraram um painel só. Olha como.”"
+      },
+      {
+        "inicio": 25.2,
+        "fim": 28.6,
+        "trecho": "O Muse me atualiza e ainda sinaliza os salvos antigos aos quais nunca voltei.",
+        "porque": "Traz uma utilidade inesperada além de simplesmente organizar arquivos.",
+        "comoUsar": "“Um agente encontrou até os posts que eu salvei e esqueci.”"
+      },
+      {
+        "inicio": 19.5,
+        "fim": 21.5,
+        "trecho": "Então, Iris me pergunta antes de mexer em qualquer coisa.",
+        "porque": "Introduz uma pequena tensão: o agente vai agir, mas precisa de aprovação.",
+        "comoUsar": "“Pedi para uma IA reorganizar meus salvos. Antes de tocar em tudo, ela fez uma pergunta.”"
+      }
+    ],
+    "estrutura": [
+      {
+        "parte": "Gancho: acúmulo e frustração",
+        "de": 0,
+        "ate": 3.7,
+        "oQueFaz": "Quantifica as pastas e confessa que nunca foram abertas."
+      },
+      {
+        "parte": "Solução e contexto",
+        "de": 3.7,
+        "ate": 10,
+        "oQueFaz": "Apresenta Muse, explica o agente pessoal e dá a ele o nome Iris."
+      },
+      {
+        "parte": "Pedido demonstrado",
+        "de": 10,
+        "ate": 19.5,
+        "oQueFaz": "Mostra a mensagem com os tipos de salvos e os dois resultados desejados."
+      },
+      {
+        "parte": "Aprovação e execução",
+        "de": 19.5,
+        "ate": 23.1,
+        "oQueFaz": "Mostra que o agente pede confirmação e só depois começa a agir."
+      },
+      {
+        "parte": "Resultado e benefícios",
+        "de": 23.1,
+        "ate": 31.3,
+        "oQueFaz": "Exibe o painel único, atualizações e sinalização de salvos antigos."
+      },
+      {
+        "parte": "CTA",
+        "de": 31.3,
+        "ate": 33.8,
+        "oQueFaz": "Pede para baixar Muse e criar um agente."
+      }
+    ],
+    "ritmo": {
+      "leitura": "Em 33,8 s, são 23 cortes, ou 40,8 por minuto, com plano médio de 1,4 s e mais longo de 2,6 s. A primeira fala entra em 0 s e ocupa 99% do vídeo; as 137 palavras equivalem a 245 por minuto falado. Essa fala contínua, junto às trocas rápidas entre rostos, celular, interface e palavras animadas, mantém informação nova na tela. O primeiro corte em 2 s dá tempo para entender a imagem carregada do gancho.",
+      "observacoes": [
+        "A cartela “SO” em 3,6–4,2 s pontua a virada sem interromper a narração.",
+        "Entre 11,3 e 14,8 s, cortes curtos dão uma imagem diferente para cada tipo de salvo.",
+        "De 14,8 a 21,5 s, os balões de chat sustentam um pedido mais detalhado.",
+        "De 23,1 s em diante, o ritmo passa do comando ao resultado e aos benefícios antes do CTA."
+      ]
+    },
+    "audio": {
+      "voz": "Narração masculina em inglês, direta e acelerada, presente desde 0 s e em 99% do vídeo.",
+      "musica": "O post informa “Original audio — johnbucog”; os dados fornecidos não permitem identificar uma faixa de fundo separada.",
+      "efeitos": "Não há efeitos sonoros identificáveis com segurança nos quadros e na transcrição fornecidos."
+    },
+    "cta": "31,2–33,6 s: “Download Muse from Meta and build your own agent today.”",
+    "padroes": [
+      {
+        "padrao": "Abrir com quantidade específica e falha cotidiana",
+        "comoAplicar": "Trocar “40 pastas que nunca abri” por um número real do novo assunto e uma consequência reconhecível."
+      },
+      {
+        "padrao": "Transformar fala em tipografia cinética",
+        "comoAplicar": "Animar apenas palavras-chave de cada frase, com cor e escala consistentes, enquanto a cena mostra a ação."
+      },
+      {
+        "padrao": "Exibir o pedido durante a narração",
+        "comoAplicar": "Construir uma caixa de texto ou interface que revele o comando por partes, sincronizada com a voz."
+      },
+      {
+        "padrao": "Dar uma imagem a cada item de uma lista",
+        "comoAplicar": "Usar cortes rápidos e cenários distintos para exemplificar categorias sem precisar explicá-las mais."
+      },
+      {
+        "padrao": "Mostrar aprovação antes do resultado",
+        "comoAplicar": "Inserir uma breve etapa de confirmação quando o processo envolve uma ação automática; ela cria expectativa para o payoff."
+      },
+      {
+        "padrao": "Encerrar com resultado visual e benefício simples",
+        "comoAplicar": "Mostrar o estado final de forma legível e resumir em uma frase o esforço que a pessoa deixa de fazer antes do CTA."
+      }
+    ]
+  },
+  "modelo": "gpt-6-sol",
+  "whisper": "small",
+  "segundosIA": 75,
+  "criadoEm": "2026-10-21T12:19:38.319Z",
+  "transposicoes": [
+    {
+      "id": "mvi2z920",
+      "alvo": {
+        "tipo": "roteiro",
+        "ref": "2026-10-21-cache-em-30-segundos-a-cozinha-deixa-ing",
+        "titulo": "Cache em 30 segundos: a cozinha deixa ingredientes à mão para não ir ao estoque a cada ped"
+      },
+      "ganchos": [
+        {
+          "fala": "Imagina uma cozinha com 20 pedidos e o cozinheiro indo ao estoque buscar sal toda vez.",
+          "naTela": "Contador chega a 20 pedidos. Um cozinheiro em formas simples percorre a mesma linha até o estoque repetidas vezes.",
+          "baseadoEm": "@johnbucog, 0–3,7 s: número concreto mais hábito que gera frustração.",
+          "formula": "Quantidade específica + repetição desnecessária.",
+          "porque": "O número dá escala à cena e as idas ao estoque tornam o custo visível."
+        },
+        {
+          "fala": "O sal já está na bancada. É essa a ideia por trás do cache.",
+          "naTela": "A câmera sai do estoque distante e enquadra um pote ao lado do fogão. A palavra CACHE entra junto do pote.",
+          "baseadoEm": "@johnbucog, 23–25,2 s: abrir pelo resultado visível.",
+          "formula": "Mostrar a solução antes de dar o nome.",
+          "porque": "A imagem da bancada permite entender a vantagem antes da explicação."
+        },
+        {
+          "fala": "Por que buscar o mesmo ingrediente 20 vezes se ele pode ficar à mão?",
+          "naTela": "Tela dividida: 20 trajetos longos à esquerda; um único trajeto curto à direita.",
+          "baseadoEm": "@johnbucog, 25,2–28,6 s: destacar uma utilidade prática do resultado.",
+          "formula": "Pergunta cotidiana + comparação visual.",
+          "porque": "Converte um conceito de programação em uma escolha familiar."
+        },
+        {
+          "fala": "Antes de deixar tudo na bancada, tem uma pergunta: esse ingrediente ainda está bom?",
+          "naTela": "Um pote recebe o selo VERIFICAR. O movimento pausa por um instante antes de seguir.",
+          "baseadoEm": "@johnbucog, 19,5–21,5 s: pequena pausa de confirmação antes do resultado.",
+          "formula": "Solução aparente + condição que precisa ser checada.",
+          "porque": "Introduz a validade do cache sem transformar o vídeo em uma explicação longa."
+        }
+      ],
+      "estrutura": [
+        {
+          "parte": "Gancho: repetição que atrasa",
+          "segundos": "0–3,5",
+          "fala": "Imagina uma cozinha com 20 pedidos e o cozinheiro indo ao estoque buscar sal toda vez.",
+          "naTela": "Pedidos se acumulam; o trajeto bancada → estoque se repete. Destaques: 20 PEDIDOS e TODA VEZ.",
+          "ritmo": "Fala no primeiro quadro; primeiro corte perto de 2 s."
+        },
+        {
+          "parte": "Solução e contexto: ingrediente à mão",
+          "segundos": "3,5–9",
+          "fala": "Numa cozinha, o que sai toda hora fica perto do fogão. Em um site ou aplicativo, essa ideia se chama cache.",
+          "naTela": "O pote de sal vem para a bancada. A bancada se transforma em uma interface simples, mantendo o pote como referência visual.",
+          "ritmo": "Dois a três cortes; transição por correspondência de posição entre pote e dado."
+        },
+        {
+          "parte": "Pedido demonstrado: o que guardar",
+          "segundos": "9–18",
+          "fala": "Quando alguém pede a mesma informação, o sistema guarda uma cópia por perto. No próximo pedido, pode usar essa cópia sem buscar tudo de novo.",
+          "naTela": "Balões de pedido entram um por vez. O primeiro vai até um estoque distante; os seguintes encontram a cópia na bancada. Uma caixa de pedido aparece por etapas, sincronizada com a fala.",
+          "ritmo": "Alternar visão geral e detalhes a cada 1 a 2 s; um item visual novo por frase."
+        },
+        {
+          "parte": "Verificação e execução",
+          "segundos": "18–22",
+          "fala": "Só precisa conferir se a cópia ainda está atual. Se mudou, busca outra.",
+          "naTela": "A cópia recebe uma marca de validade. Ao mudar o item no estoque, a marca expira e uma nova cópia ocupa seu lugar.",
+          "ritmo": "Breve pausa antes da troca; corte no momento em que a cópia é renovada."
+        },
+        {
+          "parte": "Resultado e benefício",
+          "segundos": "22–27,5",
+          "fala": "Resultado: menos viagens ao estoque para atender pedidos repetidos. É por isso que o cache pode deixar a resposta mais rápida.",
+          "naTela": "Comparação de trajetos: várias viagens longas diminuem para uma busca e respostas curtas. O resultado final permanece legível enquanto a frase termina.",
+          "ritmo": "Abrir o quadro para mostrar a comparação completa; reduzir os cortes no resultado."
+        },
+        {
+          "parte": "CTA",
+          "segundos": "27,5–30",
+          "fala": "Comenta CACHE que eu te mando o desenho dessa analogia.",
+          "naTela": "Diagrama final da cozinha com CACHE em destaque e @pedroborela.dev discreto.",
+          "ritmo": "Um plano final estável para ler a palavra-chave."
+        }
+      ],
+      "ritmo": {
+        "duracaoAlvo": 30,
+        "cortesPorMin": 38,
+        "regras": [
+          "Mirar cerca de 19 cortes em 30 s, próximo dos 40,8 cortes/min medidos no vídeo analisado.",
+          "Começar a fala em 0 s e fazer o primeiro corte perto de 2 s.",
+          "Usar planos de aproximadamente 1,5 s, com mais tempo para a comparação final e o CTA.",
+          "Animar uma ou duas palavras-chave por frase; a ação na cozinha carrega o restante da explicação.",
+          "Manter a narração em ritmo natural, com pequenas pausas na verificação e no resultado."
+        ]
+      },
+      "cenasEmCodigo": [
+        {
+          "ideia": "Colagem de pedidos no gancho",
+          "comoFazer": "Criar cartões de pedido como elementos 2D com posições e rotações variadas. A cada novo cartão, incrementar o contador e desenhar mais uma linha até o estoque."
+        },
+        {
+          "ideia": "Tipografia cinética ligada à ação",
+          "comoFazer": "Animar 20 PEDIDOS, ESTOQUE e CACHE com escala e deslocamento curtos. Repetir uma paleta própria do Pedro e manter cada palavra junto do objeto correspondente."
+        },
+        {
+          "ideia": "Pedido revelado durante a narração",
+          "comoFazer": "Montar uma caixa de interface fictícia com o pedido e revelar seus trechos em sequência: primeira busca, cópia próxima, próximo pedido. Usar formas e rótulos, sem código na tela."
+        },
+        {
+          "ideia": "Uma imagem para cada etapa",
+          "comoFazer": "Usar o mesmo cenário vetorial em três enquadramentos: estoque distante, pote na bancada e selo de validade. Cortes de câmera e mudanças de escala distinguem as etapas."
+        },
+        {
+          "ideia": "Confirmação antes do resultado",
+          "comoFazer": "Pausar o fluxo sobre o selo ATUAL?; animar a troca da cópia quando o conteúdo muda. Depois, mostrar os trajetos longos desaparecendo."
+        }
+      ],
+      "legenda": "cache é como deixar na bancada o ingrediente que sai em quase todo pedido. Você busca uma vez e usa a cópia nas próximas vezes, enquanto ela estiver atual. O desenho da cozinha ajuda a lembrar dessa lógica.",
+      "cta": "Comenta CACHE que eu te mando o desenho dessa analogia.",
+      "evitar": [
+        "Repetir as frases, o nome do agente ou a identidade azul e branca do vídeo de @johnbucog.",
+        "Tratar os 20 pedidos como dado real; são apenas um exemplo visual da cozinha.",
+        "Prometer que cache sempre deixa qualquer sistema mais rápido.",
+        "Mostrar código ou empilhar termos técnicos na tela.",
+        "Abrir com empolgação sobre ferramenta ou prometer um efeito extraordinário.",
+        "Pedir curtida ou prometer uma série recorrente."
+      ],
+      "mensagem": "Pedro, a adaptação usa a mesma progressão de problema, demonstração e resultado, mas troca as pastas salvas por uma cozinha que explica cache em 30 segundos. O movimento mostra as viagens evitadas; sua fala fica livre para contar a ideia com simplicidade.",
+      "modelo": "gpt-6-sol",
+      "criadoEm": "2026-10-21T12:20:57.624Z"
+    }
+  ],
+  "recriacoes": [
+    {
+      "id": "mvir232e",
+      "titulo": "40 pastas salvas que eu nunca abri",
+      "resumo": "Pedro admite que acumulou mais de 40 pastas de salvos no Instagram sem voltar a elas. Ele mostra, em uma conversa progressiva, como pede a um agente no Muse para reunir referências em um painel e separar conteúdos parecidos. O agente pede aprovação antes de agir; o vídeo termina convidando o público a contar como organiza seus salvos.",
+      "idiomaOriginal": "en",
+      "traduzido": true,
+      "cenas": [
+        {
+          "n": 1,
+          "inicio": 0,
+          "fim": 2.04,
+          "quadro": "estudio/videoia/DeZgoKJP__H/quadros/c01.jpg",
+          "original": {
+            "titulo": "40 pastas",
+            "fala": "I have over 40 save folders on Instagram and I never opened a single one.",
+            "textoNaTela": "“saved”, “40”, “never”; pequenos rótulos nos cartões.",
+            "naTela": "Criador sentado com o celular; cartões de posts flutuam ao redor.",
+            "tecnica": "Colagem de cartões inclinados e tipografia gigante sobre plano aberto."
+          },
+          "titulo": "40 pastas",
+          "fala": "Eu tenho mais de 40 pastas de salvos",
+          "textoNaTela": "SALVOS · 40+",
+          "naTela": "Pedro sentado com o celular, cercado por cartões inclinados de referências fictícias. “40+” cresce em azul enquanto “salvos” atravessa o quadro em branco.",
+          "codigo": [
+            {
+              "tecnica": "Colagem de cartões inclinados e tipografia gigante",
+              "tipo": "efeito",
+              "id": "colagem-papel",
+              "comoFazer": "Compor cartões HTML com rotações e profundidades diferentes; animar entrada e escala das palavras."
+            },
+            {
+              "tecnica": "Tipografia sincronizada à fala",
+              "tipo": "lib",
+              "id": "gsap",
+              "comoFazer": "Usar timeline pausada, posicionada pelo tempo de cada quadro, para mover e ampliar os termos."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Pedro sentado com o celular",
+              "acao": "gravar"
+            },
+            {
+              "descricao": "Cartões de referências e tipografia",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Corte seco para o perfil de Pedro aos 2,0 s."
+        },
+        {
+          "n": 2,
+          "inicio": 2.04,
+          "fim": 3.63,
+          "quadro": "estudio/videoia/DeZgoKJP__H/quadros/c02.jpg",
+          "original": {
+            "titulo": "Nunca abriu",
+            "fala": "",
+            "textoNaTela": "“opened”, “never”, “a”, “I and”.",
+            "naTela": "Perfil do criador contra uma janela clara.",
+            "tecnica": "Close lateral com palavras dispersas em camadas."
+          },
+          "titulo": "Nunca abri",
+          "fala": "no Instagram. Nunca abri nenhuma.",
+          "textoNaTela": "NUNCA ABRI",
+          "naTela": "Close lateral de Pedro junto à janela; as palavras “nunca” e “abri” entram em planos separados e cruzam seu rosto.",
+          "codigo": [
+            {
+              "tecnica": "Close lateral com palavras dispersas em camadas",
+              "tipo": "lib",
+              "id": "gsap",
+              "comoFazer": "Animar palavras em posições e escalas independentes, com máscara simples para alternar frente e fundo."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Pedro de perfil junto à janela",
+              "acao": "gravar"
+            },
+            {
+              "descricao": "Palavras brancas e azuis",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Corte para cartela branca aos 3,6 s."
+        },
+        {
+          "n": 3,
+          "inicio": 3.63,
+          "fim": 4.21,
+          "quadro": "estudio/videoia/DeZgoKJP__H/quadros/c03.jpg",
+          "original": {
+            "titulo": "Virada",
+            "fala": "So, I use the new Muse app from Meta to actually fix it.",
+            "textoNaTela": "“SO”.",
+            "naTela": "Fundo branco com “SO” azul ocupando quase todo o quadro.",
+            "tecnica": "Cartela tipográfica de alto contraste."
+          },
+          "titulo": "Virada",
+          "fala": "Aí usei",
+          "textoNaTela": "AÍ",
+          "naTela": "Fundo branco; “AÍ” azul ocupa quase toda a tela e avança em direção à câmera.",
+          "codigo": [
+            {
+              "tecnica": "Cartela tipográfica de alto contraste",
+              "tipo": "efeito",
+              "id": "swiss-grid",
+              "comoFazer": "Criar cartela branca com palavra azul em peso alto; aplicar escala curta e corte no pico."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Cartela tipográfica",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Corte seco para mãos no celular aos 4,2 s."
+        },
+        {
+          "n": 4,
+          "inicio": 4.21,
+          "fim": 5.25,
+          "quadro": "estudio/videoia/DeZgoKJP__H/quadros/c04.jpg",
+          "original": {
+            "titulo": "Apresenta Muse",
+            "fala": "",
+            "textoNaTela": "“I use the NEW Muse”.",
+            "naTela": "Mãos usando o celular diante de uma cortina.",
+            "tecnica": "Plano detalhe do celular com texto grande sobreposto."
+          },
+          "titulo": "Apresenta Muse",
+          "fala": "o novo Muse da Meta",
+          "textoNaTela": "USEI O NOVO MUSE",
+          "naTela": "Mãos operam o celular diante de uma cortina clara. O nome Muse cresce sobre o plano, em branco e azul.",
+          "codigo": [
+            {
+              "tecnica": "Plano detalhe com texto grande sobreposto",
+              "tipo": "lib",
+              "id": "gsap",
+              "comoFazer": "Animar blocos de texto com deslocamento lateral e escala, preservando o celular visível."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Mãos de Pedro usando o celular",
+              "acao": "gravar"
+            },
+            {
+              "descricao": "Tipografia de sobreposição",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Corte para close quente aos 5,3 s."
+        },
+        {
+          "n": 5,
+          "inicio": 5.25,
+          "fim": 6.29,
+          "quadro": "estudio/videoia/DeZgoKJP__H/quadros/c05.jpg",
+          "original": {
+            "titulo": "Resolver de verdade",
+            "fala": "",
+            "textoNaTela": "“from Meta to actually fix”.",
+            "naTela": "Close do criador olhando para o celular em ambiente quente.",
+            "tecnica": "Close dramático com tipografia alternando azul e branco."
+          },
+          "titulo": "Resolver",
+          "fala": "pra organizar isso.",
+          "textoNaTela": "ORGANIZAR",
+          "naTela": "Close de Pedro olhando o celular em luz quente. A palavra azul cruza o quadro e termina fora da borda.",
+          "codigo": [
+            {
+              "tecnica": "Close dramático com tipografia azul e branca",
+              "tipo": "lib",
+              "id": "gsap",
+              "comoFazer": "Deslocar palavra ampliada sobre o vídeo e cortar no acento da fala."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Pedro olhando o celular em ambiente quente",
+              "acao": "gravar"
+            },
+            {
+              "descricao": "Texto cinético",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Corte para Pedro falando à câmera aos 6,3 s."
+        },
+        {
+          "n": 6,
+          "inicio": 6.29,
+          "fim": 7.46,
+          "quadro": "estudio/videoia/DeZgoKJP__H/quadros/c06.jpg",
+          "original": {
+            "titulo": "Agente próprio",
+            "fala": "You get to build your own personal agent inside Muse.",
+            "textoNaTela": "“You get to”; sugestões de agentes em pequenos balões.",
+            "naTela": "Criador fala à câmera; caixas de texto simulam sugestões e conversa.",
+            "tecnica": "Talking head com interface flutuante."
+          },
+          "titulo": "Agente próprio",
+          "fala": "Você cria um agente pessoal",
+          "textoNaTela": "SEU AGENTE",
+          "naTela": "Pedro fala à câmera. Duas caixas de conversa fictícias aparecem ao lado do rosto, sugerindo tarefas para o agente.",
+          "codigo": [
+            {
+              "tecnica": "Talking head com interface flutuante",
+              "tipo": "efeito",
+              "id": "hud-holograma",
+              "comoFazer": "Desenhar balões semitransparentes com borda fina e animar opacidade e posição."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Pedro falando à câmera",
+              "acao": "gravar"
+            },
+            {
+              "descricao": "Balões de interface fictícia",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Corte para Pedro usando o celular aos 7,5 s."
+        },
+        {
+          "n": 7,
+          "inicio": 7.46,
+          "fim": 8.79,
+          "quadro": "estudio/videoia/DeZgoKJP__H/quadros/c07.jpg",
+          "original": {
+            "titulo": "Dentro do Muse",
+            "fala": "I name mine Iris.",
+            "textoNaTela": "“inside”, “AGENT”, “personal”.",
+            "naTela": "Criador sentado, usando o celular; símbolo circular aparece ao fundo.",
+            "tecnica": "Tipografia cinética em primeiro plano e elemento gráfico luminoso."
+          },
+          "titulo": "Dentro do Muse",
+          "fala": "no Muse. Chamei o meu",
+          "textoNaTela": "AGENTE PESSOAL",
+          "naTela": "Pedro sentado com o celular. “Agente” surge grande em azul; “pessoal” encaixa abaixo, enquanto um anel luminoso aparece no fundo.",
+          "codigo": [
+            {
+              "tecnica": "Tipografia cinética e elemento luminoso",
+              "tipo": "lib",
+              "id": "gsap",
+              "comoFazer": "Animar palavras em camadas e criar o anel com CSS ou canvas e brilho moderado."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Pedro sentado usando o celular",
+              "acao": "gravar"
+            },
+            {
+              "descricao": "Texto e anel luminoso",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Corte para cartela escura aos 8,8 s."
+        },
+        {
+          "n": 8,
+          "inicio": 8.79,
+          "fim": 9.96,
+          "quadro": "estudio/videoia/DeZgoKJP__H/quadros/c08.jpg",
+          "original": {
+            "titulo": "Iris",
+            "fala": "Hey Iris, my saves are scattered everywhere.",
+            "textoNaTela": "“named mine: Iris”.",
+            "naTela": "Avatar circular de personagem claro sobre fundo escuro.",
+            "tecnica": "Cartela de interface com foco no avatar."
+          },
+          "titulo": "Íris",
+          "fala": "de Íris. 'Oi, Íris,",
+          "textoNaTela": "NOME: ÍRIS",
+          "naTela": "Avatar circular original sobre fundo preto; o nome Íris aparece abaixo em branco.",
+          "codigo": [
+            {
+              "tecnica": "Cartela de interface com foco no avatar",
+              "tipo": "criar",
+              "id": "",
+              "comoFazer": "Desenhar avatar autoral em SVG ou canvas, com leve aumento de escala e sombra difusa."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Avatar autoral de Íris e nome",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Corte para Pedro segurando o celular aos 10,0 s."
+        },
+        {
+          "n": 9,
+          "inicio": 9.96,
+          "fim": 11.25,
+          "quadro": "estudio/videoia/DeZgoKJP__H/quadros/c09.jpg",
+          "original": {
+            "titulo": "Chama o agente",
+            "fala": "",
+            "textoNaTela": "“Hey Iris”; mensagem começando com “Hey Iris. My…”.",
+            "naTela": "Criador segura o celular de frente; campo de mensagem aparece sobre a imagem.",
+            "tecnica": "Talking head com balão de chat sobreposto."
+          },
+          "titulo": "Chama o agente",
+          "fala": "meus salvos estão espalhados.'",
+          "textoNaTela": "OI, ÍRIS. MEUS SALVOS...",
+          "naTela": "Pedro segura o celular de frente. Um campo de mensagem translúcido surge e recebe o começo do pedido.",
+          "codigo": [
+            {
+              "tecnica": "Talking head com balão de chat",
+              "tipo": "efeito",
+              "id": "hud-holograma",
+              "comoFazer": "Sobrepor caixa arredondada e revelar o texto por trechos, sincronizado à fala."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Pedro segurando o celular",
+              "acao": "gravar"
+            },
+            {
+              "descricao": "Mensagem fictícia",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Corte para detalhe ampliado da mensagem aos 11,3 s."
+        },
+        {
+          "n": 10,
+          "inicio": 11.25,
+          "fim": 12.25,
+          "quadro": "estudio/videoia/DeZgoKJP__H/quadros/c10.jpg",
+          "original": {
+            "titulo": "Salvos espalhados",
+            "fala": "From film inspo's, edit examples, and audios.",
+            "textoNaTela": "Fragmento de “scattered everywhere” e da frase seguinte.",
+            "naTela": "Close extremo de uma tela escura com trecho de mensagem.",
+            "tecnica": "Corte para detalhe ampliado da interface."
+          },
+          "titulo": "Salvos espalhados",
+          "fala": "Tem referências de filmes,",
+          "textoNaTela": "REFS. DE FILMES",
+          "naTela": "Close extremo de uma interface escura fictícia. O trecho da mensagem fica ampliado e desliza pelo quadro.",
+          "codigo": [
+            {
+              "tecnica": "Detalhe ampliado de interface",
+              "tipo": "efeito",
+              "id": "digital-zoom",
+              "comoFazer": "Criar a mensagem em HTML e aplicar zoom digital com deslocamento curto até a próxima palavra."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Interface de conversa fictícia",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Corte para mesa vista de cima aos 12,3 s."
+        },
+        {
+          "n": 11,
+          "inicio": 12.25,
+          "fim": 13,
+          "quadro": "estudio/videoia/DeZgoKJP__H/quadros/c11.jpg",
+          "original": {
+            "titulo": "Referências de filme",
+            "fala": "",
+            "textoNaTela": "“From film inspos”; balão com o pedido em construção.",
+            "naTela": "Mesa vista de cima, teclado e mosaico de imagens.",
+            "tecnica": "Vista superior com colagem visual e palavras grandes."
+          },
+          "titulo": "Filmes",
+          "fala": "edições",
+          "textoNaTela": "FILMES",
+          "naTela": "Mesa vista de cima com teclado e mosaico de imagens autorais. “Filmes” entra grande em azul; o pedido continua em um balão pequeno.",
+          "codigo": [
+            {
+              "tecnica": "Vista superior com colagem e palavra grande",
+              "tipo": "efeito",
+              "id": "colagem-papel",
+              "comoFazer": "Distribuir miniaturas autorais em perspectiva leve e animar a palavra sobre elas."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Mesa, teclado e mãos",
+              "acao": "gravar"
+            },
+            {
+              "descricao": "Miniaturas de referências fictícias e texto",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Corte para pessoa à mesa aos 13,0 s."
+        },
+        {
+          "n": 12,
+          "inicio": 13,
+          "fim": 13.83,
+          "quadro": "estudio/videoia/DeZgoKJP__H/quadros/c12.jpg",
+          "original": {
+            "titulo": "Exemplos de edição",
+            "fala": "",
+            "textoNaTela": "“edit examples”; balão da conversa.",
+            "naTela": "Pessoa de óculos usando o celular em uma mesa.",
+            "tecnica": "Corte para outro personagem e texto sobreposto."
+          },
+          "titulo": "Edições",
+          "fala": "e áudios.",
+          "textoNaTela": "EDIÇÕES",
+          "naTela": "Pessoa de óculos usa o celular em uma mesa. “Edições” aparece parcialmente fora da borda, com o balão da conversa ao lado.",
+          "codigo": [
+            {
+              "tecnica": "Corte de personagem com texto sobreposto",
+              "tipo": "lib",
+              "id": "gsap",
+              "comoFazer": "Animar a palavra por deslocamento horizontal; manter o balão fixo por leitura."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Pessoa de óculos usando o celular",
+              "acao": "gravar"
+            },
+            {
+              "descricao": "Texto e balão fictício",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Corte para perfil com fones aos 13,8 s."
+        },
+        {
+          "n": 13,
+          "inicio": 13.83,
+          "fim": 14.75,
+          "quadro": "estudio/videoia/DeZgoKJP__H/quadros/c13.jpg",
+          "original": {
+            "titulo": "Áudios",
+            "fala": "Call them all to one place I'll actually use.",
+            "textoNaTela": "“and audios”; balão com o pedido.",
+            "naTela": "Criador de perfil com fones de ouvido.",
+            "tecnica": "Close lateral com palavra azul inclinada."
+          },
+          "titulo": "Áudios",
+          "fala": "Junta tudo num lugar",
+          "textoNaTela": "E ÁUDIOS",
+          "naTela": "Pedro de perfil com fones. “Áudios” cruza a imagem em azul, inclinado, enquanto a mensagem permanece no canto.",
+          "codigo": [
+            {
+              "tecnica": "Close lateral com palavra azul inclinada",
+              "tipo": "lib",
+              "id": "gsap",
+              "comoFazer": "Animar rotação e posição da palavra sobre o close, com saída no corte."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Pedro com fones de ouvido",
+              "acao": "gravar"
+            },
+            {
+              "descricao": "Texto e mensagem fictícia",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Corte para plano frontal aos 14,8 s."
+        },
+        {
+          "n": 14,
+          "inicio": 14.75,
+          "fim": 16.79,
+          "quadro": "estudio/videoia/DeZgoKJP__H/quadros/c14.jpg",
+          "original": {
+            "titulo": "Um lugar só",
+            "fala": "And give me a second page with similar content I've already saved.",
+            "textoNaTela": "“place”, “one”, “into”, “all”, “them”, “Pull”.",
+            "naTela": "Criador sorri olhando o celular; pedido completo aparece em uma caixa.",
+            "tecnica": "Tipografia espalhada acompanhando a fala e caixa de chat."
+          },
+          "titulo": "Um lugar só",
+          "fala": "que eu realmente use. E cria",
+          "textoNaTela": "TUDO EM UM LUGAR",
+          "naTela": "Pedro sorri olhando o celular. Palavras se espalham ao redor dele e convergem para uma caixa com o pedido completo.",
+          "codigo": [
+            {
+              "tecnica": "Tipografia espalhada que converge para caixa de chat",
+              "tipo": "lib",
+              "id": "gsap",
+              "comoFazer": "Mover cada palavra até a posição final e revelar a caixa de texto em seguida."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Pedro olhando o celular",
+              "acao": "gravar"
+            },
+            {
+              "descricao": "Palavras e caixa de conversa fictícia",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Corte para outro ângulo do celular aos 16,8 s."
+        },
+        {
+          "n": 15,
+          "inicio": 16.79,
+          "fim": 19.42,
+          "quadro": "estudio/videoia/DeZgoKJP__H/quadros/c15.jpg",
+          "original": {
+            "titulo": "Segunda página",
+            "fala": "",
+            "textoNaTela": "Palavras como “second” e “page”; pedido de uma página com conteúdo similar.",
+            "naTela": "Outro enquadramento do celular e do criador; mensagem ocupa parte inferior.",
+            "tecnica": "Texto grande em camadas sobre close do celular."
+          },
+          "titulo": "Segunda página",
+          "fala": "outra página com salvos parecidos.",
+          "textoNaTela": "OUTRA PÁGINA · SALVOS PARECIDOS",
+          "naTela": "Close de Pedro e do celular. “Outra página” entra em camadas grandes; a mensagem abaixo mostra o segundo pedido.",
+          "codigo": [
+            {
+              "tecnica": "Texto grande em camadas sobre close",
+              "tipo": "lib",
+              "id": "gsap",
+              "comoFazer": "Escalonar a entrada de duas linhas de texto e manter o balão estável até o corte."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Pedro e celular em close",
+              "acao": "gravar"
+            },
+            {
+              "descricao": "Mensagem fictícia e tipografia",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Corte para Pedro falando à câmera aos 19,4 s."
+        },
+        {
+          "n": 16,
+          "inicio": 19.42,
+          "fim": 21.5,
+          "quadro": "estudio/videoia/DeZgoKJP__H/quadros/c16.jpg",
+          "original": {
+            "titulo": "Pede aprovação",
+            "fala": "Then, Iris asks me before touching anything.",
+            "textoNaTela": "“Then, Iris asked…”; resposta dizendo que vai organizar e verificar o painel.",
+            "naTela": "Criador fala à câmera; balões mostram o pedido e a resposta do agente.",
+            "tecnica": "Talking head com caixas de conversa e tipografia lateral."
+          },
+          "titulo": "Pede aprovação",
+          "fala": "Antes de mexer, a Íris pede minha aprovação.",
+          "textoNaTela": "ANTES DE MEXER: APROVAR",
+          "naTela": "Pedro fala à câmera. Balões mostram o pedido resumido e uma confirmação fictícia do agente; “aprovar” destaca-se em azul.",
+          "codigo": [
+            {
+              "tecnica": "Talking head com caixas de conversa",
+              "tipo": "efeito",
+              "id": "hud-holograma",
+              "comoFazer": "Sobrepor dois balões legíveis e destacar a etapa de confirmação."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Pedro falando à câmera",
+              "acao": "gravar"
+            },
+            {
+              "descricao": "Conversa fictícia de aprovação",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Corte para mão no celular aos 21,5 s."
+        },
+        {
+          "n": 17,
+          "inicio": 21.5,
+          "fim": 23.08,
+          "quadro": "estudio/videoia/DeZgoKJP__H/quadros/c17.jpg",
+          "original": {
+            "titulo": "Aprovado",
+            "fala": "Once approved, Iris got to work. Now, every save folder lives in one dashboard.",
+            "textoNaTela": "“Once approved, Iris”.",
+            "naTela": "Mão segura o celular em ambiente escuro.",
+            "tecnica": "Plano detalhe com letras enormes cruzando a imagem."
+          },
+          "titulo": "Aprovado",
+          "fala": "Aprovei, e ela começou.",
+          "textoNaTela": "APROVADO",
+          "naTela": "Mão segura o celular em ambiente escuro. A palavra branca “aprovado” atravessa o aparelho; uma confirmação acende na tela fictícia.",
+          "codigo": [
+            {
+              "tecnica": "Plano detalhe com letras enormes",
+              "tipo": "lib",
+              "id": "gsap",
+              "comoFazer": "Animar palavra em escala e deslocamento, seguida de estado visual confirmado na interface."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Mão de Pedro segurando o celular",
+              "acao": "gravar"
+            },
+            {
+              "descricao": "Estado de aprovação fictício",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Corte para cartões de categorias aos 23,1 s."
+        },
+        {
+          "n": 18,
+          "inicio": 23.08,
+          "fim": 25.13,
+          "quadro": "estudio/videoia/DeZgoKJP__H/quadros/c18.jpg",
+          "original": {
+            "titulo": "Painel único",
+            "fala": "",
+            "textoNaTela": "“now, every save folder lives…”; cartões como “Ads”, “Talk Head” e “Shot ideas”.",
+            "naTela": "Criador com o celular; cartões coloridos de categorias flutuam à frente.",
+            "tecnica": "Mockup de interface flutuante combinado a tipografia cinética."
+          },
+          "titulo": "Painel único",
+          "fala": "Agora as pastas ficam num painel só.",
+          "textoNaTela": "UM PAINEL SÓ",
+          "naTela": "Pedro usa o celular enquanto cartões coloridos de categorias aparecem à frente: Filmes, Edição e Áudios.",
+          "codigo": [
+            {
+              "tecnica": "Mockup de interface flutuante e tipografia",
+              "tipo": "efeito",
+              "id": "phone-mockup",
+              "comoFazer": "Criar cartões de categorias autorais em HTML, projetados sobre o plano e animados em sequência."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Pedro usando o celular",
+              "acao": "gravar"
+            },
+            {
+              "descricao": "Painel e cartões de categorias fictícios",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Corte para Pedro olhando o celular aos 25,1 s."
+        },
+        {
+          "n": 19,
+          "inicio": 25.13,
+          "fim": 26.29,
+          "quadro": "estudio/videoia/DeZgoKJP__H/quadros/c19.jpg",
+          "original": {
+            "titulo": "Atualizações",
+            "fala": "Muse keeps me updated and even flags the old ones I never went back to.",
+            "textoNaTela": "“Muse keeps me…” em azul e branco.",
+            "naTela": "Criador volta a olhar para o celular.",
+            "tecnica": "Retorno ao plano de uso com texto atravessando o quadro."
+          },
+          "titulo": "Atualizações",
+          "fala": "O Muse me atualiza",
+          "textoNaTela": "ME ATUALIZA",
+          "naTela": "Pedro olha para o celular; “atualiza” atravessa o quadro em azul sobre o rosto e sai pela lateral.",
+          "codigo": [
+            {
+              "tecnica": "Texto atravessando plano de uso",
+              "tipo": "lib",
+              "id": "gsap",
+              "comoFazer": "Mover a palavra em primeiro plano com escala grande e easing curto."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Pedro olhando o celular",
+              "acao": "gravar"
+            },
+            {
+              "descricao": "Tipografia azul e branca",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Corte para Pedro falando à câmera aos 26,3 s."
+        },
+        {
+          "n": 20,
+          "inicio": 26.29,
+          "fim": 28.33,
+          "quadro": "estudio/videoia/DeZgoKJP__H/quadros/c20.jpg",
+          "original": {
+            "titulo": "Salvos antigos",
+            "fala": "",
+            "textoNaTela": "“and even flags the old”.",
+            "naTela": "Criador fala à câmera.",
+            "tecnica": "Talking head com palavras de destaque no lado esquerdo."
+          },
+          "titulo": "Salvos antigos",
+          "fala": "e marca os salvos antigos que esqueci.",
+          "textoNaTela": "SALVOS ANTIGOS",
+          "naTela": "Pedro fala à câmera. Palavras entram pela esquerda; um cartão fictício de salvo antigo recebe uma pequena marca visual.",
+          "codigo": [
+            {
+              "tecnica": "Talking head com destaque tipográfico",
+              "tipo": "lib",
+              "id": "gsap",
+              "comoFazer": "Revelar palavras em sequência e animar o marcador no cartão."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Pedro falando à câmera",
+              "acao": "gravar"
+            },
+            {
+              "descricao": "Cartão e tipografia fictícios",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Corte para silhueta junto à janela aos 28,3 s."
+        },
+        {
+          "n": 21,
+          "inicio": 28.33,
+          "fim": 30.17,
+          "quadro": "estudio/videoia/DeZgoKJP__H/quadros/c21.jpg",
+          "original": {
+            "titulo": "Sem procurar",
+            "fala": "There's no more digging and searching. Muse just handles it.",
+            "textoNaTela": "“There’s no more digging”.",
+            "naTela": "Silhueta usando o celular junto à janela.",
+            "tecnica": "Plano aberto de respiro com tipografia no espaço vazio."
+          },
+          "titulo": "Sem procurar",
+          "fala": "Sem ficar caçando pasta. O Muse",
+          "textoNaTela": "SEM CAÇAR PASTA",
+          "naTela": "Silhueta de Pedro usando o celular junto à janela. A frase ocupa o espaço vazio, com “caçar” em azul.",
+          "codigo": [
+            {
+              "tecnica": "Plano aberto com tipografia no espaço vazio",
+              "tipo": "efeito",
+              "id": "swiss-grid",
+              "comoFazer": "Posicionar texto em duas linhas à esquerda e animar a palavra destacada com leve deslocamento."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Pedro em silhueta junto à janela",
+              "acao": "gravar"
+            },
+            {
+              "descricao": "Tipografia",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Corte para close de Pedro aos 30,2 s."
+        },
+        {
+          "n": 22,
+          "inicio": 30.17,
+          "fim": 31.29,
+          "quadro": "estudio/videoia/DeZgoKJP__H/quadros/c22.jpg",
+          "original": {
+            "titulo": "Resolve por você",
+            "fala": "Download Muse from Meta and build your own agent today.",
+            "textoNaTela": "“Muse just handles”.",
+            "naTela": "Close do criador falando.",
+            "tecnica": "Close direto com texto azul e branco ao lado do rosto."
+          },
+          "titulo": "Resolve por você",
+          "fala": "organiza isso. E você:",
+          "textoNaTela": "MUSE ORGANIZA",
+          "naTela": "Close direto de Pedro. “Muse” aparece em azul ao lado do rosto e “organiza” entra abaixo em branco.",
+          "codigo": [
+            {
+              "tecnica": "Close com texto ao lado do rosto",
+              "tipo": "lib",
+              "id": "gsap",
+              "comoFazer": "Animar duas linhas em sequência sem cobrir os olhos ou a boca."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Pedro falando em close",
+              "acao": "gravar"
+            },
+            {
+              "descricao": "Tipografia",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Corte para o cenário inicial aos 31,3 s."
+        },
+        {
+          "n": 23,
+          "inicio": 31.29,
+          "fim": 33.83,
+          "quadro": "estudio/videoia/DeZgoKJP__H/quadros/c23.jpg",
+          "original": {
+            "titulo": "Baixe o Muse",
+            "fala": "",
+            "textoNaTela": "“Download Muse from Meta”.",
+            "naTela": "Criador fala à câmera no cenário inicial; marca pequena no canto inferior.",
+            "tecnica": "Talking head final com tipografia grande e marca."
+          },
+          "titulo": "Seus salvos",
+          "fala": "como organiza seus salvos? Conta nos comentários.",
+          "textoNaTela": "COMO VOCÊ ORGANIZA SEUS SALVOS?",
+          "naTela": "Pedro fala à câmera no cenário inicial. A pergunta surge grande à esquerda; @pedroborela.dev aparece pequeno no canto inferior.",
+          "codigo": [
+            {
+              "tecnica": "Talking head final com tipografia grande",
+              "tipo": "efeito",
+              "id": "swiss-grid",
+              "comoFazer": "Revelar a pergunta em duas linhas e manter o quadro final estável para leitura."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Pedro falando à câmera no cenário inicial",
+              "acao": "gravar"
+            },
+            {
+              "descricao": "Pergunta final e handle",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Encerramento aos 33,8 s."
+        }
+      ],
+      "legenda": "mais de 40 pastas de salvos e eu não voltava em nenhuma. Organizar tudo num painel muda o que dá pra aproveitar depois. Como você organiza os seus salvos?",
+      "cta": "Conta nos comentários como você organiza seus salvos.",
+      "precisa": [
+        {
+          "item": "Gravar Pedro nos enquadramentos de câmera, celular e janela",
+          "quem": "voce",
+          "tipo": "gravar",
+          "detalhe": "Incluir planos frontal, perfil, mãos e mesa para cobrir os 23 cortes."
+        },
+        {
+          "item": "Gravar a locução final",
+          "quem": "voce",
+          "tipo": "gravar",
+          "detalhe": "Leitura contínua em 33,8 s, ajustando pausas aos cortes fixos."
+        },
+        {
+          "item": "Criar interface e cartões fictícios",
+          "quem": "claude",
+          "tipo": "criar",
+          "detalhe": "Mensagens, avatar, categorias e painel com dados demonstrativos."
+        },
+        {
+          "item": "Verificar afirmações sobre o Muse",
+          "quem": "claude",
+          "tipo": "verificar",
+          "detalhe": "Confirmar disponibilidade e funções de agente, aprovação, painel e sinalização de salvos antes de publicar."
+        },
+        {
+          "item": "Confirmar autorização de uso da marca",
+          "quem": "voce",
+          "tipo": "verificar",
+          "detalhe": "O roteiro e as sobreposições citam Muse e Meta; confirmar o contexto de uso e eventual identificação publicitária."
+        },
+        {
+          "item": "Montar e revisar os 23 cortes",
+          "quem": "claude",
+          "tipo": "criar",
+          "detalhe": "Preservar os tempos fornecidos, renderizar quadro a quadro e conferir leitura da tipografia no celular."
+        }
+      ],
+      "riscos": [
+        "Muse e Meta são marcas de terceiros; o roteiro depende de confirmação das funcionalidades e da autorização ou contexto adequado para citá-las.",
+        "Não reutilizar os quadros, personagens, cartões, interface ou áudio do anúncio original sem licença. Gravar Pedro e criar visuais próprios.",
+        "As telas e mensagens planejadas são demonstrativas; não apresentá-las como captura real do produto se não corresponderem ao funcionamento verificado.",
+        "O número de mais de 40 pastas deve corresponder à experiência real de Pedro; ajustar o gancho se não corresponder.",
+        "Se houver parceria, aplicar a identificação publicitária exigida pela plataforma e pelo acordo."
+      ],
+      "perguntas": [
+        "Pedro realmente tem mais de 40 pastas de salvos e usou o Muse para organizá-las?",
+        "Há parceria ou autorização para citar Muse e Meta como experiência pessoal?"
+      ],
+      "estilo": "swiss-motion",
+      "trilha": "sem",
+      "sfx": [],
+      "observacao": "",
+      "projeto": "pedroborela",
+      "modelo": "gpt-6-sol",
+      "segundos": 94,
+      "criadoEm": "2026-10-21T23:35:00.617Z",
+      "editadoEm": "2026-10-21T23:37:14.306Z"
+    }
+  ]
+}

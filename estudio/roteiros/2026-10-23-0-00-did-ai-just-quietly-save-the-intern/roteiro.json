@@ -1,0 +1,343 @@
+{
+  "id": "2026-10-23-0-00-did-ai-just-quietly-save-the-intern",
+  "titulo": "A falha de 14 anos no PHP",
+  "ambiente": "pedroborela",
+  "status": "rascunho",
+  "criadoEm": "2026-10-23T04:16:16.224Z",
+  "atualizadoEm": "2026-10-24T00:02:47.091Z",
+  "briefing": {
+    "assunto": "[0:00] Did AI just quietly save the internet?\n[0:03] Yesterday, millions of websites around the world went dark, in what experts are calling\n[0:08] the biggest cybersecurity threat in recent times, even triggering urgent warnings from\n[0:13] cyber security officials in the US, Europe, and UK.\n[0:16] You see, this is PHP, a programming language which runs about 70% of all websites on\n[0:22] the internet.\n[0:23] But yesterday we found out that they discovered two major flaws which could allow hackers\n[0:27] to take control of a website's servers without even needing a password.\n[0:33] And once in, the NSA say hackers would have access to a website's files and customer\n[0:38] information.\n[0:39] Keep in mind, companies like Facebook use PHP.\n[0:41] It's so serious that companies and even government websites were told if they can't\n[0:46] update their systems right away with the latest security patch fixing these flaws,\n[0:50] they need to take their websites down immediately.\n[0:53] And many were forced to do exactly that, including the governments like Belgium, Netherlands,\n[0:58] Finland and Czech Republic.\n[0:59] But here's the craziest part.\n[1:01] One of these flaws has been hiding inside PHP for over 14 years and it was only discovered\n[1:07] before catastrophe because of the use of AI.\n[1:11] Only problem is, the tools that saved us this time are also in the hands of the\n[1:15] hackers that could be used to discover more vulnerabilities in the future.",
+    "formato": "reel",
+    "objetivo": "shares",
+    "publico": "pessoas de tecnologia sem foco em segurança"
+  },
+  "perguntas": [
+    {
+      "campo": "objetivo",
+      "pergunta": "Qual resultado você quer priorizar com este reel?",
+      "padrao": "shares",
+      "opcoes": [
+        "shares",
+        "saves",
+        "comments",
+        "follows"
+      ]
+    },
+    {
+      "campo": "publico",
+      "pergunta": "Para quem você quer explicar esse assunto?",
+      "padrao": "pessoas de tecnologia sem foco em segurança",
+      "opcoes": [
+        "público geral",
+        "devs iniciantes",
+        "pessoas de tecnologia sem foco em segurança",
+        "clientes de sites"
+      ]
+    }
+  ],
+  "ganchos": [
+    {
+      "texto": "Texto na tela: “Um site pode ser invadido sem senha?” Fala: “Duas falhas no PHP levantaram essa possibilidade.”",
+      "formula": "IG9",
+      "porque": "A pergunta traduz o risco técnico para quem trabalha com sites e abre espaço para explicar o caso sem exagerar o alcance.",
+      "objetivo": "shares"
+    },
+    {
+      "texto": "Texto na tela: “A falha ficou escondida por 14 anos.” Fala: “E uma ferramenta de IA ajudou a encontrá-la.”",
+      "formula": "IG9",
+      "porque": "O contraste entre o tempo oculto e a descoberta recente cria curiosidade e dá ao público de tecnologia um fato para compartilhar.",
+      "objetivo": "shares"
+    },
+    {
+      "texto": "Texto na tela: “Quando atualizar um site vira urgente?” Fala: “Quando uma falha pode dar acesso ao servidor sem senha.”",
+      "formula": "IG9",
+      "porque": "Liga uma decisão comum de manutenção a uma consequência concreta que vale mandar para quem cuida de sites.",
+      "objetivo": "shares"
+    }
+  ],
+  "ganchoEscolhido": 1,
+  "blocos": [
+    {
+      "fala": "A falha ficou escondida por 14 anos. E uma ferramenta de IA ajudou a encontrá-la.",
+      "naTela": "Texto grande: “A falha ficou escondida por 14 anos.” Contador 2012 → 2026 correndo ao fundo.",
+      "seg": 4
+    },
+    {
+      "fala": "Isso foi no PHP, a linguagem por trás de cerca de 70% dos sites da internet.",
+      "naTela": "Grade de milhares de pequenos quadrados de sites; 70% deles acendem, com a legenda “PHP ≈ 70% dos sites”.",
+      "seg": 5
+    },
+    {
+      "fala": "Foram achadas duas falhas graves. Com elas, um invasor poderia tomar o controle do servidor sem precisar de senha.",
+      "naTela": "Um cadeado aberto sobre um servidor, com a legenda “sem senha”.",
+      "seg": 6
+    },
+    {
+      "fala": "Governos como Bélgica, Holanda, Finlândia e República Tcheca tiveram que tirar sites do ar até atualizar.",
+      "naTela": "Quatro bandeiras em fila; um site após o outro muda para “offline”.",
+      "seg": 6
+    },
+    {
+      "fala": "Uma delas estava lá havia mais de 14 anos. Só foi achada antes do desastre porque alguém usou IA para procurar.",
+      "naTela": "Linha do tempo de 14 anos; no fim, uma lupa marcada “IA” aponta para a falha.",
+      "seg": 6
+    },
+    {
+      "fala": "O problema é que essa mesma ferramenta também está na mão de quem quer atacar.",
+      "naTela": "A lupa “IA” se divide em duas: uma azul (defesa) e uma vermelha (ataque).",
+      "seg": 4
+    },
+    {
+      "fala": "Manda pra alguém que mexe com site e ainda acha que segurança é problema dos outros.",
+      "naTela": "Texto final: “Manda pra quem mexe com site” com @pedroborela.dev embaixo.",
+      "seg": 4
+    }
+  ],
+  "slides": [],
+  "legenda": "uma falha ficou 14 anos escondida no PHP, e uma IA ajudou a achar.\n\nO PHP roda cerca de 70% dos sites da internet. Foram descobertas duas falhas graves: com elas, um invasor poderia tomar o controle do servidor sem senha.\n\nGovernos como Bélgica, Holanda, Finlândia e República Tcheca tiveram que tirar sites do ar até atualizar.\n\nO que me chamou atenção: a ferramenta que ajudou a achar a falha também está na mão de quem ataca.\n\nManda pra alguém que mexe com site e ainda acha que segurança é problema dos outros.",
+  "cta": "Manda pra alguém que mexe com site e acha que segurança é problema dos outros.",
+  "hashtags": [
+    {
+      "tag": "#php",
+      "tamanho": "medio"
+    },
+    {
+      "tag": "#segurancadainformacao",
+      "tamanho": "medio"
+    },
+    {
+      "tag": "#vulnerabilidade",
+      "tamanho": "nicho"
+    },
+    {
+      "tag": "#desenvolvimentoweb",
+      "tamanho": "medio"
+    },
+    {
+      "tag": "#tecnologia",
+      "tamanho": "amplo"
+    }
+  ],
+  "auditoria": {
+    "correcoes": [
+      {
+        "antes": "legenda com \\n\\n literais entre os parágrafos",
+        "depois": "quebras de linha reais (linha em branco) entre os parágrafos",
+        "regra": "Formato Instagram: os \\n escapados apareceriam como texto na legenda; one-idea-per-line é o layout nativo"
+      },
+      {
+        "antes": "E uma das falhas estava lá havia mais de 14 anos. Foi achada antes do desastre porque alguém usou IA para procurar.",
+        "depois": "Uma delas estava lá havia mais de 14 anos. Só foi achada antes do desastre porque alguém usou IA para procurar.",
+        "regra": "Redundância com o gancho: encurta o início e prende a IA ao 'só' (fiel à fonte), sem repetir a frase de abertura"
+      },
+      {
+        "antes": "Legenda: \"...e acha que segurança é problema dos outros.\" (reel diz \"ainda acha\")",
+        "depois": "Legenda: \"...e ainda acha que segurança é problema dos outros.\"",
+        "regra": "Um CTA só, igual no vídeo e na legenda"
+      }
+    ],
+    "nota": 8.5
+  },
+  "conversa": [
+    {
+      "quem": "ia",
+      "texto": "Pedro, vou tratar como um reel educativo de cerca de 30 segundos. Me diz só o objetivo e o público para eu acertar o ângulo.",
+      "etapa": "briefing",
+      "em": "2026-10-23T04:16:24.534Z"
+    },
+    {
+      "quem": "ia",
+      "texto": "Pedro, eu iria de gancho 3: ele aproxima a notícia da rotina de quem mantém sites. Antes de publicar, vale confirmar os detalhes do caso e as versões afetadas.",
+      "etapa": "ganchos",
+      "em": "2026-10-23T04:16:41.712Z"
+    },
+    {
+      "quem": "ia",
+      "texto": "Roteiro pronto, uns 35 s no total, então dá para cortar um pouco da fala. Usei só o que está no briefing, sem número ou fato inventado. Coloquei a data 2012 só como contador visual dos 14 anos, então confira ou troque por \"14 anos\". Confirme também a notícia numa fonte antes de postar.",
+      "etapa": "roteiro",
+      "em": "2026-10-24T00:02:25.591Z"
+    },
+    {
+      "quem": "ia",
+      "texto": "Pedro, o roteiro já estava limpo: zero travessão, nenhum \"não é X, é Y\", sem ponte de revelação, sem fecho morto, CTA único de share (sem promessa de DM) e 5 hashtags. Fiz só 3 ajustes: os \\n literais da legenda viraram quebra de linha real, tirei a repetição do \"14 anos\" no bloco 5 e alinhei o CTA da legenda com o do vídeo. Nota 8,5. Se quiser subir, dá pra pôr um número seu na legenda (ex.: quantos sites você já mexeu com PHP), mas só se for real.",
+      "etapa": "auditoria",
+      "em": "2026-10-24T00:02:47.091Z"
+    }
+  ],
+  "contexto": null,
+  "rev": 7,
+  "briefingOk": true,
+  "versoes": [
+    {
+      "em": "2026-10-24T00:02:25.591Z",
+      "antesDe": "roteiro",
+      "titulo": "[0:00] Did AI just quietly save the internet?\n[0:03] Yesterday, millions of websites aroun",
+      "perguntas": [
+        {
+          "campo": "objetivo",
+          "pergunta": "Qual resultado você quer priorizar com este reel?",
+          "padrao": "shares",
+          "opcoes": [
+            "shares",
+            "saves",
+            "comments",
+            "follows"
+          ]
+        },
+        {
+          "campo": "publico",
+          "pergunta": "Para quem você quer explicar esse assunto?",
+          "padrao": "pessoas de tecnologia sem foco em segurança",
+          "opcoes": [
+            "público geral",
+            "devs iniciantes",
+            "pessoas de tecnologia sem foco em segurança",
+            "clientes de sites"
+          ]
+        }
+      ],
+      "briefingOk": true,
+      "ganchos": [
+        {
+          "texto": "Texto na tela: “Um site pode ser invadido sem senha?” Fala: “Duas falhas no PHP levantaram essa possibilidade.”",
+          "formula": "IG9",
+          "porque": "A pergunta traduz o risco técnico para quem trabalha com sites e abre espaço para explicar o caso sem exagerar o alcance.",
+          "objetivo": "shares"
+        },
+        {
+          "texto": "Texto na tela: “A falha ficou escondida por 14 anos.” Fala: “E uma ferramenta de IA ajudou a encontrá-la.”",
+          "formula": "IG9",
+          "porque": "O contraste entre o tempo oculto e a descoberta recente cria curiosidade e dá ao público de tecnologia um fato para compartilhar.",
+          "objetivo": "shares"
+        },
+        {
+          "texto": "Texto na tela: “Quando atualizar um site vira urgente?” Fala: “Quando uma falha pode dar acesso ao servidor sem senha.”",
+          "formula": "IG9",
+          "porque": "Liga uma decisão comum de manutenção a uma consequência concreta que vale mandar para quem cuida de sites.",
+          "objetivo": "shares"
+        }
+      ],
+      "ganchoEscolhido": 1,
+      "blocos": [],
+      "slides": [],
+      "legenda": "",
+      "cta": "",
+      "hashtags": [],
+      "auditoria": null
+    },
+    {
+      "em": "2026-10-24T00:02:47.091Z",
+      "antesDe": "auditoria",
+      "titulo": "A falha de 14 anos no PHP",
+      "perguntas": [
+        {
+          "campo": "objetivo",
+          "pergunta": "Qual resultado você quer priorizar com este reel?",
+          "padrao": "shares",
+          "opcoes": [
+            "shares",
+            "saves",
+            "comments",
+            "follows"
+          ]
+        },
+        {
+          "campo": "publico",
+          "pergunta": "Para quem você quer explicar esse assunto?",
+          "padrao": "pessoas de tecnologia sem foco em segurança",
+          "opcoes": [
+            "público geral",
+            "devs iniciantes",
+            "pessoas de tecnologia sem foco em segurança",
+            "clientes de sites"
+          ]
+        }
+      ],
+      "briefingOk": true,
+      "ganchos": [
+        {
+          "texto": "Texto na tela: “Um site pode ser invadido sem senha?” Fala: “Duas falhas no PHP levantaram essa possibilidade.”",
+          "formula": "IG9",
+          "porque": "A pergunta traduz o risco técnico para quem trabalha com sites e abre espaço para explicar o caso sem exagerar o alcance.",
+          "objetivo": "shares"
+        },
+        {
+          "texto": "Texto na tela: “A falha ficou escondida por 14 anos.” Fala: “E uma ferramenta de IA ajudou a encontrá-la.”",
+          "formula": "IG9",
+          "porque": "O contraste entre o tempo oculto e a descoberta recente cria curiosidade e dá ao público de tecnologia um fato para compartilhar.",
+          "objetivo": "shares"
+        },
+        {
+          "texto": "Texto na tela: “Quando atualizar um site vira urgente?” Fala: “Quando uma falha pode dar acesso ao servidor sem senha.”",
+          "formula": "IG9",
+          "porque": "Liga uma decisão comum de manutenção a uma consequência concreta que vale mandar para quem cuida de sites.",
+          "objetivo": "shares"
+        }
+      ],
+      "ganchoEscolhido": 1,
+      "blocos": [
+        {
+          "fala": "A falha ficou escondida por 14 anos. E uma ferramenta de IA ajudou a encontrá-la.",
+          "naTela": "Texto grande: “A falha ficou escondida por 14 anos.” Contador 2012 → 2026 correndo ao fundo.",
+          "seg": 4
+        },
+        {
+          "fala": "Isso foi no PHP, a linguagem por trás de cerca de 70% dos sites da internet.",
+          "naTela": "Grade de milhares de pequenos quadrados de sites; 70% deles acendem, com a legenda “PHP ≈ 70% dos sites”.",
+          "seg": 5
+        },
+        {
+          "fala": "Foram achadas duas falhas graves. Com elas, um invasor poderia tomar o controle do servidor sem precisar de senha.",
+          "naTela": "Um cadeado aberto sobre um servidor, com a legenda “sem senha”.",
+          "seg": 6
+        },
+        {
+          "fala": "Governos como Bélgica, Holanda, Finlândia e República Tcheca tiveram que tirar sites do ar até atualizar.",
+          "naTela": "Quatro bandeiras em fila; um site após o outro muda para “offline”.",
+          "seg": 6
+        },
+        {
+          "fala": "E uma das falhas estava lá havia mais de 14 anos. Foi achada antes do desastre porque alguém usou IA para procurar.",
+          "naTela": "Linha do tempo de 14 anos; no fim, uma lupa marcada “IA” aponta para a falha.",
+          "seg": 6
+        },
+        {
+          "fala": "O problema é que essa mesma ferramenta também está na mão de quem quer atacar.",
+          "naTela": "A lupa “IA” se divide em duas: uma azul (defesa) e uma vermelha (ataque).",
+          "seg": 4
+        },
+        {
+          "fala": "Manda pra alguém que mexe com site e ainda acha que segurança é problema dos outros.",
+          "naTela": "Texto final: “Manda pra quem mexe com site” com @pedroborela.dev embaixo.",
+          "seg": 4
+        }
+      ],
+      "slides": [],
+      "legenda": "uma falha ficou 14 anos escondida no PHP, e uma IA ajudou a achar.\\n\\nO PHP roda cerca de 70% dos sites da internet. Foram descobertas duas falhas graves: com elas, um invasor poderia tomar o controle do servidor sem senha.\\n\\nGovernos como Bélgica, Holanda, Finlândia e República Tcheca tiveram que tirar sites do ar até atualizar.\\n\\nO que me chamou atenção: a ferramenta que ajudou a achar a falha também está na mão de quem ataca.\\n\\nManda pra alguém que mexe com site e acha que segurança é problema dos outros.",
+      "cta": "Manda pra alguém que mexe com site e acha que segurança é problema dos outros.",
+      "hashtags": [
+        {
+          "tag": "#php",
+          "tamanho": "medio"
+        },
+        {
+          "tag": "#segurancadainformacao",
+          "tamanho": "medio"
+        },
+        {
+          "tag": "#vulnerabilidade",
+          "tamanho": "nicho"
+        },
+        {
+          "tag": "#desenvolvimentoweb",
+          "tamanho": "medio"
+        },
+        {
+          "tag": "#tecnologia",
+          "tamanho": "amplo"
+        }
+      ],
+      "auditoria": null
+    }
+  ]
+}

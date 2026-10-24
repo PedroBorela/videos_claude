@@ -1,0 +1,274 @@
+{
+  "versao": 1,
+  "formato": "carrossel",
+  "id": "DeAIV5qmTMK",
+  "projeto": "pedroborela",
+  "fonte": {
+    "id": "DeAIV5qmTMK",
+    "tipo": "referencia",
+    "formato": "carrossel",
+    "url": "https://www.instagram.com/p/DeAIV5qmTMK/",
+    "titulo": "Comment “Finder” and I’ll sent you the waitlist link",
+    "legenda": "Comment “Finder” and I’ll sent you the waitlist link",
+    "data": "2026-10-02",
+    "curtidas": 2368,
+    "comentarios": 617,
+    "vezesMediana": null,
+    "dono": "sam.gaudet",
+    "hashtags": []
+  },
+  "slides": [
+    {
+      "n": 1,
+      "tipo": "imagem",
+      "alt": "Photo by SAM GAUDET † on October 02, 2026.",
+      "arquivo": "estudio/videoia/DeAIV5qmTMK/slides/s01.jpg",
+      "papel": "gancho",
+      "titulo": "80 hooks",
+      "texto": "80 Hooks That Stop\nThe Scroll →\ntopicfinder.ai",
+      "layout": "Título enorme em duas linhas na metade inferior, alinhado à esquerda; assinatura pequena no rodapé.",
+      "visual": "Fundo branco, texto preto, retângulo azul claro atrás de “80”, sublinhado ciano em “Hooks” e seta para a direita.",
+      "funcao": "Promete uma quantidade concreta de modelos e indica que há conteúdo adiante.",
+      "palavras": 8,
+      "densidade": "baixa"
+    },
+    {
+      "n": 2,
+      "tipo": "imagem",
+      "alt": "Photo by SAM GAUDET † on October 02, 2026.",
+      "arquivo": "estudio/videoia/DeAIV5qmTMK/slides/s02.jpg",
+      "papel": "desenvolvimento",
+      "titulo": "Contrarian Hooks",
+      "texto": "Contrarian Hooks\n1. [Topic] isn't dead. It's just misunderstood.\n2. [Common advice] is the worst advice in [niche] right now.\n3. Never, ever, ever [common action].\n4. You don't have a [problem] problem. You have a [real problem] problem.\n5. [Popular thing] is telling you what you want to hear.\n6. Doing more [action] won't fix your [problem].\n7. [Popular method] is overrated. [Underrated method] is where the results are.\n8. Everyone's chasing [goal]. That's exactly why you shouldn't.\n9. [Belief] is a lie [niche] keeps telling itself.\n10. Forget [common goal]. Aim for [better goal].\ntopicfinder.ai",
+      "layout": "Título grande no alto, sublinhado ciano; lista de dez itens em uma coluna, números ciano à esquerda e frases pretas à direita; assinatura no rodapé.",
+      "visual": "Troca a capa espaçosa por uma página de consulta textual; estabelece o modelo visual repetido até o slide 9.",
+      "funcao": "Entrega a primeira categoria e demonstra que os 80 hooks são frases preenchíveis.",
+      "palavras": 105,
+      "densidade": "alta"
+    },
+    {
+      "n": 3,
+      "tipo": "imagem",
+      "alt": "Photo by SAM GAUDET † on October 02, 2026.",
+      "arquivo": "estudio/videoia/DeAIV5qmTMK/slides/s03.jpg",
+      "papel": "desenvolvimento",
+      "titulo": "Curiosity Gap Hooks",
+      "texto": "Curiosity Gap Hooks\n1. Don't say [common phrase]. Say [better phrase].\n2. [Average people] [action]. [Top performers] [better action].\n3. [Unlikely group] are better at [result] than [expected group].\n4. There's a reason [successful people] never [common action].\n5. The [thing] you ignore is why [problem] keeps happening.\n6. Why do [beginners] sometimes beat [experts] at [skill]?\n7. Every [top performer] in [niche] does this one thing first.\n8. This is the [topic] iceberg. The real answers are at the bottom.\n9. Let me tell you a secret nobody in [niche] talks about.\n10. What's the [name] rule? It solves [problem].\ntopicfinder.ai",
+      "layout": "Mesmo grid do slide 2: título sublinhado, dez frases numeradas e assinatura inferior.",
+      "visual": "A categoria muda; permanecem fundo branco, preto e ciano, alinhamentos e espaçamentos.",
+      "funcao": "Amplia o repertório com aberturas que insinuam uma resposta ainda não revelada.",
+      "palavras": 106,
+      "densidade": "alta"
+    },
+    {
+      "n": 4,
+      "tipo": "imagem",
+      "alt": "Photo by SAM GAUDET † on October 02, 2026.",
+      "arquivo": "estudio/videoia/DeAIV5qmTMK/slides/s04.jpg",
+      "papel": "desenvolvimento",
+      "titulo": "Story Lead-In Hooks",
+      "texto": "Story Lead-In Hooks\n1. Not proud of it, but man enough to say it: [mistake].\n2. I thought I'd be at [goal] by now.\n3. I asked [person] what they'd do about [problem]. Their answer surprised me.\n4. I almost quit [thing] right before it worked.\n5. I did [action] every day for [time]. Here's what happened.\n6. The worst [decision] I ever made taught me [lesson].\n7. I got [result] without [thing everyone says you need].\n8. Someone told me [criticism]. Here's what I did with it.\n9. If I started [goal] from zero tomorrow, this is exactly what I'd do.\n10. I spent [time] doing [method] wrong so you don't have to.\ntopicfinder.ai",
+      "layout": "Título grande sublinhado acima de lista numerada em uma coluna; assinatura pequena no canto inferior esquerdo.",
+      "visual": "Mesma composição dos slides 2 e 3, com nova categoria.",
+      "funcao": "Introduz modelos de relato pessoal e mantém a contagem acumulada em 30 exemplos.",
+      "palavras": 123,
+      "densidade": "alta"
+    },
+    {
+      "n": 5,
+      "tipo": "imagem",
+      "alt": "Photo by SAM GAUDET † on October 02, 2026.",
+      "arquivo": "estudio/videoia/DeAIV5qmTMK/slides/s05.jpg",
+      "papel": "desenvolvimento",
+      "titulo": "Labeling Hooks",
+      "texto": "Labeling Hooks\n1. If you want [result], you're going to have to [contrarian action].\n2. If you're not getting [result], you're probably missing this one thing.\n3. If you [behavior], you're [label].\n4. If you've tried [method] and it didn't work, check [overlooked step].\n5. If you're still [habit], this is your sign to [action].\n6. If you're [audience] and you want [result], listen closely.\n7. If [problem] keeps happening, look at [overlooked cause].\n8. If you need [thing] before you [action], you're [label].\n9. If [warning sign] sounds familiar, you're [label].\n10. If you can't explain [topic] simply, you don't understand it yet.\ntopicfinder.ai",
+      "layout": "Título sublinhado no alto; dez entradas com números ciano e texto preto; assinatura no rodapé.",
+      "visual": "Continuidade quase integral do template, alterando apenas título e frases.",
+      "funcao": "Oferece hooks que fazem o leitor reconhecer seu comportamento ou sua situação.",
+      "palavras": 118,
+      "densidade": "alta"
+    },
+    {
+      "n": 6,
+      "tipo": "imagem",
+      "alt": "Photo by SAM GAUDET † on October 02, 2026.",
+      "arquivo": "estudio/videoia/DeAIV5qmTMK/slides/s06.jpg",
+      "papel": "desenvolvimento",
+      "titulo": "Signaling Hooks",
+      "texto": "Signaling Hooks\n1. If you know what [niche term] means, this one's for you.\n2. You know that feeling when [frustrating moment]?\n3. You're not [bad label]. You just don't know how to [action].\n4. \"[Common excuse].\" No. [Real reason].\n5. Every [role] has a [thing] they're scared to [action].\n6. If [problem] makes your stomach drop, keep watching.\n7. This is for the [audience] who's tired of [problem].\n8. [Niche] people, you already know [shared pain].\n9. If you've ever [specific mistake], this is the fix.\n10. The moment your [thing] [fails] is exactly when you need this.\ntopicfinder.ai",
+      "layout": "Título, linha ciano, lista de dez itens e assinatura nas mesmas posições gerais.",
+      "visual": "Nenhuma mudança estrutural: a repetição torna a categoria reconhecível de imediato.",
+      "funcao": "Apresenta frases que chamam um público específico por experiências e dores compartilhadas.",
+      "palavras": 107,
+      "densidade": "alta"
+    },
+    {
+      "n": 7,
+      "tipo": "imagem",
+      "alt": "Photo by SAM GAUDET † on October 02, 2026.",
+      "arquivo": "estudio/videoia/DeAIV5qmTMK/slides/s07.jpg",
+      "papel": "desenvolvimento",
+      "titulo": "Framework Hooks",
+      "texto": "Framework Hooks\n1. The [name] rule keeps your [team] from [problem].\n2. [Number] things decide every [topic]: [list].\n3. Run the [name] test before you [action].\n4. The [number]-step [method] I use for [result].\n5. Everything in [topic] comes down to [principle].\n6. [Step one], [step two], [step three]. That's how you [action].\n7. Good, better, best: [number] ways to [action].\n8. The old way vs the new way to [action].\n9. Run every [decision] through these [number] questions.\n10. One rule for [topic]: [rule].\ntopicfinder.ai",
+      "layout": "Mesmo cabeçalho com sublinhado ciano e lista numerada em coluna única.",
+      "visual": "Segue a sequência de páginas brancas; o título identifica a nova família de exemplos.",
+      "funcao": "Entrega estruturas de regra, teste e passos que o leitor pode adaptar ao próprio tema.",
+      "palavras": 89,
+      "densidade": "alta"
+    },
+    {
+      "n": 8,
+      "tipo": "imagem",
+      "alt": "Photo by SAM GAUDET † on October 02, 2026.",
+      "arquivo": "estudio/videoia/DeAIV5qmTMK/slides/s08.jpg",
+      "papel": "desenvolvimento",
+      "titulo": "Authority Hooks",
+      "texto": "Authority Hooks\n1. I've helped [person] get [result]. Here's what actually worked.\n2. After [time] in [niche], this is the one thing I'd keep.\n3. I've studied [number] [examples]. The best ones share [pattern].\n4. [Famous person] does [action] every [time]. Here's why.\n5. [Expert] told me one thing that changed how I [action].\n6. The best [role] in [niche] all [action]. Here's why.\n7. [Company] spent [amount] learning this lesson.\n8. I asked [expert] how they [action]. The answer: [surprise].\n9. [Number] [people] in [niche] you should be studying.\n10. Here's what [top performers] know about [topic] that you don't.\ntopicfinder.ai",
+      "layout": "Título grande, sublinhado, dez entradas numeradas; marca discreta no rodapé.",
+      "visual": "Mantém o template e desloca o tema para experiência, especialistas e provas de autoridade.",
+      "funcao": "Acrescenta dez modelos baseados em credibilidade, levando o total entregue a 70.",
+      "palavras": 111,
+      "densidade": "alta"
+    },
+    {
+      "n": 9,
+      "tipo": "imagem",
+      "alt": "Photo by SAM GAUDET † on October 02, 2026.",
+      "arquivo": "estudio/videoia/DeAIV5qmTMK/slides/s09.jpg",
+      "papel": "payoff",
+      "titulo": "Stakes Hooks",
+      "texto": "Stakes Hooks\n1. You're one [mistake] away from losing [result].\n2. Don't [big decision] until you can answer these questions.\n3. Here's how to absolutely ruin your [thing].\n4. Never [risky action]. Here's why.\n5. [Thing] is changing. The [audience] who adapt win.\n6. Every [time] you [delay], [consequence].\n7. Skip [step] and [consequence].\n8. The [thing] you never changed is costing you [result].\n9. [Thing] is the one thing you can't get wrong in [niche].\n10. Ignore [warning sign] and you'll pay for it in [cost].\ntopicfinder.ai",
+      "layout": "Última página no padrão de título sublinhado e dez modelos numerados.",
+      "visual": "Conclui a série visual repetida dos slides 2 a 9; a mudança é a categoria.",
+      "funcao": "Entrega os dez exemplos finais e cumpre a promessa de 80 hooks feita no slide 1.",
+      "palavras": 95,
+      "densidade": "alta"
+    },
+    {
+      "n": 10,
+      "tipo": "imagem",
+      "alt": "Photo by SAM GAUDET † on October 02, 2026.",
+      "arquivo": "estudio/videoia/DeAIV5qmTMK/slides/s10.jpg",
+      "papel": "cta",
+      "titulo": "AI escreve para você",
+      "texto": "You can clean these up\nyourself.\nOr let AI write banger\nhooks for you.\nComment “FINDER” and I’ll send you the waitlist link.\ntopicfinder.ai",
+      "layout": "Sai da lista: bloco de texto grande na região central, duas frases em pesos visuais distintos, CTA menor abaixo e assinatura no rodapé.",
+      "visual": "Fundo branco permanece; primeira frase preta, segunda cinza, “FINDER” em negrito sobre realce azul claro. A quebra de padrão sinaliza encerramento.",
+      "funcao": "Converte a utilidade dos modelos em interesse pelo produto e pede um comentário com palavra-chave.",
+      "palavras": 26,
+      "densidade": "media"
+    }
+  ],
+  "metricas": {
+    "slides": 10,
+    "videos": 0,
+    "palavras": 888,
+    "palavrasPorSlide": 89,
+    "slideMaisDenso": 4,
+    "semTexto": 0,
+    "legendaPalavras": 10,
+    "hashtags": 0
+  },
+  "ia": {
+    "resumo": "O carrossel entrega 80 modelos de abertura para conteúdo, organizados em oito categorias de dez exemplos. A promessa numérica do slide 1 incentiva a percorrer as listas até o slide 9; o slide 10 converte o material em convite para a lista de espera da ferramenta.",
+    "formato": "lista numerada por categorias, com CTA de produto no fechamento",
+    "arco": [
+      {
+        "parte": "gancho e promessa",
+        "de": 1,
+        "ate": 1,
+        "oQueFaz": "Anuncia 80 hooks e usa a seta para induzir o primeiro arraste."
+      },
+      {
+        "parte": "biblioteca de modelos",
+        "de": 2,
+        "ate": 8,
+        "oQueFaz": "Entrega sete categorias de dez frases preenchíveis, mantendo um formato fácil de consultar."
+      },
+      {
+        "parte": "fechamento da promessa",
+        "de": 9,
+        "ate": 9,
+        "oQueFaz": "Completa a oitava categoria e o total anunciado de 80 exemplos."
+      },
+      {
+        "parte": "conversão",
+        "de": 10,
+        "ate": 10,
+        "oQueFaz": "Apresenta a alternativa de gerar hooks com IA e pede o comentário “FINDER”."
+      }
+    ],
+    "progressao": {
+      "leitura": "Capa limpa → oito páginas de listas no mesmo grid → CTA tipográfico sem lista.",
+      "observacoes": [
+        "Nos slides 2 a 9, mudam título e dez exemplos; posição do título, sublinhado ciano, números azuis e assinatura se repetem.",
+        "O slide 1 concentra o texto em uma frase enorme e deixa muito espaço vazio.",
+        "O slide 10 quebra a sequência de listas, amplia novamente a tipografia e destaca a palavra de comentário."
+      ]
+    },
+    "densidade": {
+      "leitura": "O slide 1 tem cerca de 9 palavras; os slides 2 a 9 concentram aproximadamente 90 a 115 palavras cada, divididas em dez itens; o slide 10 volta a cerca de 30 palavras. A numeração e as linhas curtas tornam as páginas densas consultáveis por varredura.",
+      "observacoes": [
+        "Cada slide de conteúdo entrega exatamente dez modelos, criando uma unidade previsível de leitura.",
+        "Os colchetes tornam os exemplos reutilizáveis, mas também aumentam a carga visual de cada linha.",
+        "A capa e o CTA têm muito mais respiro que as oito páginas centrais."
+      ]
+    },
+    "design": {
+      "paleta": "Branco predominante, preto nos textos, ciano nos números e sublinhados, azul claro em realces e cinza no texto secundário.",
+      "tipografia": "Sans-serif de títulos muito grandes e pesados; corpo menor, regular e legível; hierarquia sustentada por tamanho, peso e cor.",
+      "consistencia": "Mesmo fundo, alinhamento à esquerda, acento ciano e assinatura “topicfinder.ai” no rodapé dos dez slides."
+    },
+    "gancho": {
+      "slide": 1,
+      "texto": "80 Hooks That Stop\nThe Scroll →",
+      "formula": "número concreto + promessa de resultado",
+      "porQueFunciona": "Quantifica o valor antes do arraste, nomeia uma dor de criadores de conteúdo e aponta visualmente para a continuação."
+    },
+    "loop": {
+      "abertura": "Quais são os 80 hooks que podem interromper a rolagem?",
+      "fechaEm": 9,
+      "comoSegura": "Distribui a resposta em oito categorias de dez exemplos; cada página cumpre uma parte da promessa e antecipa outra família de hooks."
+    },
+    "cta": {
+      "texto": "Comment “FINDER” and I’ll send you the waitlist link.",
+      "slide": 10,
+      "tipo": "comentar palavra-chave para receber link da lista de espera",
+      "efeito": "Transforma a consulta gratuita aos modelos em comentário e potencial entrada no funil do produto."
+    },
+    "legenda": {
+      "papel": "Repete apenas o CTA do slide 10, sem acrescentar exemplos ou explicação.",
+      "gancho": "Não há gancho próprio; a legenda começa diretamente pelo pedido de comentário.",
+      "cta": "Comment “Finder” and I’ll sent you the waitlist link"
+    },
+    "padroes": [
+      {
+        "padrao": "Promessa numérica na capa",
+        "comoAplicar": "Anunciar uma quantidade verificável de recursos e entregar exatamente essa quantidade ao longo do carrossel."
+      },
+      {
+        "padrao": "Categorias com quota fixa",
+        "comoAplicar": "Dividir um repertório amplo em grupos de dez ou outro número constante por slide."
+      },
+      {
+        "padrao": "Modelo preenchível",
+        "comoAplicar": "Escrever frases ou estruturas com campos entre colchetes para o leitor adaptar ao seu contexto."
+      },
+      {
+        "padrao": "Template visual estável",
+        "comoAplicar": "Manter grid, hierarquia e cor nas páginas de conteúdo; trocar apenas categoria e exemplos."
+      },
+      {
+        "padrao": "Quebra visual no CTA",
+        "comoAplicar": "Depois das listas, usar uma página com menos texto e tipografia maior para marcar a passagem da entrega ao convite."
+      },
+      {
+        "padrao": "Conteúdo útil ligado ao produto",
+        "comoAplicar": "Entregar exemplos executáveis e encerrar oferecendo uma ferramenta que ajuda a produzir versões próprias."
+      }
+    ]
+  },
+  "modelo": "gpt-6-sol",
+  "segundosIA": 43,
+  "criadoEm": "2026-10-23T23:00:14.951Z"
+}

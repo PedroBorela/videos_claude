@@ -1,0 +1,345 @@
+﻿[
+    {
+        "w":  "As",
+        "x":  26,
+        "y":  15,
+        "width":  51,
+        "height":  35
+    },
+    {
+        "w":  "vulnerabilidades",
+        "x":  88,
+        "y":  13,
+        "width":  354,
+        "height":  37
+    },
+    {
+        "w":  "funcionam",
+        "x":  455,
+        "y":  13,
+        "width":  228,
+        "height":  37
+    },
+    {
+        "w":  "corrompendo",
+        "x":  696,
+        "y":  13,
+        "width":  286,
+        "height":  46
+    },
+    {
+        "w":  "a",
+        "x":  994,
+        "y":  23,
+        "width":  23,
+        "height":  27
+    },
+    {
+        "w":  "memória",
+        "x":  1028,
+        "y":  13,
+        "width":  189,
+        "height":  37
+    },
+    {
+        "w":  "de",
+        "x":  1229,
+        "y":  13,
+        "width":  51,
+        "height":  37
+    },
+    {
+        "w":  "um",
+        "x":  1291,
+        "y":  23,
+        "width":  69,
+        "height":  27
+    },
+    {
+        "w":  "site",
+        "x":  1373,
+        "y":  14,
+        "width":  73,
+        "height":  36
+    },
+    {
+        "w":  "por",
+        "x":  1458,
+        "y":  23,
+        "width":  71,
+        "height":  37
+    },
+    {
+        "w":  "meio",
+        "x":  1540,
+        "y":  14,
+        "width":  105,
+        "height":  36
+    },
+    {
+        "w":  "de",
+        "x":  26,
+        "y":  76,
+        "width":  51,
+        "height":  37
+    },
+    {
+        "w":  "uma",
+        "x":  88,
+        "y":  86,
+        "width":  94,
+        "height":  27
+    },
+    {
+        "w":  "solicitação",
+        "x":  194,
+        "y":  76,
+        "width":  224,
+        "height":  47
+    },
+    {
+        "w":  "que",
+        "x":  430,
+        "y":  87,
+        "width":  77,
+        "height":  36
+    },
+    {
+        "w":  "pode",
+        "x":  519,
+        "y":  75,
+        "width":  104,
+        "height":  48
+    },
+    {
+        "w":  "ser",
+        "x":  635,
+        "y":  86,
+        "width":  63,
+        "height":  27
+    },
+    {
+        "w":  "usada",
+        "x":  708,
+        "y":  76,
+        "width":  125,
+        "height":  37
+    },
+    {
+        "w":  "para",
+        "x":  844,
+        "y":  87,
+        "width":  92,
+        "height":  36
+    },
+    {
+        "w":  "lançar",
+        "x":  947,
+        "y":  75,
+        "width":  131,
+        "height":  48
+    },
+    {
+        "w":  "um",
+        "x":  1088,
+        "y":  87,
+        "width":  70,
+        "height":  26
+    },
+    {
+        "w":  "ataque",
+        "x":  1169,
+        "y":  82,
+        "width":  143,
+        "height":  41
+    },
+    {
+        "w":  "e",
+        "x":  1324,
+        "y":  87,
+        "width":  22,
+        "height":  26
+    },
+    {
+        "w":  "poderia",
+        "x":  1358,
+        "y":  75,
+        "width":  162,
+        "height":  48
+    },
+    {
+        "w":  "\"fornecer",
+        "x":  27,
+        "y":  136,
+        "width":  195,
+        "height":  38
+    },
+    {
+        "w":  "um",
+        "x":  233,
+        "y":  148,
+        "width":  70,
+        "height":  26
+    },
+    {
+        "w":  "caminho",
+        "x":  315,
+        "y":  137,
+        "width":  184,
+        "height":  37
+    },
+    {
+        "w":  "direto",
+        "x":  512,
+        "y":  137,
+        "width":  124,
+        "height":  37
+    },
+    {
+        "w":  "para",
+        "x":  648,
+        "y":  148,
+        "width":  92,
+        "height":  36
+    },
+    {
+        "w":  "o",
+        "x":  751,
+        "y":  148,
+        "width":  26,
+        "height":  26
+    },
+    {
+        "w":  "sistema",
+        "x":  788,
+        "y":  138,
+        "width":  162,
+        "height":  36
+    },
+    {
+        "w":  "de",
+        "x":  961,
+        "y":  136,
+        "width":  50,
+        "height":  38
+    },
+    {
+        "w":  "arquivos",
+        "x":  1024,
+        "y":  138,
+        "width":  180,
+        "height":  46
+    },
+    {
+        "w":  "ou",
+        "x":  1217,
+        "y":  148,
+        "width":  53,
+        "height":  26
+    },
+    {
+        "w":  "banco",
+        "x":  1280,
+        "y":  137,
+        "width":  128,
+        "height":  37
+    },
+    {
+        "w":  "de",
+        "x":  1420,
+        "y":  136,
+        "width":  50,
+        "height":  38
+    },
+    {
+        "w":  "dados",
+        "x":  1482,
+        "y":  136,
+        "width":  125,
+        "height":  38
+    },
+    {
+        "w":  "do",
+        "x":  26,
+        "y":  200,
+        "width":  53,
+        "height":  38
+    },
+    {
+        "w":  "servidor\",",
+        "x":  91,
+        "y":  200,
+        "width":  202,
+        "height":  44
+    },
+    {
+        "w":  "de",
+        "x":  307,
+        "y":  200,
+        "width":  50,
+        "height":  38
+    },
+    {
+        "w":  "acordo",
+        "x":  369,
+        "y":  200,
+        "width":  143,
+        "height":  38
+    },
+    {
+        "w":  "com",
+        "x":  524,
+        "y":  211,
+        "width":  89,
+        "height":  27
+    },
+    {
+        "w":  "a",
+        "x":  625,
+        "y":  211,
+        "width":  23,
+        "height":  27
+    },
+    {
+        "w":  "Agência",
+        "x":  658,
+        "y":  199,
+        "width":  169,
+        "height":  49
+    },
+    {
+        "w":  "de",
+        "x":  839,
+        "y":  200,
+        "width":  50,
+        "height":  38
+    },
+    {
+        "w":  "Segurança",
+        "x":  901,
+        "y":  202,
+        "width":  219,
+        "height":  46
+    },
+    {
+        "w":  "Nacional",
+        "x":  1131,
+        "y":  199,
+        "width":  186,
+        "height":  39
+    },
+    {
+        "w":  "dos",
+        "x":  1329,
+        "y":  200,
+        "width":  74,
+        "height":  38
+    },
+    {
+        "w":  "EUA.",
+        "x":  1414,
+        "y":  203,
+        "width":  104,
+        "height":  35
+    }
+]

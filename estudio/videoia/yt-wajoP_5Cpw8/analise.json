@@ -1,0 +1,1118 @@
+{
+  "versao": 1,
+  "id": "yt-wajoP_5Cpw8",
+  "projeto": "pedroborela",
+  "fonte": {
+    "id": "yt-wajoP_5Cpw8",
+    "tipo": "youtube",
+    "url": "https://www.youtube.com/watch?v=wajoP_5Cpw8",
+    "titulo": "Every app on Earth is now open source... whether it likes it or not",
+    "legenda": "Every agent needs proper tools. Apify MCP gives yours thousands of them, ready to run. Use code FIRESHIP25 for $25 in free credits: https://apify.it/4ygURHS\n\nA developer just rewrote seven Adobe apps in Rust and open-sourced them for free. Let's test them out.\n\nWant more Fireship?\n\n🗞️ Newsletter: https://bytes.dev\n🧠 Courses: https://fireship.dev",
+    "data": "2026-10-12",
+    "views": 6494184,
+    "curtidas": 94851,
+    "comentarios": 5900,
+    "dono": "Fireship",
+    "canal": "Fireship",
+    "duracao": 355,
+    "largura": 640,
+    "altura": 360
+  },
+  "video": "estudio/videoia/yt-wajoP_5Cpw8/video.mp4",
+  "dur": 355.24,
+  "cortes": [
+    1.001,
+    5.13012,
+    7.84117,
+    16.8919,
+    22.3557,
+    24.8165,
+    29.8215,
+    33.9089,
+    37.9129,
+    43.7103,
+    48.1731,
+    53.9289,
+    63.6886,
+    67.359,
+    67.4424,
+    67.5258,
+    67.6092,
+    70.5288,
+    74.1574,
+    75.6589,
+    85.5438,
+    86.6282,
+    88.2965,
+    90.7573,
+    100.183,
+    102.602,
+    107.274,
+    130.255,
+    133.091,
+    141.808,
+    145.145,
+    147.981,
+    153.737,
+    161.661,
+    165.082,
+    168.335,
+    173.006,
+    178.387,
+    186.812,
+    196.738,
+    200.826,
+    207.249,
+    261.511,
+    263.638,
+    271.062,
+    286.119,
+    289.456,
+    301.301,
+    316.149,
+    344.344
+  ],
+  "transcricao": {
+    "idioma": "en",
+    "certeza": 0.999,
+    "segmentos": [
+      {
+        "inicio": 0,
+        "fim": 5.04,
+        "texto": "Last week, a developer got so tired of Adobe's predatory business model that he decided to"
+      },
+      {
+        "inicio": 5.04,
+        "fim": 10.16,
+        "texto": "rebuild seven of its Creative Cloud apps with Rust, like Photoshop, Illustrator, and Premiere,"
+      },
+      {
+        "inicio": 10.16,
+        "fim": 14.48,
+        "texto": "then open-source them and gave them away for free. The project is called ArtCraft,"
+      },
+      {
+        "inicio": 14.48,
+        "fim": 18.96,
+        "texto": "and the developer's name is Brandon Thomas, who, after being hit with Adobe's cancellation"
+      },
+      {
+        "inicio": 18.96,
+        "fim": 23.68,
+        "texto": "few more than once, opened up Claude, then reverse-engineered Adobe's 30-plus-year code"
+      },
+      {
+        "inicio": 23.68,
+        "fim": 28.24,
+        "texto": "base from scratch, and the apps even run on Linux, a platform Adobe has never officially"
+      },
+      {
+        "inicio": 28.24,
+        "fim": 32.24,
+        "texto": "supported. What's crazy, though, is that you, the human being watching this video,"
+      },
+      {
+        "inicio": 32.24,
+        "fim": 36.72,
+        "texto": "can do the same thing thanks to an unrelated project called Reverse Engineer Anything."
+      },
+      {
+        "inicio": 36.72,
+        "fim": 40.88,
+        "texto": "It's been going viral on the internet lately, because it can easily decompile any native"
+      },
+      {
+        "inicio": 40.88,
+        "fim": 45.6,
+        "texto": "binaries you can get your hands on. We're talking stripped L, PE, and Mako executables,"
+      },
+      {
+        "inicio": 45.6,
+        "fim": 51.2,
+        "texto": "JVM bytecode with obfuscated constant pools, ECMA335 compliant .NET assemblies, bare metal"
+      },
+      {
+        "inicio": 51.2,
+        "fim": 56,
+        "texto": "firmware with architecture-specific instruction sets, and even OCI container layers entangled"
+      },
+      {
+        "inicio": 56,
+        "fim": 60.96,
+        "texto": "in declarative infrastructure manifests. In layman's terms, that means virtually every app in the world"
+      },
+      {
+        "inicio": 60.96,
+        "fim": 65.44,
+        "texto": "is now open-source, whether it wants to be or not. In today's video, we'll attempt to reverse"
+      },
+      {
+        "inicio": 65.44,
+        "fim": 69.44,
+        "texto": "engineer anything and everything, and find out if this is the final nail in the coffin for"
+      },
+      {
+        "inicio": 69.44,
+        "fim": 74,
+        "texto": "software as we know it. It is October 12th, 2026, and we're watching the code report."
+      },
+      {
+        "inicio": 74,
+        "fim": 78.96,
+        "texto": "So is it really true that one person plus Claude made the entire Adobe suite obsolete"
+      },
+      {
+        "inicio": 78.96,
+        "fim": 83.52,
+        "texto": "overnight? Well, on the surface, yes. As you can see on the website, you can download a"
+      },
+      {
+        "inicio": 83.52,
+        "fim": 88.48,
+        "texto": "Rust-based version of any Adobe program for free right now. That's awesome, but after trying it"
+      },
+      {
+        "inicio": 88.48,
+        "fim": 93.44,
+        "texto": "out myself, I realized there's one small catch. The software is a nearly unusable pile of"
+      },
+      {
+        "inicio": 93.44,
+        "fim": 98.32,
+        "texto": "vibe-coded horseshit. Now, I begrudgingly pay Adobe its $69 tribute every month to use Premiere"
+      },
+      {
+        "inicio": 98.32,
+        "fim": 102.56,
+        "texto": "to edit these videos for you guys, and I was thrilled to finally see an open-source alternative."
+      },
+      {
+        "inicio": 102.56,
+        "fim": 105.44,
+        "texto": "And let's just ignore the fact that DaVinci Resolve has been an open-source"
+      },
+      {
+        "inicio": 105.44,
+        "fim": 109.36,
+        "texto": "alternative for over 20 years now. And when I first opened Filmcraft, I was thrilled"
+      },
+      {
+        "inicio": 109.36,
+        "fim": 114,
+        "texto": "to see that the UI was nearly a one-to-one clone of Premiere, so I could get to work immediately"
+      },
+      {
+        "inicio": 114,
+        "fim": 118.72,
+        "texto": "without any learning curve. My plan was to edit this video with it, but the cracks became visible"
+      },
+      {
+        "inicio": 118.72,
+        "fim": 123.68,
+        "texto": "immediately. Like after dragging a clip of some lame stock video onto the timeline and hitting"
+      },
+      {
+        "inicio": 123.68,
+        "fim": 128.4,
+        "texto": "play, there was a massive lag in the audio bars and just overall slowness and lagginess"
+      },
+      {
+        "inicio": 128.4,
+        "fim": 132.4,
+        "texto": "despite being vibe-coded in Rust, which I've been told is a blazingly fast programming"
+      },
+      {
+        "inicio": 132.4,
+        "fim": 136.88,
+        "texto": "language. So then, I tried implementing some transitions between clips, and they were just"
+      },
+      {
+        "inicio": 136.88,
+        "fim": 140.8,
+        "texto": "nowhere near the quality of Premiere, which you can clearly see with this glitch transition"
+      },
+      {
+        "inicio": 140.8,
+        "fim": 145.04,
+        "texto": "side-by-side. And for someone like me, who's a once-in-a-generation cinematic visionary,"
+      },
+      {
+        "inicio": 145.04,
+        "fim": 149.36,
+        "texto": "who many have called the Stanley Kubrick of sponsored shitposts, the sad reality is that"
+      },
+      {
+        "inicio": 149.36,
+        "fim": 153.84,
+        "texto": "Filmcraft is just not good enough yet, but I sincerely hope it gets there someday because"
+      },
+      {
+        "inicio": 153.84,
+        "fim": 157.92,
+        "texto": "f**k Adobe. But then that got me thinking, what if instead of trying to use off-brand"
+      },
+      {
+        "inicio": 157.92,
+        "fim": 162.16,
+        "texto": "Premiere, I just reverse engineer it myself and make it simpler because Premiere has"
+      },
+      {
+        "inicio": 162.16,
+        "fim": 166,
+        "texto": "hundreds of features that I don't use that just get in the way. Luckily, there's a new"
+      },
+      {
+        "inicio": 166,
+        "fim": 170.56,
+        "texto": "project in town that can help us do that, called Reverse Engineer Anything. Adobe Premiere is"
+      },
+      {
+        "inicio": 170.56,
+        "fim": 175.92,
+        "texto": "primarily written in C and C++, and crazy smart Asians on H-1B visas have been writing its code"
+      },
+      {
+        "inicio": 175.92,
+        "fim": 180.72,
+        "texto": "for decades. Now, its actual source code is top-secret Adobe Intellectual property,"
+      },
+      {
+        "inicio": 180.72,
+        "fim": 184.48,
+        "texto": "but in order to actually run it on your machine, they need to compile that code"
+      },
+      {
+        "inicio": 184.48,
+        "fim": 189.2,
+        "texto": "into a native binary of ones and zeros. This stuff is almost unreadable to humans,"
+      },
+      {
+        "inicio": 189.2,
+        "fim": 193.36,
+        "texto": "but with a lot of painstaking work, it is technically possible to map these ones and"
+      },
+      {
+        "inicio": 193.36,
+        "fim": 198.32,
+        "texto": "zeros back into something that resembles human-readable source code, and the REA project can do that"
+      },
+      {
+        "inicio": 198.32,
+        "fim": 202.72,
+        "texto": "for people who can't even count to three in binary. First, we set it up by running it with"
+      },
+      {
+        "inicio": 202.72,
+        "fim": 208,
+        "texto": "Node.js and the npx command, and then because I'm a loser on Microsoft Windows, we'll configure"
+      },
+      {
+        "inicio": 208,
+        "fim": 212.4,
+        "texto": "REA's Ghija integration, which is actually the tool that deserves the most credit here,"
+      },
+      {
+        "inicio": 212.4,
+        "fim": 217.92,
+        "texto": "and can do a read-only analysis of native EXEs and DLLs. Then from there, we can just use it"
+      },
+      {
+        "inicio": 217.92,
+        "fim": 222.56,
+        "texto": "like any other AI agent, and tell it to inspect the locally-installed version of Adobe Premiere."
+      },
+      {
+        "inicio": 222.64,
+        "fim": 226.72,
+        "texto": "In this case, I'll have it inspect Adobe's timeline integration and try to figure out how"
+      },
+      {
+        "inicio": 226.72,
+        "fim": 231.76,
+        "texto": "it does this one specific feature. A while later, we get back a bunch of C-like pseudo code, along"
+      },
+      {
+        "inicio": 231.76,
+        "fim": 237.44,
+        "texto": "with assembly, string, symbols, calls, and references, which to an obsolete HTML programmer is all"
+      },
+      {
+        "inicio": 237.44,
+        "fim": 241.36,
+        "texto": "pretty useless. However, we can now take this garbage code and pass it off to our"
+      },
+      {
+        "inicio": 241.36,
+        "fim": 246.08,
+        "texto": "favorite coding agent to reimplement the exact same feature in Rust, and thanks to reverse"
+      },
+      {
+        "inicio": 246.08,
+        "fim": 250.16,
+        "texto": "engineering, I'll eventually be able to build my own version of Premiere Lite that's not"
+      },
+      {
+        "inicio": 250.16,
+        "fim": 254.88,
+        "texto": "only free, but only has the actual features I want to use, but as a Cheapskate developer,"
+      },
+      {
+        "inicio": 254.88,
+        "fim": 259.68,
+        "texto": "I'm not stopping there. I think it's crazy that any real Vibe developer in 2026 is still"
+      },
+      {
+        "inicio": 259.68,
+        "fim": 264.24,
+        "texto": "paying money for developer tools, when that money should be spent burning tokens. For example,"
+      },
+      {
+        "inicio": 264.24,
+        "fim": 268.88,
+        "texto": "let's take a look at an ancient technology called Superbase, which is basically a wrapper on"
+      },
+      {
+        "inicio": 268.88,
+        "fim": 274.08,
+        "texto": "top of AWS that provides a UI for your database. Even though it's mostly open source, it has"
+      },
+      {
+        "inicio": 274.08,
+        "fim": 278.4,
+        "texto": "a ton of features I don't want. So what I'm doing instead is using the networking feature"
+      },
+      {
+        "inicio": 278.4,
+        "fim": 283.76,
+        "texto": "in REA to analyze API interactions and UI changes, which has allowed me to build a better"
+      },
+      {
+        "inicio": 283.76,
+        "fim": 288.24,
+        "texto": "backend that I'm calling studbase, which is not only perfectly tailored to the needs of"
+      },
+      {
+        "inicio": 288.24,
+        "fim": 293.2,
+        "texto": "horse tinder and donker, but is also orders of magnitude cheaper and faster according to this"
+      },
+      {
+        "inicio": 293.2,
+        "fim": 297.36,
+        "texto": "benchmark I just made up. Trust me, bro, you can trust these Trust Me, Bro benchmarks."
+      },
+      {
+        "inicio": 297.36,
+        "fim": 301.28,
+        "texto": "And another thing you can trust is Appify, the sponsor of today's video."
+      },
+      {
+        "inicio": 301.28,
+        "fim": 306.08,
+        "texto": "Their MCP server lets you connect your agent to thousands of tools called actors."
+      },
+      {
+        "inicio": 306.08,
+        "fim": 310.64,
+        "texto": "They can do things like scrape live data from YouTube or monitor your competitors' prices on"
+      },
+      {
+        "inicio": 310.64,
+        "fim": 315.68,
+        "texto": "Amazon. But right now, I'm using it to track the most like posts on the donkeys of Instagram"
+      },
+      {
+        "inicio": 315.68,
+        "fim": 321.12,
+        "texto": "hashtag, so I can invite the most desirable asses to sign up on donker. It only takes one line to"
+      },
+      {
+        "inicio": 321.12,
+        "fim": 324.8,
+        "texto": "connect to the server, and I could explain what I wanted it to do in natural language."
+      },
+      {
+        "inicio": 324.8,
+        "fim": 328.8,
+        "texto": "From there, my agent started using the relevant Appify tools to return to the"
+      },
+      {
+        "inicio": 328.8,
+        "fim": 332.88,
+        "texto": "structured data I needed in order to help these gay donkeys find love. But the most"
+      },
+      {
+        "inicio": 332.88,
+        "fim": 338.32,
+        "texto": "impressive part was how few tokens it took. But because Appify's MCP server only exposes a"
+      },
+      {
+        "inicio": 338.32,
+        "fim": 343.2,
+        "texto": "handful of core tools, it then finds the best one for your job and runs it in the background to"
+      },
+      {
+        "inicio": 343.2,
+        "fim": 349.2,
+        "texto": "avoid token bloat. You get $25 in free credits to try it out by using the code Fireship25 at"
+      },
+      {
+        "inicio": 349.2,
+        "fim": 355.04,
+        "texto": "the link below. This has been the Code Report, thanks for watching, and I will see you in the next one."
+      }
+    ]
+  },
+  "dinamica": {
+    "dur": 355.2,
+    "cortes": 50,
+    "cortesPorMin": 8.4,
+    "planoMedio": 7,
+    "planoMaisLongo": 54.3,
+    "primeiroCorte": 1,
+    "palavras": 1277,
+    "palavrasPorMin": 216,
+    "primeiraFala": 0,
+    "fala": 100
+  },
+  "cenas": [
+    {
+      "n": 1,
+      "inicio": 0,
+      "fim": 10.86,
+      "corte": true,
+      "agrupa": 4,
+      "quadro": 5.43,
+      "arquivo": "estudio/videoia/yt-wajoP_5Cpw8/quadros/c01.jpg",
+      "titulo": "Sete substitutos da Adobe",
+      "naTela": "Página branca com o título “Discover Adobe Creative Cloud apps” e uma grade de aplicativos da Adobe.",
+      "textoNaTela": "“Discover Adobe Creative Cloud apps” e nomes de aplicativos como Photoshop, Illustrator e Premiere.",
+      "funcao": "Materializa imediatamente o tamanho da façanha: não é um único programa, mas sete produtos de uma suíte conhecida.",
+      "tecnica": "Captura de site centralizada sobre fundo preto; corte em 1 s e reenquadramentos acompanham a enumeração narrada.",
+      "fala": "Last week, a developer got so tired of Adobe's predatory business model that he decided to rebuild seven of its Creative Cloud apps with Rust, like Photoshop, Illustrator, and Premiere, then open-source them and gave them away for free. The project is called ArtCraft,"
+    },
+    {
+      "n": 2,
+      "inicio": 10.86,
+      "fim": 22.36,
+      "corte": false,
+      "agrupa": 4,
+      "quadro": 16.61,
+      "arquivo": "estudio/videoia/yt-wajoP_5Cpw8/quadros/c02.jpg",
+      "titulo": "O desenvolvedor",
+      "naTela": "Perfil escuro de Brandon Thomas com foto circular dele encostado em um cachorro.",
+      "textoNaTela": "“Brandon Thomas” e um identificador abaixo.",
+      "funcao": "Dá rosto e identidade ao responsável pelo projeto, humanizando uma promessa que poderia parecer abstrata.",
+      "tecnica": "Recorte de perfil ampliado, composição minimalista e continuidade da narração sem pausa.",
+      "fala": "then open-source them and gave them away for free. The project is called ArtCraft, and the developer's name is Brandon Thomas, who, after being hit with Adobe's cancellation few more than once, opened up Claude, then reverse-engineered Adobe's 30-plus-year code"
+    },
+    {
+      "n": 3,
+      "inicio": 22.36,
+      "fim": 33.91,
+      "corte": true,
+      "agrupa": 4,
+      "quadro": 28.14,
+      "arquivo": "estudio/videoia/yt-wajoP_5Cpw8/quadros/c03.jpg",
+      "titulo": "Guerra de plataformas",
+      "naTela": "Foto cômica de um grupo na praia com logos do Finder, Adobe, Linux e Windows sobrepostos às pessoas.",
+      "textoNaTela": "Logos funcionam como rótulos visuais das plataformas e empresas.",
+      "funcao": "Transforma a explicação sobre compatibilidade, Linux e Adobe em uma piada visual memorável.",
+      "tecnica": "Colagem de meme com rastreamento simples de logos e contraste entre fotografia real e ícones chapados.",
+      "fala": "few more than once, opened up Claude, then reverse-engineered Adobe's 30-plus-year code base from scratch, and the apps even run on Linux, a platform Adobe has never officially supported. What's crazy, though, is that you, the human being watching this video, can do the same thing thanks to an unrelated project called Reverse Engineer Anything."
+    },
+    {
+      "n": 4,
+      "inicio": 33.91,
+      "fim": 48.17,
+      "corte": true,
+      "agrupa": 4,
+      "quadro": 41.04,
+      "arquivo": "estudio/videoia/yt-wajoP_5Cpw8/quadros/c04.jpg",
+      "titulo": "Reverse Engineer Anything",
+      "naTela": "Post de Oliver Prompts sobre o REA, com uma mão amarela apontando para a frase destacada.",
+      "textoNaTela": "“Decompile apps and native binaries”, além da descrição do projeto.",
+      "funcao": "Introduz a ferramenta central e destaca sua promessa principal sem depender apenas da narração.",
+      "tecnica": "Screenshot com zoom, marca-texto amarelo e emoji de mão como guia de atenção.",
+      "fala": "can do the same thing thanks to an unrelated project called Reverse Engineer Anything. It's been going viral on the internet lately, because it can easily decompile any native binaries you can get your hands on. We're talking stripped L, PE, and Mako executables, JVM bytecode with obfuscated constant pools, ECMA335 compliant .NET assemblies, bare metal"
+    },
+    {
+      "n": 5,
+      "inicio": 48.17,
+      "fim": 60.44,
+      "corte": true,
+      "agrupa": 4,
+      "quadro": 54.31,
+      "arquivo": "estudio/videoia/yt-wajoP_5Cpw8/quadros/c05.jpg",
+      "titulo": "Alvos técnicos",
+      "naTela": "Diagrama de containers com App A, App B, instâncias, hypervisor e host.",
+      "textoNaTela": "“Container Instance”, “Hypervisor”, “Host” e rótulos dos aplicativos.",
+      "funcao": "Oferece apoio visual à lista densa de binários, bytecode, firmware e camadas OCI.",
+      "tecnica": "Diagrama técnico estático sobre fundo preto; alternância visual reduz o peso da enumeração falada.",
+      "fala": "JVM bytecode with obfuscated constant pools, ECMA335 compliant .NET assemblies, bare metal firmware with architecture-specific instruction sets, and even OCI container layers entangled in declarative infrastructure manifests. In layman's terms, that means virtually every app in the world"
+    },
+    {
+      "n": 6,
+      "inicio": 60.44,
+      "fim": 74.16,
+      "corte": false,
+      "agrupa": 4,
+      "quadro": 67.3,
+      "arquivo": "estudio/videoia/yt-wajoP_5Cpw8/quadros/c06.jpg",
+      "titulo": "A tese do episódio",
+      "naTela": "Montagem com interferência, hardware aberto e o texto grande “IN TODAY’S VIDEO...” no centro.",
+      "textoNaTela": "“IN TODAY’S VIDEO...”",
+      "funcao": "Marca a passagem da explicação inicial para a promessa do episódio e aumenta a energia antes da vinheta.",
+      "tecnica": "Glitch, scanlines, distorção horizontal, tipografia pixelada e montagem rápida de imagens técnicas.",
+      "fala": "in declarative infrastructure manifests. In layman's terms, that means virtually every app in the world is now open-source, whether it wants to be or not. In today's video, we'll attempt to reverse engineer anything and everything, and find out if this is the final nail in the coffin for software as we know it. It is October 12th, 2026, and we're watching the code report. So is it really true that one person plus Claude made the entire Adobe suite obsolete"
+    },
+    {
+      "n": 7,
+      "inicio": 74.16,
+      "fim": 85.54,
+      "corte": true,
+      "agrupa": 4,
+      "quadro": 79.85,
+      "arquivo": "estudio/videoia/yt-wajoP_5Cpw8/quadros/c07.jpg",
+      "titulo": "Adobe obsoleta?",
+      "naTela": "Foto circular do desenvolvedor, um sinal de adição, um ícone pixelado e a palavra montada “AdobOLETE”.",
+      "textoNaTela": "“AdobOLETE”",
+      "funcao": "Resume visualmente a pergunta: uma pessoa mais IA poderia tornar a Adobe obsoleta?",
+      "tecnica": "Rébus visual, trocadilho tipográfico e logos grandes sobre fundo preto.",
+      "fala": "So is it really true that one person plus Claude made the entire Adobe suite obsolete overnight? Well, on the surface, yes. As you can see on the website, you can download a Rust-based version of any Adobe program for free right now. That's awesome, but after trying it"
+    },
+    {
+      "n": 8,
+      "inicio": 85.54,
+      "fim": 93.9,
+      "corte": true,
+      "agrupa": 4,
+      "quadro": 89.72,
+      "arquivo": "estudio/videoia/yt-wajoP_5Cpw8/quadros/c08.jpg",
+      "titulo": "Clone do Photoshop",
+      "naTela": "Interface semelhante ao Photoshop com uma tela branca contendo rabiscos e um ícone grande “Ps”.",
+      "textoNaTela": "Ícone “Ps”.",
+      "funcao": "Começa o teste dos clones com evidência visual do produto em funcionamento.",
+      "tecnica": "Screen recording enquadrado, interface escura e ícone sobreposto para reconhecimento instantâneo.",
+      "fala": "Rust-based version of any Adobe program for free right now. That's awesome, but after trying it out myself, I realized there's one small catch. The software is a nearly unusable pile of vibe-coded horseshit. Now, I begrudgingly pay Adobe its $69 tribute every month to use Premiere"
+    },
+    {
+      "n": 9,
+      "inicio": 93.9,
+      "fim": 104.94,
+      "corte": false,
+      "agrupa": 4,
+      "quadro": 99.42,
+      "arquivo": "estudio/videoia/yt-wajoP_5Cpw8/quadros/c09.jpg",
+      "titulo": "O preço da Adobe",
+      "naTela": "Homem diante de um computador e microfone, com uma seta apontando para ele e o valor mensal em destaque.",
+      "textoNaTela": "“$69.99 / MONTH” e “(NICE)”.",
+      "funcao": "Conecta a análise técnica a uma dor concreta e pessoal: o custo recorrente da assinatura.",
+      "tecnica": "Frame de vídeo com tipografia de meme, contorno grosso, seta desenhada e comentário cômico em cor contrastante.",
+      "fala": "vibe-coded horseshit. Now, I begrudgingly pay Adobe its $69 tribute every month to use Premiere to edit these videos for you guys, and I was thrilled to finally see an open-source alternative. And let's just ignore the fact that DaVinci Resolve has been an open-source"
+    },
+    {
+      "n": 10,
+      "inicio": 104.94,
+      "fim": 115.89,
+      "corte": false,
+      "agrupa": 4,
+      "quadro": 110.42,
+      "arquivo": "estudio/videoia/yt-wajoP_5Cpw8/quadros/c10.jpg",
+      "titulo": "Filmcraft vazio",
+      "naTela": "Interface escura de edição de vídeo semelhante ao Premiere, ainda sem mídia relevante no monitor e na timeline.",
+      "textoNaTela": "Rótulos pequenos da própria interface.",
+      "funcao": "Estabelece a semelhança visual com o Premiere e prepara o teste prático.",
+      "tecnica": "Captura de tela em plano aberto para mostrar toda a UI e suas áreas familiares.",
+      "fala": "And let's just ignore the fact that DaVinci Resolve has been an open-source alternative for over 20 years now. And when I first opened Filmcraft, I was thrilled to see that the UI was nearly a one-to-one clone of Premiere, so I could get to work immediately without any learning curve. My plan was to edit this video with it, but the cracks became visible"
+    },
+    {
+      "n": 11,
+      "inicio": 115.89,
+      "fim": 127.39,
+      "corte": false,
+      "agrupa": 4,
+      "quadro": 121.64,
+      "arquivo": "estudio/videoia/yt-wajoP_5Cpw8/quadros/c11.jpg",
+      "titulo": "Primeiro teste na timeline",
+      "naTela": "Editor com clipe de um homem ao telefone no monitor, mídias à esquerda, clipes na timeline e medidores de áudio ativos.",
+      "textoNaTela": "Textos nativos da interface.",
+      "funcao": "Mostra que o clone aceita mídia e parece utilizável antes de revelar os defeitos.",
+      "tecnica": "Screen recording com atividade simultânea no preview, timeline e medidores.",
+      "fala": "without any learning curve. My plan was to edit this video with it, but the cracks became visible immediately. Like after dragging a clip of some lame stock video onto the timeline and hitting play, there was a massive lag in the audio bars and just overall slowness and lagginess"
+    },
+    {
+      "n": 12,
+      "inicio": 127.39,
+      "fim": 138.9,
+      "corte": false,
+      "agrupa": 4,
+      "quadro": 133.15,
+      "arquivo": "estudio/videoia/yt-wajoP_5Cpw8/quadros/c12.jpg",
+      "titulo": "Travamentos visíveis",
+      "naTela": "A mesma edição com o painel de efeitos aberto e o clipe reproduzido na timeline.",
+      "textoNaTela": "Parâmetros e rótulos pequenos do editor.",
+      "funcao": "Sustenta a crítica de lentidão e atraso com uma demonstração observável.",
+      "tecnica": "Continuidade de captura de tela; foco narrativo nos medidores e na resposta da interface.",
+      "fala": "play, there was a massive lag in the audio bars and just overall slowness and lagginess despite being vibe-coded in Rust, which I've been told is a blazingly fast programming language. So then, I tried implementing some transitions between clips, and they were just nowhere near the quality of Premiere, which you can clearly see with this glitch transition"
+    },
+    {
+      "n": 13,
+      "inicio": 138.9,
+      "fim": 150.86,
+      "corte": false,
+      "agrupa": 4,
+      "quadro": 144.88,
+      "arquivo": "estudio/videoia/yt-wajoP_5Cpw8/quadros/c13.jpg",
+      "titulo": "Transição absurda",
+      "naTela": "Uma pessoa pequena sentada diante de uma tela gigante que exibe um homem acariciando um cavalo.",
+      "textoNaTela": "",
+      "funcao": "Ilustra a baixa qualidade das transições e converte a comparação em gag cinematográfica.",
+      "tecnica": "Composição surreal, mudança brusca de escala e imagem dentro da imagem.",
+      "fala": "nowhere near the quality of Premiere, which you can clearly see with this glitch transition side-by-side. And for someone like me, who's a once-in-a-generation cinematic visionary, who many have called the Stanley Kubrick of sponsored shitposts, the sad reality is that Filmcraft is just not good enough yet, but I sincerely hope it gets there someday because"
+    },
+    {
+      "n": 14,
+      "inicio": 150.86,
+      "fim": 161.66,
+      "corte": false,
+      "agrupa": 4,
+      "quadro": 156.26,
+      "arquivo": "estudio/videoia/yt-wajoP_5Cpw8/quadros/c14.jpg",
+      "titulo": "Premiere genérico",
+      "naTela": "Tela quase preta com uma interface desfocada entrando pela direita.",
+      "textoNaTela": "Texto da interface ilegível pelo movimento.",
+      "funcao": "Pontua a decepção com o clone e faz a ponte para a ideia de reconstruir o Premiere.",
+      "tecnica": "Whip pan ou movimento lateral com motion blur forte sobre fundo escuro.",
+      "fala": "Filmcraft is just not good enough yet, but I sincerely hope it gets there someday because f**k Adobe. But then that got me thinking, what if instead of trying to use off-brand Premiere, I just reverse engineer it myself and make it simpler because Premiere has"
+    },
+    {
+      "n": 15,
+      "inicio": 161.66,
+      "fim": 173.01,
+      "corte": true,
+      "agrupa": 4,
+      "quadro": 167.33,
+      "arquivo": "estudio/videoia/yt-wajoP_5Cpw8/quadros/c15.jpg",
+      "titulo": "A nova ideia",
+      "naTela": "Homem entusiasmado em uma mesa, com as duas mãos levantadas, laptop e objetos de escritório ao redor.",
+      "textoNaTela": "",
+      "funcao": "Representa visualmente o estalo: criar uma versão pessoal e simplificada do editor.",
+      "tecnica": "Stock footage expressivo usado ironicamente; gesto grande sincronizado à virada do roteiro.",
+      "fala": "Premiere, I just reverse engineer it myself and make it simpler because Premiere has hundreds of features that I don't use that just get in the way. Luckily, there's a new project in town that can help us do that, called Reverse Engineer Anything. Adobe Premiere is primarily written in C and C++, and crazy smart Asians on H-1B visas have been writing its code"
+    },
+    {
+      "n": 16,
+      "inicio": 173.01,
+      "fim": 184,
+      "corte": true,
+      "agrupa": 4,
+      "quadro": 178.51,
+      "arquivo": "estudio/videoia/yt-wajoP_5Cpw8/quadros/c16.jpg",
+      "titulo": "Propriedade intelectual",
+      "naTela": "Trecho de documento legal da Adobe, com passagem sobre código-fonte e propriedade intelectual destacada em laranja.",
+      "textoNaTela": "“Adobe Intellectual Property” e cláusula legal destacada.",
+      "funcao": "Introduz a barreira jurídica e técnica antes de explicar por que binários ainda podem ser analisados.",
+      "tecnica": "Screenshot recortado, zoom em cláusula e marca-texto colorido como direcionamento visual.",
+      "fala": "primarily written in C and C++, and crazy smart Asians on H-1B visas have been writing its code for decades. Now, its actual source code is top-secret Adobe Intellectual property, but in order to actually run it on your machine, they need to compile that code"
+    },
+    {
+      "n": 17,
+      "inicio": 184,
+      "fim": 196.74,
+      "corte": false,
+      "agrupa": 4,
+      "quadro": 190.37,
+      "arquivo": "estudio/videoia/yt-wajoP_5Cpw8/quadros/c17.jpg",
+      "titulo": "Do binário ao código",
+      "naTela": "Interface de análise com assembly à esquerda, explicação à direita e uma seta vermelha apontando para o código.",
+      "textoNaTela": "Trechos de assembly, etapas “Decode branches”, “Trace calls” e explicação sobre zeros e uns.",
+      "funcao": "Torna tangível a passagem de binário ilegível para uma representação analisável.",
+      "tecnica": "Captura didática com seta desenhada, divisão em painéis e progressão visual de etapas.",
+      "fala": "but in order to actually run it on your machine, they need to compile that code into a native binary of ones and zeros. This stuff is almost unreadable to humans, but with a lot of painstaking work, it is technically possible to map these ones and zeros back into something that resembles human-readable source code, and the REA project can do that"
+    },
+    {
+      "n": 18,
+      "inicio": 196.74,
+      "fim": 210.26,
+      "corte": true,
+      "agrupa": 4,
+      "quadro": 203.5,
+      "arquivo": "estudio/videoia/yt-wajoP_5Cpw8/quadros/c18.jpg",
+      "titulo": "Instalação do REA",
+      "naTela": "Terminal executando `npx rea-agent@latest setup` e uma lista de agentes compatíveis com Claude Code selecionado.",
+      "textoNaTela": "Comando de instalação e opções como Claude Code, Codex e Gemini CLI.",
+      "funcao": "Inicia a demonstração prática e reduz a ferramenta a um fluxo de configuração familiar.",
+      "tecnica": "Gravação de terminal, cursor interativo e seleção destacada por cor.",
+      "fala": "zeros back into something that resembles human-readable source code, and the REA project can do that for people who can't even count to three in binary. First, we set it up by running it with Node.js and the npx command, and then because I'm a loser on Microsoft Windows, we'll configure REA's Ghija integration, which is actually the tool that deserves the most credit here,"
+    },
+    {
+      "n": 19,
+      "inicio": 210.26,
+      "fim": 222.32,
+      "corte": false,
+      "agrupa": 4,
+      "quadro": 216.29,
+      "arquivo": "estudio/videoia/yt-wajoP_5Cpw8/quadros/c19.jpg",
+      "titulo": "Pedido ao agente",
+      "naTela": "Claude Code dentro do VS Code com um prompt solicitando que o REA investigue o Adobe Premiere Pro instalado.",
+      "textoNaTela": "Prompt em inglês pedindo análise da timeline do Premiere.",
+      "funcao": "Mostra que a engenharia reversa pode ser acionada por linguagem natural.",
+      "tecnica": "Screen recording com zoom na caixa de prompt e interface limpa para leitura.",
+      "fala": "REA's Ghija integration, which is actually the tool that deserves the most credit here, and can do a read-only analysis of native EXEs and DLLs. Then from there, we can just use it like any other AI agent, and tell it to inspect the locally-installed version of Adobe Premiere."
+    },
+    {
+      "n": 20,
+      "inicio": 222.32,
+      "fim": 234.38,
+      "corte": false,
+      "agrupa": 4,
+      "quadro": 228.35,
+      "arquivo": "estudio/videoia/yt-wajoP_5Cpw8/quadros/c20.jpg",
+      "titulo": "REA em execução",
+      "naTela": "Claude Code respondendo ao pedido e mostrando um comando PowerShell relacionado ao Premiere.",
+      "textoNaTela": "Mensagem sobre investigação do Premiere e execução de ferramenta/comando.",
+      "funcao": "Prova que o agente passa da intenção para a inspeção local do aplicativo.",
+      "tecnica": "Captura contínua da sessão, com resposta textual e bloco de comando destacados pela própria UI.",
+      "fala": "like any other AI agent, and tell it to inspect the locally-installed version of Adobe Premiere. In this case, I'll have it inspect Adobe's timeline integration and try to figure out how it does this one specific feature. A while later, we get back a bunch of C-like pseudo code, along with assembly, string, symbols, calls, and references, which to an obsolete HTML programmer is all"
+    },
+    {
+      "n": 21,
+      "inicio": 234.38,
+      "fim": 246.44,
+      "corte": false,
+      "agrupa": 4,
+      "quadro": 240.41,
+      "arquivo": "estudio/videoia/yt-wajoP_5Cpw8/quadros/c21.jpg",
+      "titulo": "Busca no executável",
+      "naTela": "Terminal com código, endereços e mensagens de busca enquanto o agente trabalha.",
+      "textoNaTela": "Trechos técnicos, progresso da busca e indicação de modo automático.",
+      "funcao": "Comunica profundidade e trabalho real sem exigir que o espectador compreenda cada linha.",
+      "tecnica": "Plano de terminal denso, rolagem/progresso e contraste monocromático típico de código.",
+      "fala": "with assembly, string, symbols, calls, and references, which to an obsolete HTML programmer is all pretty useless. However, we can now take this garbage code and pass it off to our favorite coding agent to reimplement the exact same feature in Rust, and thanks to reverse engineering, I'll eventually be able to build my own version of Premiere Lite that's not"
+    },
+    {
+      "n": 22,
+      "inicio": 246.44,
+      "fim": 258.5,
+      "corte": false,
+      "agrupa": 4,
+      "quadro": 252.47,
+      "arquivo": "estudio/videoia/yt-wajoP_5Cpw8/quadros/c22.jpg",
+      "titulo": "Resultado estruturado",
+      "naTela": "Tabela escura listando classes, IDs, versões e notas de engenharia reversa.",
+      "textoNaTela": "Entradas como “Sequence”, “TrackGroup”, “Track”, “ClipTrack” e “TrackItem”.",
+      "funcao": "Entrega a prova do processo: componentes internos foram identificados e organizados.",
+      "tecnica": "Tabela em tela cheia, ritmo desacelerado para permitir inspeção e leitura seletiva.",
+      "fala": "engineering, I'll eventually be able to build my own version of Premiere Lite that's not only free, but only has the actual features I want to use, but as a Cheapskate developer, I'm not stopping there. I think it's crazy that any real Vibe developer in 2026 is still"
+    },
+    {
+      "n": 23,
+      "inicio": 258.5,
+      "fim": 271.06,
+      "corte": false,
+      "agrupa": 4,
+      "quadro": 264.78,
+      "arquivo": "estudio/videoia/yt-wajoP_5Cpw8/quadros/c23.jpg",
+      "titulo": "Alternativa ao Supabase",
+      "naTela": "Página inicial do Supabase com o título “Scale to millions” e cartões de recursos.",
+      "textoNaTela": "“Scale to millions” e categorias como Postgres Database, Authentication e Edge Functions.",
+      "funcao": "Expande a tese da Adobe para outro tipo de software e prepara um segundo caso de uso.",
+      "tecnica": "Screenshot de produto em tema escuro, enquadramento aberto e corte por associação temática.",
+      "fala": "I'm not stopping there. I think it's crazy that any real Vibe developer in 2026 is still paying money for developer tools, when that money should be spent burning tokens. For example, let's take a look at an ancient technology called Superbase, which is basically a wrapper on top of AWS that provides a UI for your database. Even though it's mostly open source, it has"
+    },
+    {
+      "n": 24,
+      "inicio": 271.06,
+      "fim": 283.11,
+      "corte": true,
+      "agrupa": 4,
+      "quadro": 277.09,
+      "arquivo": "estudio/videoia/yt-wajoP_5Cpw8/quadros/c24.jpg",
+      "titulo": "Mapa de substituições",
+      "naTela": "Tabela comparando alvos, tipos de artefato e ferramentas necessárias, com uma seta rosa apontando para uma linha.",
+      "textoNaTela": "Lista de tecnologias, incluindo Supabase e ferramentas de análise.",
+      "funcao": "Dá aparência sistemática ao processo de analisar e substituir diferentes produtos.",
+      "tecnica": "Tabela técnica com destaque por seta desenhada e zoom na linha relevante.",
+      "fala": "top of AWS that provides a UI for your database. Even though it's mostly open source, it has a ton of features I don't want. So what I'm doing instead is using the networking feature in REA to analyze API interactions and UI changes, which has allowed me to build a better"
+    },
+    {
+      "n": 25,
+      "inicio": 283.11,
+      "fim": 295.38,
+      "corte": false,
+      "agrupa": 4,
+      "quadro": 289.25,
+      "arquivo": "estudio/videoia/yt-wajoP_5Cpw8/quadros/c25.jpg",
+      "titulo": "Tinder de cavalos",
+      "naTela": "Mockups de um site de adoção/encontro de cavalos e do aplicativo móvel “Donkr”, repleto de perfis.",
+      "textoNaTela": "“Find your stable match”, “Donkr” e nomes de cavalos.",
+      "funcao": "Entrega o payoff cômico do backend personalizado e transforma arquitetura abstrata em produto visual.",
+      "tecnica": "Mockup polido em duas telas, perspectiva no celular e estética de campanha de produto.",
+      "fala": "in REA to analyze API interactions and UI changes, which has allowed me to build a better backend that I'm calling studbase, which is not only perfectly tailored to the needs of horse tinder and donker, but is also orders of magnitude cheaper and faster according to this benchmark I just made up. Trust me, bro, you can trust these Trust Me, Bro benchmarks."
+    },
+    {
+      "n": 26,
+      "inicio": 295.38,
+      "fim": 307.24,
+      "corte": false,
+      "agrupa": 4,
+      "quadro": 301.31,
+      "arquivo": "estudio/videoia/yt-wajoP_5Cpw8/quadros/c26.jpg",
+      "titulo": "Entrada do patrocinador",
+      "naTela": "Site do Apify MCP com texto de automação, terminal demonstrativo e campo de URL do servidor.",
+      "textoNaTela": "“Automate your work with Apify MCP server” e “Copy setup prompt”.",
+      "funcao": "Faz a transição do caso inventado para uma ferramenta real de agentes e scraping.",
+      "tecnica": "Screenshot de landing page em tema escuro; integração temática reduz a sensação de interrupção publicitária.",
+      "fala": "benchmark I just made up. Trust me, bro, you can trust these Trust Me, Bro benchmarks. And another thing you can trust is Appify, the sponsor of today's video. Their MCP server lets you connect your agent to thousands of tools called actors. They can do things like scrape live data from YouTube or monitor your competitors' prices on"
+    },
+    {
+      "n": 27,
+      "inicio": 307.24,
+      "fim": 319.28,
+      "corte": false,
+      "agrupa": 4,
+      "quadro": 313.26,
+      "arquivo": "estudio/videoia/yt-wajoP_5Cpw8/quadros/c27.jpg",
+      "titulo": "Actor executado",
+      "naTela": "Painel do Apify mostrando uma execução concluída com sucesso de um scraper de hashtag do Instagram.",
+      "textoNaTela": "“Succeeded”, nome do actor, duração, uso de CPU e memória.",
+      "funcao": "Prova que a ferramenta externa executou a coleta prometida.",
+      "tecnica": "Captura de dashboard com status verde e métricas operacionais visíveis.",
+      "fala": "They can do things like scrape live data from YouTube or monitor your competitors' prices on Amazon. But right now, I'm using it to track the most like posts on the donkeys of Instagram hashtag, so I can invite the most desirable asses to sign up on donker. It only takes one line to"
+    },
+    {
+      "n": 28,
+      "inicio": 319.28,
+      "fim": 331.81,
+      "corte": false,
+      "agrupa": 4,
+      "quadro": 325.54,
+      "arquivo": "estudio/videoia/yt-wajoP_5Cpw8/quadros/c28.jpg",
+      "titulo": "Uma linha de conexão",
+      "naTela": "Terminal do Claude Code com uma instrução em linguagem natural e uma linha destacada por retângulo rosa e seta branca.",
+      "textoNaTela": "Prompt para encontrar posts de Instagram e a indicação “one line of code”.",
+      "funcao": "Simplifica a proposta do patrocinador: conexão curta e comando em linguagem natural.",
+      "tecnica": "Callout com caixa colorida, seta desenhada e zoom no trecho essencial.",
+      "fala": "hashtag, so I can invite the most desirable asses to sign up on donker. It only takes one line to connect to the server, and I could explain what I wanted it to do in natural language. From there, my agent started using the relevant Appify tools to return to the structured data I needed in order to help these gay donkeys find love. But the most"
+    },
+    {
+      "n": 29,
+      "inicio": 331.81,
+      "fim": 344.34,
+      "corte": false,
+      "agrupa": 4,
+      "quadro": 338.08,
+      "arquivo": "estudio/videoia/yt-wajoP_5Cpw8/quadros/c29.jpg",
+      "titulo": "Ferramentas sob demanda",
+      "naTela": "Lista de ferramentas MCP carregadas e disponíveis, com uma mão apontando para o bloco “Available”.",
+      "textoNaTela": "“MCP tools”, “Loaded” e “Available”, seguidos por nomes de ferramentas.",
+      "funcao": "Explica visualmente como poucas ferramentas centrais descobrem e acionam outras sem inflar o contexto.",
+      "tecnica": "Captura de terminal, destaque retangular rosa e emoji de mão como guia ocular.",
+      "fala": "structured data I needed in order to help these gay donkeys find love. But the most impressive part was how few tokens it took. But because Appify's MCP server only exposes a handful of core tools, it then finds the best one for your job and runs it in the background to avoid token bloat. You get $25 in free credits to try it out by using the code Fireship25 at"
+    },
+    {
+      "n": 30,
+      "inicio": 344.34,
+      "fim": 355.24,
+      "corte": true,
+      "agrupa": 4,
+      "quadro": 349.79,
+      "arquivo": "estudio/videoia/yt-wajoP_5Cpw8/quadros/c30.jpg",
+      "titulo": "Oferta final",
+      "naTela": "Logo grande do Apify, código promocional, selo verde de crédito gratuito e indicação do link.",
+      "textoNaTela": "“CODE: FIRESHIP25”, “$25 FREE”, “apify” e “Link below”.",
+      "funcao": "Concentra oferta, benefício e ação esperada no último quadro.",
+      "tecnica": "End card de alto contraste, tipografia grande, cores da marca e seta apontando para a descrição.",
+      "fala": "avoid token bloat. You get $25 in free credits to try it out by using the code Fireship25 at the link below. This has been the Code Report, thanks for watching, and I will see you in the next one."
+    }
+  ],
+  "ia": {
+    "resumo": "O vídeo investiga a promessa de que um desenvolvedor, com IA e engenharia reversa, teria recriado aplicativos da Adobe e tornado qualquer software praticamente “open source”. Ele segura pela combinação de tese provocadora, teste prático, humor autodepreciativo, demonstrações técnicas e uma virada rápida: a alternativa gratuita existe, mas ainda é quase inutilizável.",
+    "formato": "Ensaio narrado de tecnologia, sem talking head recorrente, montado com capturas de tela, memes, colagens, interfaces, demonstrações de software e legendas gráficas pontuais.",
+    "gancho": {
+      "ate": 14.5,
+      "fala": "Na semana passada, um desenvolvedor ficou tão cansado do modelo de negócios predatório da Adobe que decidiu reconstruir sete aplicativos da Creative Cloud em Rust, como Photoshop, Illustrator e Premiere, abriu o código e os distribuiu de graça.",
+      "naTela": "Lista dos aplicativos da Creative Cloud, seguida pelo perfil do desenvolvedor e uma montagem de pessoas na praia com logos da Adobe, Windows, Linux e macOS cobrindo rostos e corpos.",
+      "formula": "Conflito conhecido + número concreto + resultado antes da explicação",
+      "porQueFunciona": "Começa em 0 s, nomeia um vilão reconhecível, quantifica a façanha em sete aplicativos e promete uma ruptura enorme — substitutos gratuitos para Adobe — antes de explicar como isso seria possível."
+    },
+    "hooks": [
+      {
+        "inicio": 60.4,
+        "fim": 65.4,
+        "trecho": "Em termos simples, isso significa que praticamente todo aplicativo do mundo agora é open source, queira ele ou não.",
+        "porque": "É a afirmação mais ampla e provocadora do vídeo, coincide diretamente com o título e cria uma lacuna imediata de credibilidade: o espectador quer saber se é verdade.",
+        "comoUsar": "“Praticamente todo aplicativo do mundo acabou de virar open source — mesmo sem a permissão de quem o criou. Eu testei a ferramenta que promete fazer isso.”"
+      },
+      {
+        "inicio": 88.5,
+        "fim": 98.3,
+        "trecho": "Depois de testar, percebi um pequeno problema: o software é uma pilha quase inutilizável de código feito no improviso. Enquanto isso, pago US$ 69 por mês à Adobe.",
+        "porque": "Entrega uma contradição forte entre a promessa revolucionária e a realidade ruim, adicionando experiência pessoal e um valor concreto.",
+        "comoUsar": "“Um desenvolvedor recriou sete apps da Adobe de graça. Eu testei o clone do Premiere — e em menos de cinco minutos descobri por que ainda pago US$ 69 por mês.”"
+      },
+      {
+        "inicio": 153.8,
+        "fim": 166,
+        "trecho": "E se, em vez de usar um Premiere genérico, eu mesmo fizesse engenharia reversa nele e criasse uma versão mais simples, apenas com os recursos que uso?",
+        "porque": "Transforma reclamação em missão prática e apresenta um objetivo claro, personalizado e fácil de acompanhar.",
+        "comoUsar": "“O Premiere tem centenas de funções que eu nunca uso. Então tentei desmontá-lo e reconstruir apenas as partes que importam.”"
+      },
+      {
+        "inicio": 217.9,
+        "fim": 231.8,
+        "trecho": "Você pode pedir ao agente para inspecionar o Premiere instalado e descobrir como uma função específica funciona; depois ele devolve pseudocódigo, assembly, strings, símbolos, chamadas e referências.",
+        "porque": "Mostra uma capacidade concreta da ferramenta, com alvo conhecido e resultado técnico verificável.",
+        "comoUsar": "“Pedi a uma IA para abrir o Premiere instalado no meu computador e revelar como uma função dele funciona. Isto foi o que ela encontrou.”"
+      },
+      {
+        "inicio": 278.4,
+        "fim": 297.4,
+        "trecho": "Usei a análise de rede para construir meu próprio backend, perfeitamente adaptado ao Tinder de cavalos e ao Donker, com um benchmark que acabei de inventar.",
+        "porque": "Mistura aplicação técnica real com absurdo visual e punchline, combinação característica do canal.",
+        "comoUsar": "“Usei engenharia reversa para substituir um backend inteiro — tudo para construir um Tinder de cavalos mais barato e rápido. Pelo menos segundo este benchmark inventado.”"
+      }
+    ],
+    "estrutura": [
+      {
+        "parte": "Gancho: sete aplicativos da Adobe recriados",
+        "de": 0,
+        "ate": 14.5,
+        "oQueFaz": "Apresenta o antagonista, a façanha, tecnologias conhecidas e o benefício máximo: código aberto e gratuito."
+      },
+      {
+        "parte": "Origem da história e ampliação da promessa",
+        "de": 14.5,
+        "ate": 32.2,
+        "oQueFaz": "Apresenta Brandon Thomas, relaciona a iniciativa às taxas da Adobe e adiciona o diferencial de rodar no Linux."
+      },
+      {
+        "parte": "Tese central e promessa do episódio",
+        "de": 32.2,
+        "ate": 74,
+        "oQueFaz": "Introduz Reverse Engineer Anything, escala a ideia para praticamente qualquer binário e promete descobrir se isso ameaça o software proprietário."
+      },
+      {
+        "parte": "Primeira virada: a alternativa é ruim",
+        "de": 74,
+        "ate": 104.9,
+        "oQueFaz": "Questiona o hype, testa os clones e revela que a implementação ainda é quase inutilizável, reforçando a crítica com o custo mensal da Adobe."
+      },
+      {
+        "parte": "Demonstração e prova dos problemas",
+        "de": 104.9,
+        "ate": 153.8,
+        "oQueFaz": "Mostra o clone do Premiere, testa reprodução e transições, compara resultados e conclui que ele ainda não serve para produção profissional."
+      },
+      {
+        "parte": "Nova missão: reconstruir só o necessário",
+        "de": 153.8,
+        "ate": 173,
+        "oQueFaz": "Converte a frustração em objetivo: desmontar o Premiere e criar uma versão Lite personalizada."
+      },
+      {
+        "parte": "Explicação acessível da engenharia reversa",
+        "de": 173,
+        "ate": 202.7,
+        "oQueFaz": "Explica código compilado, binários e a recuperação de representações legíveis sem interromper o tom humorístico."
+      },
+      {
+        "parte": "Tutorial e demonstração do REA",
+        "de": 202.7,
+        "ate": 250.2,
+        "oQueFaz": "Configura a ferramenta, integra o Ghidra, inspeciona o Premiere e mostra como o resultado pode alimentar um agente de código."
+      },
+      {
+        "parte": "Expansão para outros produtos",
+        "de": 250.2,
+        "ate": 297.4,
+        "oQueFaz": "Generaliza o método para ferramentas de desenvolvimento e cria um exemplo absurdo de backend próprio, mantendo variedade e humor."
+      },
+      {
+        "parte": "Integração patrocinada",
+        "de": 297.4,
+        "ate": 344.3,
+        "oQueFaz": "Liga naturalmente a tese dos agentes com ferramentas ao Apify MCP, demonstra scraping, seleção automática de ferramentas e economia de tokens."
+      },
+      {
+        "parte": "Oferta e encerramento",
+        "de": 344.3,
+        "ate": 355.2,
+        "oQueFaz": "Entrega código promocional, crédito gratuito, indicação do link e despedida curta."
+      }
+    ],
+    "ritmo": {
+      "leitura": "A narração começa em 0 s e ocupa 100% dos 355,2 s, a 216 palavras por minuto, portanto quase não há espaço morto. Os 50 cortes equivalem a 8,4 por minuto; o primeiro acontece em 1 s e o plano médio dura 7 s. A montagem segura menos pela quantidade extrema de cortes e mais pela troca contínua de modalidade visual — site, meme, interface, documento, terminal, tabela e mockup — enquanto a fala rápida mantém progressão constante. O plano mais longo, de 54,3 s, é sustentado por atividade interna de tela, demonstração e novas informações narradas, não por uma imagem realmente estática.",
+      "observacoes": [
+        "Os primeiros 74 s empilham história, escala técnica, tradução leiga e tese do episódio antes de entrar no teste.",
+        "A fala de 1277 palavras usa frases densas, mas intercala termos técnicos com traduções simples e punchlines.",
+        "As cenas duram aproximadamente blocos narrativos completos; dentro delas, zooms, destaques, cursores, medidores e sobreposições mantêm movimento mesmo quando o plano-base continua.",
+        "As viradas em 74 s, 88,5 s, 153,8 s e 297,4 s renovam a pergunta do vídeo antes que um único assunto se esgote.",
+        "Memes e exageros aparecem após blocos técnicos densos, funcionando como alívio cognitivo e recompensa de atenção.",
+        "O patrocínio só começa por volta de 297,4 s, depois de o vídeo entregar tese, teste, explicação e demonstração; isso preserva valor percebido antes da oferta."
+      ]
+    },
+    "audio": {
+      "voz": "Narração masculina rápida, seca e sarcástica, presente desde 0 s e em 100% do vídeo; alterna explicação técnica, indignação performática e punchlines sem pausas longas.",
+      "musica": "Trilha eletrônica discreta e energética atua como cama contínua, ficando subordinada à voz e ajudando a manter sensação de urgência.",
+      "efeitos": "Glitches, impactos, whooshes e acentos de interface reforçam cortes, aparições de texto, transições ruins demonstradas e punchlines visuais."
+    },
+    "cta": "Usar o código FIRESHIP25 no link da descrição para receber US$ 25 em créditos do Apify; em seguida, encerramento com agradecimento e promessa do próximo Code Report.",
+    "padroes": [
+      {
+        "padrao": "Resultado extremo antes do contexto",
+        "comoAplicar": "Abra com uma consequência difícil de ignorar — “uma pessoa refez sete aplicativos” — e só depois revele autor, método e limitações."
+      },
+      {
+        "padrao": "Vilão conhecido + dor quantificada",
+        "comoAplicar": "Associe o tema a uma frustração compartilhada e dê um número concreto, como preço mensal, tempo perdido ou quantidade de etapas."
+      },
+      {
+        "padrao": "Escada de escala",
+        "comoAplicar": "Comece com um caso específico, amplie para uma categoria inteira e termine com uma pergunta universal sobre o setor."
+      },
+      {
+        "padrao": "Virada anticlimática precoce",
+        "comoAplicar": "Depois de vender a promessa, mostre rapidamente a falha real. A contradição renova a curiosidade e impede que o vídeo pareça propaganda."
+      },
+      {
+        "padrao": "Teste com missão clara",
+        "comoAplicar": "Troque uma análise abstrata por um objetivo observável, como editar o próprio vídeo, reproduzir uma função ou construir uma versão menor."
+      },
+      {
+        "padrao": "Tradução visual de jargão",
+        "comoAplicar": "Enquanto a voz cita detalhes técnicos, use diagramas, setas, destaques, tabelas e uma frase em linguagem comum para preservar entendimento."
+      },
+      {
+        "padrao": "Humor como pontuação",
+        "comoAplicar": "Insira a piada imediatamente depois de uma explicação densa ou antes de mudar de bloco, sem interromper o avanço da tese."
+      },
+      {
+        "padrao": "Recorrência cômica",
+        "comoAplicar": "Plante um conceito absurdo e reutilize-o em exemplos posteriores; aqui, cavalos, Donker e benchmarks inventados conectam partes distantes."
+      },
+      {
+        "padrao": "Alternância de evidências",
+        "comoAplicar": "Intercale página oficial, teste de software, documento, terminal, resultado estruturado e mockup para evitar depender de um único tipo de prova."
+      },
+      {
+        "padrao": "Texto grande com uma função",
+        "comoAplicar": "Reserve tipografia enorme para tese, preço, código ou punchline; use apenas uma mensagem dominante por quadro."
+      },
+      {
+        "padrao": "Patrocínio ligado à narrativa",
+        "comoAplicar": "Introduza o produto como solução para uma necessidade já demonstrada no roteiro, preservando personagens e piadas do conteúdo principal."
+      },
+      {
+        "padrao": "CTA visualmente redundante",
+        "comoAplicar": "No quadro final, repita em elementos separados o código, o benefício e onde clicar, permitindo compreensão mesmo sem áudio."
+      }
+    ]
+  },
+  "modelo": "gpt-5.6-sol",
+  "whisper": "small",
+  "segundosIA": 95,
+  "criadoEm": "2026-10-22T23:29:07.930Z",
+  "transposicoes": []
+}

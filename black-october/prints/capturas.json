@@ -1,0 +1,884 @@
+{
+  "01_404media": {
+    "url": "https://www.404media.co/php2shell-black-october-ai-is-changing-everything-about-hacking-no-one-knows-what-happens-next/",
+    "alvos": {
+      "titulo": {
+        "arquivo": "01_404media_titulo.png",
+        "textoPagina": "A inteligência artificial está mudando tudo no mundo da pirataria informática. Ninguém sabe o que acontecerá a seguir."
+      },
+      "subtitulo": {
+        "arquivo": "01_404media_subtitulo.png",
+        "textoPagina": "'Outubro Negro': As vulnerabilidades do PHP e uma série de outros ataques e bugs deixaram os especialistas em segurança cibernética em pânico e sem saber o que acontecerá a seguir."
+      },
+      "termo": {
+        "arquivo": "01_404media_termo.png",
+        "textoPagina": "Após a descoberta das vulnerabilidades do PHP2Shell, alguns especialistas em segurança da informação começaram a chamar o evento de \"Outubro Negro\", destacando o fato de que a Agência de Segurança Nacional ( NSA) , o Primeiro-Ministro do Japão e diversos governos ao redor do mundo ordenaram que as pessoas corrigissem imediatamente as vulnerabilidades em seus sites e serviços, e que retirassem do ar os serviços que não pudessem ser corrigidos. O 4chan , diversos serviços da Wikimedia e o Archive.org foram temporariamente desativados para que pudessem ser atualizados."
+      }
+    },
+    "status": 200,
+    "original": {
+      "titulo": {
+        "css": "body > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > h1:nth-of-type(1)",
+        "texto": "AI Is Changing Everything About Hacking. No One Knows What Happens Next"
+      },
+      "subtitulo": {
+        "css": "body > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2)",
+        "texto": "'Black October:' The PHP vulnerabilities and a series of other hacks and bugs have cybersecurity experts freaking out and unsure what happens next."
+      },
+      "termo": {
+        "css": "body > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > article:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(11)",
+        "texto": "After the PHP2Shell vulnerabilities were discovered, some infosec experts started calling this “Black October,” and highlighted the fact that the National Security Agency, the Prime Minister of Japan, and various governments around the world told people to patch their websites and services immediately, and to take down services that couldn’t be patched. 4chan, several Wikimedia services, and Archive.org were all temporarily taken offline so that they could be updated."
+      }
+    },
+    "proxy": "https://www-404media-co.translate.goog/php2shell-black-october-ai-is-changing-everything-about-hacking-no-one-knows-what-happens-next/?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=pt-BR&_x_tr_pto=wapp",
+    "statusProxy": "erro: Navigation timeout of 45000 ms exceeded",
+    "tema": "invertido"
+  },
+  "02_stateofthefuture": {
+    "url": "https://stateofthefuture.substack.com/p/black-october",
+    "alvos": {},
+    "status": 200,
+    "original": {
+      "titulo": {
+        "css": "body > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > h1:nth-of-type(1)",
+        "texto": "State of the Future"
+      },
+      "checagem": {
+        "css": "body > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(11)",
+        "texto": "SUMMARY OF THE LAST 48 HOURS (the list doing the rounds. I checked all 27: 24 are real, they span three weeks not 48 hours, and only Cairn is an AI doing the breaking in):\n\nYEAR-LEVEL INCIDENTS (In a typical year, these would be among the biggest incidents of the year):\n\n1. PHP2Shell: a hole in the software behind ~70% of websites. Governments took sites offline.\n2. eMudhra: the master keys that prove websites are real were cracked. They were one byte long.\n3. California: data on every public school student since 2023 stolen, including disability status\n4. Railway: hackers stole customers' sec"
+      }
+    },
+    "proxy": "https://stateofthefuture-substack-com.translate.goog/p/black-october?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=pt-BR&_x_tr_pto=wapp",
+    "statusProxy": 200,
+    "tema": "claro",
+    "erro": "Cannot read properties of null (reading 'x')"
+  },
+  "03_timesbrasil_outubro_negro": {
+    "url": "https://timesbrasil.com.br/empresas-e-negocios/tecnologia-e-inovacao/outubro-negro-da-ia-falhas-criticas-no-php-desencadeiam-corrida-global-pela-seguranca/",
+    "alvos": {
+      "titulo": {
+        "arquivo": "03_timesbrasil_outubro_negro_titulo.png",
+        "textoPagina": "‘Outubro Negro’ da IA: Falhas críticas no PHP desencadeiam corrida global pela segurança"
+      }
+    },
+    "status": 200,
+    "original": {
+      "titulo": {
+        "css": "body > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > h1:nth-of-type(1)",
+        "texto": "‘Outubro Negro’ da IA: Falhas críticas no PHP desencadeiam corrida global pela segurança"
+      },
+      "termo": {
+        "css": "body > section:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(2)",
+        "texto": "‘Outubro Negro’ da IA: Falhas críticas no PHP desencadeiam corrida global pela segurança"
+      }
+    },
+    "tema": "claro",
+    "erro": "Cannot read properties of null (reading 'x')"
+  },
+  "04_aljazeera": {
+    "url": "https://www.aljazeera.com/news/2026/10/22/world-leaders-warn-against-security-flaw-found-in-php-computer-programming",
+    "alvos": {
+      "titulo": {
+        "arquivo": "04_aljazeera_titulo.png",
+        "textoPagina": "Líderes mundiais alertam para falhas de segurança encontradas na linguagem de programação PHP."
+      },
+      "setenta": {
+        "arquivo": "04_aljazeera_setenta.png",
+        "textoPagina": "A inteligência artificial foi usada para identificar duas vulnerabilidades na linguagem de programação PHP, utilizada por mais de 70% dos sites."
+      }
+    },
+    "status": 200,
+    "original": {
+      "titulo": {
+        "css": "body > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > main:nth-of-type(1) > header:nth-of-type(1) > h1:nth-of-type(1)",
+        "texto": "World leaders warn of security flaws found in PHP programming language"
+      },
+      "setenta": {
+        "css": "body > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > main:nth-of-type(1) > header:nth-of-type(1) > p:nth-of-type(1)",
+        "texto": "Artificial intelligence was used to pinpoint two vulnerabilities in the PHP programming language, used by more than 70 percent of websites."
+      }
+    },
+    "proxy": "https://www-aljazeera-com.translate.goog/news/2026/10/22/world-leaders-warn-against-security-flaw-found-in-php-computer-programming?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=pt-BR&_x_tr_pto=wapp",
+    "statusProxy": 200,
+    "tema": "claro"
+  },
+  "05_jornaldebrasilia": {
+    "url": "https://jornaldebrasilia.com.br/noticias/tecnologia-e-inovacao/falha-faz-governos-e-tribunais-no-brasil-suspenderem-sistemas-em-meio-a-milhoes-de-tentativas-de-invasao/",
+    "alvos": {
+      "titulo": {
+        "arquivo": "05_jornaldebrasilia_titulo.png",
+        "textoPagina": "Falha faz governos e tribunais no Brasil suspenderem sistemas em meio a milhões de tentativas de invasão"
+      },
+      "anatel": {
+        "arquivo": "05_jornaldebrasilia_anatel.png",
+        "textoPagina": "FOLHAPRESS\n\nEmpresas e governos em todo o planeta correram nesta quinta-feira (22) para corrigir falhas críticas na linguagem de programação PHP, utilizada em diversos sites. No Brasil, ao menos três tribunais federais suspenderam o acesso externo a sistemas como medida de segurança.\n\nUma empresa de segurança cibernética relatou milhões de tentativas de invasão ao redor do mundo após a divulgação das vulnerabilidades.\n\nA mobilização ocorreu depois que governos da Europa e de outras regiões tiraram sites do ar por precaução na quarta-feira (21), enquanto operadores se apressavam para proteger s"
+      },
+      "tribunais": {
+        "arquivo": "05_jornaldebrasilia_tribunais.png",
+        "textoPagina": "FOLHAPRESS\n\nEmpresas e governos em todo o planeta correram nesta quinta-feira (22) para corrigir falhas críticas na linguagem de programação PHP, utilizada em diversos sites. No Brasil, ao menos três tribunais federais suspenderam o acesso externo a sistemas como medida de segurança.\n\nUma empresa de segurança cibernética relatou milhões de tentativas de invasão ao redor do mundo após a divulgação das vulnerabilidades.\n\nA mobilização ocorreu depois que governos da Europa e de outras regiões tiraram sites do ar por precaução na quarta-feira (21), enquanto operadores se apressavam para proteger s"
+      }
+    },
+    "status": 200,
+    "original": {
+      "titulo": {
+        "css": "body > main:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > h1:nth-of-type(1)",
+        "texto": "Falha faz governos e tribunais no Brasil suspenderem sistemas em meio a milhões de tentativas de invasão"
+      },
+      "anatel": {
+        "css": "body > main:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)",
+        "texto": "FOLHAPRESS\n\nEmpresas e governos em todo o planeta correram nesta quinta-feira (22) para corrigir falhas críticas na linguagem de programação PHP, utilizada em diversos sites. No Brasil, ao menos três tribunais federais suspenderam o acesso externo a sistemas como medida de segurança.\n\nUma empresa de segurança cibernética relatou milhões de tentativas de invasão ao redor do mundo após a divulgação das vulnerabilidades.\n\nA mobilização ocorreu depois que governos da Europa e de outras regiões tiraram sites do ar por precaução na quarta-feira (21), enquanto operadores se apressavam para proteger s"
+      },
+      "tribunais": {
+        "css": "body > main:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)",
+        "texto": "FOLHAPRESS\n\nEmpresas e governos em todo o planeta correram nesta quinta-feira (22) para corrigir falhas críticas na linguagem de programação PHP, utilizada em diversos sites. No Brasil, ao menos três tribunais federais suspenderam o acesso externo a sistemas como medida de segurança.\n\nUma empresa de segurança cibernética relatou milhões de tentativas de invasão ao redor do mundo após a divulgação das vulnerabilidades.\n\nA mobilização ocorreu depois que governos da Europa e de outras regiões tiraram sites do ar por precaução na quarta-feira (21), enquanto operadores se apressavam para proteger s"
+      }
+    },
+    "tema": "claro"
+  },
+  "06_canaltech": {
+    "url": "https://canaltech.com.br/seguranca/falhas-no-php-chegam-ao-brasil-e-fazem-anatel-e-tribunais-suspenderem-sistemas/",
+    "alvos": {
+      "titulo": {
+        "arquivo": "06_canaltech_titulo.png",
+        "textoPagina": "Falhas no PHP chegam ao Brasil e fazem Anatel e tribunais suspenderem sistemas"
+      },
+      "nota": {
+        "arquivo": "06_canaltech_nota.png",
+        "textoPagina": "\"O caso não se trata de uma falha ou vulnerabilidade inerente ao SEI. A indisponibilidade temporária do serviço está relacionada a uma vulnerabilidade recente identificada no próprio PHP\", explicou a agência."
+      }
+    },
+    "status": 200,
+    "original": {
+      "titulo": {
+        "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(1) > h1:nth-of-type(1)",
+        "texto": "Falhas no PHP chegam ao Brasil e fazem Anatel e tribunais suspenderem sistemas"
+      },
+      "nota": {
+        "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(11) > p:nth-of-type(1)",
+        "texto": "\"O caso não se trata de uma falha ou vulnerabilidade inerente ao SEI. A indisponibilidade temporária do serviço está relacionada a uma vulnerabilidade recente identificada no próprio PHP\", explicou a agência."
+      }
+    },
+    "tema": "claro"
+  },
+  "07_theregister_gitlab": {
+    "url": "https://www.theregister.com/security/2026/10/22/max-severity-gitlab-bug-allows-remote-code-execution-over-12-years-of-releases/5304854",
+    "alvos": {
+      "titulo": {
+        "arquivo": "07_theregister_gitlab_titulo.png",
+        "textoPagina": "Um bug de gravidade máxima no GitLab permite a execução remota de código ao longo de 12 anos de versões."
+      },
+      "desde": {
+        "arquivo": "07_theregister_gitlab_desde.png",
+        "textoPagina": "A vulnerabilidade de estouro de inteiro, rastreada como CVE-2026-110264 , afeta a compilação de expressões regulares no GitLab Community Edition (CE) e Enterprise Edition (EE), incluindo versões que remontam ao GitLab 7.0, lançado em junho de 2014."
+      }
+    },
+    "status": 200,
+    "original": {
+      "titulo": {
+        "css": "body > section:nth-of-type(1) > main:nth-of-type(1) > article:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(2) > h1:nth-of-type(1)",
+        "texto": "Max-severity GitLab bug allows remote code execution over 12 years of releases"
+      },
+      "desde": {
+        "css": "body > section:nth-of-type(1) > main:nth-of-type(1) > article:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(3) > p:nth-of-type(2)",
+        "texto": "The integer overflow bug, tracked as CVE-2026-110264, affects regular-expression compilation in GitLab Community Edition (CE) and Enterprise Edition (EE), including versions dating back to GitLab 7.0, released in June 2014."
+      }
+    },
+    "proxy": "https://www-theregister-com.translate.goog/security/2026/10/22/max-severity-gitlab-bug-allows-remote-code-execution-over-12-years-of-releases/5304854?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=pt-BR&_x_tr_pto=wapp",
+    "statusProxy": 200,
+    "tema": "claro"
+  },
+  "08_stepsecurity_npm": {
+    "url": "https://www.stepsecurity.io/blog/tensorlake-npm-compromised-hostage-token-worm",
+    "alvos": {
+      "titulo": {
+        "arquivo": "08_stepsecurity_npm_titulo.png",
+        "textoPagina": "Pacote npm do Tensorlake comprometido: um worm com um token de refém que apaga todos os dados do seu computador se você o revogar."
+      },
+      "tokens": {
+        "arquivo": "08_stepsecurity_npm_tokens.png",
+        "textoPagina": "tensorlake@0.5.144O npm rouba credenciais quando você o instala e tenta se espalhar para outros pacotes e repositórios. Ele também arma uma armadilha. Se você revogar o token do GitHub roubado, uma tarefa em segundo plano em sua máquina exclui seu diretório pessoal."
+      }
+    },
+    "status": 200,
+    "original": {
+      "titulo": {
+        "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > h1:nth-of-type(1)",
+        "texto": "Tensorlake npm Package Compromised: A Worm With a Hostage Token That Wipes Your Machine If You Revoke It"
+      },
+      "tokens": {
+        "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(1)",
+        "texto": "tensorlake@0.5.144 on npm steals credentials when you install it, then tries to spread to other packages and repos. It also sets a trap. If you revoke the GitHub token it stole, a background job on your machine deletes your home directory."
+      }
+    },
+    "proxy": "https://www-stepsecurity-io.translate.goog/blog/tensorlake-npm-compromised-hostage-token-worm?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=pt-BR&_x_tr_pto=wapp",
+    "statusProxy": 200,
+    "tema": "invertido"
+  },
+  "09_nodejs": {
+    "url": "https://nodejs.org/en/blog/vulnerability/october-2026-security-releases",
+    "alvos": {
+      "titulo": {
+        "arquivo": "09_nodejs_titulo.png",
+        "textoPagina": "Quarta-feira, 21 de outubro de 2026 - Comunicados de segurança"
+      },
+      "brotli": {
+        "arquivo": "09_nodejs_brotli.png",
+        "textoPagina": "Vulnerabilidade de escrita fora dos limites do decodificador Brotli do Node.js permite execução remota de código (CVE-2026-111497) - (alta)"
+      }
+    },
+    "status": 200,
+    "original": {
+      "titulo": {
+        "css": "body > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > main:nth-of-type(1) > h1:nth-of-type(1)",
+        "texto": "Wednesday, October 21, 2026 Security Releases"
+      },
+      "brotli": {
+        "css": "body > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > main:nth-of-type(1) > h2:nth-of-type(5)",
+        "texto": "Node.js Brotli decoder out-of-bounds write permits remote code execution (CVE-2026-111497) - (high)"
+      }
+    },
+    "proxy": "https://nodejs-org.translate.goog/en/blog/vulnerability/october-2026-security-releases?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=pt-BR&_x_tr_pto=wapp",
+    "statusProxy": 200,
+    "tema": "claro"
+  },
+  "10_securityweek_cairn": {
+    "url": "https://www.securityweek.com/ai-platform-cairn-abused-to-hack-over-100-organizations/",
+    "alvos": {
+      "titulo": {
+        "arquivo": "10_securityweek_cairn_titulo.png",
+        "textoPagina": "Plataforma de IA Cairn é usada indevidamente para invadir mais de 100 organizações."
+      },
+      "cem": {
+        "arquivo": "10_securityweek_cairn_cem.png",
+        "textoPagina": "Plataforma de IA Cairn é usada indevidamente para invadir mais de 100 organizações."
+      }
+    },
+    "status": 200,
+    "original": {
+      "titulo": {
+        "css": "body > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > h1:nth-of-type(1)",
+        "texto": "AI Platform Cairn Abused to Hack Over 100 Organizations"
+      },
+      "cem": {
+        "css": "body > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > h1:nth-of-type(1)",
+        "texto": "AI Platform Cairn Abused to Hack Over 100 Organizations"
+      }
+    },
+    "proxy": "https://www-securityweek-com.translate.goog/ai-platform-cairn-abused-to-hack-over-100-organizations/?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=pt-BR&_x_tr_pto=wapp",
+    "statusProxy": 200,
+    "tema": "claro"
+  },
+  "11_helpnet_capcom": {
+    "url": "https://www.helpnetsecurity.com/2026/10/23/capcom-id-data-breach-11-million-records-exposed/",
+    "alvos": {
+      "titulo": {
+        "arquivo": "11_helpnet_capcom_titulo.png",
+        "textoPagina": "Vazamento de dados da Capcom expõe 11,7 milhões de registros de contas"
+      },
+      "numero": {
+        "arquivo": "11_helpnet_capcom_numero.png",
+        "textoPagina": "Segundo o comunicado da Capcom, os atacantes obtiveram acesso a 11.774.247 registros em todo o mundo, contendo endereços de e-mail, juntamente com dados do sistema sobre cada conta, incluindo a data de criação, o horário do último login, o número de logins e o endereço IP usado para o login mais recente."
+      }
+    },
+    "status": 200,
+    "original": {
+      "titulo": {
+        "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > section:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > main:nth-of-type(1) > article:nth-of-type(1) > h1:nth-of-type(1)",
+        "texto": "Capcom data breach exposes 11.7 million account records"
+      },
+      "numero": {
+        "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > section:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > main:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(5)",
+        "texto": "According to Capcom’s notice, the attackers got hold of 11,774,247 records worldwide containing email addresses along with system data about each account, including when it was created, the time of the last login, the number of logins, and the IP address used for the most recent sign-in."
+      }
+    },
+    "proxy": "https://www-helpnetsecurity-com.translate.goog/2026/10/23/capcom-id-data-breach-11-million-records-exposed/?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=pt-BR&_x_tr_pto=wapp",
+    "statusProxy": 200,
+    "tema": "claro"
+  },
+  "12_convergencia_brb": {
+    "url": "https://convergenciadigital.com.br/seguranca/hackers-usaram-520-transferencias-pix-para-roubar-r-531-milhoes-no-brb/",
+    "alvos": {
+      "titulo": {
+        "arquivo": "12_convergencia_brb_titulo.png",
+        "textoPagina": "Hackers usaram 520 transferências PIX para roubar R$ 53,1 milhões no BRB"
+      },
+      "valor": {
+        "arquivo": "12_convergencia_brb_valor.png",
+        "textoPagina": "Hackers usaram 520 transferências PIX para roubar R$ 53,1 milhões no BRB"
+      }
+    },
+    "status": 200,
+    "original": {
+      "titulo": {
+        "css": "body > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > article:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > h1:nth-of-type(1)",
+        "texto": "Hackers usaram 520 transferências PIX para roubar R$ 53,1 milhões no BRB"
+      },
+      "valor": {
+        "css": "body > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > article:nth-of-type(1) > header:nth-of-type(1) > nav:nth-of-type(1) > span:nth-of-type(1)",
+        "texto": "Hackers usaram 520 transferências PIX para roubar R$ 53,1 milhões no BRB"
+      }
+    },
+    "tema": "claro"
+  },
+  "13_helpnet_litellm": {
+    "url": "https://www.helpnetsecurity.com/2026/10/22/litellm-compromised-supply-chain-attack-pypi-docker/",
+    "alvos": {
+      "titulo": {
+        "arquivo": "13_helpnet_litellm_titulo.png",
+        "textoPagina": "LiteLLM sofre segundo ataque à cadeia de suprimentos este ano; usuários são aconselhados a alternar suas credenciais."
+      },
+      "chaves": {
+        "arquivo": "13_helpnet_litellm_chaves.png",
+        "textoPagina": "LiteLLM sofre segundo ataque à cadeia de suprimentos este ano; usuários são aconselhados a alternar suas credenciais."
+      }
+    },
+    "status": 200,
+    "original": {
+      "titulo": {
+        "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > section:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > main:nth-of-type(1) > article:nth-of-type(1) > h1:nth-of-type(1)",
+        "texto": "LiteLLM hit by second supply chain attack this year, users urged to rotate credentials"
+      },
+      "chaves": {
+        "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > section:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > main:nth-of-type(1) > article:nth-of-type(1) > h1:nth-of-type(1)",
+        "texto": "LiteLLM hit by second supply chain attack this year, users urged to rotate credentials"
+      }
+    },
+    "proxy": "https://www-helpnetsecurity-com.translate.goog/2026/10/22/litellm-compromised-supply-chain-attack-pypi-docker/?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=pt-BR&_x_tr_pto=wapp",
+    "statusProxy": 200,
+    "tema": "claro"
+  },
+  "14_cnnbrasil_500mil": {
+    "url": "https://www.cnnbrasil.com.br/economia/money/tecnologia/quase-500-mil-ataques-hackers-brasil-e-o-principal-alvo-na-america-latina/",
+    "alvos": {
+      "titulo": {
+        "arquivo": "14_cnnbrasil_500mil_titulo.png",
+        "textoPagina": "Quase 500 mil ataques hackers: Brasil é o principal alvo na América Latina"
+      },
+      "numero": {
+        "arquivo": "14_cnnbrasil_500mil_numero.png",
+        "textoPagina": "O Brasil continua sendo o principal alvo de ataques hackers na América Latina. Um relatório da NETSCOUT apontou que, no primeiro semestre deste ano, foram 1,1 milhão de tentativas de ataque DDoS na região. Desse número, quase metade (487 mil) foram direcionados ao Brasil."
+      }
+    },
+    "status": 200,
+    "original": {
+      "titulo": {
+        "css": "body > div:nth-of-type(2) > article:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > h1:nth-of-type(1)",
+        "texto": "Quase 500 mil ataques hackers: Brasil é o principal alvo na América Latina"
+      },
+      "numero": {
+        "css": "body > div:nth-of-type(2) > article:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1)",
+        "texto": "O Brasil continua sendo o principal alvo de ataques hackers na América Latina. Um relatório da NETSCOUT apontou que, no primeiro semestre deste ano, foram 1,1 milhão de tentativas de ataque DDoS na região. Desse número, quase metade (487 mil) foram direcionados ao Brasil."
+      }
+    },
+    "tema": "claro"
+  },
+  "15_timesbrasil_smartsampa": {
+    "url": "https://timesbrasil.com.br/brasil/vazamento-smart-sampa-credenciais-cameras/",
+    "alvos": {
+      "titulo": {
+        "arquivo": "15_timesbrasil_smartsampa_titulo.png",
+        "textoPagina": "Vazamento do Smart Sampa ficou 11 meses no ar e prefeitura culpa servidor, mas especialistas veem falha de controle"
+      },
+      "cameras": {
+        "arquivo": "15_timesbrasil_smartsampa_cameras.png",
+        "textoPagina": "Segundo o Tecnoblog, que detalhou os dados do UOL, as câmeras identificadas em equipamentos públicos somam 2.243, sendo 1.157 em UBSs, 424 em EMEIs, 396 em EMEFs, 118 em CAPS, 80 em hospitais e 68 em UPAs. O número de 58 mil corresponde ao total de câmeras da plataforma."
+      }
+    },
+    "status": 200,
+    "original": {
+      "titulo": {
+        "css": "body > section:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > h1:nth-of-type(1)",
+        "texto": "Vazamento do Smart Sampa ficou 11 meses no ar e prefeitura culpa servidor, mas especialistas veem falha de controle"
+      },
+      "cameras": {
+        "css": "body > section:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > p:nth-of-type(13)",
+        "texto": "Segundo o Tecnoblog, que detalhou os dados do UOL, as câmeras identificadas em equipamentos públicos somam 2.243, sendo 1.157 em UBSs, 424 em EMEIs, 396 em EMEFs, 118 em CAPS, 80 em hospitais e 68 em UPAs. O número de 58 mil corresponde ao total de câmeras da plataforma."
+      }
+    },
+    "tema": "claro"
+  },
+  "16_forte_black_october": {
+    "url": "https://www.forte.jor.br/2026/10/22/black-october-falhas-criticas-e-vazamentos-mobilizam-empresas-e-autoridades-de-ciberseguranca/",
+    "alvos": {
+      "titulo": {
+        "arquivo": "16_forte_black_october_titulo.png",
+        "textoPagina": "‘Black October’: falhas críticas e vazamentos mobilizam empresas e autoridades de cibersegurança"
+      },
+      "termo": {
+        "arquivo": "16_forte_black_october_termo.png",
+        "textoPagina": "‘BLACK OCTOBER’: FALHAS CRÍTICAS E VAZAMENTOS MOBILIZAM EMPRESAS E AUTORIDADES DE CIBERSEGURANÇA"
+      }
+    },
+    "status": 200,
+    "original": {
+      "titulo": {
+        "css": "body > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > main:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > h1:nth-of-type(1)",
+        "texto": "‘Black October’: falhas críticas e vazamentos mobilizam empresas e autoridades de cibersegurança"
+      },
+      "termo": {
+        "css": "body > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > ul:nth-of-type(1) > li:nth-of-type(5)",
+        "texto": "‘BLACK OCTOBER’: FALHAS CRÍTICAS E VAZAMENTOS MOBILIZAM EMPRESAS E AUTORIDADES DE CIBERSEGURANÇA"
+      }
+    },
+    "tema": "claro"
+  },
+  "T01_404media": {
+    "url": "https://www.404media.co/php2shell-black-october-ai-is-changing-everything-about-hacking-no-one-knows-what-happens-next/",
+    "alvos": {
+      "titulo": {
+        "arquivo": "T01_404media_titulo.png",
+        "textoPagina": "AI Is Changing Everything About Hacking. No One Knows What Happens Next"
+      },
+      "termo": {
+        "arquivo": "T01_404media_termo.png",
+        "textoPagina": "After the PHP2Shell vulnerabilities were discovered, some infosec experts started calling this “Black October,” and highlighted the fact that the National Security Agency, the Prime Minister of Japan, and various governments around the world told people to patch their websites and services immediately, and to take down services that couldn’t be patched. 4chan, several Wikimedia services, and Archive.org were all temporarily taken offline so that they could be updated."
+      }
+    },
+    "status": 304,
+    "original": {
+      "titulo": {
+        "css": "body > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > h1:nth-of-type(1)",
+        "texto": "AI Is Changing Everything About Hacking. No One Knows What Happens Next"
+      },
+      "termo": {
+        "css": "body > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > article:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(11)",
+        "texto": "After the PHP2Shell vulnerabilities were discovered, some infosec experts started calling this “Black October,” and highlighted the fact that the National Security Agency, the Prime Minister of Japan, and various governments around the world told people to patch their websites and services immediately, and to take down services that couldn’t be patched. 4chan, several Wikimedia services, and Archive.org were all temporarily taken offline so that they could be updated."
+      }
+    },
+    "tema": "invertido"
+  },
+  "T02_securitytoday": {
+    "url": "https://www.securitytoday.de/en/2026/10/22/black-october-many-attacks-had-been-running-for-months/",
+    "alvos": {
+      "titulo": {
+        "arquivo": "T02_securitytoday_titulo.png",
+        "textoPagina": "Black October: Many attacks had been running for months"
+      },
+      "termo": {
+        "arquivo": "T02_securitytoday_termo.png",
+        "textoPagina": "Black October: Many attacks had been running for months"
+      }
+    },
+    "status": 200,
+    "original": {
+      "titulo": {
+        "css": "body > article:nth-of-type(1) > h1:nth-of-type(1)",
+        "texto": "Black October: Many attacks had been running for months"
+      },
+      "termo": {
+        "css": "body > article:nth-of-type(1) > h1:nth-of-type(1)",
+        "texto": "Black October: Many attacks had been running for months"
+      }
+    },
+    "tema": "invertido"
+  },
+  "T03_thestateofai": {
+    "url": "https://www.thestateofai.com/news/black-october-ai-cyberattacks-php2shell",
+    "alvos": {
+      "titulo": {
+        "arquivo": "T03_thestateofai_titulo.png",
+        "textoPagina": "\"The Most Serious 48 Hours in Cybersecurity History\": Inside Black October, and the AI Behind It"
+      },
+      "termo": {
+        "arquivo": "T03_thestateofai_termo.png",
+        "textoPagina": "\"THE MOST SERIOUS 48 HOURS IN CYBERSECURITY HISTORY\": INSIDE BLACK OCTOBER, AND THE AI BEHIND IT"
+      }
+    },
+    "status": 200,
+    "original": {
+      "titulo": {
+        "css": "body > div:nth-of-type(1) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(1) > article:nth-of-type(1) > header:nth-of-type(1) > h1:nth-of-type(1)",
+        "texto": "\"The Most Serious 48 Hours in Cybersecurity History\": Inside Black October, and the AI Behind It"
+      },
+      "termo": {
+        "css": "body > div:nth-of-type(1) > div:nth-of-type(1) > aside:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(5)",
+        "texto": "\"THE MOST SERIOUS 48 HOURS IN CYBERSECURITY HISTORY\": INSIDE BLACK OCTOBER, AND THE AI BEHIND IT"
+      }
+    },
+    "tema": "claro"
+  },
+  "T04_forkast": {
+    "url": "https://forkast.news/black-october-is-a-disclosure-wave-the-label-hides-the-clock/",
+    "alvos": {
+      "titulo": {
+        "arquivo": "T04_forkast_titulo.png",
+        "textoPagina": "Black October Is a Disclosure Wave. The Label Hides the Clock."
+      },
+      "termo": {
+        "arquivo": "T04_forkast_termo.png",
+        "textoPagina": "BLACK OCTOBER IS A DISCLOSURE WAVE. THE LABEL…"
+      }
+    },
+    "status": 200,
+    "original": {
+      "titulo": {
+        "css": "body > div:nth-of-type(1) > main:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > h1:nth-of-type(1)",
+        "texto": "Black October Is a Disclosure Wave. The Label Hides the Clock."
+      },
+      "termo": {
+        "css": "body > div:nth-of-type(1) > main:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > nav:nth-of-type(1) > ol:nth-of-type(1) > li:nth-of-type(3)",
+        "texto": "BLACK OCTOBER IS A DISCLOSURE WAVE. THE LABEL…"
+      }
+    },
+    "tema": "claro"
+  },
+  "T05_yahoo_forkast": {
+    "url": "https://tech.yahoo.com/cybersecurity/articles/black-october-disclosure-wave-label-023233848.html",
+    "alvos": {
+      "titulo": {
+        "arquivo": "T05_yahoo_forkast_titulo.png",
+        "textoPagina": "Black October Is a Disclosure Wave. The Label Hides the Clock."
+      }
+    },
+    "status": 200,
+    "original": {
+      "titulo": {
+        "css": "body > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > header:nth-of-type(1) > h1:nth-of-type(1)",
+        "texto": "Black October Is a Disclosure Wave. The Label Hides the Clock."
+      },
+      "termo": {
+        "css": "body > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > nav:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(1) > menu:nth-of-type(1) > li:nth-of-type(10)",
+        "texto": "Black October disclosure wave"
+      }
+    },
+    "tema": "claro",
+    "erro": "Cannot read properties of null (reading 'x')"
+  },
+  "T06_latentspace": {
+    "url": "https://latent.space/p/ainews-black-october",
+    "alvos": {
+      "titulo": {
+        "arquivo": "T06_latentspace_titulo.png",
+        "textoPagina": "Black October"
+      },
+      "termo": {
+        "arquivo": "T06_latentspace_termo.png",
+        "textoPagina": "Black October"
+      }
+    },
+    "status": 200,
+    "original": {
+      "titulo": {
+        "css": "body > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > h1:nth-of-type(1)",
+        "texto": "Black October"
+      },
+      "termo": {
+        "css": "body > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > h1:nth-of-type(1)",
+        "texto": "Black October"
+      }
+    },
+    "tema": "claro"
+  },
+  "T07_worthview": {
+    "url": "https://www.worthview.com/black-october-2026-major-cybersecurity-vulnerabilities-and-incidents-reported-so-far/",
+    "alvos": {
+      "titulo": {
+        "arquivo": "T07_worthview_titulo.png",
+        "textoPagina": "Black October 2026: Major Cybersecurity Vulnerabilities and Incidents Reported So Far"
+      },
+      "termo": {
+        "arquivo": "T07_worthview_termo.png",
+        "textoPagina": "Black October 2026"
+      }
+    },
+    "status": 200,
+    "original": {
+      "titulo": {
+        "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > main:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > header:nth-of-type(1) > h1:nth-of-type(1)",
+        "texto": "Black October 2026: Major Cybersecurity Vulnerabilities and Incidents Reported So Far"
+      },
+      "termo": {
+        "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > main:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > footer:nth-of-type(1) > span:nth-of-type(1) > a:nth-of-type(2)",
+        "texto": "Black October 2026"
+      }
+    },
+    "tema": "claro"
+  },
+  "T08_stateofthefuture": {
+    "url": "https://stateofthefuture.substack.com/p/black-october",
+    "alvos": {},
+    "status": 200,
+    "original": {
+      "titulo": {
+        "css": "body > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > h1:nth-of-type(1)",
+        "texto": "State of the Future"
+      },
+      "termo": {
+        "css": "body > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(2) > h1:nth-of-type(1)",
+        "texto": "Black October"
+      }
+    },
+    "tema": "claro",
+    "erro": "Cannot read properties of null (reading 'x')"
+  },
+  "T09_securityboulevard": {
+    "url": "https://securityboulevard.com/2026/10/black-october-was-an-investigation-problem-before-it-was-a-patching-problem/",
+    "alvos": {
+      "titulo": {
+        "arquivo": "T09_securityboulevard_titulo.png",
+        "textoPagina": "Black October Was an Investigation Problem Before It Was a Patching Problem"
+      },
+      "termo": {
+        "arquivo": "T09_securityboulevard_termo.png",
+        "textoPagina": "What Black October asked of a SOC"
+      }
+    },
+    "status": 200,
+    "original": {
+      "titulo": {
+        "css": "body > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(2) > header:nth-of-type(1) > h1:nth-of-type(1)",
+        "texto": "Black October Was an Investigation Problem Before It Was a Patching Problem"
+      },
+      "termo": {
+        "css": "body > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > h2:nth-of-type(5)",
+        "texto": "What Black October asked of a SOC"
+      }
+    },
+    "tema": "claro"
+  },
+  "T10_sify": {
+    "url": "https://www.sify.com/security/black-october-governments-pull-websites-offline-as-cybersecurity-chaos-spreads/",
+    "alvos": {
+      "titulo": {
+        "arquivo": "T10_sify_titulo.png",
+        "textoPagina": "Black October: Governments Pull Websites Offline as Cybersecurity Chaos Spreads"
+      },
+      "termo": {
+        "arquivo": "T10_sify_termo.png",
+        "textoPagina": "Black October"
+      }
+    },
+    "status": "erro: Navigation timeout of 45000 ms exceeded",
+    "original": {
+      "titulo": {
+        "css": "body > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > h1:nth-of-type(1)",
+        "texto": "Black October: Governments Pull Websites Offline as Cybersecurity Chaos Spreads"
+      },
+      "termo": {
+        "css": "body > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(4) > a:nth-of-type(1)",
+        "texto": "Black October"
+      }
+    },
+    "tema": "claro"
+  },
+  "T11_exchange4media": {
+    "url": "https://www.exchange4media.com/marketing-news/black-october-2026-is-the-internet-under-attack-as-ai-hacking-sparks-global-fears-159427.html",
+    "alvos": {
+      "titulo": {
+        "arquivo": "T11_exchange4media_titulo.png",
+        "textoPagina": "‘Black October’ 2026: Is the Internet Under Attack as AI Hacking Sparks Global Fears?"
+      },
+      "termo": {
+        "arquivo": "T11_exchange4media_termo.png",
+        "textoPagina": "Black October 2026"
+      }
+    },
+    "status": "erro: Navigation timeout of 45000 ms exceeded",
+    "original": {
+      "titulo": {
+        "css": "body > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > h1:nth-of-type(1)",
+        "texto": "‘Black October’ 2026: Is the Internet Under Attack as AI Hacking Sparks Global Fears?"
+      },
+      "termo": {
+        "css": "body > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(8) > a:nth-of-type(5)",
+        "texto": "Black October 2026"
+      }
+    },
+    "tema": "claro"
+  },
+  "T12_yourstory": {
+    "url": "https://yourstory.com/ai-story/ai-hacking-black-october-php-flaws",
+    "alvos": {
+      "titulo": {
+        "arquivo": "T12_yourstory_titulo.png",
+        "textoPagina": "Black October: AI hacking fears rise globally after PHP flaws"
+      },
+      "termo": {
+        "arquivo": "T12_yourstory_termo.png",
+        "textoPagina": "Why Black October has raised alarms"
+      }
+    },
+    "status": 200,
+    "original": {
+      "titulo": {
+        "css": "body > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(2) > h1:nth-of-type(1)",
+        "texto": "Black October: AI hacking fears rise globally after PHP flaws"
+      },
+      "termo": {
+        "css": "body > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > h2:nth-of-type(1)",
+        "texto": "Why Black October has raised alarms"
+      }
+    },
+    "tema": "claro"
+  },
+  "T13_forte": {
+    "url": "https://www.forte.jor.br/2026/10/22/black-october-falhas-criticas-e-vazamentos-mobilizam-empresas-e-autoridades-de-ciberseguranca/",
+    "alvos": {
+      "titulo": {
+        "arquivo": "T13_forte_titulo.png",
+        "textoPagina": "‘Black October’: falhas críticas e vazamentos mobilizam empresas e autoridades de cibersegurança"
+      },
+      "termo": {
+        "arquivo": "T13_forte_termo.png",
+        "textoPagina": "‘BLACK OCTOBER’: FALHAS CRÍTICAS E VAZAMENTOS MOBILIZAM EMPRESAS E AUTORIDADES DE CIBERSEGURANÇA"
+      }
+    },
+    "status": 200,
+    "original": {
+      "titulo": {
+        "css": "body > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > main:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > h1:nth-of-type(1)",
+        "texto": "‘Black October’: falhas críticas e vazamentos mobilizam empresas e autoridades de cibersegurança"
+      },
+      "termo": {
+        "css": "body > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > ul:nth-of-type(1) > li:nth-of-type(5)",
+        "texto": "‘BLACK OCTOBER’: FALHAS CRÍTICAS E VAZAMENTOS MOBILIZAM EMPRESAS E AUTORIDADES DE CIBERSEGURANÇA"
+      }
+    },
+    "tema": "claro"
+  },
+  "T14_judit": {
+    "url": "https://judit.io/blog/black-october-onda-global-de-ataques-o-que-revisar/",
+    "alvos": {
+      "titulo": {
+        "arquivo": "T14_judit_titulo.png",
+        "textoPagina": "Não é possível acessar esse site"
+      },
+      "termo": "NAO ENCONTRADO"
+    },
+    "status": "erro: net::ERR_CONNECTION_TIMED_OUT at https://judit.io/blog/black-october-onda-global-de-ataques-o-que-revisar/",
+    "original": {
+      "titulo": {
+        "css": "body > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > h1:nth-of-type(1)",
+        "texto": "Não é possível acessar esse site"
+      },
+      "termo": null
+    },
+    "tema": "claro"
+  },
+  "T15_cnbc": {
+    "url": "https://www.cnbc.com/2026/10/23/php-vulnerabilities-ai-cybersecurity.html",
+    "alvos": {
+      "titulo": {
+        "arquivo": "T15_cnbc_titulo.png",
+        "textoPagina": "Não é possível acessar esse site"
+      },
+      "termo": "NAO ENCONTRADO"
+    },
+    "status": "erro: net::ERR_NAME_NOT_RESOLVED at https://www.cnbc.com/2026/10/23/php-vulnerabilities-ai-cybersecurity.html",
+    "original": {
+      "titulo": {
+        "css": "body > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > h1:nth-of-type(1)",
+        "texto": "Não é possível acessar esse site"
+      },
+      "termo": null
+    },
+    "tema": "claro"
+  },
+  "T16_axios": {
+    "url": "https://www.axios.com/2026/10/22/php-vulnerability-security-update-websites",
+    "alvos": {
+      "titulo": {
+        "arquivo": "T16_axios_titulo.png",
+        "textoPagina": "Não é possível acessar esse site"
+      },
+      "termo": "NAO ENCONTRADO"
+    },
+    "status": "erro: net::ERR_NAME_NOT_RESOLVED at https://www.axios.com/2026/10/22/php-vulnerability-security-update-websites",
+    "original": {
+      "titulo": {
+        "css": "body > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > h1:nth-of-type(1)",
+        "texto": "Não é possível acessar esse site"
+      },
+      "termo": null
+    },
+    "tema": "claro"
+  },
+  "T17_yahoo_finance": {
+    "url": "https://finance.yahoo.com/video/black-october-widespread-ai-cyberattacks-are-sounding-alarms-around-the-world-145059067.html",
+    "alvos": {
+      "titulo": {
+        "arquivo": "T17_yahoo_finance_titulo.png",
+        "textoPagina": "Pressione a barra de espaço para jogar"
+      },
+      "termo": "NAO ENCONTRADO"
+    },
+    "status": "erro: net::ERR_NAME_NOT_RESOLVED at https://finance.yahoo.com/video/black-october-widespread-ai-cyberattacks-are-sounding-alarms-around-the-world-145059067.html",
+    "original": {
+      "titulo": {
+        "css": "body > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > h1:nth-of-type(1)",
+        "texto": "Não é possível acessar esse site"
+      },
+      "termo": null
+    },
+    "tema": "claro"
+  },
+  "T18_secucenter": {
+    "url": "https://www.secucenter.com/blog/black-october-2026-biggest-cyberattacks-list/",
+    "alvos": {
+      "titulo": {
+        "arquivo": "T18_secucenter_titulo.png",
+        "textoPagina": "Não é possível acessar esse site"
+      },
+      "termo": "NAO ENCONTRADO"
+    },
+    "status": "erro: net::ERR_NAME_NOT_RESOLVED at https://www.secucenter.com/blog/black-october-2026-biggest-cyberattacks-list/",
+    "original": {
+      "titulo": {
+        "css": "body > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > h1:nth-of-type(1)",
+        "texto": "Não é possível acessar esse site"
+      },
+      "termo": null
+    },
+    "tema": "claro"
+  },
+  "T19_dev_to": {
+    "url": "https://dev.to/aegisgate/black-october-a-blue-team-field-guide-122i",
+    "alvos": {
+      "titulo": {
+        "arquivo": "T19_dev_to_titulo.png",
+        "textoPagina": "Black October: A Blue Team Field Guide v3.0"
+      },
+      "termo": {
+        "arquivo": "T19_dev_to_termo.png",
+        "textoPagina": "Black October Blue Team Field Guide (PDF)"
+      }
+    },
+    "status": 200,
+    "original": {
+      "titulo": {
+        "css": "body > div:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > article:nth-of-type(1) > header:nth-of-type(1) > div:nth-of-type(1) > h1:nth-of-type(1)",
+        "texto": "Black October: A Blue Team Field Guide v3.0"
+      },
+      "termo": {
+        "css": "body > div:nth-of-type(6) > div:nth-of-type(1) > div:nth-of-type(2) > main:nth-of-type(1) > div:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > blockquote:nth-of-type(1) > p:nth-of-type(1) > a:nth-of-type(1)",
+        "texto": "Black October Blue Team Field Guide (PDF)"
+      }
+    },
+    "tema": "claro"
+  },
+  "T20_commandeleven": {
+    "url": "https://commandelevenintel.substack.com/p/black-october-php2shell",
+    "alvos": {
+      "titulo": {
+        "arquivo": "T20_commandeleven_titulo.png",
+        "textoPagina": "Black October: PHP2Shell and the Day the Web Went Dark on Purpose"
+      },
+      "termo": {
+        "arquivo": "T20_commandeleven_termo.png",
+        "textoPagina": "Black October Is Bigger Than PHP"
+      }
+    },
+    "status": 200,
+    "original": {
+      "titulo": {
+        "css": "body > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(2) > h1:nth-of-type(1)",
+        "texto": "Black October: PHP2Shell and the Day the Web Went Dark on Purpose"
+      },
+      "termo": {
+        "css": "body > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > h2:nth-of-type(2)",
+        "texto": "Black October Is Bigger Than PHP"
+      }
+    },
+    "tema": "invertido"
+  }
+}

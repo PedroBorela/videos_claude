@@ -1,0 +1,254 @@
+{
+  "404media": {
+    "veiculo": "404 Media",
+    "data": "22/10",
+    "url": "https://www.404media.co/php2shell-black-october-ai-is-changing-everything-about-hacking-no-one-knows-what-happens-next/",
+    "tema": "invertido",
+    "titulo": false,
+    "status": 200,
+    "termo": [
+      1515,
+      975,
+      283,
+      50
+    ]
+  },
+  "securitytoday": {
+    "veiculo": "SecurityToday",
+    "data": "22/10",
+    "url": "https://www.securitytoday.de/en/2026/10/22/black-october-many-attacks-had-been-running-for-months/",
+    "tema": "invertido",
+    "titulo": true,
+    "status": 200,
+    "termo": [
+      358,
+      757,
+      620,
+      98
+    ]
+  },
+  "thestateofai": {
+    "veiculo": "The State of AI",
+    "data": "22/10",
+    "url": "https://www.thestateofai.com/news/black-october-ai-cyberattacks-php2shell",
+    "tema": "claro",
+    "titulo": false,
+    "status": 200,
+    "termo": [
+      735,
+      979,
+      211,
+      42
+    ]
+  },
+  "forkast": {
+    "veiculo": "Forkast",
+    "data": "23/10",
+    "url": "https://forkast.news/black-october-is-a-disclosure-wave-the-label-hides-the-clock/",
+    "tema": "claro",
+    "titulo": true,
+    "status": 200,
+    "termo": [
+      629,
+      928,
+      942,
+      144
+    ]
+  },
+  "yahoo": {
+    "veiculo": "Yahoo Tech",
+    "data": "23/10",
+    "url": "https://tech.yahoo.com/cybersecurity/articles/black-october-disclosure-wave-label-023233848.html",
+    "tema": "claro",
+    "titulo": true,
+    "status": 200,
+    "termo": [
+      80,
+      358,
+      630,
+      122
+    ]
+  },
+  "latentspace": {
+    "veiculo": "Latent Space",
+    "data": "23/10",
+    "url": "https://latent.space/p/ainews-black-october",
+    "tema": "claro",
+    "titulo": true,
+    "status": 200,
+    "termo": [
+      90,
+      406,
+      441,
+      82
+    ]
+  },
+  "worthview": {
+    "veiculo": "Worthview",
+    "data": "23/10",
+    "url": "https://www.worthview.com/black-october-2026-major-cybersecurity-vulnerabilities-and-incidents-reported-so-far/",
+    "erro": "net::ERR_CONNECTION_TIMED_OUT at https://www.worthview.com/black-october-2026-major-cybersecurity-vulnerabilities-and-incidents-reported-so-far/",
+    "status": "?"
+  },
+  "stateofthefuture": {
+    "veiculo": "State of the Future",
+    "data": "23/10",
+    "url": "https://stateofthefuture.substack.com/p/black-october",
+    "tema": "claro",
+    "titulo": true,
+    "status": 200,
+    "termo": [
+      372,
+      200,
+      421,
+      86
+    ]
+  },
+  "securityboulevard": {
+    "veiculo": "Security Boulevard",
+    "data": "23/10",
+    "url": "https://securityboulevard.com/2026/10/black-october-was-an-investigation-problem-before-it-was-a-patching-problem/",
+    "tema": "claro",
+    "titulo": true,
+    "status": 200,
+    "termo": [
+      129,
+      960,
+      376,
+      80
+    ]
+  },
+  "sify": {
+    "veiculo": "Sify",
+    "data": "10/2026",
+    "url": "https://www.sify.com/security/black-october-governments-pull-websites-offline-as-cybersecurity-chaos-spreads/",
+    "tema": "claro",
+    "titulo": true,
+    "status": 200,
+    "termo": [
+      126,
+      955,
+      451,
+      90
+    ]
+  },
+  "exchange4media": {
+    "veiculo": "exchange4media",
+    "data": "10/2026",
+    "url": "https://www.exchange4media.com/marketing-news/black-october-2026-is-the-internet-under-attack-as-ai-hacking-sparks-global-fears-159427.html",
+    "tema": "claro",
+    "titulo": true,
+    "status": 200,
+    "termo": [
+      191,
+      317,
+      475,
+      84
+    ]
+  },
+  "yourstory": {
+    "veiculo": "YourStory",
+    "data": "10/2026",
+    "url": "https://yourstory.com/ai-story/ai-hacking-black-october-php-flaws",
+    "tema": "claro",
+    "titulo": true,
+    "status": 200,
+    "termo": [
+      291,
+      927,
+      733,
+      146
+    ]
+  },
+  "forte": {
+    "veiculo": "Forças Terrestres",
+    "data": "22/10",
+    "url": "https://www.forte.jor.br/2026/10/22/black-october-falhas-criticas-e-vazamentos-mobilizam-empresas-e-autoridades-de-ciberseguranca/",
+    "tema": "claro",
+    "titulo": true,
+    "status": 200,
+    "termo": [
+      198,
+      939,
+      632,
+      122
+    ]
+  },
+  "judit": {
+    "veiculo": "judit.io",
+    "data": "10/2026",
+    "url": "https://judit.io/blog/black-october-onda-global-de-ataques-o-que-revisar/",
+    "tema": "claro",
+    "titulo": true,
+    "status": 200,
+    "termo": [
+      1025,
+      951,
+      520,
+      98
+    ]
+  },
+  "cnbc": {
+    "veiculo": "CNBC",
+    "data": "23/10",
+    "url": "https://www.cnbc.com/2026/10/23/php-vulnerabilities-ai-cybersecurity.html",
+    "tema": "claro",
+    "titulo": true,
+    "status": 200,
+    "termo": [
+      323,
+      562,
+      521,
+      118
+    ]
+  },
+  "axios": {
+    "veiculo": "Axios",
+    "data": "22/10",
+    "url": "https://www.axios.com/2026/10/22/php-vulnerability-security-update-websites",
+    "erro": "termo não encontrado",
+    "status": 200
+  },
+  "secucenter": {
+    "veiculo": "SecuCenter",
+    "data": "10/2026",
+    "url": "https://www.secucenter.com/blog/black-october-2026-biggest-cyberattacks-list/",
+    "tema": "claro",
+    "titulo": true,
+    "status": 200,
+    "termo": [
+      432,
+      528,
+      469,
+      98
+    ]
+  },
+  "devto": {
+    "veiculo": "DEV Community",
+    "data": "10/2026",
+    "url": "https://dev.to/aegisgate/black-october-a-blue-team-field-guide-122i",
+    "tema": "claro",
+    "titulo": true,
+    "status": 200,
+    "termo": [
+      320,
+      936,
+      660,
+      128
+    ]
+  },
+  "commandeleven": {
+    "veiculo": "Command Eleven",
+    "data": "10/2026",
+    "url": "https://commandelevenintel.substack.com/p/black-october-php2shell",
+    "tema": "invertido",
+    "titulo": true,
+    "status": 200,
+    "termo": [
+      372,
+      954,
+      557,
+      92
+    ]
+  }
+}

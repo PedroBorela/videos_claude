@@ -1,0 +1,64 @@
+{
+  "id": "2026-10-21-o-trabalho-por-tras-do-movimento",
+  "titulo": "O trabalho por trás do movimento",
+  "ambiente": "pedroborela",
+  "status": "rascunho",
+  "criadoEm": "2026-10-21T21:37:08.383Z",
+  "atualizadoEm": "2026-10-21T21:37:22.402Z",
+  "briefing": {
+    "assunto": "O trabalho por trás do movimento",
+    "formato": "carrossel"
+  },
+  "perguntas": [
+    {
+      "campo": "objetivo",
+      "pergunta": "Qual resultado você quer priorizar com o carrossel?",
+      "padrao": "saves",
+      "opcoes": [
+        "saves",
+        "shares",
+        "comments",
+        "follows"
+      ]
+    },
+    {
+      "campo": "pilar",
+      "pergunta": "Qual abordagem você quer para o tema?",
+      "padrao": "educativo",
+      "opcoes": [
+        "educativo",
+        "história",
+        "engajamento",
+        "promoção"
+      ]
+    },
+    {
+      "campo": "publico",
+      "pergunta": "Para quem é este carrossel?",
+      "padrao": "potenciais clientes que precisam de conteúdo com movimento",
+      "opcoes": [
+        "potenciais clientes",
+        "designers e criadores",
+        "devs e motion designers"
+      ]
+    }
+  ],
+  "ganchos": [],
+  "ganchoEscolhido": null,
+  "blocos": [],
+  "slides": [],
+  "legenda": "",
+  "cta": "",
+  "hashtags": [],
+  "auditoria": null,
+  "conversa": [
+    {
+      "quem": "ia",
+      "texto": "Pedro, me diz essas três escolhas para eu definir o roteiro.",
+      "etapa": "briefing",
+      "em": "2026-10-21T21:37:22.402Z"
+    }
+  ],
+  "contexto": null,
+  "rev": 2
+}

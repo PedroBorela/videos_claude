@@ -1,0 +1,22 @@
+{
+  "controles": {
+    "papel": { "tipo": "cor", "valor": "#FBF3E6", "rotulo": "Cor do papel", "trecho": "todos" },
+    "tinta": { "tipo": "cor", "valor": "#1D4F2A", "rotulo": "Cor do texto (verde)", "trecho": "todos" },
+    "destaque": { "tipo": "cor", "valor": "#EE8418", "rotulo": "Cor de destaque (laranja)", "trecho": "todos" },
+
+    "s1_titulo": { "tipo": "texto", "valor": "Não sabe a flor favorita dela?", "rotulo": "Capa: título", "trecho": "slide 1" },
+    "s1_apoio": { "tipo": "texto", "valor": "Comece por 3 pistas sobre quem vai receber.", "rotulo": "Capa: apoio", "trecho": "slide 1" },
+    "s2_titulo": { "tipo": "texto", "valor": "1. Quais cores ela costuma escolher?", "rotulo": "Pista 1: título", "trecho": "slide 2" },
+    "s2_apoio": { "tipo": "texto", "valor": "Se ela gosta de cores suaves, comece por flores em tons claros.", "rotulo": "Pista 1: apoio", "trecho": "slide 2" },
+    "s3_titulo": { "tipo": "texto", "valor": "2. Quanto espaço ela tem?", "rotulo": "Pista 2: título", "trecho": "slide 3" },
+    "s3_apoio": { "tipo": "texto", "valor": "Se mora num lugar pequeno, monte um arranjo compacto que caiba numa mesa.", "rotulo": "Pista 2: apoio", "trecho": "slide 3" },
+    "s4_titulo": { "tipo": "texto", "valor": "3. Ela gosta de plantas?", "rotulo": "Pista 3: título", "trecho": "slide 4" },
+    "s4_apoio": { "tipo": "texto", "valor": "Inclua algumas folhagens entre as flores, sem aumentar muito o volume.", "rotulo": "Pista 3: apoio", "trecho": "slide 4" },
+    "s5_titulo": { "tipo": "texto", "valor": "E o papel de presente?", "rotulo": "Papel: título", "trecho": "slide 5" },
+    "s5_apoio": { "tipo": "texto", "valor": "Escolha um papel que combine com as cores e deixe as flores aparecerem.", "rotulo": "Papel: apoio", "trecho": "slide 5" },
+    "s6_titulo": { "tipo": "texto", "valor": "As pistas ajudam a começar", "rotulo": "Final: título", "trecho": "slide 6" },
+    "s6_apoio": { "tipo": "texto", "valor": "A escolha final depende do gosto de quem vai receber.", "rotulo": "Final: apoio", "trecho": "slide 6" },
+    "s6_cta": { "tipo": "texto", "valor": "Manda pra quem sempre fica em dúvida", "rotulo": "Final: chamada", "trecho": "slide 6" },
+    "mostrar_cta": { "tipo": "booleano", "valor": true, "rotulo": "Mostrar chamada no último slide", "trecho": "slide 6" }
+  }
+}

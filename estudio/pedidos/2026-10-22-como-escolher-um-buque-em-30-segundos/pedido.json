@@ -1,0 +1,318 @@
+{
+  "titulo": "Como escolher um buquê em 30 segundos",
+  "ambiente": "naturezaflores",
+  "tipo": "reel",
+  "formato": "9:16",
+  "duracao": 47,
+  "duracaoLivre": false,
+  "brief": "Gancho: Tela: “como escolher um buquê em 30 segundos”\nFala: “olha 3 detalhes antes de escolher: ocasião, personalidade e cor favorita.”\n\nLegenda:\nvai escolher um buquê? olha estes 3 detalhes antes de decidir.\n\n1. A ocasião indica se o arranjo pede delicadeza ou mais presença.\n\n2. A personalidade ajuda a escolher entre uma composição discreta e uma marcante.\n\n3. A cor favorita pode guiar a paleta sem deixar o buquê inteiro da mesma cor.\n\nsalva este guia para consultar antes do próximo presente.\n\n#dicasdefloricultura #escolhadebuque #presentearcomflores #buquedeflores #flores\n\nCTA: Salva este vídeo para consultar antes do próximo presente.\n\nRoteiro: estudio/roteiros/2026-10-22-quero-fazer-um-video-que-pode-ser-viral-2/ROTEIRO.md",
+  "paleta": "",
+  "estilo": "",
+  "efeitos": [
+    "checklist",
+    "cover-story",
+    "vertigo",
+    "doodle-boil"
+  ],
+  "trilha": "sem",
+  "sons": [],
+  "voz": "vou-gravar",
+  "assets": [],
+  "web": [],
+  "roteiro": {
+    "fonte": "Criar roteiro · 2026-10-22-quero-fazer-um-video-que-pode-ser-viral-2",
+    "titulo": "Como escolher um buquê em 30 segundos",
+    "texto": "olha 3 detalhes antes de escolher: ocasião, personalidade e cor favorita.\n\nprimeiro, pensa na ocasião. Um encontro pede algo delicado; uma comemoração aceita mais presença.\n\ndepois, lembra da personalidade de quem vai receber.\n\nse a pessoa é discreta, escolha uma composição leve. Se é marcante, use formas e contrastes mais fortes.\n\npor último, use a cor favorita dela como ponto de partida. O buquê não precisa ficar inteiro da mesma cor.\n\npronto: ocasião, personalidade e cor favorita. Salva este vídeo para consultar antes do próximo presente.",
+    "blocos": [
+      {
+        "tempo": "5 s",
+        "fala": "olha 3 detalhes antes de escolher: ocasião, personalidade e cor favorita.",
+        "tela": "“como escolher um buquê em 30 segundos” entra sobre um buquê. Depois, “ocasião • personalidade • cor favorita” aparece em sequência e termina de entrar até 3,5s."
+      },
+      {
+        "tempo": "5 s",
+        "fala": "primeiro, pensa na ocasião. Um encontro pede algo delicado; uma comemoração aceita mais presença.",
+        "tela": "Tela dividida: “encontro” com um buquê delicado e “comemoração” com um buquê mais volumoso."
+      },
+      {
+        "tempo": "4.5 s",
+        "fala": "depois, lembra da personalidade de quem vai receber.",
+        "tela": "Dois buquês entram lado a lado: “discreta” e “marcante”."
+      },
+      {
+        "tempo": "5.5 s",
+        "fala": "se a pessoa é discreta, escolha uma composição leve. Se é marcante, use formas e contrastes mais fortes.",
+        "tela": "A câmera alterna entre o buquê leve e o contrastante. “Discreta” e “marcante” permanecem visíveis."
+      },
+      {
+        "tempo": "5 s",
+        "fala": "por último, use a cor favorita dela como ponto de partida. O buquê não precisa ficar inteiro da mesma cor.",
+        "tela": "Uma flor na cor favorita ganha destaque; a paleta se espalha pelas flores ao redor."
+      },
+      {
+        "tempo": "5 s",
+        "fala": "pronto: ocasião, personalidade e cor favorita. Salva este vídeo para consultar antes do próximo presente.",
+        "tela": "Checklist com os 3 itens marcados. “Salva para a próxima escolha” termina de entrar até 3,5s."
+      }
+    ],
+    "palavras": 86,
+    "wpm": 150,
+    "durEstimada": 37
+  },
+  "wpm": 150,
+  "entrega": "video",
+  "slides": [],
+  "modeloIA": "gpt-5.6-sol",
+  "quadros": [],
+  "rascunhoId": "nuzy08u7h",
+  "usoAssets": "",
+  "rascunho": "nuzy08u7h",
+  "arquivosMeta": [
+    {
+      "arquivo": "estudio/rascunhos/nuzy08u7h/assets/IMG_3499.MOV",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/nuzy08u7h/assets/IMG_3500.MOV",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/nuzy08u7h/assets/IMG_3501.MOV",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/nuzy08u7h/assets/IMG_3502.MOV",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/nuzy08u7h/assets/IMG_3503.MOV",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/nuzy08u7h/assets/IMG_3504.MOV",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/nuzy08u7h/assets/IMG_3505.MOV",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/nuzy08u7h/assets/IMG_3506.MOV",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/nuzy08u7h/assets/IMG_3507.MOV",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/nuzy08u7h/assets/IMG_3510.MOV",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/nuzy08u7h/assets/IMG_3512.MOV",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/nuzy08u7h/assets/IMG_3515.MOV",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/nuzy08u7h/assets/94baebdc89aea6410e13f392cb441720.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/nuzy08u7h/assets/19c959324bfff46cc448d2d71e4c8e55.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/nuzy08u7h/assets/5e1185287b06bc9551cb9e83ea98cb60.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/nuzy08u7h/assets/632a97c704541e0951346e28cb938c5e.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/nuzy08u7h/assets/d692463333a23b250732cecc0dedcb47.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/nuzy08u7h/assets/4cd0b2181fda4e0f3ff11bf90a825906.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/nuzy08u7h/assets/2de9f44204d2069997b094da0346f35e.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/nuzy08u7h/assets/6b8f9038e2248b79c38004119587fe0f.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/nuzy08u7h/assets/e5d93e7221ca719ff2d4959015b3a0b1.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/nuzy08u7h/assets/20f8336885a7af9ed1c303ca9d4ebeb2.jpg",
+      "tipo": "assets",
+      "nota": ""
+    }
+  ],
+  "criadoEm": "2026-10-22T23:08:19.782Z",
+  "status": "novo",
+  "anexos": [
+    {
+      "nome": "IMG_3500.MOV",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 4356692
+    },
+    {
+      "nome": "IMG_3499.MOV",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 5472534
+    },
+    {
+      "nome": "IMG_3501.MOV",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 4189555
+    },
+    {
+      "nome": "IMG_3502.MOV",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 3626725
+    },
+    {
+      "nome": "IMG_3503.MOV",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 4702184
+    },
+    {
+      "nome": "IMG_3505.MOV",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 5512096
+    },
+    {
+      "nome": "IMG_3504.MOV",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 8513919
+    },
+    {
+      "nome": "IMG_3507.MOV",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 5895405
+    },
+    {
+      "nome": "IMG_3506.MOV",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 12452460
+    },
+    {
+      "nome": "IMG_3510.MOV",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 10262851
+    },
+    {
+      "nome": "IMG_3512.MOV",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 8213557
+    },
+    {
+      "nome": "IMG_3515.MOV",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 8530496
+    },
+    {
+      "nome": "94baebdc89aea6410e13f392cb441720.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 110704
+    },
+    {
+      "nome": "19c959324bfff46cc448d2d71e4c8e55.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 36808
+    },
+    {
+      "nome": "5e1185287b06bc9551cb9e83ea98cb60.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 54279
+    },
+    {
+      "nome": "632a97c704541e0951346e28cb938c5e.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 68814
+    },
+    {
+      "nome": "d692463333a23b250732cecc0dedcb47.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 77364
+    },
+    {
+      "nome": "4cd0b2181fda4e0f3ff11bf90a825906.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 134733
+    },
+    {
+      "nome": "2de9f44204d2069997b094da0346f35e.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 247937
+    },
+    {
+      "nome": "6b8f9038e2248b79c38004119587fe0f.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 53164
+    },
+    {
+      "nome": "e5d93e7221ca719ff2d4959015b3a0b1.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 192728
+    },
+    {
+      "nome": "20f8336885a7af9ed1c303ca9d4ebeb2.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 117391
+    }
+  ]
+}

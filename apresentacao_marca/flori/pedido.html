@@ -1,0 +1,23 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="flori.css"></head><body>
+<div class="nav"><div class="logo">✿</div><b>FloriEntregas</b><span>Caixa Diário</span></div>
+<main><h1>Novo Pedido</h1>
+<div class="card"><div class="lbl">Produto</div>
+  <div class="row" style="gap:12px;justify-content:flex-start;margin-bottom:12px"><div class="thumb"></div><div><div style="font-weight:700;color:var(--fe-ink)">Buquê Girassol e Rosas</div><div style="font-size:14px">R$ 189,90</div></div></div>
+  <div class="lbl">Cliente</div><div class="field" id="cli"></div>
+  <div class="lbl">Entrega</div><div class="field" id="ent"></div>
+  <div class="lbl">Cartão</div><div class="field" id="msg" style="font-size:14px"></div>
+</div>
+<div class="btn" id="btn">Criar pedido</div></main>
+<div class="toast" id="toast">✓ Pedido #0142 criado</div>
+<script type="module">
+import { loop, typed, k, $ } from './anim.js';
+loop((t) => {
+  $('cli').textContent = typed('Ana L.', t, 0.3); $('cli').classList.toggle('on', t > 0.3 && t < 0.9);
+  $('ent').textContent = typed('24/10 — 14h · Centro', t, 0.9); $('ent').classList.toggle('on', t > 0.9 && t < 2.0);
+  $('msg').textContent = typed('Feliz aniversário, mãe!', t, 2.0, 22); $('msg').classList.toggle('on', t > 2.0 && t < 3.1);
+  const press = k(t, 3.2, 3.35) - k(t, 3.35, 3.5);
+  $('btn').style.transform = `scale(${1 - 0.05 * press})`;
+  const tk = k(t, 3.5, 3.8); $('toast').style.transform = `translateY(${(1 - tk) * 90}px)`; $('toast').style.opacity = tk;
+});
+</script></body></html>

@@ -1,0 +1,396 @@
+{
+  "versao": 1,
+  "video": "engenharia-reversa-02/engenharia-reversa-02_upload.mp4",
+  "dur": 90.934,
+  "resumo": "O reel abre com Pedro em câmera, o jogo e a cifra de US$ 60 milhões por ano. Em seguida, usa reconstituições de código, arquivos JSON e comparações visuais para explicar como regras e variantes podem mudar a experiência de cada jogador; fecha voltando ao jogador e convidando o público a comentar.",
+  "cenas": [
+    {
+      "inicio": 0,
+      "fim": 9.11,
+      "titulo": "Gancho",
+      "oQueFaz": "Prende a atenção com Pedro em câmera, o ícone de Subway Surfers, mais de 13 anos de história e a cifra de US$ 60 milhões por ano.",
+      "como": "Em `hook`, o contador sobe até a cifra final; o ícone entra com escala elástica sobre gameplay, e o pós-processamento aplica aparência VHS/CRT.",
+      "efeitos": [
+        "contador animado",
+        "pop do ícone",
+        "glitch",
+        "scanlines"
+      ],
+      "som": "Voz de Pedro; pop, seleção e impacto cinematográfico na cifra.",
+      "quadro": 9.09
+    },
+    {
+      "inicio": 9.11,
+      "fim": 18.21,
+      "titulo": "Tese",
+      "oQueFaz": "Apresenta a ideia central: segundo a análise de engenharia reversa, o jogo muda conforme a forma de ganhar dinheiro com cada pessoa.",
+      "como": "Em `rev`, uma varredura revela regras sobre o gameplay; trechos de jogo alternam rapidamente e uma caixa de rastreamento marca o jogador como «VOCÊ».",
+      "efeitos": [
+        "glitch",
+        "varredura de código",
+        "troca rápida de variantes",
+        "caixa de rastreamento"
+      ],
+      "som": "Voz; glitch, whoosh e cliques nas mudanças.",
+      "quadro": 15.16
+    },
+    {
+      "inicio": 18.21,
+      "fim": 25.98,
+      "titulo": "158 dados",
+      "oQueFaz": "Mostra o mecanismo de regras e dimensiona o perfil usado pelo jogo: até 158 informações.",
+      "como": "Em `code1`, um editor ilustrativo percorre `UserStatKind` com foco linha a linha, aproximação de câmera e contador que chega a 158.",
+      "efeitos": [
+        "editor animado",
+        "destaque de linhas",
+        "zoom",
+        "contador"
+      ],
+      "som": "Voz; whoosh, digitação e cliques de seleção.",
+      "quadro": 24.25
+    },
+    {
+      "inicio": 25.98,
+      "fim": 34.55,
+      "titulo": "Perfil do jogador",
+      "oQueFaz": "Concretiza os dados do perfil: pagamentos, gastos, tempo desde o último anúncio e outros jogos instalados.",
+      "como": "Em `prof`, o exemplo `player.json` destaca campos sucessivos; um quadro pequeno de gameplay acompanha etiquetas que se acendem.",
+      "efeitos": [
+        "picture-in-picture",
+        "destaque de código",
+        "etiquetas progressivas"
+      ],
+      "som": "Voz; whoosh e cliques a cada campo.",
+      "quadro": 30.31
+    },
+    {
+      "inicio": 34.55,
+      "fim": 36.43,
+      "titulo": "Regras",
+      "oQueFaz": "Faz a ponte entre os dados do jogador e as condições que definem sua experiência.",
+      "como": "Em `reqShot`, o editor mostra uma reconstituição de `RequirementType` e percorre condições com caixas de foco e leve zoom.",
+      "efeitos": [
+        "glitch breve",
+        "destaque de linhas",
+        "zoom"
+      ],
+      "som": "Voz; whoosh e sinais de seleção.",
+      "quadro": 36.37
+    },
+    {
+      "inicio": 36.43,
+      "fim": 43.66,
+      "titulo": "Efeitos no jogo",
+      "oQueFaz": "Enumera o que as regras podem alterar: preço da loja, anúncios, melhorias e velocidade máxima.",
+      "como": "Em `grid`, quatro células de gameplay entram conforme as palavras da narração; a célula de velocidade cresce até preencher a tela e exibe medidor e chave de configuração.",
+      "efeitos": [
+        "grade 2×2",
+        "expansão para tela cheia",
+        "HUD de velocidade",
+        "aceleração"
+      ],
+      "som": "Voz; pops por célula, whoosh na expansão e zap na aceleração.",
+      "quadro": 39.4
+    },
+    {
+      "inicio": 43.66,
+      "fim": 47.41,
+      "titulo": "Arquivos do servidor",
+      "oQueFaz": "Explica que as regras chegam ao jogo como arquivos JSON baixados do servidor.",
+      "como": "Em `files`, uma lista ilustrativa de configurações aparece sobre gameplay escurecido; barras de progresso avançam e cada arquivo recebe uma marca de conclusão.",
+      "efeitos": [
+        "lista de downloads",
+        "barras de progresso",
+        "gameplay escurecido"
+      ],
+      "som": "Voz; carregamento de dados, cliques e confirmação.",
+      "quadro": 45.47
+    },
+    {
+      "inicio": 47.41,
+      "fim": 52.23,
+      "titulo": "Mudança remota",
+      "oQueFaz": "Mostra que uma condição pode ser alterada a qualquer momento para jogadores diferentes.",
+      "como": "Em `rule`, o editor foca uma regra de anúncio, apaga `168` e digita `24`; uma notificação anuncia a configuração atualizada.",
+      "efeitos": [
+        "edição de código",
+        "troca de valor",
+        "notificação"
+      ],
+      "som": "Voz; digitação curta, cliques e alerta.",
+      "quadro": 48.5
+    },
+    {
+      "inicio": 52.23,
+      "fim": 54.11,
+      "titulo": "Variantes",
+      "oQueFaz": "Introduz a existência de versões diferentes do jogo em teste.",
+      "como": "Em `vars`, gameplays A, B e C se alternam com cartões grandes de identificação e contador de tempo.",
+      "efeitos": [
+        "cortes entre gameplays",
+        "cartões de variante",
+        "glitch"
+      ],
+      "som": "Voz; pops e sons de obturador nas trocas.",
+      "quadro": 53.53
+    },
+    {
+      "inicio": 54.11,
+      "fim": 56.25,
+      "titulo": "112 versões",
+      "oQueFaz": "Transforma a afirmação de 112 versões em teste em uma contagem visual.",
+      "como": "Em `g112`, 112 miniaturas de gameplay preenchem uma grade 8×14; o número central sobe e algumas células ganham contorno amarelo.",
+      "efeitos": [
+        "mosaico progressivo",
+        "contador",
+        "células destacadas"
+      ],
+      "som": "Voz; carregamento de dados e sinal triplo.",
+      "quadro": 54.56
+    },
+    {
+      "inicio": 56.25,
+      "fim": 62.41,
+      "titulo": "Registro de anúncios",
+      "oQueFaz": "Mostra que cada anúncio visto pode ser registrado junto da receita e da variante do experimento.",
+      "como": "Em `anal`, o exemplo `analytics.json` destaca os campos do evento, aproxima os dados de receita e variante e incrementa um contador de impressões.",
+      "efeitos": [
+        "destaque de JSON",
+        "zoom",
+        "contador de eventos"
+      ],
+      "som": "Voz; whoosh, cliques e alerta no campo de receita.",
+      "quadro": 60.62
+    },
+    {
+      "inicio": 62.41,
+      "fim": 72.05,
+      "titulo": "Exemplo do hoverboard",
+      "oQueFaz": "Prova a consequência para o jogador: o mesmo item aparece por 300 ou 1000 moedas, e a opção de pagar assistindo anúncio desaparece.",
+      "como": "Em `shop`, dois cartões das variantes A e B entram em sequência; caixas marcam o mesmo item, o preço recebe um impacto e a opção de anúncio é riscada e esmaece.",
+      "efeitos": [
+        "cartões comparativos",
+        "caixas de rastreamento",
+        "impacto no preço",
+        "opção riscada"
+      ],
+      "som": "Voz; abertura de interface, whoosh, impacto e glitch negativo.",
+      "quadro": 69.72
+    },
+    {
+      "inicio": 72.05,
+      "fim": 77.41,
+      "titulo": "Jogo conhecido",
+      "oQueFaz": "Retoma a imagem familiar de Subway Surfers e mostra que o jogo foi ajustado continuamente ao longo dos anos.",
+      "como": "Em `cover`, a capa do guia recebe zoom, perda de cor e escurecimento; controles deslizantes animados e uma contagem dos anos aparecem sobre ela.",
+      "efeitos": [
+        "glitch de transição",
+        "zoom na capa",
+        "dessaturação",
+        "controles animados"
+      ],
+      "som": "Voz; hit com reverberação, engrenagens e clique ascendente.",
+      "quadro": 75.78
+    },
+    {
+      "inicio": 77.41,
+      "fim": 84.64,
+      "titulo": "Escala até você",
+      "oQueFaz": "Representa milhões de jogadores e mais de cem versões simultâneas; depois isola um ponto para trazer a conclusão ao espectador.",
+      "como": "Em `dots`, pontos surgem em blocos que representam versões; a câmera aproxima um ponto amarelo marcado como «VOCÊ».",
+      "efeitos": [
+        "campo de pontos",
+        "blocos iluminados",
+        "zoom profundo",
+        "caixa de rastreamento"
+      ],
+      "som": "Voz; brilho sintético, seleção e subida de tensão.",
+      "quadro": 81.84
+    },
+    {
+      "inicio": 84.64,
+      "fim": 85.45,
+      "titulo": "Conclusão",
+      "oQueFaz": "Devolve o foco ao jogador durante a frase sobre quanto o jogo consegue tirar dele.",
+      "como": "Em `fast`, o gameplay volta acelerado, com a personagem enquadrada por uma caixa «VOCÊ» e glitch na entrada.",
+      "efeitos": [
+        "gameplay acelerado",
+        "glitch",
+        "caixa de rastreamento"
+      ],
+      "som": "Fim da frase em voz; impacto grave.",
+      "quadro": 84.87
+    },
+    {
+      "inicio": 85.45,
+      "fim": 90.93,
+      "titulo": "CTA",
+      "oQueFaz": "Pedro pergunta o que o público quer ver a seguir e convida a comentar.",
+      "como": "Em `cta`, a câmera de Pedro volta; a pergunta aparece em linhas grandes com destaque amarelo, seguida de «comenta aqui» e do perfil. O fundo escurece no fecho.",
+      "efeitos": [
+        "texto progressivo",
+        "destaque amarelo",
+        "escurecimento final"
+      ],
+      "som": "Voz de Pedro e vinheta de encerramento.",
+      "quadro": 87.9
+    }
+  ],
+  "quadros": [
+    {
+      "t": 0,
+      "arquivo": "engenharia-reversa-02/out/estudio/cenas/q_0.00.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 3.03,
+      "arquivo": "engenharia-reversa-02/out/estudio/cenas/q_3.03.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 6.06,
+      "arquivo": "engenharia-reversa-02/out/estudio/cenas/q_6.06.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 9.09,
+      "arquivo": "engenharia-reversa-02/out/estudio/cenas/q_9.09.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 12.12,
+      "arquivo": "engenharia-reversa-02/out/estudio/cenas/q_12.12.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 15.16,
+      "arquivo": "engenharia-reversa-02/out/estudio/cenas/q_15.16.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 18.19,
+      "arquivo": "engenharia-reversa-02/out/estudio/cenas/q_18.19.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 21.22,
+      "arquivo": "engenharia-reversa-02/out/estudio/cenas/q_21.22.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 24.25,
+      "arquivo": "engenharia-reversa-02/out/estudio/cenas/q_24.25.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 27.28,
+      "arquivo": "engenharia-reversa-02/out/estudio/cenas/q_27.28.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 30.31,
+      "arquivo": "engenharia-reversa-02/out/estudio/cenas/q_30.31.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 33.34,
+      "arquivo": "engenharia-reversa-02/out/estudio/cenas/q_33.34.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 36.37,
+      "arquivo": "engenharia-reversa-02/out/estudio/cenas/q_36.37.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 39.4,
+      "arquivo": "engenharia-reversa-02/out/estudio/cenas/q_39.40.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 42.44,
+      "arquivo": "engenharia-reversa-02/out/estudio/cenas/q_42.44.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 45.47,
+      "arquivo": "engenharia-reversa-02/out/estudio/cenas/q_45.47.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 48.5,
+      "arquivo": "engenharia-reversa-02/out/estudio/cenas/q_48.50.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 51.53,
+      "arquivo": "engenharia-reversa-02/out/estudio/cenas/q_51.53.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 54.56,
+      "arquivo": "engenharia-reversa-02/out/estudio/cenas/q_54.56.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 57.59,
+      "arquivo": "engenharia-reversa-02/out/estudio/cenas/q_57.59.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 60.62,
+      "arquivo": "engenharia-reversa-02/out/estudio/cenas/q_60.62.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 63.65,
+      "arquivo": "engenharia-reversa-02/out/estudio/cenas/q_63.65.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 66.68,
+      "arquivo": "engenharia-reversa-02/out/estudio/cenas/q_66.68.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 69.72,
+      "arquivo": "engenharia-reversa-02/out/estudio/cenas/q_69.72.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 72.75,
+      "arquivo": "engenharia-reversa-02/out/estudio/cenas/q_72.75.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 75.78,
+      "arquivo": "engenharia-reversa-02/out/estudio/cenas/q_75.78.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 78.81,
+      "arquivo": "engenharia-reversa-02/out/estudio/cenas/q_78.81.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 81.84,
+      "arquivo": "engenharia-reversa-02/out/estudio/cenas/q_81.84.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 84.87,
+      "arquivo": "engenharia-reversa-02/out/estudio/cenas/q_84.87.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 87.9,
+      "arquivo": "engenharia-reversa-02/out/estudio/cenas/q_87.90.jpg",
+      "fonte": "video"
+    }
+  ],
+  "fontes": [
+    "engenharia-reversa-02/src/main.js"
+  ],
+  "geradoEm": "2026-10-21T05:19:46.162Z",
+  "modelo": "gpt-6-sol"
+}

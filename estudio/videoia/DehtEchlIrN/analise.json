@@ -1,0 +1,390 @@
+{
+  "versao": 1,
+  "formato": "carrossel",
+  "id": "DehtEchlIrN",
+  "projeto": "naturezaflores",
+  "fonte": {
+    "id": "DehtEchlIrN",
+    "tipo": "referencia",
+    "formato": "carrossel",
+    "url": "https://www.instagram.com/p/DehtEchlIrN/",
+    "titulo": "Para todas continuarem acreditando nos seus sonhos ! Um pouquinho de Flores da Mah nesse nosso primeiro ano de loja !",
+    "legenda": "Para todas continuarem acreditando nos seus sonhos ! Um pouquinho de Flores da Mah nesse nosso primeiro ano de loja !",
+    "data": "2026-10-15",
+    "curtidas": 1290,
+    "comentarios": 63,
+    "vezesMediana": 18.2,
+    "dono": "floresdamah",
+    "hashtags": []
+  },
+  "slides": [
+    {
+      "n": 1,
+      "tipo": "imagem",
+      "alt": "Photo by Flores da Mah Boutique on October 15, 2026. May be an image of text.",
+      "arquivo": "estudio/videoia/DehtEchlIrN/slides/s01.jpg",
+      "papel": "gancho",
+      "titulo": "Só mais uma floricultura?",
+      "texto": "FLORES DA MAH\n“É só mais uma floricultura em São Paulo...”",
+      "layout": "Foto vertical da fachada inteira; frase grande, branca e centralizada no terço inferior.",
+      "visual": "Tijolos, telhados rosados, portas abertas e plantas apresentam o lugar.",
+      "funcao": "Abre uma provocação: o que faz essa floricultura ser mais do que parece?",
+      "palavras": 11,
+      "densidade": "baixa"
+    },
+    {
+      "n": 2,
+      "tipo": "imagem",
+      "alt": "Photo by Flores da Mah Boutique on October 15, 2026. May be an image of one or more people, top and text.",
+      "arquivo": "estudio/videoia/DehtEchlIrN/slides/s02.jpg",
+      "papel": "virada",
+      "titulo": "As mulheres por trás",
+      "texto": "Mas não para elas...",
+      "layout": "Selfie de duas mulheres ocupa o quadro; texto branco na parte inferior.",
+      "visual": "A fachada cede lugar a rostos, aproximando a história de suas protagonistas.",
+      "funcao": "Contradiz a frase inicial e cria interesse pelas crenças e escolhas delas.",
+      "palavras": 4,
+      "densidade": "baixa"
+    },
+    {
+      "n": 3,
+      "tipo": "imagem",
+      "alt": "Photo by Flores da Mah Boutique on October 15, 2026. May be an image of door and text.",
+      "arquivo": "estudio/videoia/DehtEchlIrN/slides/s03.jpg",
+      "papel": "contexto",
+      "titulo": "O começo",
+      "texto": "“Que acreditam que tempo nos ensina a respeitar ciclos e florescer”",
+      "layout": "Foto antiga da fachada em reforma; frase branca centralizada na metade inferior.",
+      "visual": "Portas, paredes incompletas e materiais de obra mostram a etapa anterior da loja.",
+      "funcao": "Dá evidência visual à ideia de crescimento gradual.",
+      "palavras": 11,
+      "densidade": "baixa"
+    },
+    {
+      "n": 4,
+      "tipo": "imagem",
+      "alt": "Photo by Flores da Mah Boutique on October 15, 2026. May be an image of sink, display case and text.",
+      "arquivo": "estudio/videoia/DehtEchlIrN/slides/s04.jpg",
+      "papel": "desenvolvimento",
+      "titulo": "Paredes com história",
+      "texto": "flor tem alma que dança\n“As paredes contam histórias antigas e dançam com as novas...”",
+      "layout": "Plano aberto do interior; pintura e frase da parede no alto, sobreposição branca grande no centro inferior.",
+      "visual": "Uma pessoa trabalha no espaço já reformado, entre prateleiras, plantas e teto de telhas aparentes.",
+      "funcao": "Liga a transformação física da loja à sua identidade atual.",
+      "palavras": 15,
+      "densidade": "media"
+    },
+    {
+      "n": 5,
+      "tipo": "imagem",
+      "alt": "Photo by Flores da Mah Boutique on October 15, 2026. May be an image of kitchenware, tableware, pottery and text.",
+      "arquivo": "estudio/videoia/DehtEchlIrN/slides/s05.jpg",
+      "papel": "desenvolvimento",
+      "titulo": "Presentear com fé",
+      "texto": "“Que presentear com fé, é abençoar duas vezes!”",
+      "layout": "Close de peças artesanais; frase branca centralizada sobre os objetos.",
+      "visual": "Cerâmicas em tons naturais substituem a visão ampla do ambiente.",
+      "funcao": "Começa a mostrar os valores da loja por meio do que ela oferece.",
+      "palavras": 8,
+      "densidade": "baixa"
+    },
+    {
+      "n": 6,
+      "tipo": "imagem",
+      "alt": "Photo by Flores da Mah Boutique on October 15, 2026. May be an image of pottery, gourd and text.",
+      "arquivo": "estudio/videoia/DehtEchlIrN/slides/s06.jpg",
+      "papel": "desenvolvimento",
+      "titulo": "Arte feita por mulheres",
+      "texto": "“Que são apaixonadas por arte brasileira, feita por mulheres “",
+      "layout": "Natureza-morta de planta e cerâmica; texto branco em três linhas no terço inferior.",
+      "visual": "O laranja da peça pintada ganha destaque ao lado do verde da planta.",
+      "funcao": "Explicita a escolha de valorizar artistas brasileiras.",
+      "palavras": 9,
+      "densidade": "baixa"
+    },
+    {
+      "n": 7,
+      "tipo": "imagem",
+      "alt": "Photo by Flores da Mah Boutique on October 15, 2026. May be an image of macrame, sink, basket, bird of paradise flower, rose and text.",
+      "arquivo": "estudio/videoia/DehtEchlIrN/slides/s07.jpg",
+      "papel": "desenvolvimento",
+      "titulo": "O feito à mão",
+      "texto": "“Que o feito à mão é nosso maior luxo , e ter o trabalho manual de outras mulheres aqui é o que nos faz brilhar “",
+      "layout": "Vaso floral em close; bloco longo de texto branco distribuído na metade inferior.",
+      "visual": "Flores vermelhas e rosas modeladas no vaso tornam o trabalho manual visível.",
+      "funcao": "Aprofunda o valor apresentado no slide 6 com um objeto concreto.",
+      "palavras": 24,
+      "densidade": "media"
+    },
+    {
+      "n": 8,
+      "tipo": "imagem",
+      "alt": "Photo by Flores da Mah Boutique on October 15, 2026. May be an image of sink, display case, rose and text.",
+      "arquivo": "estudio/videoia/DehtEchlIrN/slides/s08.jpg",
+      "papel": "virada",
+      "titulo": "Ir mais longe",
+      "texto": "FLORES DA MAH\n“Que podemos ir mais longe ainda!”\nFLORES DA MAH",
+      "layout": "Carrinho de flores ocupa quase toda a foto; letreiro no alto e na base, frase branca sobre a parte inferior.",
+      "visual": "A composição abre do detalhe de um vaso para uma vitrine com muitos arranjos e produtos.",
+      "funcao": "Marca uma ambição de crescimento antes de apresentar novas criações.",
+      "palavras": 12,
+      "densidade": "baixa"
+    },
+    {
+      "n": 9,
+      "tipo": "imagem",
+      "alt": "Photo by Flores da Mah Boutique on October 15, 2026. May be an image of pot, Vanda orchid, Lewisia, Laelia and text.",
+      "arquivo": "estudio/videoia/DehtEchlIrN/slides/s09.jpg",
+      "papel": "prova",
+      "titulo": "Coleção de cerâmica",
+      "texto": "“Desenvolvemos uma coleção exclusiva de cerâmica ”",
+      "layout": "Orquídeas e vasos em primeiro plano; frase branca centralizada sobre a peça principal.",
+      "visual": "O vaso com flores em relevo exemplifica a coleção mencionada.",
+      "funcao": "Converte a ideia de expansão do slide 8 em uma realização específica.",
+      "palavras": 6,
+      "densidade": "baixa"
+    },
+    {
+      "n": 10,
+      "tipo": "imagem",
+      "alt": "Photo by Flores da Mah Boutique on October 15, 2026. May be an image of candle and text.",
+      "arquivo": "estudio/videoia/DehtEchlIrN/slides/s10.jpg",
+      "papel": "desenvolvimento",
+      "titulo": "Velas",
+      "texto": "“Velas que iluminam a alma”",
+      "layout": "Close de vela escultórica no centro; frase branca no alto.",
+      "visual": "Uma peça clara se destaca contra a madeira e o verde do fundo.",
+      "funcao": "Acrescenta outra categoria de produto sem interromper o tom afetivo.",
+      "palavras": 5,
+      "densidade": "baixa"
+    },
+    {
+      "n": 11,
+      "tipo": "imagem",
+      "alt": "Photo by Flores da Mah Boutique on October 15, 2026. May be an image of bear, cake, baby's-breath, rose and text.",
+      "arquivo": "estudio/videoia/DehtEchlIrN/slides/s11.jpg",
+      "papel": "desenvolvimento",
+      "titulo": "Flor por flor",
+      "texto": "FLORES DA MAH\n“Que flor por flor se faz com amor”\nFLORES DA MAH\nBOUTIQUE",
+      "layout": "Arranjo em formato de urso centralizado; texto branco no terço inferior.",
+      "visual": "A loja volta ao fundo, enquanto o arranjo demonstra cuidado na montagem.",
+      "funcao": "Reforça o trabalho artesanal por meio de um produto memorável.",
+      "palavras": 15,
+      "densidade": "media"
+    },
+    {
+      "n": 12,
+      "tipo": "imagem",
+      "alt": "Photo by Flores da Mah Boutique on October 15, 2026. May be an image of bear, toy, baby's-breath, rose and text.",
+      "arquivo": "estudio/videoia/DehtEchlIrN/slides/s12.jpg",
+      "papel": "desenvolvimento",
+      "titulo": "Cada ponto",
+      "texto": "“Que cada ponto conta um conto “",
+      "layout": "Close frontal de urso de crochê cercado por flores; texto branco na base.",
+      "visual": "O detalhe têxtil dá continuidade ao tema do feito à mão.",
+      "funcao": "Amplia a história das flores para a colaboração com outros ofícios.",
+      "palavras": 6,
+      "densidade": "baixa"
+    },
+    {
+      "n": 13,
+      "tipo": "imagem",
+      "alt": "Photo by Flores da Mah Boutique on October 15, 2026. May be an image of one or more people, macrame and text.",
+      "arquivo": "estudio/videoia/DehtEchlIrN/slides/s13.jpg",
+      "papel": "virada",
+      "titulo": "Um espaço para compartilhar",
+      "texto": "“Num espaço que queremos compartilhar tudo que mais amamos!”",
+      "layout": "Plano aberto de oficina floral, com mesa em perspectiva; texto branco grande no terço inferior.",
+      "visual": "Depois de vários closes de produtos, aparecem pessoas criando juntas dentro da loja.",
+      "funcao": "Muda o foco da venda de objetos para as experiências oferecidas pelo espaço.",
+      "palavras": 9,
+      "densidade": "baixa"
+    },
+    {
+      "n": 14,
+      "tipo": "imagem",
+      "alt": "Photo by Flores da Mah Boutique on October 15, 2026. May be an image of flower arrangement, baby's-breath and text.",
+      "arquivo": "estudio/videoia/DehtEchlIrN/slides/s14.jpg",
+      "papel": "desenvolvimento",
+      "titulo": "Outras mulheres florescendo",
+      "texto": "“E ver outras mulheres florescendo e acreditando nos seus sonhos “",
+      "layout": "Flores e mãos em primeiro plano, participantes ao fundo; texto branco na metade inferior.",
+      "visual": "A oficina fica mais próxima e mostra as participantes em ação.",
+      "funcao": "Mostra o efeito desejado desses encontros nas mulheres que participam.",
+      "palavras": 10,
+      "densidade": "baixa"
+    },
+    {
+      "n": 15,
+      "tipo": "imagem",
+      "alt": "Photo by Flores da Mah Boutique on October 15, 2026. May be an image of yoga, outdoors and text.",
+      "arquivo": "estudio/videoia/DehtEchlIrN/slides/s15.jpg",
+      "papel": "desenvolvimento",
+      "titulo": "Um lugar para pausar",
+      "texto": "Um lugar para pausar ...",
+      "layout": "Foto externa de atividade de pausa; frase branca grande na parte inferior.",
+      "visual": "O ambiente muda da mesa de flores para um pátio com plantas e tapetes roxos.",
+      "funcao": "Expande a ideia de comunidade para o cuidado e o descanso.",
+      "palavras": 4,
+      "densidade": "baixa"
+    },
+    {
+      "n": 16,
+      "tipo": "imagem",
+      "alt": "Photo by Flores da Mah Boutique on October 15, 2026. May be an image of yoga and text.",
+      "arquivo": "estudio/videoia/DehtEchlIrN/slides/s16.jpg",
+      "papel": "payoff",
+      "titulo": "Juntas florescemos",
+      "texto": "“E relembrar que juntas florescemos “",
+      "layout": "Foto de cima de mulheres sentadas em círculo; texto branco na base.",
+      "visual": "Os corpos e os tapetes formam uma roda em torno de flores.",
+      "funcao": "Entrega a resposta emocional à provocação inicial: o lugar reúne pessoas.",
+      "palavras": 5,
+      "densidade": "baixa"
+    },
+    {
+      "n": 17,
+      "tipo": "imagem",
+      "alt": "Photo by Flores da Mah Boutique on October 15, 2026. May be an image of yoga and text.",
+      "arquivo": "estudio/videoia/DehtEchlIrN/slides/s17.jpg",
+      "papel": "resumo",
+      "titulo": "Força coletiva",
+      "texto": "Unimos nossas forças!",
+      "layout": "Enquadramento fechado da roda de buquês; frase branca grande na parte inferior.",
+      "visual": "Os arranjos apontados para o centro tornam concreta a ideia de união do slide 16.",
+      "funcao": "Condensa a mensagem coletiva em uma frase curta e fácil de lembrar.",
+      "palavras": 3,
+      "densidade": "baixa"
+    },
+    {
+      "n": 18,
+      "tipo": "imagem",
+      "alt": "Photo by Flores da Mah Boutique on October 15, 2026. May be an image of one or more people, dress and text.",
+      "arquivo": "estudio/videoia/DehtEchlIrN/slides/s18.jpg",
+      "papel": "payoff",
+      "titulo": "O sonho continua",
+      "texto": "“E seguimos acreditando no sonho que florescem quando unimos mulheres que carregam histórias, mãos criativas e arte!”",
+      "layout": "Frase branca extensa ocupa a metade superior; mulheres juntas aparecem diante da loja na metade inferior.",
+      "visual": "Retorna à fachada do slide 1, agora acompanhada pelas pessoas que dão sentido ao espaço.",
+      "funcao": "Fecha o percurso com a tese do carrossel e uma imagem humana de celebração.",
+      "palavras": 17,
+      "densidade": "media"
+    }
+  ],
+  "metricas": {
+    "slides": 18,
+    "videos": 0,
+    "palavras": 174,
+    "palavrasPorSlide": 10,
+    "slideMaisDenso": 7,
+    "semTexto": 0,
+    "legendaPalavras": 19,
+    "hashtags": 0
+  },
+  "ia": {
+    "resumo": "O carrossel celebra o primeiro ano da Flores da Mah, mostrando a transformação da loja, seus produtos e os encontros que passaram a acontecer ali. A frase inicial, “É só mais uma floricultura em São Paulo...”, cria uma expectativa que os 17 slides seguintes ampliam até o fechamento sobre mulheres, histórias e criação coletiva.",
+    "formato": "História visual de aniversário, contada com fotografias e frases curtas sobrepostas.",
+    "arco": [
+      {
+        "parte": "Provocação e virada",
+        "de": 1,
+        "ate": 2,
+        "oQueFaz": "Apresenta a loja como aparentemente comum e imediatamente contesta essa leitura."
+      },
+      {
+        "parte": "Origem e valores",
+        "de": 3,
+        "ate": 7,
+        "oQueFaz": "Mostra a reforma e associa a identidade da loja à arte brasileira e ao trabalho de mulheres."
+      },
+      {
+        "parte": "Criações",
+        "de": 8,
+        "ate": 12,
+        "oQueFaz": "Exibe arranjos, cerâmicas, velas e crochê como resultados concretos desses valores."
+      },
+      {
+        "parte": "Encontros",
+        "de": 13,
+        "ate": 17,
+        "oQueFaz": "Abre a história para oficinas, pausa e força coletiva."
+      },
+      {
+        "parte": "Fechamento",
+        "de": 18,
+        "ate": 18,
+        "oQueFaz": "Reúne fachada, pessoas e sonho em uma declaração final."
+      }
+    ],
+    "progressao": {
+      "leitura": "A sequência vai do lugar às fundadoras, volta ao passado da fachada, percorre produtos em close e termina nas pessoas reunidas. O retorno à loja no slide 18 faz a fachada inicial ganhar outro significado.",
+      "observacoes": [
+        "Fotos verticais em tela cheia e frases brancas com sombra se repetem nos 18 slides.",
+        "Os slides 3 e 4 criam um antes e depois da construção.",
+        "Os slides 5 a 12 alternam cerâmica, plantas, flores, vela e crochê em enquadramentos próximos.",
+        "O slide 13 quebra a série de produtos com uma foto ampla de oficina; os slides 15 a 17 mudam para o pátio e a roda de mulheres.",
+        "O slide 18 retoma a fachada do slide 1 com pessoas em primeiro plano."
+      ]
+    },
+    "densidade": {
+      "leitura": "A leitura é breve na maior parte dos slides, embora a frase tenha corpo grande. As pausas dos slides 2, 10, 15 e 17 compensam os blocos mais longos dos slides 7 e 18.",
+      "observacoes": [
+        "As frases principais variam de 4 palavras no slide 17 a cerca de 24 no slide 7.",
+        "Os slides 1 a 6 avançam em frases curtas; o slide 7 exige a primeira leitura mais demorada.",
+        "Os slides 8 a 12 voltam a frases compactas para deixar os produtos aparecerem.",
+        "O slide 18 encerra com uma frase longa, adequada ao papel de síntese."
+      ]
+    },
+    "design": {
+      "paleta": "Paleta fotográfica de tijolo, terracota, madeira, creme e verdes, com flores em rosa, roxo e vermelho; texto sobreposto sempre branco.",
+      "tipografia": "Serifada branca, grande e pesada, com sombra cinza para leitura sobre fotografias.",
+      "consistencia": "Formato vertical, foto ocupando todo o quadro, frases entre aspas em quase todos os slides e repetição de flores, materiais artesanais e pessoas."
+    },
+    "gancho": {
+      "slide": 1,
+      "texto": "“É só mais uma floricultura em São Paulo...”",
+      "formula": "Afirmação provocativa seguida de contradição",
+      "porQueFunciona": "A frase minimiza um lugar mostrado com cuidado; o slide 2, “Mas não para elas...”, faz querer descobrir o que existe por trás da fachada."
+    },
+    "loop": {
+      "abertura": "Por que essa loja seria mais do que “só mais uma floricultura”?",
+      "fechaEm": 18,
+      "comoSegura": "Adia a resposta completa enquanto acumula evidências: origem nos slides 3 e 4, valores e produtos nos slides 5 a 12, encontros nos slides 13 a 17. A imagem final volta à loja e atribui seu significado às mulheres reunidas."
+    },
+    "cta": {
+      "texto": "",
+      "tipo": "Sem CTA explícito",
+      "efeito": "O fechamento convida à identificação com a história, sem pedir uma ação."
+    },
+    "legenda": {
+      "papel": "Contextualiza a sequência como celebração do primeiro ano da loja e reforça o desejo de que outras mulheres sigam acreditando nos seus sonhos.",
+      "gancho": "Para todas continuarem acreditando nos seus sonhos !",
+      "cta": ""
+    },
+    "padroes": [
+      {
+        "padrao": "Abrir com uma leitura redutora do próprio negócio",
+        "comoAplicar": "No slide 1, escrever uma frase que o público poderia dizer à primeira vista; no slide 2, mostrar as pessoas que a contradizem."
+      },
+      {
+        "padrao": "Contar transformação com evidência fotográfica",
+        "comoAplicar": "Usar uma imagem antiga, como no slide 3, seguida de uma imagem do presente, como no slide 4."
+      },
+      {
+        "padrao": "Traduzir valores em objetos",
+        "comoAplicar": "Depois de nomear um valor, dedicar slides de close a produtos ou detalhes que o tornem visível, como nos slides 6 a 12."
+      },
+      {
+        "padrao": "Ampliar do produto para a comunidade",
+        "comoAplicar": "Após mostrar o que é feito, abrir o enquadramento para quem participa e para o que acontece no espaço, como nos slides 13 a 17."
+      },
+      {
+        "padrao": "Voltar à imagem inicial com novo sentido",
+        "comoAplicar": "Repetir o lugar ou objeto de abertura no último slide, agora acompanhado da resposta construída ao longo da sequência."
+      }
+    ]
+  },
+  "modelo": "gpt-6-sol",
+  "segundosIA": 74,
+  "criadoEm": "2026-10-23T05:32:14.067Z"
+}

@@ -1,0 +1,181 @@
+{
+  "plano": {
+    "titulo": "Railway: o que fazer com as suas chaves",
+    "resumo": "Se você guarda chaves de API na Railway, há uma ação que pode proteger suas contas — e a ordem importa. Segundo a própria Railway, um terceiro pode ter obtido o conteúdo de algumas variáveis de ambiente. O vídeo segura a resposta até o fim e encerra com um passo prático: revogar as credenciais nos provedores, emitir novas chaves e conferir o status dos deploys.",
+    "idioma": "pt-BR",
+    "duracao": 32,
+    "falas": [
+      {
+        "inicio": 0,
+        "fim": 4,
+        "texto": "Você guarda chaves de API na Railway? Tem uma ação que eu faria agora."
+      },
+      {
+        "inicio": 4,
+        "fim": 9,
+        "texto": "Mas antes: trocar o valor no painel resolve, se uma chave antiga já vazou?"
+      },
+      {
+        "inicio": 9,
+        "fim": 16,
+        "texto": "Segundo a Railway, um terceiro pode ter acessado variáveis de ambiente e obtido o conteúdo de algumas delas."
+      },
+      {
+        "inicio": 16,
+        "fim": 22,
+        "texto": "E tem um detalhe: durante o incidente, os deploys foram pausados. Então, qual é a primeira ação?"
+      },
+      {
+        "inicio": 22,
+        "fim": 32,
+        "texto": "Revogue as chaves nos próprios provedores, confira os logs e emita novas credenciais. Depois, atualize a aplicação e confirme no status da Railway que o deploy está disponível."
+      }
+    ],
+    "cenas": [
+      {
+        "inicio": 0,
+        "fim": 4,
+        "titulo": "Gancho",
+        "fala": "Você guarda chaves de API na Railway? Tem uma ação que eu faria agora.",
+        "naTela": "Em 9:16, um cartão de código com uma chave fictícia entra no centro. A palavra CHAVE cresce; um cadeado aparece, sem mostrar a solução.",
+        "efeitos": [
+          "swiss-grid",
+          "legendas-voz"
+        ],
+        "assets": [
+          {
+            "descricao": "Cartão de código com credencial inteiramente fictícia",
+            "acao": "criar"
+          },
+          {
+            "descricao": "Voz do Pedro para o vídeo",
+            "acao": "gravar"
+          }
+        ],
+        "transicao": "Corte seco no fim da pergunta."
+      },
+      {
+        "inicio": 4,
+        "fim": 9,
+        "titulo": "Pergunta que mantém a curiosidade",
+        "fala": "Mas antes: trocar o valor no painel resolve, se uma chave antiga já vazou?",
+        "naTela": "A chave antiga se duplica: uma cópia fica no painel ilustrado e a outra sai do quadro. Surge a pergunta RESOLVE? sem resposta.",
+        "efeitos": [
+          "swiss-grid",
+          "hairline",
+          "legendas-voz"
+        ],
+        "assets": [
+          {
+            "descricao": "Interface esquemática, sem reproduzir o painel real da Railway",
+            "acao": "criar"
+          }
+        ],
+        "transicao": "A cópia da chave puxa a próxima cena."
+      },
+      {
+        "inicio": 9,
+        "fim": 16,
+        "titulo": "O que a empresa confirmou",
+        "fala": "Segundo a Railway, um terceiro pode ter acessado variáveis de ambiente e obtido o conteúdo de algumas delas.",
+        "naTela": "Um bloco de variáveis fictícias se abre em camadas. O texto 'segundo a Railway' e a data '21 out 2026' acompanham a fala; referência discreta ao comunicado oficial: blog.railway.com/p/security-disclosure-wednesday-october-21st.",
+        "efeitos": [
+          "ascii-terminal",
+          "hud-holograma",
+          "legendas-voz"
+        ],
+        "assets": [
+          {
+            "descricao": "Diagrama de variáveis de ambiente com valores fictícios",
+            "acao": "criar"
+          }
+        ],
+        "transicao": "As camadas se fecham e revelam uma linha do tempo."
+      },
+      {
+        "inicio": 16,
+        "fim": 22,
+        "titulo": "Re-gancho: a ordem importa",
+        "fala": "E tem um detalhe: durante o incidente, os deploys foram pausados. Então, qual é a primeira ação?",
+        "naTela": "Linha do tempo mostra 'deploys pausados' como fato datado do incidente. Um ponto de interrogação ocupa o centro; não apresentar a pausa como situação atual.",
+        "efeitos": [
+          "swiss-grid",
+          "hairline",
+          "legendas-voz"
+        ],
+        "assets": [
+          {
+            "descricao": "Linha do tempo animada do incidente, com datas",
+            "acao": "criar"
+          }
+        ],
+        "transicao": "Corte no acento de 'ação' para revelar o checklist."
+      },
+      {
+        "inicio": 22,
+        "fim": 32,
+        "titulo": "Resposta e encerramento imediato",
+        "fala": "Revogue as chaves nos próprios provedores, confira os logs e emita novas credenciais. Depois, atualize a aplicação e confirme no status da Railway que o deploy está disponível.",
+        "naTela": "Checklist marca em sequência: REVOGAR, CONFERIR LOGS, EMITIR NOVAS CHAVES, ATUALIZAR E VERIFICAR DEPLOY. Rodapé: 'Fonte: comunicado e status da Railway, consultados em 23 out 2026'. Termina no último item, sem outra chamada.",
+        "efeitos": [
+          "checklist",
+          "legendas-voz"
+        ],
+        "assets": [
+          {
+            "descricao": "Checklist animado em código",
+            "acao": "criar"
+          }
+        ],
+        "transicao": "Fim imediato após a resposta."
+      }
+    ],
+    "precisa": [
+      {
+        "item": "Gravar a locução",
+        "quem": "voce",
+        "tipo": "gravar",
+        "detalhe": "Ler as falas na ordem; pausas breves antes das duas perguntas e da resposta."
+      },
+      {
+        "item": "Confirmar o estado dos deploys antes de publicar",
+        "quem": "claude",
+        "tipo": "verificar",
+        "detalhe": "Checar https://status.railway.com/ e ajustar qualquer indicação de disponibilidade à data de publicação."
+      },
+      {
+        "item": "Criar a composição 9:16",
+        "quem": "claude",
+        "tipo": "criar",
+        "detalhe": "Animar cartões, linha do tempo, checklist e legendas sincronizadas com a gravação."
+      },
+      {
+        "item": "Sintetizar e mixar a trilha",
+        "quem": "claude",
+        "tipo": "criar",
+        "detalhe": "Trilha eletrônica discreta, abaixo da voz; encerrar junto com a última palavra."
+      }
+    ],
+    "riscos": [
+      "O documento reúne duas notícias distintas, sobre PHP e Railway. Este roteiro usa somente o incidente da Railway; misturar os fatos sugeriria uma relação não demonstrada.",
+      "O alcance do acesso ainda estava sob investigação no comunicado da Railway. Manter 'pode ter' e 'algumas', sem afirmar que todas as contas ou chaves foram expostas. Fonte: https://blog.railway.com/p/security-disclosure-wednesday-october-21st",
+      "A disponibilidade dos deploys mudou ao longo do incidente. Conferir https://status.railway.com/ antes da publicação.",
+      "Não mostrar credenciais reais, dados de clientes ou capturas de painel com informação sensível.",
+      "Evitar logos e capturas de terceiros; se usados, verificar direitos e atribuição. Dar crédito visível ao comunicado e à página de status da Railway."
+    ],
+    "perguntas": [],
+    "estilo": "swiss-motion",
+    "trilha": "eletronica",
+    "sfx": [
+      "snap_click",
+      "typing_short",
+      "ui_pop",
+      "confirm"
+    ]
+  },
+  "nome": "texto colado",
+  "criadoEm": "2026-10-23T04:01:19.605Z",
+  "modelo": "gpt-6-sol",
+  "segundos": 48,
+  "custo": null
+}

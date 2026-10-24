@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Dois negócios iguais • Pedro Borela</title>
+<style>
+@font-face{font-family:GS;src:url(fonts/GeneralSans-500.woff2);font-weight:500}
+@font-face{font-family:GS;src:url(fonts/GeneralSans-600.woff2);font-weight:600}
+@font-face{font-family:GS;src:url(fonts/GeneralSans-700.woff2);font-weight:700}
+*{box-sizing:border-box}html,body{margin:0;background:#121014;overflow:hidden}canvas#film{display:block;width:1080px;height:1920px}body.preview #film{height:100vh;width:auto;margin:auto;cursor:pointer}#play{display:none}body.preview #play{display:block;position:fixed;bottom:12px;left:12px;background:#101012;color:white;border:1px solid #777;border-radius:30px;padding:12px 20px;font:500 14px GS}
+</style><script type="importmap">{"imports":{"three":"./lib/three.module.js"}}</script></head>
+<body><canvas id="film" width="1080" height="1920"></canvas><button id="play">▶ Reproduzir com som</button><audio id="mix" src="out/mix.wav" preload="auto"></audio><script src="timing.js"></script><script type="module" src="film.js"></script></body></html>

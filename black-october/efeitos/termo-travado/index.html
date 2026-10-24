@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Termo travado</title>
+<style>
+  @font-face { font-family: 'General Sans'; src: url(fonts/GeneralSans-500.woff2) format('woff2'); font-weight: 500; }
+  @font-face { font-family: 'General Sans'; src: url(fonts/GeneralSans-600.woff2) format('woff2'); font-weight: 600; }
+  @font-face { font-family: 'JetBrains Mono'; src: url(fonts/jetbrains-mono-latin-500-normal.woff2) format('woff2'); font-weight: 500; }
+  html, body { margin: 0; background: #0E0E10; }
+  #film { display: block; width: 1080px; height: 1920px; }
+</style>
+</head>
+<body>
+<canvas id="film" width="1080" height="1920"></canvas>
+<script>
+// Termo travado: the same term, locked dead-centre under a fixed marker, while real prints that
+// use it replace one another in place, faster and faster. Pure function of time.
+const CTRL = window.CONTROLES || {};
+const W = 1080, H = 1920, CY = H * 0.47;
+const COR = CTRL.cor_marcador || '#22C55E';          // single accent
+const TEMPO = +CTRL.tempo_por_print || 0.3;           // time on screen of the FIRST print, s; the rest speed up with the flash whine
+// flash-charge whine pitch (same curve as gerar_sons.py): f(k) = F0 + (F1 - F0) * k^EXP over the build
+const F0 = 1900, F1 = 7800, EXP = 1.7;
+const INTRO = .22, FIM = .6;                          // marker wipe-in, hold on the last print
+let DUR = 4;                                          // set once the prints are loaded
+const TERM_W = +CTRL.largura_termo || 400;              // every term is scaled to this width
+const MOSTRA_FONTE = CTRL.mostrar_fonte ?? true;
+const ORDEM = (CTRL.ordem || 'forkast,404media,securitytoday,latentspace,thestateofai,worthview,sify,yahoo,exchange4media,stateofthefuture,securityboulevard,devto,cnbc,secucenter,judit,yourstory,forte').split(',').map((s) => s.trim()).filter(Boolean);
+const CARD = 1240;                                      // height of the print window, px (zoomed out: most of the page shows)
+const BG = '#0E0E10', INK = '#D6D9E9';
+
+const cv = document.getElementById('film'), g = cv.getContext('2d');
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+const lerp = (a, b, k) => a + (b - a) * k;
+const eio = (k) => k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
+const eout = (k) => 1 - Math.pow(1 - k, 4);
+
+let S = [], plan = null;
+window.ready = (async () => {
+  const meta = await (await fetch('faixas.json')).json();
+  for (const id of ORDEM) {
+    const m = meta[id]; if (!m || !m.termo) continue;
+    const img = new Image(); img.src = `faixas/${id}.png`; await img.decode();
+    const [x, y, w, h] = m.termo, s = TERM_W / w;
+    S.push({ id, img, s, tx: x + w / 2, ty: y + h / 2, th: h * s, veiculo: m.veiculo, data: m.data });
+  }
+  await document.fonts.load('600 40px "General Sans"'); await document.fonts.load('500 26px "JetBrains Mono"');
+  plan = planejar(S.length);
+})();
+
+// Cut plan: the cut rate follows the flash whine's pitch, so prints (and focus clicks) speed up
+// as the tone climbs — 1/TEMPO per second at the start, F1/F0 times that at the top, where the
+// last print locks and the flash fires. Cuts = where the integrated rate crosses each integer.
+function planejar(n) {
+  const r0 = 1 / TEMPO, med = 1 + (F1 / F0 - 1) / (EXP + 1);   // mean of f/F0 over the build
+  const T = (n - 1) / (r0 * med);
+  const cuts = []; let fase = 0, alvo = 1;
+  const passo = 1 / 3000;
+  for (let t = 0; t < T && cuts.length < n - 1; t += passo) {
+    fase += r0 * (1 + (F1 / F0 - 1) * Math.pow(t / T, EXP)) * passo;
+    if (fase >= alvo) { cuts.push(t); alvo++; }
+  }
+  while (cuts.length < n - 1) cuts.push(T);
+  cuts[n - 2] = T;
+  DUR = T + FIM; window.DUR = DUR;
+  return { intro: INTRO, cuts, fimT: T };
+}
+// index of the print on screen and when it came in
+function atual(t) {
+  let k = 0, desde = 0;
+  for (const c of plan.cuts) { if (t >= c) { k++; desde = c; } else break; }
+  return { k, desde };
+}
+
+window.seek = (t) => {
+  if (!plan) return;
+  g.globalCompositeOperation = 'source-over'; g.globalAlpha = 1;
+  g.fillStyle = BG; g.fillRect(0, 0, W, H);
+  const n = S.length, { k, desde } = atual(t), f = S[k];
+  // each new print lands with a small punch, scaled around the term so the term never moves
+  const punch = k > 0 ? 1 + .05 * (1 - eout(clamp((t - desde) / .12))) : 1;
+  const push = (1 + .06 * clamp(t / DUR)) * punch;
+  g.save(); g.translate(W / 2, CY); g.scale(push, push); g.translate(-W / 2, -CY);
+  g.save(); g.beginPath(); g.rect(0, CY - CARD / 2, W, CARD); g.clip();
+  g.fillStyle = '#FFFFFF'; g.fillRect(0, CY - CARD / 2, W, CARD);   // paper behind prints that start at the page top
+  g.drawImage(f.img, W / 2 - f.tx * f.s, CY - f.ty * f.s, f.img.width * f.s, f.img.height * f.s);
+  g.restore();
+  // the locked marker: same rectangle on every print; a translucent multiply keeps the paper light and the ink black
+  const wipe = eout(clamp(t / plan.intro));
+  const mw = TERM_W + 22, mh = f.th + 14;
+  g.globalCompositeOperation = 'multiply'; g.fillStyle = COR; g.globalAlpha = .62;
+  g.fillRect(W / 2 - mw / 2, CY - mh / 2, mw * wipe, mh);
+  g.globalCompositeOperation = 'source-over'; g.globalAlpha = 1;
+  g.restore();
+  // thin rails on the edges of the print window
+  const ch = CARD * push;
+  g.fillStyle = COR; g.globalAlpha = .9;
+  g.fillRect(0, CY - ch / 2 - 3, W * wipe, 3);
+  g.fillRect(W - W * wipe, CY + ch / 2, W * wipe, 3);
+  g.globalAlpha = 1;
+  // source tag under the print: counter + outlet + date
+  if (MOSTRA_FONTE) {
+    const txt = `${String(k + 1).padStart(2, '0')}  ${f.veiculo.toUpperCase()}  ·  ${f.data}`;
+    g.font = '500 30px "JetBrains Mono"'; g.textBaseline = 'middle'; g.textAlign = 'center';
+    const tw = g.measureText(txt).width, py = CY + ch / 2 + 56;
+    g.fillStyle = '#18181B'; g.fillRect(W / 2 - tw / 2 - 22, py - 30, tw + 44, 60);
+    g.fillStyle = INK; g.fillText(txt, W / 2, py + 1);
+  }
+};
+</script>
+</body>
+</html>

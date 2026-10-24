@@ -1,0 +1,111 @@
+{
+  "id": "2026-10-23-2039",
+  "resumo": "Nos 60 reels fornecidos, o sinal mais útil é vezesMediana: ele compara cada post com o desempenho habitual do próprio perfil. Aberturas com situação concreta ou uma tarefa clara aparecem em vários reels acima da mediana. Para @pedroborela.dev, vale testar demonstrações de motion e interfaces com uma mudança visível, explicada em linguagem simples. Os dados permitem estudar a primeira linha da legenda, duração, música e alguns CTAs; não permitem afirmar o que apareceu no vídeo.",
+  "padroes": [
+    {
+      "padrao": "Situação pessoal e específica na abertura. Dois reels de @johnbucog começam com um problema concreto, têm 32 a 34 segundos e áudio original. Ambos superaram a mediana do perfil. A forma pode virar uma demonstração de interface que resolve um incômodo reconhecível.",
+      "evidencia": [
+        {
+          "url": "https://www.instagram.com/p/DeZgoKJP__H/",
+          "numero": "72,8× a mediana; 6.872.149 views; 33,7 s"
+        },
+        {
+          "url": "https://www.instagram.com/p/Dc3mgNJO73W/",
+          "numero": "5,3× a mediana; 496.978 views; 32,5 s"
+        }
+      ]
+    },
+    {
+      "padrao": "Abertura em forma de tarefa: “como fazer” seguido de um resultado nomeado. Nos reels de @raycfu abaixo, a primeira linha promete uma aplicação específica, as durações ficam entre 49 e 55 segundos e todos superaram a mediana. Para Pedro, a tarefa precisa caber numa explicação visual simples.",
+      "evidencia": [
+        {
+          "url": "https://www.instagram.com/p/DeZRVmkvhiR/",
+          "numero": "10,3× a mediana; 338.452 views; 54,7 s"
+        },
+        {
+          "url": "https://www.instagram.com/p/DeFu5m4PCkq/",
+          "numero": "5,9× a mediana; 193.534 views; 52,8 s"
+        },
+        {
+          "url": "https://www.instagram.com/p/DeAr43JPbqv/",
+          "numero": "5,7× a mediana; 186.484 views; 49 s"
+        }
+      ]
+    },
+    {
+      "padrao": "Problema observável seguido de uma solução própria. Duas legendas de @johnbucog abrem com algo que atrapalhava o trabalho e apresentam a mudança feita. Os reels têm áudio original e duração próxima de 25 a 43 segundos. Esse recorte combina com mostrar um antes e depois real de site ou interface.",
+      "evidencia": [
+        {
+          "url": "https://www.instagram.com/p/Dd9S4TCxpyW/",
+          "numero": "2,3× a mediana; 218.031 views; 42,5 s"
+        },
+        {
+          "url": "https://www.instagram.com/p/DdocrlHOCNB/",
+          "numero": "1,2× a mediana; 109.424 views; 25,6 s"
+        }
+      ]
+    }
+  ],
+  "ganchos": [
+    {
+      "original": "Situação específica com acúmulo: mais de 40 pastas salvas que nunca eram abertas.",
+      "formula": "Detalhe concreto do cotidiano + problema reconhecível + mudança que o vídeo vai mostrar.",
+      "molde": "A página tinha [elemento concreto] que ninguém percebia. Mudei [uma coisa] e mostro a diferença.",
+      "url": "https://www.instagram.com/p/DeZgoKJP__H/"
+    },
+    {
+      "original": "Abertura que promete ensinar uma tarefa de motion design.",
+      "formula": "Como fazer [resultado visual específico] em [contexto familiar].",
+      "molde": "Como fazer um botão responder ao toque sem distrair de quem quer concluir a compra.",
+      "url": "https://www.instagram.com/p/DeZRVmkvhiR/"
+    },
+    {
+      "original": "O efeito desejado não existia; o criador fez uma solução própria.",
+      "formula": "Eu queria [resultado]; o jeito habitual não resolvia; veja a mudança aplicada.",
+      "molde": "Eu queria que o menu ajudasse a encontrar o próximo passo. Troquei uma transição e comparei as duas versões.",
+      "url": "https://www.instagram.com/p/Dd9S4TCxpyW/"
+    }
+  ],
+  "evitar": [
+    "Pedir uma palavra nos comentários em troca de envio por DM: Pedro não usa essa automação.",
+    "Copiar promessas de ganhos, números de desempenho ou resultados de clientes sem medição própria.",
+    "Transformar IA ou o nome da ferramenta no assunto central quando o público quer ver o resultado da interface.",
+    "Tratar muitos comentários como prova de interesse espontâneo quando a legenda oferece acesso ou material em troca deles.",
+    "Atribuir o desempenho à música: há reels acima da mediana com áudio original e com música, sem evidência de causa."
+  ],
+  "sugestoes": [
+    {
+      "assunto": "Um botão de contato que passa despercebido",
+      "formato": "reel",
+      "formula": "Roteiro de cerca de 30 s: abrir com duas versões reais da mesma seção e a frase “Qual botão você encontrou primeiro?”. Mostrar a versão inicial, alterar apenas o contraste e a resposta ao toque, depois comparar. Explicar: “É como uma placa na rua: precisa aparecer na hora certa e indicar o caminho”. Fechar com “Salva para revisar o botão do seu site depois”.",
+      "objetivo": "saves",
+      "porque": "Aplica o padrão de problema concreto e solução visual sem prometer aumento de conversão não medido."
+    },
+    {
+      "assunto": "Motion que ajuda a pessoa a entender onde clicar",
+      "formato": "reel",
+      "formula": "Roteiro de cerca de 30 s: abrir com “Uma animação pode mostrar o próximo passo”. Exibir uma interface com movimento em excesso e outra em que só o elemento acionado responde. Explicar: “Pensa na luz que acende quando você aperta um interruptor: ela confirma que funcionou”. Fechar com “Manda pra quem está desenhando uma interface”.",
+      "objetivo": "shares",
+      "porque": "Transforma a promessa de uma tarefa clara em uma comparação que um designer ou dono de site pode mostrar a outra pessoa."
+    },
+    {
+      "assunto": "Escolha entre duas transições para um menu",
+      "formato": "reel",
+      "formula": "Roteiro de cerca de 30 s: abrir com o mesmo menu nas versões A e B e a frase “Qual delas deixa o caminho mais claro?”. Repetir cada versão, explicar uma diferença por vez e dizer em que contexto Pedro usaria cada uma. Fechar com “A ou B? Me conta nos comentários o que te ajudou a entender o menu”.",
+      "objetivo": "comments",
+      "porque": "Usa uma pergunta concreta sobre uma escolha visível, que o público consegue responder após ver a comparação."
+    }
+  ],
+  "limites": [
+    "A amostra tem 60 dos 90 reels mencionados e se concentra em poucos perfis; os padrões são hipóteses para testar no perfil do Pedro.",
+    "As legendas de vários posts estão cortadas. Não dá para identificar todos os CTAs nem o argumento completo.",
+    "Os dados não mostram os primeiros quadros, cortes, fala ou formato visual dos reels. Os ganchos identificados são os da primeira linha disponível da legenda.",
+    "Alcance, salvamentos, compartilhamentos e retenção dos outros perfis são privados. Views, curtidas e comentários não substituem essas métricas.",
+    "vezesMediana indica desempenho relativo ao próprio perfil na amostra fornecida; não prova que gancho, duração, música ou CTA causaram o resultado.",
+    "Os números muito altos de @brandsdecoded__ coexistem com viewsPorSeguidor baixo. Sem conhecer a composição da mediana desse perfil, convém evitar conclusões fortes a partir desses casos."
+  ],
+  "descartados": 0,
+  "reels": 60,
+  "modelo": "gpt-6-sol",
+  "criadoEm": "2026-10-23T23:39:45.965Z"
+}

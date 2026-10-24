@@ -1,0 +1,1 @@
+{"name":"apresentacao-marca","private":true,"type":"module","scripts":{"test":"node --test tests/*.test.mjs"},"dependencies":{"@fontsource/jetbrains-mono":"^5.3.0","ffmpeg-static":"^5.3.0","puppeteer-core":"^23.11.1","three":"^0.169.0"}}

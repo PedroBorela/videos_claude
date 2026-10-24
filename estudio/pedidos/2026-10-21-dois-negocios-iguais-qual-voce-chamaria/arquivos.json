@@ -1,0 +1,277 @@
+[
+  {
+    "arquivo": "estudio/pedidos/2026-10-21-dois-negocios-iguais-qual-voce-chamaria/arquivos/voz/voz_Dois-negocios-iguais-Qual-voce_013258.webm",
+    "nome": "voz_Dois-negocios-iguais-Qual-voce_013258.webm",
+    "nota": "voz · fala 1 · 0:03",
+    "destino": "voz",
+    "tamanho": 86969,
+    "data": "2026-10-21T04:32:58.048Z",
+    "meta": {
+      "take": {
+        "de": 0,
+        "ate": 0,
+        "video": false,
+        "dur": "0:03"
+      }
+    }
+  },
+  {
+    "arquivo": "estudio/pedidos/2026-10-21-dois-negocios-iguais-qual-voce-chamaria/arquivos/voz/voz_Dois-negocios-iguais-Qual-voce_013306.webm",
+    "nome": "voz_Dois-negocios-iguais-Qual-voce_013306.webm",
+    "nota": "voz · fala 2 · 0:03",
+    "destino": "voz",
+    "tamanho": 82631,
+    "data": "2026-10-21T04:33:06.585Z",
+    "meta": {
+      "take": {
+        "de": 1,
+        "ate": 1,
+        "video": false,
+        "dur": "0:03"
+      }
+    }
+  },
+  {
+    "arquivo": "estudio/pedidos/2026-10-21-dois-negocios-iguais-qual-voce-chamaria/arquivos/voz/voz_Dois-negocios-iguais-Qual-voce_013313.webm",
+    "nome": "voz_Dois-negocios-iguais-Qual-voce_013313.webm",
+    "nota": "voz · fala 3 · 0:04",
+    "destino": "voz",
+    "tamanho": 113013,
+    "data": "2026-10-21T04:33:13.796Z",
+    "meta": {
+      "take": {
+        "de": 2,
+        "ate": 2,
+        "video": false,
+        "dur": "0:04"
+      }
+    }
+  },
+  {
+    "arquivo": "estudio/pedidos/2026-10-21-dois-negocios-iguais-qual-voce-chamaria/arquivos/voz/voz_Dois-negocios-iguais-Qual-voce_013319.webm",
+    "nome": "voz_Dois-negocios-iguais-Qual-voce_013319.webm",
+    "nota": "voz · fala 4 · 0:03",
+    "destino": "voz",
+    "tamanho": 73939,
+    "data": "2026-10-21T04:33:19.349Z",
+    "meta": {
+      "take": {
+        "de": 3,
+        "ate": 3,
+        "video": false,
+        "dur": "0:03"
+      }
+    }
+  },
+  {
+    "arquivo": "estudio/pedidos/2026-10-21-dois-negocios-iguais-qual-voce-chamaria/arquivos/voz/voz_Dois-negocios-iguais-Qual-voce_013327.webm",
+    "nome": "voz_Dois-negocios-iguais-Qual-voce_013327.webm",
+    "nota": "voz · fala 5 · 0:05",
+    "destino": "voz",
+    "tamanho": 126043,
+    "data": "2026-10-21T04:33:27.586Z",
+    "meta": {
+      "take": {
+        "de": 4,
+        "ate": 4,
+        "video": false,
+        "dur": "0:05"
+      }
+    }
+  },
+  {
+    "arquivo": "estudio/pedidos/2026-10-21-dois-negocios-iguais-qual-voce-chamaria/arquivos/voz/voz_Dois-negocios-iguais-Qual-voce_013344.webm",
+    "nome": "voz_Dois-negocios-iguais-Qual-voce_013344.webm",
+    "nota": "voz · fala 6 · 0:04",
+    "destino": "voz",
+    "tamanho": 99999,
+    "data": "2026-10-21T04:33:44.615Z",
+    "meta": {
+      "take": {
+        "de": 5,
+        "ate": 5,
+        "video": false,
+        "dur": "0:04"
+      }
+    }
+  },
+  {
+    "arquivo": "estudio/pedidos/2026-10-21-dois-negocios-iguais-qual-voce-chamaria/arquivos/assets/684c8862a92bc8d3b662340bcd5899f2.jpg",
+    "nome": "684c8862a92bc8d3b662340bcd5899f2.jpg",
+    "nota": "",
+    "destino": "assets",
+    "tamanho": 147854,
+    "data": "2026-10-21T04:40:27.410Z"
+  },
+  {
+    "arquivo": "estudio/pedidos/2026-10-21-dois-negocios-iguais-qual-voce-chamaria/arquivos/assets/4cc29149d259e37cb33034bd61eb83d3.jpg",
+    "nome": "4cc29149d259e37cb33034bd61eb83d3.jpg",
+    "nota": "",
+    "destino": "assets",
+    "tamanho": 100398,
+    "data": "2026-10-21T04:40:33.261Z"
+  },
+  {
+    "arquivo": "estudio/pedidos/2026-10-21-dois-negocios-iguais-qual-voce-chamaria/arquivos/assets/9b0d17bcba18ed01104db547746ce27f.jpg",
+    "nome": "9b0d17bcba18ed01104db547746ce27f.jpg",
+    "nota": "",
+    "destino": "assets",
+    "tamanho": 163318,
+    "data": "2026-10-21T04:40:48.456Z"
+  },
+  {
+    "arquivo": "estudio/pedidos/2026-10-21-dois-negocios-iguais-qual-voce-chamaria/arquivos/assets/5213612e8e4fe6449beea4e087272490.jpg",
+    "nome": "5213612e8e4fe6449beea4e087272490.jpg",
+    "nota": "",
+    "destino": "assets",
+    "tamanho": 550481,
+    "data": "2026-10-21T04:41:21.079Z"
+  },
+  {
+    "arquivo": "estudio/pedidos/2026-10-21-dois-negocios-iguais-qual-voce-chamaria/arquivos/assets/cb5f89a91b6c7d15cdc981d642514d9d.jpg",
+    "nome": "cb5f89a91b6c7d15cdc981d642514d9d.jpg",
+    "nota": "",
+    "destino": "assets",
+    "tamanho": 75899,
+    "data": "2026-10-21T04:41:56.568Z"
+  },
+  {
+    "arquivo": "estudio/pedidos/2026-10-21-dois-negocios-iguais-qual-voce-chamaria/arquivos/assets/03f538cd1749103482af254dcfb04713.jpg",
+    "nome": "03f538cd1749103482af254dcfb04713.jpg",
+    "nota": "",
+    "destino": "assets",
+    "tamanho": 119640,
+    "data": "2026-10-21T04:42:01.915Z"
+  },
+  {
+    "arquivo": "estudio/pedidos/2026-10-21-dois-negocios-iguais-qual-voce-chamaria/arquivos/assets/2531fde0f48871a1476a12d1b4ae310b.jpg",
+    "nome": "2531fde0f48871a1476a12d1b4ae310b.jpg",
+    "nota": "",
+    "destino": "assets",
+    "tamanho": 191775,
+    "data": "2026-10-21T04:42:08.770Z"
+  },
+  {
+    "arquivo": "estudio/pedidos/2026-10-21-dois-negocios-iguais-qual-voce-chamaria/arquivos/assets/7ac3efbcaedbf4c7be7250a139cc7978.jpg",
+    "nome": "7ac3efbcaedbf4c7be7250a139cc7978.jpg",
+    "nota": "",
+    "destino": "assets",
+    "tamanho": 37023,
+    "data": "2026-10-21T04:42:25.841Z"
+  },
+  {
+    "arquivo": "estudio/pedidos/2026-10-21-dois-negocios-iguais-qual-voce-chamaria/arquivos/assets/140507928f7405b0d3c930a3046013bb.jpg",
+    "nome": "140507928f7405b0d3c930a3046013bb.jpg",
+    "nota": "",
+    "destino": "assets",
+    "tamanho": 127357,
+    "data": "2026-10-21T04:42:31.706Z"
+  },
+  {
+    "arquivo": "estudio/pedidos/2026-10-21-dois-negocios-iguais-qual-voce-chamaria/arquivos/assets/efd6dc3e5a8392453c105d33324bb746.jpg",
+    "nome": "efd6dc3e5a8392453c105d33324bb746.jpg",
+    "nota": "",
+    "destino": "assets",
+    "tamanho": 121505,
+    "data": "2026-10-21T04:42:39.709Z"
+  },
+  {
+    "arquivo": "estudio/pedidos/2026-10-21-dois-negocios-iguais-qual-voce-chamaria/arquivos/assets/200d105f5a2fbf90fdecdccc8f1fe825.jpg",
+    "nome": "200d105f5a2fbf90fdecdccc8f1fe825.jpg",
+    "nota": "",
+    "destino": "assets",
+    "tamanho": 16805,
+    "data": "2026-10-21T04:50:40.633Z"
+  },
+  {
+    "arquivo": "estudio/pedidos/2026-10-21-dois-negocios-iguais-qual-voce-chamaria/arquivos/assets/ea5fd4b756192ebb858629b1e285421f.jpg",
+    "nome": "ea5fd4b756192ebb858629b1e285421f.jpg",
+    "nota": "",
+    "destino": "assets",
+    "tamanho": 62603,
+    "data": "2026-10-21T04:50:48.652Z"
+  },
+  {
+    "arquivo": "estudio/pedidos/2026-10-21-dois-negocios-iguais-qual-voce-chamaria/arquivos/assets/b3ac3b0ef2297002ad28a75edff1e1d4.jpg",
+    "nome": "b3ac3b0ef2297002ad28a75edff1e1d4.jpg",
+    "nota": "",
+    "destino": "assets",
+    "tamanho": 105043,
+    "data": "2026-10-21T04:50:57.912Z"
+  },
+  {
+    "arquivo": "estudio/pedidos/2026-10-21-dois-negocios-iguais-qual-voce-chamaria/arquivos/assets/649180d3a43433915708e86a4733b9a4.jpg",
+    "nome": "649180d3a43433915708e86a4733b9a4.jpg",
+    "nota": "",
+    "destino": "assets",
+    "tamanho": 43698,
+    "data": "2026-10-21T04:51:05.588Z"
+  },
+  {
+    "arquivo": "estudio/pedidos/2026-10-21-dois-negocios-iguais-qual-voce-chamaria/arquivos/assets/502ca38f11741508b983858048cf9f06.jpg",
+    "nome": "502ca38f11741508b983858048cf9f06.jpg",
+    "nota": "",
+    "destino": "assets",
+    "tamanho": 45253,
+    "data": "2026-10-21T04:51:10.570Z"
+  },
+  {
+    "arquivo": "estudio/pedidos/2026-10-21-dois-negocios-iguais-qual-voce-chamaria/arquivos/assets/bae0715e2f70bdbd1af1431461dec987.jpg",
+    "nome": "bae0715e2f70bdbd1af1431461dec987.jpg",
+    "nota": "",
+    "destino": "assets",
+    "tamanho": 273279,
+    "data": "2026-10-21T04:51:17.226Z"
+  },
+  {
+    "arquivo": "estudio/pedidos/2026-10-21-dois-negocios-iguais-qual-voce-chamaria/arquivos/voz/voz_5-perguntas-para-definir-o-esc_021020.webm",
+    "nome": "voz_5-perguntas-para-definir-o-esc_021020.webm",
+    "nota": "voz · fala 6 · 0:03",
+    "destino": "voz",
+    "tamanho": 89861,
+    "data": "2026-10-21T05:10:20.341Z",
+    "meta": {
+      "take": {
+        "de": 5,
+        "ate": 5,
+        "video": false,
+        "dur": "0:03"
+      }
+    },
+    "adendo": true
+  },
+  {
+    "arquivo": "estudio/pedidos/2026-10-21-dois-negocios-iguais-qual-voce-chamaria/arquivos/voz/voz_5-perguntas-para-definir-o-esc_021030.webm",
+    "nome": "voz_5-perguntas-para-definir-o-esc_021030.webm",
+    "nota": "voz · fala 6 · 0:06",
+    "destino": "voz",
+    "tamanho": 152087,
+    "data": "2026-10-21T05:10:30.623Z",
+    "meta": {
+      "take": {
+        "de": 5,
+        "ate": 5,
+        "video": false,
+        "dur": "0:06"
+      }
+    },
+    "adendo": true
+  },
+  {
+    "arquivo": "estudio/pedidos/2026-10-21-dois-negocios-iguais-qual-voce-chamaria/arquivos/voz/voz_5-perguntas-para-definir-o-esc_021040.webm",
+    "nome": "voz_5-perguntas-para-definir-o-esc_021040.webm",
+    "nota": "voz · fala 6 · 0:07",
+    "destino": "voz",
+    "tamanho": 185361,
+    "data": "2026-10-21T05:10:40.307Z",
+    "meta": {
+      "take": {
+        "de": 5,
+        "ate": 5,
+        "video": false,
+        "dur": "0:07"
+      }
+    },
+    "adendo": true
+  }
+]

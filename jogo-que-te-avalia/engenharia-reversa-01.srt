@@ -1,0 +1,111 @@
+1
+00:00:00,300 --> 00:00:03,620
+Isso aqui é um pedaço do código do Block Blast.
+
+2
+00:00:03,620 --> 00:00:06,060
+E ele dá nota pro seu celular.
+
+3
+00:00:06,060 --> 00:00:08,120
+Engenharia Reversa, episódio um.
+
+4
+00:00:08,120 --> 00:00:10,140
+Quem abriu esse código foi o @ayoships,
+
+5
+00:00:10,140 --> 00:00:12,600
+e eu vou te explicar o que ele achou.
+
+6
+00:00:12,600 --> 00:00:15,220
+Primeiro, o jogo identifica o seu aparelho.
+
+7
+00:00:15,220 --> 00:00:18,220
+Cada modelo de celular tem uma posição num ranking.
+
+8
+00:00:18,220 --> 00:00:19,860
+Aparelho caro, lá no topo.
+
+9
+00:00:19,860 --> 00:00:21,520
+Celular antigo, lá embaixo.
+
+10
+00:00:21,520 --> 00:00:22,880
+Depois, o país.
+
+11
+00:00:22,880 --> 00:00:26,540
+Cada país do mundo também ganha uma posição.
+
+12
+00:00:26,540 --> 00:00:29,660
+Aparelho e país entram num modelo de machine learning,
+
+13
+00:00:29,660 --> 00:00:32,000
+um XGBoost,
+
+14
+00:00:32,000 --> 00:00:34,700
+que calcula quanto você deve render em anúncio.
+
+15
+00:00:34,700 --> 00:00:36,300
+E aqui tá o pulo do gato.
+
+16
+00:00:36,300 --> 00:00:38,580
+Segundo ele, tem uma regra no código chamada
+
+17
+00:00:38,580 --> 00:00:41,720
+MultiClearBoostThenKill.
+
+18
+00:00:41,720 --> 00:00:44,480
+Traduzindo: impulsiona com combo...
+
+19
+00:00:44,480 --> 00:00:46,240
+depois mata.
+
+20
+00:00:46,240 --> 00:00:48,680
+Você limpa linha atrás de linha,
+
+21
+00:00:48,680 --> 00:00:49,980
+sente que tá jogando bem,
+
+22
+00:00:49,980 --> 00:00:52,480
+até chegar no ponto que o algoritmo quer.
+
+23
+00:00:52,480 --> 00:00:54,320
+Aí vem a peça que não cabe em lugar nenhum.
+
+24
+00:00:54,320 --> 00:00:56,880
+E a tela de continuar.
+
+25
+00:00:56,880 --> 00:00:58,380
+Então não é só sorte.
+
+26
+00:00:58,380 --> 00:01:01,500
+Tem uma conta rodando por trás de cada peça que cai.
+
+27
+00:01:01,500 --> 00:01:04,220
+Comenta qual app você quer que eu abra no próximo episódio.
+
+28
+00:01:04,220 --> 00:01:06,580
+E segue o quadro.

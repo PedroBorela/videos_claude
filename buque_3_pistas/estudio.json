@@ -1,0 +1,80 @@
+{
+  "titulo": "Um buquê a partir de 3 pistas",
+  "largura": 1080,
+  "altura": 1350,
+  "duracao": 6,
+  "controles": {
+    "titulo1": {
+      "tipo": "texto",
+      "valor": "Não sabe a flor<br>favorita dela?",
+      "rotulo": "Título 1",
+      "trecho": "Slide 1"
+    },
+    "apoio1": {
+      "tipo": "texto",
+      "valor": "Comece por 3 pistas sobre quem vai receber.",
+      "rotulo": "Apoio 1",
+      "trecho": "Slide 1"
+    },
+    "titulo2": {
+      "tipo": "texto",
+      "valor": "<span class=\"accent\">1.</span> Quais cores ela<br>costuma escolher?",
+      "rotulo": "Título 2",
+      "trecho": "Slide 2"
+    },
+    "apoio2": {
+      "tipo": "texto",
+      "valor": "Se ela gosta de cores suaves, comece por flores em tons claros.",
+      "rotulo": "Apoio 2",
+      "trecho": "Slide 2"
+    },
+    "titulo3": {
+      "tipo": "texto",
+      "valor": "2. Quanto<br>espaço<br>ela tem?",
+      "rotulo": "Título 3",
+      "trecho": "Slide 3"
+    },
+    "apoio3": {
+      "tipo": "texto",
+      "valor": "Se mora num lugar pequeno, monte um arranjo compacto que caiba numa mesa.",
+      "rotulo": "Apoio 3",
+      "trecho": "Slide 3"
+    },
+    "titulo4": {
+      "tipo": "texto",
+      "valor": "3. Ela<br>gosta de<br>plantas?",
+      "rotulo": "Título 4",
+      "trecho": "Slide 4"
+    },
+    "apoio4": {
+      "tipo": "texto",
+      "valor": "Inclua algumas folhagens entre as flores, sem aumentar muito o volume.",
+      "rotulo": "Apoio 4",
+      "trecho": "Slide 4"
+    },
+    "titulo5": {
+      "tipo": "texto",
+      "valor": "E o papel<br>de presente?",
+      "rotulo": "Título 5",
+      "trecho": "Slide 5"
+    },
+    "apoio5": {
+      "tipo": "texto",
+      "valor": "Escolha um papel que combine com as cores e deixe as flores aparecerem.",
+      "rotulo": "Apoio 5",
+      "trecho": "Slide 5"
+    },
+    "titulo6": {
+      "tipo": "texto",
+      "valor": "As pistas ajudam<br>a começar",
+      "rotulo": "Título 6",
+      "trecho": "Slide 6"
+    },
+    "apoio6": {
+      "tipo": "texto",
+      "valor": "A escolha final depende do gosto de quem vai receber.",
+      "rotulo": "Apoio 6",
+      "trecho": "Slide 6"
+    }
+  }
+}

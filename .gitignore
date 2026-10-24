@@ -1,0 +1,72 @@
+# Dependencias e ambientes locais
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.cache/
+.hyperframes/
+
+# Credenciais e configuracao privada
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+.aws/
+
+# Renderizacoes, intermediarios e downloads
+out/
+capture/
+frames/
+checkpoints/
+work/
+baixados/
+.lixeira/
+*.mp4
+*.mov
+*.webm
+*.avi
+*.zip
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Historico Git de repositorios incorporados
+**/.git/
+
+# Capturas de trabalho: a entrega final e o script permanecem versionados
+black-october-prints/*.jpg
+black-october-prints/*.png
+black-october-prints/*_rects.json
+
+# Escopo publicado: codigo e documentos; midia apenas do Black October
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.wav
+*.mp3
+*.ogg
+*.woff
+*.woff2
+*.ttf
+*.otf
+*.tflite
+*.npy
+*.f32
+*.raw
+!black-october/**/*.png
+!black-october/**/*.jpg
+!black-october/**/*.jpeg
+!black-october/**/*.webp
+!black-october/**/*.wav
+!black-october/**/*.mp3
+!black-october/**/*.ogg
+!black-october/**/*.woff
+!black-october/**/*.woff2
+!black-october/**/*.ttf
+!black-october-prints/entrega/*.png

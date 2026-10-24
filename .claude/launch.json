@@ -1,0 +1,35 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "estudio",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "estudio/server.mjs"
+      ],
+      "port": 4321
+    },
+    {
+      "name": "estudio-teste",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "estudio/server.mjs"
+      ],
+      "port": 4322,
+      "env": {
+        "PORT": "4322"
+      }
+    },
+    {
+      "name": "estudio-carrossel",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "estudio/server.mjs"
+      ],
+      "port": 4323,
+      "env": {
+        "PORT": "4323"
+      }
+    }
+  ]
+}

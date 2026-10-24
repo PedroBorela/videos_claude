@@ -1,0 +1,247 @@
+{
+  "plano": {
+    "titulo": "Railway: o que aconteceu com as variáveis de ambiente",
+    "resumo": "Segundo a Railway, um terceiro pode ter acessado variáveis de ambiente de clientes e obtido o conteúdo descriptografado de algumas delas. O vídeo explica o risco para chaves e credenciais, mostra a dificuldade de fazer novos deploys durante a pausa e termina com as ações recomendadas pela própria plataforma. CTA: confira o comunicado oficial e revise as credenciais dos seus projetos.",
+    "idioma": "pt-BR",
+    "duracao": 97,
+    "falas": [
+      {
+        "inicio": 0,
+        "fim": 7,
+        "texto": "A Railway divulgou um incidente de segurança que pode ter exposto segredos guardados em variáveis de ambiente."
+      },
+      {
+        "inicio": 7,
+        "fim": 18,
+        "texto": "No dia vinte e um de outubro, o painel, a API e a ferramenta de linha de comando ficaram indisponíveis. A plataforma também pausou novos builds."
+      },
+      {
+        "inicio": 18,
+        "fim": 29,
+        "texto": "Mais tarde, a Railway publicou o alerta de segurança. Até aquele momento, as atualizações de status tratavam principalmente da indisponibilidade."
+      },
+      {
+        "inicio": 29,
+        "fim": 43,
+        "texto": "Segundo a empresa, uma pessoa não autorizada pode ter acessado variáveis de ambiente criptografadas e conseguido ler o conteúdo de algumas delas. A investigação ainda não definiu publicamente todos os clientes afetados."
+      },
+      {
+        "inicio": 43,
+        "fim": 56,
+        "texto": "Essas variáveis podem guardar chaves de API e credenciais de banco de dados ou de registros privados. Por isso, o risco depende do que cada projeto armazenava ali."
+      },
+      {
+        "inicio": 56,
+        "fim": 68,
+        "texto": "A Railway recomendou trocar todas as variáveis e credenciais armazenadas na plataforma e procurar atividade incomum nos serviços conectados."
+      },
+      {
+        "inicio": 68,
+        "fim": 83,
+        "texto": "Só que, durante a pausa dos deploys, não dava para publicar a aplicação com as novas credenciais. Se a chave puder ser revogada no serviço de origem, avalie essa ação e o impacto no seu aplicativo."
+      },
+      {
+        "inicio": 83,
+        "fim": 97,
+        "texto": "Antes de agir, confira o status atual da Railway: os builds começaram a voltar depois do alerta. Se você usa a plataforma, revise seus segredos e acompanhe o comunicado oficial para saber o alcance confirmado do incidente."
+      }
+    ],
+    "cenas": [
+      {
+        "inicio": 0,
+        "fim": 7,
+        "titulo": "O alerta",
+        "fala": "A Railway divulgou um incidente de segurança que pode ter exposto segredos guardados em variáveis de ambiente.",
+        "naTela": "Em 9:16, o nome Railway aparece em tipografia editorial, seguido de cartões .env que entram no quadro. Alguns valores ficam cobertos por tarjas; nenhum segredo real é exibido.",
+        "efeitos": [
+          "swiss-grid",
+          "legendas-voz"
+        ],
+        "assets": [
+          {
+            "descricao": "Cartões de variáveis de ambiente fictícias, desenhados em código",
+            "acao": "criar"
+          }
+        ],
+        "transicao": "Corte no clique para a linha do tempo."
+      },
+      {
+        "inicio": 7,
+        "fim": 18,
+        "titulo": "Indisponibilidade",
+        "fala": "No dia vinte e um de outubro, o painel, a API e a ferramenta de linha de comando ficaram indisponíveis. A plataforma também pausou novos builds.",
+        "naTela": "Linha do tempo de 21/10/2026; indicadores de painel, API, CLI e builds mudam de disponível para indisponível. Horários exatos ficam fora da arte.",
+        "efeitos": [
+          "hud-holograma",
+          "legendas-voz"
+        ],
+        "assets": [
+          {
+            "descricao": "Interface e linha do tempo ilustrativas em código, sem reproduzir o painel da Railway",
+            "acao": "criar"
+          }
+        ],
+        "transicao": "Varredura de luz revela o comunicado."
+      },
+      {
+        "inicio": 18,
+        "fim": 29,
+        "titulo": "Comunicado de segurança",
+        "fala": "Mais tarde, a Railway publicou o alerta de segurança. Até aquele momento, as atualizações de status tratavam principalmente da indisponibilidade.",
+        "naTela": "Título e trechos curtos do comunicado oficial aparecem como uma página simplificada. Um marcador destaca a publicação do alerta.",
+        "efeitos": [
+          "light-sweep",
+          "captura-sites",
+          "legendas-voz"
+        ],
+        "assets": [
+          {
+            "descricao": "Captura do comunicado oficial da Railway, com data e URL visíveis",
+            "acao": "capturar"
+          }
+        ],
+        "transicao": "A página recua e dá lugar ao diagrama."
+      },
+      {
+        "inicio": 29,
+        "fim": 43,
+        "titulo": "O possível acesso",
+        "fala": "Segundo a empresa, uma pessoa não autorizada pode ter acessado variáveis de ambiente criptografadas e conseguido ler o conteúdo de algumas delas. A investigação ainda não definiu publicamente todos os clientes afetados.",
+        "naTela": "Diagrama abstrato mostra um armazenamento de variáveis, parte dos cartões com cadeado e uma pequena parcela marcada como 'conteúdo possivelmente obtido'. Um rótulo fixo diz 'segundo a Railway'.",
+        "efeitos": [
+          "iso-engine",
+          "legendas-voz"
+        ],
+        "assets": [
+          {
+            "descricao": "Diagrama técnico abstrato criado em código",
+            "acao": "criar"
+          }
+        ],
+        "transicao": "A câmera acompanha um cartão até seus tipos de credencial."
+      },
+      {
+        "inicio": 43,
+        "fim": 56,
+        "titulo": "O que pode estar nas variáveis",
+        "fala": "Essas variáveis podem guardar chaves de API e credenciais de banco de dados ou de registros privados. Por isso, o risco depende do que cada projeto armazenava ali.",
+        "naTela": "Três cartões genéricos, 'API', 'banco' e 'registro privado', se conectam a uma aplicação fictícia. Valores são representados apenas por pontos.",
+        "efeitos": [
+          "checklist",
+          "legendas-voz"
+        ],
+        "assets": [
+          {
+            "descricao": "Cartões e conexões de um projeto fictício",
+            "acao": "criar"
+          }
+        ],
+        "transicao": "Os cartões se alinham em uma lista de ações."
+      },
+      {
+        "inicio": 56,
+        "fim": 68,
+        "titulo": "Recomendação da Railway",
+        "fala": "A Railway recomendou trocar todas as variáveis e credenciais armazenadas na plataforma e procurar atividade incomum nos serviços conectados.",
+        "naTela": "Checklist marca 'trocar credenciais' e 'revisar logs'. Atribuição 'recomendação da Railway' permanece visível.",
+        "efeitos": [
+          "checklist",
+          "legendas-voz"
+        ],
+        "assets": [
+          {
+            "descricao": "Checklist animado em código",
+            "acao": "criar"
+          }
+        ],
+        "transicao": "O item de deploy fica em espera e abre a cena seguinte."
+      },
+      {
+        "inicio": 68,
+        "fim": 83,
+        "titulo": "A dificuldade durante a pausa",
+        "fala": "Só que, durante a pausa dos deploys, não dava para publicar a aplicação com as novas credenciais. Se a chave puder ser revogada no serviço de origem, avalie essa ação e o impacto no seu aplicativo.",
+        "naTela": "Fluxo 'nova chave → deploy → aplicação' para no deploy. Em paralelo, uma chave fictícia é revogada no serviço de origem. Texto na tela: 'situação durante a pausa de builds'.",
+        "efeitos": [
+          "iso-engine",
+          "legendas-voz"
+        ],
+        "assets": [
+          {
+            "descricao": "Fluxo ilustrativo de rotação de credenciais, sem dados ou serviços reais",
+            "acao": "criar"
+          }
+        ],
+        "transicao": "A indicação de pausa se fecha; entra o status atualizado."
+      },
+      {
+        "inicio": 83,
+        "fim": 97,
+        "titulo": "Confira o status e revise seus segredos",
+        "fala": "Antes de agir, confira o status atual da Railway: os builds começaram a voltar depois do alerta. Se você usa a plataforma, revise seus segredos e acompanhe o comunicado oficial para saber o alcance confirmado do incidente.",
+        "naTela": "Captura recente da página de status aparece com data de consulta. Fecha com 'Revise credenciais · Confira o status oficial' e @borelacoding.",
+        "efeitos": [
+          "captura-sites",
+          "legendas-voz"
+        ],
+        "assets": [
+          {
+            "descricao": "Captura atualizada de https://status.railway.com/ próxima da publicação",
+            "acao": "capturar"
+          },
+          {
+            "descricao": "Cartela final tipográfica da marca pessoal",
+            "acao": "criar"
+          }
+        ],
+        "transicao": "Encerramento com corte seco."
+      }
+    ],
+    "precisa": [
+      {
+        "item": "Gravar a locução das oito falas",
+        "quem": "voce",
+        "tipo": "gravar",
+        "detalhe": "Voz limpa, tom direto; gravar pausas entre os blocos para ajustar as legendas."
+      },
+      {
+        "item": "Capturar as páginas oficiais da Railway",
+        "quem": "claude",
+        "tipo": "capturar",
+        "detalhe": "Comunicado: https://blog.railway.com/p/security-disclosure-wednesday-october-21st ; status: https://status.railway.com/ . Registrar a data da captura."
+      },
+      {
+        "item": "Criar animação vertical e legendas",
+        "quem": "claude",
+        "tipo": "criar",
+        "detalhe": "Composição 1080×1920, diagramas fictícios, atribuição à Railway nas afirmações sobre o incidente e legendas alinhadas à voz."
+      },
+      {
+        "item": "Verificar o status antes de renderizar e publicar",
+        "quem": "claude",
+        "tipo": "verificar",
+        "detalhe": "Atualizar a cena final se houver novo relatório sobre alcance do incidente, recomendações ou disponibilidade dos builds."
+      }
+    ],
+    "riscos": [
+      "O alcance do incidente ainda pode mudar. Preservar o 'pode ter acessado' usado pela Railway e evitar afirmar que todos os clientes tiveram segredos expostos.",
+      "O estado dos builds muda com o tempo. A pausa deve ser apresentada como histórica, e o status da cena final precisa ser conferido perto da publicação.",
+      "Usar apenas trechos curtos e atribuídos das páginas da Railway; evitar reproduzir o painel completo, logotipo como elemento decorativo ou dados de clientes.",
+      "Nenhuma chave, variável ou credencial real deve aparecer nas capturas ou animações."
+    ],
+    "perguntas": [],
+    "estilo": "swiss-motion",
+    "trilha": "eletronica",
+    "sfx": [
+      "click",
+      "data_loading",
+      "switch",
+      "confirm"
+    ]
+  },
+  "nome": "texto colado",
+  "criadoEm": "2026-10-23T03:58:35.765Z",
+  "modelo": "gpt-6-sol",
+  "segundos": 56,
+  "custo": null
+}

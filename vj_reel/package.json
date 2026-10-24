@@ -1,0 +1,2 @@
+{ "name": "vj_reel", "version": "1.0.0", "private": true, "type": "module",
+  "dependencies": { "three": "0.169.0", "puppeteer-core": "^25.12.0", "ffmpeg-static": "^5.3.0" } }

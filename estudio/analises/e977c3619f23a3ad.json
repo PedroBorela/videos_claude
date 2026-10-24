@@ -1,0 +1,255 @@
+{
+  "plano": {
+    "titulo": "Falhas críticas no PHP: onde a IA entrou nessa história",
+    "resumo": "Duas falhas críticas no PHP levaram equipes a atualizar sistemas e alguns sites a sair do ar por precaução. O vídeo explica o risco, o papel da IA na pesquisa e o que administradores de sites precisam fazer. CTA: acompanhe para mais notícias de tecnologia.",
+    "idioma": "pt-BR",
+    "duracao": 78,
+    "falas": [
+      {
+        "inicio": 0,
+        "fim": 3,
+        "texto": "A IA ajudou a evitar um problema enorme na internet?"
+      },
+      {
+        "inicio": 3,
+        "fim": 16,
+        "texto": "Em 21 de outubro, duas falhas críticas no PHP colocaram sites em alerta. Órgãos de segurança recomendaram atualização imediata. Alguns serviços saíram do ar por precaução enquanto corrigiam o problema."
+      },
+      {
+        "inicio": 16,
+        "fim": 23,
+        "texto": "O PHP é uma linguagem usada em grande parte dos sites da internet, por isso o alcance potencial era grande."
+      },
+      {
+        "inicio": 23,
+        "fim": 39,
+        "texto": "Segundo a equipe do PHP, as falhas podiam permitir a execução de código no servidor sem login. Dependendo do sistema afetado, isso poderia expor dados. É um risco sério, mas não significa que todos esses sites foram invadidos."
+      },
+      {
+        "inicio": 39,
+        "fim": 53,
+        "texto": "A orientação da equipe do PHP é atualizar a versão instalada. A agência de segurança dos Estados Unidos também recomendou tirar sistemas afetados do ar quando a atualização imediata não fosse possível."
+      },
+      {
+        "inicio": 53,
+        "fim": 59,
+        "texto": "Foi o que alguns órgãos fizeram, incluindo sites do governo holandês."
+      },
+      {
+        "inicio": 59,
+        "fim": 71,
+        "texto": "E a IA? Ela ajudou pesquisadores a encontrar ou analisar essas falhas e a testar as correções. Só que ferramentas parecidas também podem acelerar a busca por falhas por quem quer explorá-las."
+      },
+      {
+        "inicio": 71,
+        "fim": 78,
+        "texto": "Se você administra um site em PHP, confira a versão e o aviso oficial de segurança. Me acompanha para mais notícias de tecnologia."
+      }
+    ],
+    "cenas": [
+      {
+        "inicio": 0,
+        "fim": 3,
+        "titulo": "Pergunta de abertura",
+        "fala": "A IA ajudou a evitar um problema enorme na internet?",
+        "naTela": "Em 9:16, a pergunta surge em três linhas sobre uma malha de sites desenhada em código. Um ponto luminoso percorre a malha e para sobre as letras PHP.",
+        "efeitos": [
+          "swiss-grid",
+          "light-sweep",
+          "legendas-voz"
+        ],
+        "assets": [
+          {
+            "descricao": "Malha de sites e tipografia animadas",
+            "acao": "criar"
+          }
+        ],
+        "transicao": "Corte no acento de “internet”."
+      },
+      {
+        "inicio": 3,
+        "fim": 16,
+        "titulo": "O alerta",
+        "fala": "Em 21 de outubro, duas falhas críticas no PHP colocaram sites em alerta. Órgãos de segurança recomendaram atualização imediata. Alguns serviços saíram do ar por precaução enquanto corrigiam o problema.",
+        "naTela": "Linha do tempo marca 21 OUT 2026. Dois avisos entram lado a lado; ícones de sites ficam cinza, com rótulo “fora do ar por precaução”. Rodapé identifica as fontes: PHP e NSA.",
+        "efeitos": [
+          "hud-holograma",
+          "hairline",
+          "legendas-voz"
+        ],
+        "assets": [
+          {
+            "descricao": "Linha do tempo, avisos e ícones de sites genéricos",
+            "acao": "criar"
+          }
+        ],
+        "transicao": "A linha do tempo se expande até preencher a tela."
+      },
+      {
+        "inicio": 16,
+        "fim": 23,
+        "titulo": "Por que o PHP importa",
+        "fala": "O PHP é uma linguagem usada em grande parte dos sites da internet, por isso o alcance potencial era grande.",
+        "naTela": "Um servidor isométrico envia páginas a uma grade de navegadores. A legenda distingue “sites que usam PHP” de “sites efetivamente afetados”.",
+        "efeitos": [
+          "iso-engine",
+          "legendas-voz"
+        ],
+        "assets": [
+          {
+            "descricao": "Servidor e navegadores genéricos em código",
+            "acao": "criar"
+          }
+        ],
+        "transicao": "A câmera aproxima um dos servidores."
+      },
+      {
+        "inicio": 23,
+        "fim": 39,
+        "titulo": "O risco técnico",
+        "fala": "Segundo a equipe do PHP, as falhas podiam permitir a execução de código no servidor sem login. Dependendo do sistema afetado, isso poderia expor dados. É um risco sério, mas não significa que todos esses sites foram invadidos.",
+        "naTela": "Diagrama simplificado mostra uma requisição chegando ao servidor e uma área de memória instável. Surge “execução de código sem autenticação”. Em seguida, a tela separa “vulnerável” de “invadido”. Nenhum código de exploração aparece.",
+        "efeitos": [
+          "ascii-terminal",
+          "hud-holograma",
+          "legendas-voz"
+        ],
+        "assets": [
+          {
+            "descricao": "Diagrama didático do servidor e da memória",
+            "acao": "criar"
+          }
+        ],
+        "transicao": "Corte seco para o aviso de atualização."
+      },
+      {
+        "inicio": 39,
+        "fim": 53,
+        "titulo": "O que fazer",
+        "fala": "A orientação da equipe do PHP é atualizar a versão instalada. A agência de segurança dos Estados Unidos também recomendou tirar sistemas afetados do ar quando a atualização imediata não fosse possível.",
+        "naTela": "Checklist de duas etapas: “Atualizar PHP” e “Se não for possível, considerar retirar o sistema afetado do ar”. Datas e versões ficam reservadas para conferência no aviso oficial antes da renderização.",
+        "efeitos": [
+          "checklist",
+          "swiss-grid",
+          "legendas-voz"
+        ],
+        "assets": [
+          {
+            "descricao": "Checklist e cartões de orientação",
+            "acao": "criar"
+          }
+        ],
+        "transicao": "O segundo item vira um cartão de site temporariamente indisponível."
+      },
+      {
+        "inicio": 53,
+        "fim": 59,
+        "titulo": "Exemplo confirmado",
+        "fala": "Foi o que alguns órgãos fizeram, incluindo sites do governo holandês.",
+        "naTela": "Cartão editorial cita o comunicado do governo dos Países Baixos; um ícone de site apaga e retorna com a palavra “precaução”.",
+        "efeitos": [
+          "swiss-grid",
+          "legendas-voz"
+        ],
+        "assets": [
+          {
+            "descricao": "Cartão com texto atribuído ao comunicado oficial, sem copiar identidade visual do órgão",
+            "acao": "criar"
+          }
+        ],
+        "transicao": "O cartão se recolhe e revela o fluxo de pesquisa."
+      },
+      {
+        "inicio": 59,
+        "fim": 71,
+        "titulo": "O papel da IA",
+        "fala": "E a IA? Ela ajudou pesquisadores a encontrar ou analisar essas falhas e a testar as correções. Só que ferramentas parecidas também podem acelerar a busca por falhas por quem quer explorá-las.",
+        "naTela": "Dois fluxos abstratos partem de uma mesma ferramenta: pesquisa defensiva e busca por falhas. O lado defensivo termina em um patch; o outro termina em um ponto de interrogação, sem sugerir um ataque confirmado.",
+        "efeitos": [
+          "thinking-orbs",
+          "hairline",
+          "legendas-voz"
+        ],
+        "assets": [
+          {
+            "descricao": "Fluxos abstratos e ícones de patch desenhados em código",
+            "acao": "criar"
+          }
+        ],
+        "transicao": "Os fluxos convergem em um cartão final."
+      },
+      {
+        "inicio": 71,
+        "fim": 78,
+        "titulo": "Fecho",
+        "fala": "Se você administra um site em PHP, confira a versão e o aviso oficial de segurança. Me acompanha para mais notícias de tecnologia.",
+        "naTela": "Cartão final com “Confira sua versão do PHP”, referência a php.net e @borelacoding. A legenda acompanha a voz sem cobrir o endereço.",
+        "efeitos": [
+          "swiss-grid",
+          "legendas-voz",
+          "folha-contato"
+        ],
+        "assets": [
+          {
+            "descricao": "Cartão final e tipografia da marca pessoal",
+            "acao": "criar"
+          },
+          {
+            "descricao": "Voz final do Pedro",
+            "acao": "gravar"
+          }
+        ],
+        "transicao": "Encerramento em corte seco."
+      }
+    ],
+    "precisa": [
+      {
+        "item": "Gravar as falas em português",
+        "quem": "voce",
+        "tipo": "gravar",
+        "detalhe": "Gravar em ambiente silencioso, seguindo os blocos de tempo; o alinhamento final das legendas será feito pela voz."
+      },
+      {
+        "item": "Conferir avisos oficiais imediatamente antes de publicar",
+        "quem": "claude",
+        "tipo": "verificar",
+        "detalhe": "Checar https://www.php.net/archive/2026.php, https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4630238/nsa-advisory-php-updates/ e https://www.rijksoverheid.nl/actueel/nieuws/2026/10/21/aantal-websites-rijksoverheid-preventief-offline-na-kwetsbaarheden-php."
+      },
+      {
+        "item": "Criar a animação vertical",
+        "quem": "claude",
+        "tipo": "criar",
+        "detalhe": "Compor em código a 1080 × 1920, gerar trilha ambiente discreta, aplicar SFX pontuais e alinhar legendas à gravação."
+      },
+      {
+        "item": "Revisar a narração e o corte final",
+        "quem": "voce",
+        "tipo": "verificar",
+        "detalhe": "Confirmar clareza técnica, pronúncia e leitura das fontes na tela antes da publicação."
+      }
+    ],
+    "riscos": [
+      "O documento mistura risco potencial com dano confirmado: não afirmar que milhões de sites foram invadidos ou ficaram fora do ar.",
+      "A afirmação de que uma falha ficou oculta por exatamente 14 anos requer confirmação específica antes de entrar no vídeo.",
+      "A lista de países do documento precisa de comprovação individual; o roteiro usa apenas o caso dos Países Baixos respaldado por comunicado oficial.",
+      "O papel da IA variou entre as equipes de pesquisa; atribuir descobertas, análise e testes às respectivas fontes ao detalhar esse ponto.",
+      "A observação do Pedro descreve outro assunto, Railway. Este plano segue o documento sobre PHP.",
+      "Evitar capturas, marcas e logos de terceiros sem necessidade; caso sejam usados, conferir licença, contexto e crédito exigido."
+    ],
+    "perguntas": [],
+    "estilo": "dark-keynote",
+    "trilha": "ambiente",
+    "sfx": [
+      "ui_triple_beep",
+      "typing_short",
+      "negative_glitch_1",
+      "snap_click",
+      "logo_sting"
+    ]
+  },
+  "nome": "texto colado",
+  "criadoEm": "2026-10-23T04:19:11.827Z",
+  "modelo": "gpt-6-sol",
+  "segundos": 59,
+  "custo": null
+}

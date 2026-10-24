@@ -1,0 +1,13 @@
+/* Mindloop — src/index.css (HSL tokens resolved) */
+:root{
+--ml-background:hsl(0 0% 0%);--ml-foreground:hsl(0 0% 100%);--ml-card:hsl(0 0% 5%);--ml-secondary:hsl(0 0% 12%);--ml-secondary-foreground:hsl(0 0% 85%);
+--ml-muted:hsl(0 0% 15%);--ml-muted-foreground:hsl(0 0% 65%);--ml-accent:hsl(170 15% 45%);--ml-border:hsl(0 0% 20%);--ml-input:hsl(0 0% 18%);--ml-ring:hsl(0 0% 40%);
+--ml-hero-subtitle:hsl(210 17% 95%);--ml-zinc-700:#3F3F46;
+--ml-font-sans:"Inter",sans-serif;--ml-font-serif:"Instrument Serif",serif;
+--ml-tracking-display:-2px;/* @kind other */--ml-tracking-mission:-1px;/* @kind other */--ml-tracking-eyebrow:3px;/* @kind other */
+--ml-glass-bg:rgba(255,255,255,.01);--ml-glass-inset:inset 0 1px 1px rgba(255,255,255,.1);
+--ml-glass-rim:linear-gradient(180deg,rgba(255,255,255,.45) 0%,rgba(255,255,255,.15) 20%,rgba(255,255,255,0) 40%,rgba(255,255,255,0) 60%,rgba(255,255,255,.15) 80%,rgba(255,255,255,.45) 100%);/* @kind other */
+--ml-glow-sm:0 0 15px rgba(255,255,255,.1);--ml-glow-md:0 0 20px rgba(255,255,255,.15);
+/* semantic */
+--ml-surface-page:var(--ml-background);--ml-text-strong:var(--ml-foreground);--ml-text-body:var(--ml-muted-foreground);
+}

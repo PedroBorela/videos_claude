@@ -1,0 +1,17 @@
+{
+  "entrada": 0,
+  "saida": 15,
+  "volume": 1,
+  "itens": [
+    {
+      "id": "tj9br1v",
+      "tipo": "nota",
+      "ini": 14.51,
+      "fim": 15,
+      "texto": "alterar pra Pedro Borela · motion em código",
+      "_lane": 0
+    }
+  ],
+  "video": "showreel/out/showreel.mp4",
+  "salvoEm": "2026-10-19T05:02:21.077Z"
+}

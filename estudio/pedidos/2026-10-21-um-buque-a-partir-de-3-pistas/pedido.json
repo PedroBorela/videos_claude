@@ -1,0 +1,226 @@
+{
+  "titulo": "Um buquê a partir de 3 pistas",
+  "ambiente": "naturezaflores",
+  "tipo": "carrossel",
+  "formato": "4:5",
+  "duracao": 30,
+  "duracaoLivre": true,
+  "brief": "Legenda:\nNão sabe qual é a flor favorita dela? Observe o que você já conhece sobre ela: as cores que usa, o espaço que tem em casa e se gosta de plantas.\n\nEssas pistas ajudam a montar um arranjo com a cara de quem vai receber. Até o papel de presente entra na escolha: ele pode acompanhar as flores sem escondê-las.\n\nManda pra quem sempre fica em dúvida na hora de presentear com flores.\n\n#buquepersonalizado #arranjocomfolhagens #dicasdefloricultura #presentearcomflores\n\nCTA: Manda pra quem sempre fica em dúvida na hora de presentear com flores.\n\nRoteiro: estudio/roteiros/2026-10-21-como-escolher-flores-para-presentear-alg/ROTEIRO.md",
+  "paleta": "",
+  "estilo": "",
+  "efeitos": [],
+  "trilha": "eletronica",
+  "sons": [],
+  "voz": "sem",
+  "assets": [],
+  "web": [],
+  "roteiro": null,
+  "wpm": 150,
+  "entrega": "imagens",
+  "slides": [
+    {
+      "titulo": "Não sabe a flor favorita dela?",
+      "texto": "Comece por 3 pistas sobre quem vai receber.",
+      "nota": "Capa com flores e folhagens separadas sobre a bancada."
+    },
+    {
+      "titulo": "1. Quais cores ela costuma escolher?",
+      "texto": "Se ela gosta de cores suaves, comece por flores em tons claros.",
+      "nota": "Mostre as mãos escolhendo as flores para um único arranjo."
+    },
+    {
+      "titulo": "2. Quanto espaço ela tem?",
+      "texto": "Se mora num lugar pequeno, monte um arranjo compacto que caiba numa mesa.",
+      "nota": "Mostre as hastes sendo cortadas e reunidas."
+    },
+    {
+      "titulo": "3. Ela gosta de plantas?",
+      "texto": "Inclua algumas folhagens entre as flores, sem aumentar muito o volume.",
+      "nota": "Mostre poucas folhas entrando no mesmo arranjo."
+    },
+    {
+      "titulo": "E o papel de presente?",
+      "texto": "Escolha um papel que combine com as cores e deixe as flores aparecerem.",
+      "nota": "Mostre o arranjo antes e depois de envolver com papel liso."
+    },
+    {
+      "titulo": "As pistas ajudam a começar",
+      "texto": "A escolha final depende do gosto de quem vai receber.",
+      "nota": "Foto do presente pronto, com as flores visíveis."
+    }
+  ],
+  "rascunhoId": "8m7jr3h0t",
+  "quadros": [
+    {
+      "cena": 0,
+      "tempo": "",
+      "escolha": "codigo",
+      "copia": "quadros/slide01.png",
+      "extra": ""
+    },
+    {
+      "cena": 1,
+      "tempo": "",
+      "escolha": "codigo",
+      "copia": "quadros/slide02.png",
+      "extra": ""
+    },
+    {
+      "cena": 2,
+      "tempo": "",
+      "escolha": "codigo",
+      "copia": "quadros/slide03.png",
+      "extra": ""
+    },
+    {
+      "cena": 3,
+      "tempo": "",
+      "escolha": "codigo",
+      "copia": "quadros/slide04.png",
+      "extra": ""
+    },
+    {
+      "cena": 4,
+      "tempo": "",
+      "escolha": "codigo",
+      "copia": "quadros/slide05.png",
+      "extra": ""
+    },
+    {
+      "cena": 5,
+      "tempo": "",
+      "escolha": "codigo",
+      "copia": "quadros/slide06.png",
+      "extra": ""
+    }
+  ],
+  "usoAssets": "logo da natureza em flores e icones tambem\n",
+  "rascunho": "8m7jr3h0t",
+  "arquivosMeta": [
+    {
+      "arquivo": "estudio/rascunhos/8m7jr3h0t/assets/5694802d1356148e798fe5264a891b82.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/8m7jr3h0t/assets/7297dab7ed989667fb2257711bc6b08f.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/8m7jr3h0t/assets/1dec6d7c54cf0286ff7086bae70800ba.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/8m7jr3h0t/assets/lmd.jpeg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/8m7jr3h0t/assets/df.jpeg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/8m7jr3h0t/assets/oo.jpeg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/8m7jr3h0t/assets/WhatsApp Image 2026-10-21 at q.jpeg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/8m7jr3h0t/assets/WhatsApp Image 2026-10-21 at 19.27.22.jpeg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/8m7jr3h0t/assets/2fac98deca2964790013a11c3ef946ec.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/8m7jr3h0t/assets/lll.png",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/8m7jr3h0t/assets/pod.png",
+      "tipo": "assets",
+      "nota": ""
+    }
+  ],
+  "criadoEm": "2026-10-21T22:58:15.846Z",
+  "status": "novo",
+  "anexos": [
+    {
+      "nome": "5694802d1356148e798fe5264a891b82.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 102848
+    },
+    {
+      "nome": "7297dab7ed989667fb2257711bc6b08f.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 40027
+    },
+    {
+      "nome": "1dec6d7c54cf0286ff7086bae70800ba.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 45831
+    },
+    {
+      "nome": "lmd.jpeg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 209636
+    },
+    {
+      "nome": "df.jpeg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 296201
+    },
+    {
+      "nome": "oo.jpeg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 198680
+    },
+    {
+      "nome": "WhatsApp Image 2026-10-21 at q.jpeg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 189931
+    },
+    {
+      "nome": "WhatsApp Image 2026-10-21 at 19.27.22.jpeg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 171195
+    },
+    {
+      "nome": "2fac98deca2964790013a11c3ef946ec.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 56926
+    },
+    {
+      "nome": "lll.png",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 74653
+    },
+    {
+      "nome": "pod.png",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 852674
+    }
+  ]
+}

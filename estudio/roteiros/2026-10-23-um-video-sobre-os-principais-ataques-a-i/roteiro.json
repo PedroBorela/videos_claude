@@ -1,0 +1,653 @@
+{
+  "id": "2026-10-23-um-video-sobre-os-principais-ataques-a-i",
+  "titulo": "Black October: o que as manchetes dizem sobre Node.js, PHP e GitLab",
+  "ambiente": "pedroborela",
+  "status": "producao",
+  "criadoEm": "2026-10-23T23:41:33.809Z",
+  "atualizadoEm": "2026-10-24T02:19:15.659Z",
+  "briefing": {
+    "assunto": "um video sobre os principais ataques a infraestutura geral da internet como nodejs , php ,gitlab e outras em um mapa com uma narração e com prints tirados de noticias reais encontrados na internet falando sobre black october termo a ser referenciado tambem, quero uma pesquisa real de noticias e use ganchos e estruturas de video que retenha atenção de quem ve,",
+    "formato": "reel"
+  },
+  "perguntas": null,
+  "ganchos": [
+    {
+      "texto": "Tela: \"27 ATAQUES EM 48 HORAS?\" sobre o mapa, contador disparando de 1 a 27. Fala: \"Disseram que a internet levou 27 ataques em 48 horas. Fui checar.\"",
+      "formula": "IG9",
+      "porque": "Abre com a afirmação viral real (post de 22/10) e promete a checagem; a resposta (24 casos reais em ~3 semanas, Lundy-Bryan) chega em 4 s."
+    },
+    {
+      "texto": "Tela: \"ATAQUES À INFRAESTRUTURA DA INTERNET: [X] EM [Y]\" com mapa e contador começando em 1. Fala: \"Node.js, PHP, GitLab. Todos citados em manchetes de outubro. Vem ver o que cada uma diz.\"",
+      "formula": "IG9",
+      "porque": "Manchete fixa com número e janela de tempo, mais o mapa onde o contador sobe a cada print, abre o loop nos 3 primeiros segundos; X e Y só entram depois da pesquisa real das notícias.",
+      "objetivo": "shares"
+    },
+    {
+      "texto": "Tela: \"Black October: quem chamou assim?\" Fala: \"Vi esse termo em manchetes sobre ataques a Node.js, PHP e GitLab. Mostro o print de cada uma, com fonte e data.\"",
+      "formula": "IG9",
+      "porque": "Responde logo a dúvida principal do público (o que é e quem usou o termo) e promete prova em print, sem afirmar que é um evento único e oficial.",
+      "objetivo": "follows"
+    },
+    {
+      "texto": "Tela: \"Como saber se o seu projeto Node.js ou PHP foi atingido\" Fala: \"Peguei as notícias reais desses ataques, pus num mapa e separei o que um dev pode checar hoje.\"",
+      "formula": "IG10",
+      "porque": "Gancho em forma de tarefa (\"como saber\") com resultado nomeado, padrão que superou a mediana nas referências, e cada ataque segue a mesma estrutura (onde, o que houve, print), o que dá motivo para salvar como checklist.",
+      "objetivo": "saves"
+    }
+  ],
+  "ganchoEscolhido": 0,
+  "blocos": [
+    {
+      "fala": "Disseram que a internet levou 27 ataques em 48 horas. Fui checar.",
+      "naTela": "Mapa hairline já em movimento no frame 0. Contador 1→27, um marcador por número. Título \"27 ATAQUES EM 48 HORAS?\". (efeito: hairline)",
+      "seg": 4
+    },
+    {
+      "fala": "Nas redes, virou Black October. Mas uma checagem achou 24 reais, em três semanas.",
+      "naTela": "**\"BLACK OCTOBER\"** serifado gigante atrás do mapa. Print da 404 Media em card, termo marcado. Corte para o print da checagem (\"24 are real, they span three weeks\"). O contador cai de 27 para 24. \"48 HORAS\" é riscado à mão e vira \"3 SEMANAS\". (efeito: termo travado (17 manchetes reais, `black-october/efeitos/termo-travado`) · cover story · doodle boil (risco))",
+      "seg": 5
+    },
+    {
+      "fala": "O maior foi o PHP: falha crítica numa linguagem que roda em uns 70% dos sites.",
+      "naTela": "Dolly zoom no mapa (o fundo estica, o card fica parado). Print da Al Jazeera/Reuters. \"70%\" grande. Acendem os 8 países que reagiram: EUA, Japão, Alemanha, França, Bélgica, Holanda, Finlândia e Tchéquia. (efeito: vertigo)",
+      "seg": 5
+    },
+    {
+      "fala": "E chegou aqui: Anatel e tribunais federais suspenderam sistemas por causa dessa falha.",
+      "naTela": "O contorno do Brasil é desenhado à mão, com o traço tremendo. Marcadores em Brasília (Anatel, TRF1), Porto Alegre (TRF4) e BH (TRF6). Print Folhapress/Jornal de Brasília. Etiqueta: \"precaução, sem invasão confirmada\". (efeito: doodle boil)",
+      "seg": 5
+    },
+    {
+      "fala": "GitLab: falha nota 10, em versões desde 2014.",
+      "naTela": "Print do The Register (\"Max-severity GitLab bug… 12 years of releases\"). \"10.0\" grande, linha do tempo 2014→2026. Sem marcador no mapa: a fonte não dá país. (efeito: hairline (linha do tempo))",
+      "seg": 3
+    },
+    {
+      "fala": "No npm, um worm roubando tokens. E o Node corrigiu dez falhas no mesmo dia.",
+      "naTela": "Print StepSecurity (\"…A Worm With a Hostage Token That Wipes Your Machine…\"). Corte para o título oficial do nodejs.org (\"October 21, 2026 Security Releases\"). O contador anda.",
+      "seg": 5
+    },
+    {
+      "fala": "Fora isso: IA usada pra invadir mais de 100 empresas, 11,7 milhões de contas da Capcom e, em setembro, R$ 53 milhões via PIX no BRB.",
+      "naTela": "Três prints em sequência, um a cada 2 s: SecurityWeek (Cairn), Help Net Security (Capcom) e Convergência Digital (BRB). Marcadores no Japão (Capcom) e em Brasília/Bahia (BRB/TJBA). Cairn entra sem marcador.",
+      "seg": 8
+    },
+    {
+      "fala": "Então: atualiza PHP, Node e GitLab, trava versões e troca tokens. Manda pra quem mexe com Node ou PHP.",
+      "naTela": "Mapa cheio ao fundo. Card de vidro com checklist marcado no tempo da fala: \"Atualizar PHP, Node e GitLab\", \"Travar versões no lockfile\", \"Trocar tokens\". Último frame: \"@pedroborela.dev\" e \"Manda pra quem mexe com Node ou PHP\". (efeito: checklist)",
+      "seg": 9
+    }
+  ],
+  "slides": [],
+  "legenda": "Disseram que a internet levou 27 ataques em 48 horas. Fui atrás das manchetes: uma checagem achou 24 casos reais, espalhados em umas três semanas.\r\n\r\nO maior foi o PHP, linguagem que roda em uns 70% dos sites. Aqui, Anatel e tribunais federais suspenderam sistemas por causa dele, sem invasão confirmada.\r\n\r\nGitLab teve falha nota 10, o Node corrigiu dez falhas no mesmo dia e no npm teve worm roubando token de verdade.\r\n\r\nSe você programa: atualiza PHP, Node e GitLab, trava as versões no lockfile e troca seus tokens.\r\n\r\nFontes e datas aparecem em cada print do vídeo.\r\n\r\nManda pra quem mexe com Node ou PHP.",
+  "cta": "Manda pra quem mexe com Node ou PHP.",
+  "hashtags": [
+    {
+      "tag": "#supplychainsecurity",
+      "tamanho": "nicho"
+    },
+    {
+      "tag": "#segurancaemdev",
+      "tamanho": "nicho"
+    },
+    {
+      "tag": "#devbrasil",
+      "tamanho": "medio"
+    },
+    {
+      "tag": "#cibersegurança",
+      "tamanho": "medio"
+    },
+    {
+      "tag": "#nodejs",
+      "tamanho": "amplo"
+    }
+  ],
+  "auditoria": {
+    "correcoes": [
+      {
+        "antes": "As manchetes juntaram isso sob um nome: Black October.",
+        "depois": "Parte da imprensa juntou isso sob um nome: Black October.",
+        "regra": "Preservar a história real / não inventar detalhe: 'as manchetes' generaliza algo que só o print confirma. Também protege a regra de mostrar só o que está escrito."
+      },
+      {
+        "antes": "Primeiro, Node.js. Segundo [veículo], em [data]: ...",
+        "depois": "Primeiro, Node.js. Quem noticiou foi o [veículo], em [data]: ...",
+        "regra": "Ritmo/uniformidade: 'Primeiro... Segundo' lê como ordinal na fala e a mesma muleta 'Segundo [veículo]' se repete 3x, assinatura de template. Variei a atribuição por bloco."
+      },
+      {
+        "antes": "Depois, PHP. Segundo [veículo], em [data]: ...",
+        "depois": "Depois, PHP. Conforme o [veículo], em [data]: ...",
+        "regra": "Ritmo/uniformidade: quebra a repetição literal entre blocos (sem forçar variação mecânica)."
+      },
+      {
+        "antes": "GitLab. Segundo [veículo], em [data]: ...",
+        "depois": "GitLab. Esse saiu no [veículo], em [data]: ...",
+        "regra": "Ritmo/uniformidade: terceira atribuição com formulação diferente, mais falada."
+      },
+      {
+        "antes": "Não afirmo nada além do que está escrito.",
+        "depois": "O que não está no print, eu não afirmo.",
+        "regra": "Registro humano: troca frase de disclaimer jurídico por fala direta do Pedro."
+      },
+      {
+        "antes": "cada ataque entra no mapa com o mesmo formato",
+        "depois": "cada caso entra no mapa com o mesmo formato",
+        "regra": "Não afirmar além da fonte: 'ataque' presume o enquadramento antes de o print confirmar."
+      },
+      {
+        "antes": "Hashtags da legenda (4) divergiam da lista de hashtags (5, com #segurancaemdev fora da legenda)",
+        "depois": "5 hashtags no fim da legenda, sincronizadas com a lista",
+        "regra": "Instagram-format: set de 3-5 no fim, consistente com o plano."
+      }
+    ],
+    "nota": 8
+  },
+  "conversa": [
+    {
+      "quem": "ia",
+      "texto": "Pedro, montei as lições a partir da referência do mapa com contador (manchete com número e prazo, pontos que se acumulam no mesmo plano) e dos reels de 25 a 45 s. Os três ganchos têm lacunas (N, período, nomes) e só valem com a pesquisa real das notícias. Quanto ao 'black october', confirme nas manchetes quem usou o termo antes de afirmar. Sugiro de 4 a 6 ataques, um print por ataque com fonte e data na tela, e um único CTA no final: salvar ou mandar pra um dev que usa esses pacotes.",
+      "etapa": "referencias",
+      "em": "2026-10-23T23:45:22.253Z"
+    },
+    {
+      "quem": "ia",
+      "texto": "Pedro, seguem 3 ganchos para o reel do mapa de ataques. Todos tratam o \"black october\" como termo a confirmar nas notícias, sem afirmar que é um evento único e oficial. Os números de X e Y só entram depois da pesquisa real. Se a pesquisa não achar fonte para o termo, o gancho 2 cai e o 1 ou o 3 assume. O CTA final é um só, e escolho depois de você decidir o gancho.",
+      "etapa": "ganchos",
+      "em": "2026-10-23T23:45:54.163Z"
+    },
+    {
+      "quem": "ia",
+      "texto": "Pedro, o roteiro está pronto, mas eu não consegui pesquisar notícias aqui, então não inventei nada. Tudo entre [colchetes] (veículo, data, o que aconteceu, o 4º alvo, o X e o Y do título) precisa vir dos prints reais. Confirme antes de gravar que Node.js, PHP e GitLab estão mesmo em manchetes de outubro e quem usou \"Black October\". Se algum não se confirmar, troque ou tire do gancho. O contador deve fechar no número de ataques que você realmente mostrar. O legado \"tags\" da legenda está no fim; se preferir, mova para o primeiro comentário.",
+      "etapa": "roteiro",
+      "em": "2026-10-23T23:46:33.413Z"
+    },
+    {
+      "quem": "ia",
+      "texto": "Pedro, o roteiro já estava bem limpo: sem travessão, sem \"não é X, é Y\", sem CTA de DM e com um só CTA de share. Mexi pouco. Troquei o \"Segundo [veículo]\" repetido (que na fala soava como \"segundo\" ordinal logo depois de \"Primeiro\"), suavizei \"as manchetes juntaram\" para \"parte da imprensa\", já que só o print confirma isso, e tirei o tom de disclaimer da legenda. Também sincronizei as hashtags. Os colchetes ([X], [Y], veículo, data) continuam abertos e dependem da pesquisa real de notícias antes de gravar. Não inventei nenhum número nem fonte.",
+      "etapa": "auditoria",
+      "em": "2026-10-23T23:46:58.393Z"
+    },
+    {
+      "quem": "pedro",
+      "texto": "me passe a pasta desse roteiro",
+      "etapa": "ajuste",
+      "alvo": "tudo",
+      "em": "2026-10-23T23:59:12.531Z"
+    },
+    {
+      "quem": "ia",
+      "texto": "Aqui eu só edito o texto do roteiro e não vejo o disco, então não sei qual é a pasta e não vou chutar um caminho. Deixei o roteiro igual. As pastas dos seus reels ficam dentro de C:\\projetos_dev\\videos_claude. Se você abrir uma sessão normal do Claude Code nessa pasta, eu procuro a pasta desse reel e passo o caminho certo.",
+      "etapa": "ajuste",
+      "em": "2026-10-23T23:59:26.153Z"
+    },
+    {
+      "quem": "ia",
+      "etapa": "ajuste",
+      "em": "2026-10-24T02:19:15.659Z",
+      "texto": "Atualizei com a pesquisa real (23/10): placeholders trocados por manchetes verificadas, gancho de checagem (27 → 24 em 3 semanas), PHP como maior caso, cena Brasil (Anatel/TRFs por precaução, sem invasão), GitLab/Node como falhas e não ataques, worm no npm, Cairn/Capcom/BRB, CTA \"troca tokens\". Fontes: reports/Black October ataques outubro 2026.md. Cena 2 usa o efeito termo travado."
+    }
+  ],
+  "contexto": {
+    "analiseRef": "2026-10-23-2039",
+    "analiseCom": null,
+    "comentariosDe": null,
+    "reels": [],
+    "analises": [
+      "DeAIV5qmTMK",
+      "De0BH7vOACu"
+    ]
+  },
+  "rev": 13,
+  "briefingOk": false,
+  "insightsRef": {
+    "aprendizados": [
+      "Manchete fixa com número + janela de tempo no topo (modelo do mapa de alertas): o Reel abre já dizendo a escala, por exemplo 'X ataques em Y' com um contador que sobe no mesmo lugar da tela. Só use números que saírem da pesquisa real das notícias.",
+      "O mapa é o palco contínuo: um único plano com marcadores e etiquetas que se acumulam (Node.js, PHP, GitLab etc.). A atenção vem da mudança dentro do quadro, então cada ataque entra como novo ponto no mapa, sem trocar de cena.",
+      "Escalada por camadas: começar com poucos casos e deixar o mais pesado para o fim. O contador cresce a cada print de notícia e fecha no maior número, o que dá motivo para ver até o final.",
+      "Reel de 25 a 45 s com áudio original (narração) combina com o que superou a mediana nas referências. Gancho em 3 s, um print de notícia por ataque (~4 a 5 s cada), e 'black october' como fio condutor nomeado logo no começo, sem prometer o que a pesquisa não provar.",
+      "Do carrossel de 80 hooks: promessa quantificada que fecha de fato e cada parte com formato idêntico. Aqui: mesma estrutura por ataque (onde, o que aconteceu, manchete em print), para o espectador aprender o padrão e querer o próximo.",
+      "Pedro fala em linguagem simples, com analogia do dia a dia, e sem sensacionalismo. Os prints reais de notícia servem de prova, então cite a fonte e a data na tela. O CTA fica em um só, no final, sem DM por palavra-chave."
+    ],
+    "ganchos": [
+      {
+        "texto": "[N] ataques à infraestrutura da internet em [período]. Todos têm manchete. Vou marcar cada um no mapa.",
+        "formula": "IG9",
+        "porque": "Imita a manchete fixa com número e janela de tempo do mapa de alertas. Abre um loop (cada ponto no mapa) e o contador dá motivo para ficar até o fim. Preencher N e período só com o que a pesquisa confirmar.",
+        "objetivo": "shares"
+      },
+      {
+        "texto": "black october: o mês em que [Node.js, PHP, GitLab] entraram nas manchetes pelo motivo errado.",
+        "formula": "IG2",
+        "porque": "Nomeia o termo do briefing e traz os alvos que o dev reconhece, com tensão. Precisa de checagem: só vale se as notícias reais ligarem esses casos ao termo.",
+        "objetivo": "shares"
+      },
+      {
+        "texto": "você instala pacote todo dia sem pensar. Nestas notícias, foi por aí que entraram.",
+        "formula": "IG3",
+        "porque": "Abre com uma situação cotidiana e específica do dev, que é o padrão que superou a mediana nas referências. Gera identificação e comentários. Só usar se os casos reais forem de cadeia de dependências.",
+        "objetivo": "comments"
+      }
+    ],
+    "perguntas": [
+      "O que é o 'black october' e quem usou esse termo?",
+      "Esses ataques afetaram quem usa Node.js, PHP ou GitLab no dia a dia?",
+      "Como saber se o meu projeto foi atingido?",
+      "O que um dev pode fazer para se proteger (atualizar dependências, travar versões, ativar 2FA)?",
+      "Qual é a fonte de cada notícia?",
+      "Foi um ataque só ou vários separados?"
+    ],
+    "palavras": [
+      "black october",
+      "ataque",
+      "infraestrutura",
+      "vulnerabilidade",
+      "dependência",
+      "pacote",
+      "repositório",
+      "vazamento",
+      "invasão",
+      "atualizar",
+      "manchete",
+      "mapa",
+      "dev"
+    ],
+    "evitar": [
+      "Afirmar que 'black october' é um evento único e oficial sem as notícias reais confirmarem o termo e quem o usou.",
+      "Inventar contagem, data ou número de afetados. Só o que estiver nos prints, com fonte visível.",
+      "Tom de pânico ('a internet vai cair'), que é sensacionalismo e vai contra a voz do Pedro.",
+      "Mostrar código de exploração ou passo a passo de ataque. Use só prints estáticos de notícia.",
+      "'Comenta PALAVRA que eu te mando a lista' ou qualquer promessa de DM por comentário.",
+      "Fazer da IA o assunto, ou encher o Reel com mais de 6 ataques, o que dilui o mapa e a retenção.",
+      "Mais de um CTA e uso do domínio ao lado do handle."
+    ],
+    "em": "2026-10-23T23:45:22.253Z"
+  },
+  "versoes": [
+    {
+      "em": "2026-10-23T23:46:33.413Z",
+      "antesDe": "roteiro",
+      "titulo": "um video sobre os principais ataques a infraestutura geral da internet como nodejs , php ,",
+      "perguntas": null,
+      "briefingOk": false,
+      "ganchos": [
+        {
+          "texto": "Tela: \"ATAQUES À INFRAESTRUTURA DA INTERNET: [X] EM [Y]\" com mapa e contador começando em 1. Fala: \"Node.js, PHP, GitLab. Todos citados em manchetes de outubro. Vem ver o que cada uma diz.\"",
+          "formula": "IG9",
+          "porque": "Manchete fixa com número e janela de tempo, mais o mapa onde o contador sobe a cada print, abre o loop nos 3 primeiros segundos; X e Y só entram depois da pesquisa real das notícias.",
+          "objetivo": "shares"
+        },
+        {
+          "texto": "Tela: \"Black October: quem chamou assim?\" Fala: \"Vi esse termo em manchetes sobre ataques a Node.js, PHP e GitLab. Mostro o print de cada uma, com fonte e data.\"",
+          "formula": "IG9",
+          "porque": "Responde logo a dúvida principal do público (o que é e quem usou o termo) e promete prova em print, sem afirmar que é um evento único e oficial.",
+          "objetivo": "follows"
+        },
+        {
+          "texto": "Tela: \"Como saber se o seu projeto Node.js ou PHP foi atingido\" Fala: \"Peguei as notícias reais desses ataques, pus num mapa e separei o que um dev pode checar hoje.\"",
+          "formula": "IG10",
+          "porque": "Gancho em forma de tarefa (\"como saber\") com resultado nomeado, padrão que superou a mediana nas referências, e cada ataque segue a mesma estrutura (onde, o que houve, print), o que dá motivo para salvar como checklist.",
+          "objetivo": "saves"
+        }
+      ],
+      "ganchoEscolhido": 0,
+      "blocos": [],
+      "slides": [],
+      "legenda": "",
+      "cta": "",
+      "hashtags": [],
+      "auditoria": null
+    },
+    {
+      "em": "2026-10-23T23:46:58.393Z",
+      "antesDe": "auditoria",
+      "titulo": "Black October: o que as manchetes dizem sobre Node.js, PHP e GitLab",
+      "perguntas": null,
+      "briefingOk": false,
+      "ganchos": [
+        {
+          "texto": "Tela: \"ATAQUES À INFRAESTRUTURA DA INTERNET: [X] EM [Y]\" com mapa e contador começando em 1. Fala: \"Node.js, PHP, GitLab. Todos citados em manchetes de outubro. Vem ver o que cada uma diz.\"",
+          "formula": "IG9",
+          "porque": "Manchete fixa com número e janela de tempo, mais o mapa onde o contador sobe a cada print, abre o loop nos 3 primeiros segundos; X e Y só entram depois da pesquisa real das notícias.",
+          "objetivo": "shares"
+        },
+        {
+          "texto": "Tela: \"Black October: quem chamou assim?\" Fala: \"Vi esse termo em manchetes sobre ataques a Node.js, PHP e GitLab. Mostro o print de cada uma, com fonte e data.\"",
+          "formula": "IG9",
+          "porque": "Responde logo a dúvida principal do público (o que é e quem usou o termo) e promete prova em print, sem afirmar que é um evento único e oficial.",
+          "objetivo": "follows"
+        },
+        {
+          "texto": "Tela: \"Como saber se o seu projeto Node.js ou PHP foi atingido\" Fala: \"Peguei as notícias reais desses ataques, pus num mapa e separei o que um dev pode checar hoje.\"",
+          "formula": "IG10",
+          "porque": "Gancho em forma de tarefa (\"como saber\") com resultado nomeado, padrão que superou a mediana nas referências, e cada ataque segue a mesma estrutura (onde, o que houve, print), o que dá motivo para salvar como checklist.",
+          "objetivo": "saves"
+        }
+      ],
+      "ganchoEscolhido": 0,
+      "blocos": [
+        {
+          "fala": "Node.js, PHP, GitLab. Todos citados em manchetes de outubro. Vem ver o que cada uma diz.",
+          "naTela": "Mapa-múndi escuro fixo. Manchete no topo: \"ATAQUES À INFRAESTRUTURA DA INTERNET: [X] EM [Y]\". Contador no canto começa em 1 e sobe até o número real da pesquisa.",
+          "seg": 3
+        },
+        {
+          "fala": "As manchetes juntaram isso sob um nome: Black October. Quem usou o termo foi [veículo ou pessoa, conforme o print]. Vou mostrar só o que está escrito.",
+          "naTela": "Print estático da notícia que cita \"Black October\", termo destacado. Legenda com fonte e data: [veículo, data]. Fica no mesmo mapa, print entra em card sobre ele.",
+          "seg": 5
+        },
+        {
+          "fala": "Primeiro, Node.js. Segundo [veículo], em [data]: [o que aconteceu, copiado da manchete].",
+          "naTela": "Marcador acende no mapa, etiqueta \"Node.js\". Card com print da manchete real, fonte e data visíveis. Contador sobe para 2.",
+          "seg": 5
+        },
+        {
+          "fala": "Depois, PHP. Segundo [veículo], em [data]: [o que aconteceu, copiado da manchete].",
+          "naTela": "Novo marcador no mapa, etiqueta \"PHP\". Mesmo formato de card: print, fonte, data. Contador sobe para 3.",
+          "seg": 5
+        },
+        {
+          "fala": "GitLab. Segundo [veículo], em [data]: [o que aconteceu, copiado da manchete].",
+          "naTela": "Novo marcador, etiqueta \"GitLab\". Mesmo card com print, fonte e data. Contador sobe para 4.",
+          "seg": 5
+        },
+        {
+          "fala": "E o maior da lista: [alvo da pesquisa]. [Número ou fato que está no print].",
+          "naTela": "Último marcador, etiqueta com o nome. Print com o maior número citado, trecho destacado. Contador fecha no total real e o mapa fica cheio.",
+          "seg": 4
+        },
+        {
+          "fala": "Para quem desenvolve: atualize dependências, trave versões e ative autenticação em dois fatores. Manda pra quem mexe com Node ou PHP.",
+          "naTela": "Mapa completo ao fundo. Três itens curtos em sequência: \"Atualizar dependências\", \"Travar versões\", \"Ativar 2FA\". Último frame: \"@pedroborela.dev\" e \"Manda pra quem mexe com Node ou PHP\".",
+          "seg": 5
+        }
+      ],
+      "slides": [],
+      "legenda": "Node.js, PHP e GitLab aparecem em manchetes de outubro. Separei o que cada print diz, com fonte e data.\n\nNo vídeo, cada ataque entra no mapa com o mesmo formato:\nonde foi, o que aconteceu, e a manchete real em print.\n\nO termo Black October aparece nas notícias citadas, e eu mostro quem usou. Não afirmo nada além do que está escrito.\n\nSe você trabalha com essas stacks, o básico continua valendo: atualizar dependências, travar versões e ativar 2FA.\n\nManda pra quem mexe com Node ou PHP e ainda não viu essas manchetes.\n\n#cibersegurança #nodejs #devbrasil #supplychainsecurity",
+      "cta": "Manda pra quem mexe com Node ou PHP e ainda não viu essas manchetes.",
+      "hashtags": [
+        {
+          "tag": "#supplychainsecurity",
+          "tamanho": "nicho"
+        },
+        {
+          "tag": "#segurancaemdev",
+          "tamanho": "nicho"
+        },
+        {
+          "tag": "#devbrasil",
+          "tamanho": "medio"
+        },
+        {
+          "tag": "#cibersegurança",
+          "tamanho": "medio"
+        },
+        {
+          "tag": "#nodejs",
+          "tamanho": "amplo"
+        }
+      ],
+      "auditoria": null
+    },
+    {
+      "em": "2026-10-23T23:59:26.153Z",
+      "antesDe": "ajuste",
+      "titulo": "Black October: o que as manchetes dizem sobre Node.js, PHP e GitLab",
+      "perguntas": null,
+      "briefingOk": false,
+      "ganchos": [
+        {
+          "texto": "Tela: \"ATAQUES À INFRAESTRUTURA DA INTERNET: [X] EM [Y]\" com mapa e contador começando em 1. Fala: \"Node.js, PHP, GitLab. Todos citados em manchetes de outubro. Vem ver o que cada uma diz.\"",
+          "formula": "IG9",
+          "porque": "Manchete fixa com número e janela de tempo, mais o mapa onde o contador sobe a cada print, abre o loop nos 3 primeiros segundos; X e Y só entram depois da pesquisa real das notícias.",
+          "objetivo": "shares"
+        },
+        {
+          "texto": "Tela: \"Black October: quem chamou assim?\" Fala: \"Vi esse termo em manchetes sobre ataques a Node.js, PHP e GitLab. Mostro o print de cada uma, com fonte e data.\"",
+          "formula": "IG9",
+          "porque": "Responde logo a dúvida principal do público (o que é e quem usou o termo) e promete prova em print, sem afirmar que é um evento único e oficial.",
+          "objetivo": "follows"
+        },
+        {
+          "texto": "Tela: \"Como saber se o seu projeto Node.js ou PHP foi atingido\" Fala: \"Peguei as notícias reais desses ataques, pus num mapa e separei o que um dev pode checar hoje.\"",
+          "formula": "IG10",
+          "porque": "Gancho em forma de tarefa (\"como saber\") com resultado nomeado, padrão que superou a mediana nas referências, e cada ataque segue a mesma estrutura (onde, o que houve, print), o que dá motivo para salvar como checklist.",
+          "objetivo": "saves"
+        }
+      ],
+      "ganchoEscolhido": 0,
+      "blocos": [
+        {
+          "fala": "Node.js, PHP, GitLab. Todos citados em manchetes de outubro. Vem ver o que cada uma diz.",
+          "naTela": "Mapa-múndi escuro fixo. Manchete no topo: \"ATAQUES À INFRAESTRUTURA DA INTERNET: [X] EM [Y]\". Contador no canto começa em 1 e sobe até o número real da pesquisa.",
+          "seg": 3
+        },
+        {
+          "fala": "Parte da imprensa juntou isso sob um nome: Black October. Quem usou o termo foi [veículo ou pessoa, conforme o print]. Vou mostrar só o que está escrito.",
+          "naTela": "Print estático da notícia que cita \"Black October\", termo destacado. Legenda com fonte e data: [veículo, data]. Fica no mesmo mapa, print entra em card sobre ele.",
+          "seg": 5
+        },
+        {
+          "fala": "Primeiro, Node.js. Quem noticiou foi o [veículo], em [data]: [o que aconteceu, copiado da manchete].",
+          "naTela": "Marcador acende no mapa, etiqueta \"Node.js\". Card com print da manchete real, fonte e data visíveis. Contador sobe para 2.",
+          "seg": 5
+        },
+        {
+          "fala": "Depois, PHP. Conforme o [veículo], em [data]: [o que aconteceu, copiado da manchete].",
+          "naTela": "Novo marcador no mapa, etiqueta \"PHP\". Mesmo formato de card: print, fonte, data. Contador sobe para 3.",
+          "seg": 5
+        },
+        {
+          "fala": "GitLab. Esse saiu no [veículo], em [data]: [o que aconteceu, copiado da manchete].",
+          "naTela": "Novo marcador, etiqueta \"GitLab\". Mesmo card com print, fonte e data. Contador sobe para 4.",
+          "seg": 5
+        },
+        {
+          "fala": "E o maior da lista: [alvo da pesquisa]. [Número ou fato que está no print].",
+          "naTela": "Último marcador, etiqueta com o nome. Print com o maior número citado, trecho destacado. Contador fecha no total real e o mapa fica cheio.",
+          "seg": 4
+        },
+        {
+          "fala": "Para quem desenvolve: atualize dependências, trave versões e ative autenticação em dois fatores. Manda pra quem mexe com Node ou PHP.",
+          "naTela": "Mapa completo ao fundo. Três itens curtos em sequência: \"Atualizar dependências\", \"Travar versões\", \"Ativar 2FA\". Último frame: \"@pedroborela.dev\" e \"Manda pra quem mexe com Node ou PHP\".",
+          "seg": 5
+        }
+      ],
+      "slides": [],
+      "legenda": "Node.js, PHP e GitLab aparecem em manchetes de outubro. Separei o que cada print diz, com fonte e data.\n\nNo vídeo, cada caso entra no mapa com o mesmo formato:\nonde foi, o que aconteceu e a manchete real em print.\n\nO termo Black October aparece nas notícias citadas, e eu mostro quem usou. O que não está no print, eu não afirmo.\n\nSe você trabalha com essas stacks, o básico continua valendo: atualizar dependências, travar versões e ativar 2FA.\n\nManda pra quem mexe com Node ou PHP e ainda não viu essas manchetes.\n\n#supplychainsecurity #segurancaemdev #devbrasil #cibersegurança #nodejs",
+      "cta": "Manda pra quem mexe com Node ou PHP e ainda não viu essas manchetes.",
+      "hashtags": [
+        {
+          "tag": "#supplychainsecurity",
+          "tamanho": "nicho"
+        },
+        {
+          "tag": "#segurancaemdev",
+          "tamanho": "nicho"
+        },
+        {
+          "tag": "#devbrasil",
+          "tamanho": "medio"
+        },
+        {
+          "tag": "#cibersegurança",
+          "tamanho": "medio"
+        },
+        {
+          "tag": "#nodejs",
+          "tamanho": "amplo"
+        }
+      ],
+      "auditoria": {
+        "correcoes": [
+          {
+            "antes": "As manchetes juntaram isso sob um nome: Black October.",
+            "depois": "Parte da imprensa juntou isso sob um nome: Black October.",
+            "regra": "Preservar a história real / não inventar detalhe: 'as manchetes' generaliza algo que só o print confirma. Também protege a regra de mostrar só o que está escrito."
+          },
+          {
+            "antes": "Primeiro, Node.js. Segundo [veículo], em [data]: ...",
+            "depois": "Primeiro, Node.js. Quem noticiou foi o [veículo], em [data]: ...",
+            "regra": "Ritmo/uniformidade: 'Primeiro... Segundo' lê como ordinal na fala e a mesma muleta 'Segundo [veículo]' se repete 3x, assinatura de template. Variei a atribuição por bloco."
+          },
+          {
+            "antes": "Depois, PHP. Segundo [veículo], em [data]: ...",
+            "depois": "Depois, PHP. Conforme o [veículo], em [data]: ...",
+            "regra": "Ritmo/uniformidade: quebra a repetição literal entre blocos (sem forçar variação mecânica)."
+          },
+          {
+            "antes": "GitLab. Segundo [veículo], em [data]: ...",
+            "depois": "GitLab. Esse saiu no [veículo], em [data]: ...",
+            "regra": "Ritmo/uniformidade: terceira atribuição com formulação diferente, mais falada."
+          },
+          {
+            "antes": "Não afirmo nada além do que está escrito.",
+            "depois": "O que não está no print, eu não afirmo.",
+            "regra": "Registro humano: troca frase de disclaimer jurídico por fala direta do Pedro."
+          },
+          {
+            "antes": "cada ataque entra no mapa com o mesmo formato",
+            "depois": "cada caso entra no mapa com o mesmo formato",
+            "regra": "Não afirmar além da fonte: 'ataque' presume o enquadramento antes de o print confirmar."
+          },
+          {
+            "antes": "Hashtags da legenda (4) divergiam da lista de hashtags (5, com #segurancaemdev fora da legenda)",
+            "depois": "5 hashtags no fim da legenda, sincronizadas com a lista",
+            "regra": "Instagram-format: set de 3-5 no fim, consistente com o plano."
+          }
+        ],
+        "nota": 8
+      }
+    },
+    {
+      "em": "2026-10-24T02:19:15.658Z",
+      "antesDe": "ajuste",
+      "titulo": "Black October: o que as manchetes dizem sobre Node.js, PHP e GitLab",
+      "perguntas": null,
+      "briefingOk": false,
+      "ganchos": [
+        {
+          "texto": "Tela: \"ATAQUES À INFRAESTRUTURA DA INTERNET: [X] EM [Y]\" com mapa e contador começando em 1. Fala: \"Node.js, PHP, GitLab. Todos citados em manchetes de outubro. Vem ver o que cada uma diz.\"",
+          "formula": "IG9",
+          "porque": "Manchete fixa com número e janela de tempo, mais o mapa onde o contador sobe a cada print, abre o loop nos 3 primeiros segundos; X e Y só entram depois da pesquisa real das notícias.",
+          "objetivo": "shares"
+        },
+        {
+          "texto": "Tela: \"Black October: quem chamou assim?\" Fala: \"Vi esse termo em manchetes sobre ataques a Node.js, PHP e GitLab. Mostro o print de cada uma, com fonte e data.\"",
+          "formula": "IG9",
+          "porque": "Responde logo a dúvida principal do público (o que é e quem usou o termo) e promete prova em print, sem afirmar que é um evento único e oficial.",
+          "objetivo": "follows"
+        },
+        {
+          "texto": "Tela: \"Como saber se o seu projeto Node.js ou PHP foi atingido\" Fala: \"Peguei as notícias reais desses ataques, pus num mapa e separei o que um dev pode checar hoje.\"",
+          "formula": "IG10",
+          "porque": "Gancho em forma de tarefa (\"como saber\") com resultado nomeado, padrão que superou a mediana nas referências, e cada ataque segue a mesma estrutura (onde, o que houve, print), o que dá motivo para salvar como checklist.",
+          "objetivo": "saves"
+        }
+      ],
+      "ganchoEscolhido": 0,
+      "blocos": [
+        {
+          "fala": "Node.js, PHP, GitLab. Todos citados em manchetes de outubro. Vem ver o que cada uma diz.",
+          "naTela": "Mapa-múndi escuro fixo. Manchete no topo: \"ATAQUES À INFRAESTRUTURA DA INTERNET: [X] EM [Y]\". Contador no canto começa em 1 e sobe até o número real da pesquisa.",
+          "seg": 3
+        },
+        {
+          "fala": "Parte da imprensa juntou isso sob um nome: Black October. Quem usou o termo foi [veículo ou pessoa, conforme o print]. Vou mostrar só o que está escrito.",
+          "naTela": "Print estático da notícia que cita \"Black October\", termo destacado. Legenda com fonte e data: [veículo, data]. Fica no mesmo mapa, print entra em card sobre ele.",
+          "seg": 5
+        },
+        {
+          "fala": "Primeiro, Node.js. Quem noticiou foi o [veículo], em [data]: [o que aconteceu, copiado da manchete].",
+          "naTela": "Marcador acende no mapa, etiqueta \"Node.js\". Card com print da manchete real, fonte e data visíveis. Contador sobe para 2.",
+          "seg": 5
+        },
+        {
+          "fala": "Depois, PHP. Conforme o [veículo], em [data]: [o que aconteceu, copiado da manchete].",
+          "naTela": "Novo marcador no mapa, etiqueta \"PHP\". Mesmo formato de card: print, fonte, data. Contador sobe para 3.",
+          "seg": 5
+        },
+        {
+          "fala": "GitLab. Esse saiu no [veículo], em [data]: [o que aconteceu, copiado da manchete].",
+          "naTela": "Novo marcador, etiqueta \"GitLab\". Mesmo card com print, fonte e data. Contador sobe para 4.",
+          "seg": 5
+        },
+        {
+          "fala": "E o maior da lista: [alvo da pesquisa]. [Número ou fato que está no print].",
+          "naTela": "Último marcador, etiqueta com o nome. Print com o maior número citado, trecho destacado. Contador fecha no total real e o mapa fica cheio.",
+          "seg": 4
+        },
+        {
+          "fala": "Para quem desenvolve: atualize dependências, trave versões e ative autenticação em dois fatores. Manda pra quem mexe com Node ou PHP.",
+          "naTela": "Mapa completo ao fundo. Três itens curtos em sequência: \"Atualizar dependências\", \"Travar versões\", \"Ativar 2FA\". Último frame: \"@pedroborela.dev\" e \"Manda pra quem mexe com Node ou PHP\".",
+          "seg": 5
+        }
+      ],
+      "slides": [],
+      "legenda": "Node.js, PHP e GitLab aparecem em manchetes de outubro. Separei o que cada print diz, com fonte e data.\n\nNo vídeo, cada caso entra no mapa com o mesmo formato:\nonde foi, o que aconteceu e a manchete real em print.\n\nO termo Black October aparece nas notícias citadas, e eu mostro quem usou. O que não está no print, eu não afirmo.\n\nSe você trabalha com essas stacks, o básico continua valendo: atualizar dependências, travar versões e ativar 2FA.\n\nManda pra quem mexe com Node ou PHP e ainda não viu essas manchetes.\n\n#supplychainsecurity #segurancaemdev #devbrasil #cibersegurança #nodejs",
+      "cta": "Manda pra quem mexe com Node ou PHP e ainda não viu essas manchetes.",
+      "hashtags": [
+        {
+          "tag": "#supplychainsecurity",
+          "tamanho": "nicho"
+        },
+        {
+          "tag": "#segurancaemdev",
+          "tamanho": "nicho"
+        },
+        {
+          "tag": "#devbrasil",
+          "tamanho": "medio"
+        },
+        {
+          "tag": "#cibersegurança",
+          "tamanho": "medio"
+        },
+        {
+          "tag": "#nodejs",
+          "tamanho": "amplo"
+        }
+      ],
+      "auditoria": {
+        "correcoes": [
+          {
+            "antes": "As manchetes juntaram isso sob um nome: Black October.",
+            "depois": "Parte da imprensa juntou isso sob um nome: Black October.",
+            "regra": "Preservar a história real / não inventar detalhe: 'as manchetes' generaliza algo que só o print confirma. Também protege a regra de mostrar só o que está escrito."
+          },
+          {
+            "antes": "Primeiro, Node.js. Segundo [veículo], em [data]: ...",
+            "depois": "Primeiro, Node.js. Quem noticiou foi o [veículo], em [data]: ...",
+            "regra": "Ritmo/uniformidade: 'Primeiro... Segundo' lê como ordinal na fala e a mesma muleta 'Segundo [veículo]' se repete 3x, assinatura de template. Variei a atribuição por bloco."
+          },
+          {
+            "antes": "Depois, PHP. Segundo [veículo], em [data]: ...",
+            "depois": "Depois, PHP. Conforme o [veículo], em [data]: ...",
+            "regra": "Ritmo/uniformidade: quebra a repetição literal entre blocos (sem forçar variação mecânica)."
+          },
+          {
+            "antes": "GitLab. Segundo [veículo], em [data]: ...",
+            "depois": "GitLab. Esse saiu no [veículo], em [data]: ...",
+            "regra": "Ritmo/uniformidade: terceira atribuição com formulação diferente, mais falada."
+          },
+          {
+            "antes": "Não afirmo nada além do que está escrito.",
+            "depois": "O que não está no print, eu não afirmo.",
+            "regra": "Registro humano: troca frase de disclaimer jurídico por fala direta do Pedro."
+          },
+          {
+            "antes": "cada ataque entra no mapa com o mesmo formato",
+            "depois": "cada caso entra no mapa com o mesmo formato",
+            "regra": "Não afirmar além da fonte: 'ataque' presume o enquadramento antes de o print confirmar."
+          },
+          {
+            "antes": "Hashtags da legenda (4) divergiam da lista de hashtags (5, com #segurancaemdev fora da legenda)",
+            "depois": "5 hashtags no fim da legenda, sincronizadas com a lista",
+            "regra": "Instagram-format: set de 3-5 no fim, consistente com o plano."
+          }
+        ],
+        "nota": 8
+      }
+    }
+  ]
+}

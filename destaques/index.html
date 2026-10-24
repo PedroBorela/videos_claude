@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Destaques</title>
+<style>
+  /* same faces and tokens as showreel/ */
+  @font-face { font-family: Disp; src: url(/sysfonts/bahnschrift.ttf); font-weight: 300 700; font-stretch: 75% 100%; }
+  @font-face { font-family: UIF; src: url(/sysfonts/consola.ttf); font-weight: 400; }
+  @font-face { font-family: UIF; src: url(/sysfonts/consolab.ttf); font-weight: 700; }
+  :root { --bg: #141413; --ink: #F0EEE6; --ac: #D97757; --tile: #262522; --mute: #8C8A82; --dark: #141413; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #000; }
+  .f { width: 1080px; height: 1920px; position: relative; overflow: hidden; background: var(--bg); color: var(--ink);
+       font-family: UIF; padding: 270px 88px 0; }
+  .f.sq { height: 1080px; padding: 0; }
+  .f.cream { background: var(--ink); color: var(--dark); --mute: #77746C; --tile: #DDD9CE; }
+  .f.orange { background: var(--ac); color: var(--dark); --mute: #4A2A1E; }
+  .k { font-size: 32px; letter-spacing: .04em; color: var(--mute); margin-bottom: 26px; }
+  .k b { color: var(--ac); font-weight: 700; }
+  .orange .k b { color: var(--dark); }
+  .t { font-family: Disp; font-weight: 700; font-stretch: 75%; text-transform: uppercase; line-height: .9;
+       letter-spacing: -.005em; font-size: 150px; }
+  .t .a { color: var(--ac); }
+  .dot { display: inline-block; width: .2em; height: .2em; border-radius: 50%; background: var(--ac);
+         margin-left: .06em; vertical-align: baseline; }
+  .orange .dot { background: var(--dark); }
+  .p { font-size: 44px; line-height: 1.32; margin-top: 40px; max-width: 880px; }
+  .p.m { color: var(--mute); }
+  .img { background-size: cover; background-position: center; border-radius: 18px; }
+  .rule { height: 4px; background: currentColor; margin: 44px 0; }
+  .handle { position: absolute; left: 88px; bottom: 380px; font-size: 34px; font-weight: 700; }
+  .handle span { color: var(--mute); font-weight: 400; }
+  svg { display: block; }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script>
+const AC = '#D97757', INK = '#F0EEE6', BG = '#141413';
+const q = new URLSearchParams(location.search);
+const img = (name, style = '') => `<div class="img" style="background-image:url(assets/${name}.jpg);${style}"></div>`;
+const kick = (hl, n, of) => `<div class="k"><b>●</b> ${hl} &nbsp;${n}/${of}</div>`;
+
+// ---------- cover icons: drawn in a 600×600 box around (0,0); the circle crop sits inside r=300 ----------
+const ICON = {
+  // origin: a dot on its own orbit (the showreel opener)
+  comece: `
+    <ellipse cx="0" cy="0" rx="270" ry="96" transform="rotate(-14)" fill="none" stroke="${INK}" stroke-width="14"/>
+    <circle cx="0" cy="0" r="118" fill="${AC}"/>
+    <circle cx="232" cy="-112" r="30" fill="${INK}"/>`,
+  // play triangle with two motion echoes (the FORMA frames)
+  showreel: `
+    <path d="M-150,-200 L210,0 L-150,200 Z" fill="none" stroke="${INK}" stroke-width="12" stroke-linejoin="round" transform="translate(-58,10) rotate(-9)"/>
+    <path d="M-150,-200 L210,0 L-150,200 Z" fill="none" stroke="${INK}" stroke-width="12" stroke-linejoin="round" opacity=".45" transform="translate(-112,22) rotate(-18)"/>
+    <path d="M-150,-200 L210,0 L-150,200 Z" fill="${AC}" stroke="${AC}" stroke-width="12" stroke-linejoin="round" transform="translate(10,0)"/>`,
+  // nested turning squares, the idea in the middle (ESPAÇO/ESCALA)
+  conceitos: [0, 1, 2, 3].map((i) => {
+    const s = 400 - i * 84;
+    return `<rect x="${-s / 2}" y="${-s / 2}" width="${s}" height="${s}" fill="none" stroke="${INK}" stroke-width="13" transform="rotate(${i * 11})"/>`;
+  }).join('') + `<rect x="-62" y="-62" width="124" height="124" fill="${AC}" transform="rotate(44)"/>`,
+  // the easing editor: S-curve, its two handles, the playhead (CURVAS)
+  bastidores: `
+    <path d="M-220,-230 L-220,220 L230,220" fill="none" stroke="${INK}" stroke-width="10" opacity=".45"/>
+    <line x1="-180" y1="180" x2="60" y2="180" stroke="${INK}" stroke-width="8"/>
+    <line x1="190" y1="-190" x2="-50" y2="-190" stroke="${INK}" stroke-width="8"/>
+    <path d="M-180,180 C60,180 -50,-190 190,-190" fill="none" stroke="${INK}" stroke-width="22" stroke-linecap="round"/>
+    <rect x="38" y="158" width="44" height="44" fill="${INK}"/>
+    <rect x="-72" y="-212" width="44" height="44" fill="${INK}"/>
+    <circle cx="66" cy="-108" r="50" fill="${AC}"/>`,
+  // the feed: everything the same, one tile you stop on (neue musik)
+  marcas: [-1, 0, 1].flatMap((r) => [-1, 0, 1].map((c) => {
+    const on = r === 0 && c === 0;
+    return `<rect x="${c * 150 - 64}" y="${r * 150 - 64}" width="128" height="128" rx="14" fill="${on ? AC : '#55534E'}"/>`;
+  })).join(''),
+};
+
+function cover(key, sq) {
+  const H = sq ? 1080 : 1920;
+  return `<div class="f${sq ? ' sq' : ''}"><svg width="1080" height="${H}" viewBox="0 0 1080 ${H}">
+    <g transform="translate(540 ${H / 2}) scale(.95)">${ICON[key]}</g></svg></div>`;
+}
+
+// ---------- story frames ----------
+const orbit = (w, y) => `<svg width="${w}" height="260" style="position:absolute;left:${(1080 - w) / 2}px;top:${y}px" viewBox="${-w / 2} -130 ${w} 260">
+  <ellipse cx="0" cy="0" rx="${w / 2 - 20}" ry="70" transform="rotate(-6)" fill="none" stroke="currentColor" stroke-width="5"/>
+  <circle cx="${w / 2 - 210}" cy="-48" r="58" fill="${AC}"/></svg>`;
+
+function feedGrid(cols, rows, size, gap, hot) {
+  let s = '';
+  for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) {
+    const on = r === hot[0] && c === hot[1];
+    s += `<div style="position:absolute;left:${c * (size + gap)}px;top:${r * (size + gap)}px;width:${size}px;height:${size}px;border-radius:12px;background:${on ? AC : '#2E2D2A'}">
+      ${on ? '' : `<div style="position:absolute;left:50%;top:34%;width:${size * .28}px;height:${size * .28}px;margin-left:${-size * .14}px;border-radius:50%;background:#3E3C38"></div>
+      <div style="position:absolute;left:18%;right:18%;bottom:18%;height:${size * .09}px;border-radius:9px;background:#3E3C38"></div>`}</div>`;
+  }
+  return `<div style="position:relative;width:${cols * (size + gap) - gap}px;height:${rows * (size + gap) - gap}px">${s}</div>`;
+}
+
+const F = {
+  // ===== COMECE AQUI =====
+  'comece-1': () => `<div class="f">${kick('comece aqui', 1, 3)}
+    <div class="t" style="font-size:230px">Oi, eu sou<br>o Pedro<span class="dot"></span></div>
+    <div class="p">Dev e motion designer em Manhuaçu, MG.</div>
+    <div class="p m">Aqui eu explico tecnologia de um jeito simples e faço vídeos que fazem marcas pararem o scroll.</div>
+    ${orbit(1000, 1210)}
+    <div class="handle">@pedroborela.dev <span>· instagram e site</span></div></div>`,
+
+  'comece-2': () => {
+    const row = (pic, name, line, pos = 'center') => `<div style="display:flex;gap:40px;align-items:center;margin-bottom:34px">
+      ${img(pic, `width:210px;height:210px;flex:none;background-position:${pos}`)}
+      <div><div class="t" style="font-size:84px">${name}</div><div style="font-size:34px;color:var(--mute);margin-top:12px;line-height:1.3">${line}</div></div></div>`;
+    return `<div class="f cream">${kick('comece aqui', 2, 3)}
+      <div class="t" style="margin-bottom:60px">O que você<br>vai ver aqui<span class="dot"></span></div>
+      ${row('api', 'Conceitos', 'tecnologia explicada em 30 s,<br>sem código na tela', '50% 45%')}
+      ${row('er', 'Engenharia<br>reversa', 'o que tem por trás de<br>apps e jogos', '30% 40%')}
+      ${row('traco', 'Bastidores', 'como cada vídeo é feito,<br>frame a frame', '50% 70%')}
+      ${row('parar', 'Pra marcas', 'vídeos e sites que fazem<br>o cliente parar', '50% 62%')}</div>`;
+  },
+
+  'comece-3': () => `<div class="f orange">${kick('comece aqui', 3, 3)}
+    <div class="t" style="font-size:200px">Qual conceito<br>eu explico<br>pra você?</div>
+    <div class="p" style="margin-top:50px">Responde aqui embaixo. O mais pedido vira o próximo vídeo.</div>
+    <div class="t" style="position:absolute;right:-60px;bottom:120px;font-size:900px;line-height:.8;color:transparent;-webkit-text-stroke:6px var(--dark);opacity:.35">?</div></div>`,
+
+  // ===== SHOWREEL =====
+  'showreel-1': () => {
+    const cell = (pic, label, pos) => `<div>${img(pic, `width:288px;height:360px;background-position:${pos}`)}
+      <div style="font-size:28px;color:var(--mute);margin-top:14px">${label}</div></div>`;
+    return `<div class="f">${kick('showreel', 1, 2)}
+      <div class="t" style="font-size:190px">Um estilo<br>por vídeo<span class="dot"></span></div>
+      <div style="display:grid;grid-template-columns:repeat(3,288px);gap:44px 20px;margin-top:70px">
+        ${cell('traco', 'editorial', '50% 62%')}${cell('api_iso', 'isométrico', '50% 40%')}${cell('er', 'terminal', '20% 40%')}
+        ${cell('parar', 'suíço', '50% 50%')}${cell('papel', 'papel recortado', '50% 30%')}${cell('vhs', 'VHS e pixel', '50% 45%')}
+      </div>
+      <div class="p m" style="font-size:38px;margin-top:44px">Muda o estilo, a voz e o acabamento continuam os mesmos.</div></div>`;
+  },
+
+  'showreel-2': () => `<div class="f orange">${kick('showreel', 2, 2)}
+    <div class="t" style="font-size:210px">O portfólio<br>completo<br>tá aqui<span class="dot"></span></div>
+    <div class="p">Sites, vídeos e os projetos de clientes, num lugar só.</div>
+    <div style="position:absolute;left:88px;top:1180px;font-family:Disp;font-weight:700;font-stretch:75%;font-size:120px;letter-spacing:-.01em">pedroborela.dev</div>
+    <svg style="position:absolute;left:88px;top:1340px" width="140" height="190" viewBox="0 0 140 190"><path d="M30 0 V150 M-10 110 L30 150 L70 110" transform="translate(10 0)" fill="none" stroke="${BG}" stroke-width="12"/></svg></div>`,
+
+  // ===== CONCEITOS =====
+  'conceitos-1': () => `<div class="f cream">${kick('conceitos em 30 s', 1, 2)}
+    <div style="display:flex;align-items:flex-end;gap:36px">
+      <div class="t a" style="font-size:300px;line-height:.78">#01</div>
+      <div class="t" style="font-size:120px;padding-bottom:6px">O que é<br>uma API</div></div>
+    ${img('api', 'width:904px;height:760px;margin-top:56px;background-position:50% 47%')}
+    <div class="p" style="margin-top:36px">Explicada com o cardápio de um restaurante. Sem código na tela.</div></div>`,
+
+  'conceitos-2': () => {
+    const words = ['Pix', 'algoritmo', 'nuvem', 'cookies'];
+    const w = words.map((x, i) => `<div class="t" style="font-size:190px;${i % 2 ? `color:transparent;-webkit-text-stroke:4px ${INK}` : ''}">${x}</div>`).join('');
+    return `<div class="f">${kick('conceitos em 30 s', 2, 2)}
+      <div class="t" style="font-size:150px">Qual vem<br>depois<span class="dot"></span></div>
+      <div style="margin-top:56px">${w}</div>
+      <div class="p m" style="font-size:38px;margin-top:40px">Vota na enquete. Se não estiver aqui, manda no direct.</div></div>`;
+  },
+
+  // ===== BASTIDORES =====
+  'bastidores-1': () => `<div class="f">${kick('bastidores', 1, 3)}
+    <div class="t" style="font-size:136px">Antes de mostrar,<br>eu olho cada<br>batida<span class="dot"></span></div>
+    ${img('contato', 'width:904px;height:796px;margin-top:60px;border-radius:10px')}
+    <div class="p m" style="font-size:36px;margin-top:30px">Um frame por batida da música, tudo numa folha só. É aqui que aparece o que está fraco.</div></div>`,
+
+  'bastidores-2': () => {
+    const crit = ['gancho nos 2 primeiros segundos', 'leitura na tela do celular', 'qualidade do movimento', 'variedade', 'cara da marca', 'sincronia com o som'];
+    const scale = Array.from({ length: 10 }, (_, i) => `<div style="width:72px;height:44px;border-radius:6px;${i >= 7 ? `background:${AC}` : 'border:3px solid #BEBAB0'};display:flex;align-items:center;justify-content:center;font-size:24px;color:${i >= 7 ? BG : '#9A968D'}">${i + 1}</div>`).join('');
+    const rows = crit.map((c) => `<div style="margin-bottom:30px"><div style="font-size:34px;margin-bottom:12px">${c}</div><div style="display:flex;gap:11px">${scale}</div></div>`).join('');
+    return `<div class="f cream">${kick('bastidores', 2, 3)}
+      <div class="t" style="font-size:170px">E dou nota<br>de 1 a 10<span class="dot"></span></div>
+      <div style="margin-top:56px">${rows}</div>
+      <div class="p" style="font-size:38px;margin-top:10px">Abaixo de 8 em qualquer um, volta pra mesa.</div></div>`;
+  },
+
+  'bastidores-3': () => `<div class="f">${kick('bastidores', 3, 3)}
+    <div class="t" style="font-size:170px">Refazer<br>faz parte<span class="dot"></span></div>
+    <div style="display:flex;gap:24px;margin-top:60px">
+      <div>${img('api_v1', 'width:440px;height:782px;opacity:.75')}<div style="font-size:30px;color:var(--mute);margin-top:18px">v1 · ficou básico demais</div></div>
+      <div>${img('api', 'width:440px;height:782px')}<div style="font-size:30px;margin-top:18px"><b style="color:${AC}">v2</b> · a versão final</div></div>
+    </div>
+    <div class="p m" style="font-size:36px;margin-top:30px">O vídeo de API teve duas versões. A primeira não passou.</div></div>`,
+
+  // ===== PRA MARCAS =====
+  'marcas-1': () => `<div class="f">${kick('pra marcas', 1, 4)}
+    <div class="t" style="font-size:140px">Seu cliente<br>passa pelo seu<br>post em menos<br>de <span class="a">1 segundo</span><span class="dot"></span></div>
+    <div style="margin-top:60px">${feedGrid(4, 2, 211, 20, [1, 2])}</div>
+    <div class="p" style="margin-top:56px">Eu faço o post em que ele para.</div></div>`,
+
+  'marcas-2': () => {
+    const lab = (t) => `<div style="font-size:30px;color:var(--mute);margin-top:14px">${t}</div>`;
+    return `<div class="f cream">${kick('pra marcas', 2, 4)}
+      <div class="t" style="font-size:150px">O que eu faço<span class="dot"></span></div>
+      <div class="t" style="font-size:64px;margin-top:56px">Vídeos e anúncios</div>
+      <div style="display:flex;gap:24px;margin-top:22px">
+        <div>${img('parar', 'width:440px;height:440px;background-position:50% 55%')}${lab('anúncio de serviço')}</div>
+        <div>${img('flores', 'width:440px;height:440px;background-position:50% 40%')}${lab('Natureza em Flores')}</div></div>
+      <div class="t" style="font-size:64px;margin-top:48px">Sites</div>
+      <div style="display:flex;gap:24px;margin-top:22px">
+        <div>${img('cura', 'width:440px;height:275px;border-radius:12px')}${lab('Natureza em Cura')}</div>
+        <div>${img('flori_loja', 'width:440px;height:275px;border-radius:12px')}${lab('Natureza em Flores')}</div></div></div>`;
+  },
+
+  'marcas-3': () => {
+    const step = (n, t, d) => `<div style="display:flex;gap:44px;margin-bottom:64px">
+      <div class="t a" style="font-size:230px;line-height:.74;width:120px">${n}</div>
+      <div><div class="t" style="font-size:84px">${t}</div><div style="font-size:38px;color:var(--mute);margin-top:14px;line-height:1.3">${d}</div></div></div>`;
+    return `<div class="f">${kick('pra marcas', 3, 4)}
+      <div class="t" style="font-size:170px;margin-bottom:90px">Como<br>funciona<span class="dot"></span></div>
+      ${step(1, 'Você me conta', 'o que vende e pra quem.')}
+      ${step(2, 'Eu mando o roteiro', 'você aprova antes de<br>qualquer coisa ser feita.')}
+      ${step(3, 'Você recebe pronto', 'no formato certo pra postar.')}</div>`;
+  },
+
+  'marcas-4': () => `<div class="f orange">${kick('pra marcas', 4, 4)}
+    <div class="t" style="font-size:215px">Vamos<br>conversar?</div>
+    <div class="p" style="font-size:52px;margin-top:60px">Comenta <b style="font-family:Disp;font-stretch:75%;font-size:64px">MARCA</b> em qualquer vídeo ou me chama no direct.</div>
+    <div class="rule"></div>
+    <div style="font-family:Disp;font-weight:700;font-stretch:75%;font-size:110px">pedroborela.dev</div>
+    <div style="font-size:36px;margin-top:20px"><span style="display:inline-block;width:22px;height:22px;border-radius:50%;background:${BG};margin-right:14px"></span>agenda aberta para novos projetos</div></div>`,
+};
+
+// ---------- profile mock for the phone-size check ----------
+function profile() {
+  const hl = [['comece', 'Comece aqui'], ['showreel', 'Showreel'], ['conceitos', 'Conceitos'], ['bastidores', 'Bastidores'], ['marcas', 'Pra marcas']];
+  const c = hl.map(([k, n]) => `<div style="width:180px;text-align:center">
+    <div style="width:150px;height:150px;margin:0 auto;border-radius:50%;padding:7px;border:3px solid #3a3a3a">
+      <svg width="130" height="130" viewBox="-300 -300 600 600" style="border-radius:50%;background:${BG}"><g transform="scale(.95)">${ICON[k]}</g></svg></div>
+    <div style="font-family:system-ui;font-size:26px;color:#f5f5f5;margin-top:12px">${n}</div></div>`).join('');
+  return `<div style="width:1080px;height:420px;background:#000;display:flex;justify-content:space-around;align-items:center;padding:0 30px">${c}</div>`;
+}
+
+const id = q.get('f') || 'comece-1';
+const root = document.getElementById('root');
+if (id === 'profile') root.innerHTML = profile();
+else if (id.startsWith('cover-')) root.innerHTML = cover(id.slice(6), q.has('sq'));
+else root.innerHTML = F[id]();
+window.FRAMES = Object.keys(F);
+window.COVERS = Object.keys(ICON);
+</script>
+</body>
+</html>

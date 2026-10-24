@@ -1,0 +1,425 @@
+{
+  "id": "2026-10-22-quero-fazer-um-video-que-pode-ser-viral-2",
+  "titulo": "Como escolher um buquê em 30 segundos",
+  "ambiente": "naturezaflores",
+  "status": "producao",
+  "criadoEm": "2026-10-22T21:37:22.536Z",
+  "atualizadoEm": "2026-10-22T21:41:57.766Z",
+  "briefing": {
+    "assunto": "quero fazer um video que pode ser viral na area de floricultura",
+    "formato": "reel",
+    "objetivo": "saves",
+    "pilar": "engajamento",
+    "publico": "pessoas que gostam de presentear com flores",
+    "duracao": 30
+  },
+  "perguntas": [
+    {
+      "campo": "objetivo",
+      "pergunta": "Qual resultado principal você quer gerar com este Reel?",
+      "padrao": "shares",
+      "opcoes": [
+        "shares",
+        "comments",
+        "saves",
+        "follows"
+      ]
+    },
+    {
+      "campo": "pilar",
+      "pergunta": "Qual será o pilar do conteúdo?",
+      "padrao": "engajamento",
+      "opcoes": [
+        "engajamento",
+        "história",
+        "educativo",
+        "promoção"
+      ]
+    },
+    {
+      "campo": "publico",
+      "pergunta": "Para quem o vídeo deve falar?",
+      "padrao": "pessoas que gostam de presentear com flores",
+      "opcoes": [
+        "quem presenteia com flores",
+        "clientes da floricultura",
+        "casais",
+        "profissionais de floricultura"
+      ]
+    },
+    {
+      "campo": "duracao",
+      "pergunta": "Qual deve ser a duração do Reel?",
+      "padrao": "14 segundos",
+      "opcoes": [
+        "12 segundos",
+        "14 segundos",
+        "20 segundos",
+        "30 segundos"
+      ]
+    }
+  ],
+  "ganchos": [
+    {
+      "texto": "Tela: “como escolher um buquê em 30 segundos”\nFala: “olha 3 detalhes antes de escolher: ocasião, personalidade e cor favorita.”",
+      "formula": "IG10",
+      "porque": "Promete um método rápido e reutilizável para acertar no presente, dando motivo claro para salvar.",
+      "objetivo": "saves"
+    },
+    {
+      "texto": "Tela: “3 perguntas antes de comprar flores”\nFala: “responde essas 3 perguntas e fica muito mais fácil escolher o buquê.”",
+      "formula": "IG10",
+      "porque": "Abre uma lista prática que o público pode consultar novamente antes de ir à floricultura.",
+      "objetivo": "saves"
+    },
+    {
+      "texto": "Tela: “como escolher flores sem saber o nome delas”\nFala: “eu começo pela sensação que o presente precisa passar, não pela espécie da flor.”",
+      "formula": "IG10",
+      "porque": "Resolve uma insegurança comum com um processo simples, útil mesmo para quem não entende de flores.",
+      "objetivo": "saves"
+    }
+  ],
+  "ganchoEscolhido": 0,
+  "blocos": [
+    {
+      "fala": "olha 3 detalhes antes de escolher: ocasião, personalidade e cor favorita.",
+      "naTela": "“como escolher um buquê em 30 segundos” entra sobre um buquê. Depois, “ocasião • personalidade • cor favorita” aparece em sequência e termina de entrar até 3,5s.",
+      "seg": 5
+    },
+    {
+      "fala": "primeiro, pensa na ocasião. Um encontro pede algo delicado; uma comemoração aceita mais presença.",
+      "naTela": "Tela dividida: “encontro” com um buquê delicado e “comemoração” com um buquê mais volumoso.",
+      "seg": 5
+    },
+    {
+      "fala": "depois, lembra da personalidade de quem vai receber.",
+      "naTela": "Dois buquês entram lado a lado: “discreta” e “marcante”.",
+      "seg": 4.5
+    },
+    {
+      "fala": "se a pessoa é discreta, escolha uma composição leve. Se é marcante, use formas e contrastes mais fortes.",
+      "naTela": "A câmera alterna entre o buquê leve e o contrastante. “Discreta” e “marcante” permanecem visíveis.",
+      "seg": 5.5
+    },
+    {
+      "fala": "por último, use a cor favorita dela como ponto de partida. O buquê não precisa ficar inteiro da mesma cor.",
+      "naTela": "Uma flor na cor favorita ganha destaque; a paleta se espalha pelas flores ao redor.",
+      "seg": 5
+    },
+    {
+      "fala": "pronto: ocasião, personalidade e cor favorita. Salva este vídeo para consultar antes do próximo presente.",
+      "naTela": "Checklist com os 3 itens marcados. “Salva para a próxima escolha” termina de entrar até 3,5s.",
+      "seg": 5
+    }
+  ],
+  "slides": [],
+  "legenda": "vai escolher um buquê? olha estes 3 detalhes antes de decidir.\n\n1. A ocasião indica se o arranjo pede delicadeza ou mais presença.\n\n2. A personalidade ajuda a escolher entre uma composição discreta e uma marcante.\n\n3. A cor favorita pode guiar a paleta sem deixar o buquê inteiro da mesma cor.\n\nsalva este guia para consultar antes do próximo presente.\n\n#dicasdefloricultura #escolhadebuque #presentearcomflores #buquedeflores #flores",
+  "cta": "Salva este vídeo para consultar antes do próximo presente.",
+  "hashtags": [
+    {
+      "tag": "#dicasdefloricultura",
+      "tamanho": "nicho"
+    },
+    {
+      "tag": "#escolhadebuque",
+      "tamanho": "nicho"
+    },
+    {
+      "tag": "#presentearcomflores",
+      "tamanho": "nicho"
+    },
+    {
+      "tag": "#buquedeflores",
+      "tamanho": "medio"
+    },
+    {
+      "tag": "#flores",
+      "tamanho": "amplo"
+    }
+  ],
+  "auditoria": {
+    "correcoes": [
+      {
+        "antes": "Confira estes 3 detalhes antes de decidir.",
+        "depois": "olha estes 3 detalhes antes de decidir.",
+        "regra": "Mantém o registro direto e informal do Pedro, sem reescrever o restante da legenda."
+      },
+      {
+        "antes": "A ocasião define se o arranjo pede delicadeza ou mais presença.",
+        "depois": "A ocasião indica se o arranjo pede delicadeza ou mais presença.",
+        "regra": "Evita apresentar uma preferência subjetiva como regra absoluta."
+      },
+      {
+        "antes": "A personalidade ajuda a escolher entre uma composição discreta ou marcante.",
+        "depois": "A personalidade ajuda a escolher entre uma composição discreta e uma marcante.",
+        "regra": "Corrige a construção correlativa: “entre” pede “e”."
+      },
+      {
+        "antes": "A cor favorita pode ser o ponto de partida da paleta, sem deixar todas as flores iguais.",
+        "depois": "A cor favorita pode guiar a paleta sem deixar o buquê inteiro da mesma cor.",
+        "regra": "Troca uma formulação vaga por uma orientação visual mais clara e natural."
+      },
+      {
+        "antes": "por último, use a cor favorita dela como ponto de partida, não precisa deixar o buquê inteiro da mesma cor.",
+        "depois": "por último, use a cor favorita dela como ponto de partida. O buquê não precisa ficar inteiro da mesma cor.",
+        "regra": "Corrige a ligação inadequada entre duas orações e melhora a leitura da fala."
+      },
+      {
+        "antes": "Textos entram em sequência sem indicação do limite de entrada.",
+        "depois": "Os textos mais tardios terminam de entrar até 3,5s nos blocos de 5s.",
+        "regra": "Garante pelo menos 1,2s de permanência depois que cada frase termina de aparecer."
+      }
+    ],
+    "nota": 9
+  },
+  "conversa": [
+    {
+      "quem": "ia",
+      "texto": "Pedro, preciso dessas 4 escolhas para definir gancho, narrativa e CTA.",
+      "etapa": "briefing",
+      "em": "2026-10-22T21:37:30.192Z"
+    },
+    {
+      "quem": "ia",
+      "texto": "Pedro, foquei em utilidade prática para presentear, com ganchos que abrem espaço para um passo a passo salvável em 30 segundos.",
+      "etapa": "ganchos",
+      "em": "2026-10-22T21:38:12.734Z"
+    },
+    {
+      "quem": "ia",
+      "texto": "Pedro, deixei o roteiro simples, visual e fácil de salvar na hora de escolher um presente.",
+      "etapa": "roteiro",
+      "em": "2026-10-22T21:38:56.362Z"
+    },
+    {
+      "quem": "ia",
+      "texto": "Pedro, o roteiro já estava bem direcionado. Ajustei naturalidade, precisão e o tempo de permanência dos textos sem mudar a ideia.",
+      "etapa": "auditoria",
+      "em": "2026-10-22T21:39:15.975Z"
+    }
+  ],
+  "contexto": {
+    "analiseRef": null,
+    "analiseCom": null,
+    "comentariosDe": null,
+    "reels": [
+      "https://www.instagram.com/p/DeZBiHxiibR/",
+      "https://www.instagram.com/p/Deg4DMZCl-p/",
+      "https://www.instagram.com/p/DekbV8TtL4H/"
+    ]
+  },
+  "rev": 8,
+  "briefingOk": true,
+  "versoes": [
+    {
+      "em": "2026-10-22T21:38:56.362Z",
+      "antesDe": "roteiro",
+      "titulo": "quero fazer um video que pode ser viral na area de floricultura",
+      "perguntas": [
+        {
+          "campo": "objetivo",
+          "pergunta": "Qual resultado principal você quer gerar com este Reel?",
+          "padrao": "shares",
+          "opcoes": [
+            "shares",
+            "comments",
+            "saves",
+            "follows"
+          ]
+        },
+        {
+          "campo": "pilar",
+          "pergunta": "Qual será o pilar do conteúdo?",
+          "padrao": "engajamento",
+          "opcoes": [
+            "engajamento",
+            "história",
+            "educativo",
+            "promoção"
+          ]
+        },
+        {
+          "campo": "publico",
+          "pergunta": "Para quem o vídeo deve falar?",
+          "padrao": "pessoas que gostam de presentear com flores",
+          "opcoes": [
+            "quem presenteia com flores",
+            "clientes da floricultura",
+            "casais",
+            "profissionais de floricultura"
+          ]
+        },
+        {
+          "campo": "duracao",
+          "pergunta": "Qual deve ser a duração do Reel?",
+          "padrao": "14 segundos",
+          "opcoes": [
+            "12 segundos",
+            "14 segundos",
+            "20 segundos",
+            "30 segundos"
+          ]
+        }
+      ],
+      "briefingOk": true,
+      "ganchos": [
+        {
+          "texto": "Tela: “como escolher um buquê em 30 segundos”\nFala: “olha 3 detalhes antes de escolher: ocasião, personalidade e cor favorita.”",
+          "formula": "IG10",
+          "porque": "Promete um método rápido e reutilizável para acertar no presente, dando motivo claro para salvar.",
+          "objetivo": "saves"
+        },
+        {
+          "texto": "Tela: “3 perguntas antes de comprar flores”\nFala: “responde essas 3 perguntas e fica muito mais fácil escolher o buquê.”",
+          "formula": "IG10",
+          "porque": "Abre uma lista prática que o público pode consultar novamente antes de ir à floricultura.",
+          "objetivo": "saves"
+        },
+        {
+          "texto": "Tela: “como escolher flores sem saber o nome delas”\nFala: “eu começo pela sensação que o presente precisa passar, não pela espécie da flor.”",
+          "formula": "IG10",
+          "porque": "Resolve uma insegurança comum com um processo simples, útil mesmo para quem não entende de flores.",
+          "objetivo": "saves"
+        }
+      ],
+      "ganchoEscolhido": 0,
+      "blocos": [],
+      "slides": [],
+      "legenda": "",
+      "cta": "",
+      "hashtags": [],
+      "auditoria": null
+    },
+    {
+      "em": "2026-10-22T21:39:15.975Z",
+      "antesDe": "auditoria",
+      "titulo": "Como escolher um buquê em 30 segundos",
+      "perguntas": [
+        {
+          "campo": "objetivo",
+          "pergunta": "Qual resultado principal você quer gerar com este Reel?",
+          "padrao": "shares",
+          "opcoes": [
+            "shares",
+            "comments",
+            "saves",
+            "follows"
+          ]
+        },
+        {
+          "campo": "pilar",
+          "pergunta": "Qual será o pilar do conteúdo?",
+          "padrao": "engajamento",
+          "opcoes": [
+            "engajamento",
+            "história",
+            "educativo",
+            "promoção"
+          ]
+        },
+        {
+          "campo": "publico",
+          "pergunta": "Para quem o vídeo deve falar?",
+          "padrao": "pessoas que gostam de presentear com flores",
+          "opcoes": [
+            "quem presenteia com flores",
+            "clientes da floricultura",
+            "casais",
+            "profissionais de floricultura"
+          ]
+        },
+        {
+          "campo": "duracao",
+          "pergunta": "Qual deve ser a duração do Reel?",
+          "padrao": "14 segundos",
+          "opcoes": [
+            "12 segundos",
+            "14 segundos",
+            "20 segundos",
+            "30 segundos"
+          ]
+        }
+      ],
+      "briefingOk": true,
+      "ganchos": [
+        {
+          "texto": "Tela: “como escolher um buquê em 30 segundos”\nFala: “olha 3 detalhes antes de escolher: ocasião, personalidade e cor favorita.”",
+          "formula": "IG10",
+          "porque": "Promete um método rápido e reutilizável para acertar no presente, dando motivo claro para salvar.",
+          "objetivo": "saves"
+        },
+        {
+          "texto": "Tela: “3 perguntas antes de comprar flores”\nFala: “responde essas 3 perguntas e fica muito mais fácil escolher o buquê.”",
+          "formula": "IG10",
+          "porque": "Abre uma lista prática que o público pode consultar novamente antes de ir à floricultura.",
+          "objetivo": "saves"
+        },
+        {
+          "texto": "Tela: “como escolher flores sem saber o nome delas”\nFala: “eu começo pela sensação que o presente precisa passar, não pela espécie da flor.”",
+          "formula": "IG10",
+          "porque": "Resolve uma insegurança comum com um processo simples, útil mesmo para quem não entende de flores.",
+          "objetivo": "saves"
+        }
+      ],
+      "ganchoEscolhido": 0,
+      "blocos": [
+        {
+          "fala": "olha 3 detalhes antes de escolher: ocasião, personalidade e cor favorita.",
+          "naTela": "“como escolher um buquê em 30 segundos” entra sobre um buquê; depois, “ocasião • personalidade • cor favorita” aparece em sequência.",
+          "seg": 5
+        },
+        {
+          "fala": "primeiro, pensa na ocasião. Um encontro pede algo delicado; uma comemoração aceita mais presença.",
+          "naTela": "Tela dividida: “encontro” com buquê delicado e “comemoração” com buquê mais volumoso.",
+          "seg": 5
+        },
+        {
+          "fala": "depois, lembra da personalidade de quem vai receber.",
+          "naTela": "Dois buquês entram lado a lado: “discreta” e “marcante”.",
+          "seg": 4.5
+        },
+        {
+          "fala": "se a pessoa é discreta, escolha uma composição leve. Se é marcante, use formas e contrastes mais fortes.",
+          "naTela": "A câmera alterna entre o buquê leve e o contrastante; as palavras permanecem visíveis.",
+          "seg": 5.5
+        },
+        {
+          "fala": "por último, use a cor favorita dela como ponto de partida, não precisa deixar o buquê inteiro da mesma cor.",
+          "naTela": "Uma flor colorida vira destaque; a paleta se espalha pelas flores ao redor.",
+          "seg": 5
+        },
+        {
+          "fala": "pronto: ocasião, personalidade e cor favorita. Salva este vídeo para consultar antes do próximo presente.",
+          "naTela": "Checklist final com os 3 itens marcados; fecha com “salva para a próxima escolha”.",
+          "seg": 5
+        }
+      ],
+      "slides": [],
+      "legenda": "vai escolher um buquê? Confira estes 3 detalhes antes de decidir.\n\n1. A ocasião define se o arranjo pede delicadeza ou mais presença.\n\n2. A personalidade ajuda a escolher entre uma composição discreta ou marcante.\n\n3. A cor favorita pode ser o ponto de partida da paleta, sem deixar todas as flores iguais.\n\nsalva este guia para consultar antes do próximo presente.\n\n#dicasdefloricultura #escolhadebuque #presentearcomflores #buquedeflores #flores",
+      "cta": "Salva este vídeo para consultar antes do próximo presente.",
+      "hashtags": [
+        {
+          "tag": "#dicasdefloricultura",
+          "tamanho": "nicho"
+        },
+        {
+          "tag": "#escolhadebuque",
+          "tamanho": "nicho"
+        },
+        {
+          "tag": "#presentearcomflores",
+          "tamanho": "nicho"
+        },
+        {
+          "tag": "#buquedeflores",
+          "tamanho": "medio"
+        },
+        {
+          "tag": "#flores",
+          "tamanho": "amplo"
+        }
+      ],
+      "auditoria": null
+    }
+  ]
+}

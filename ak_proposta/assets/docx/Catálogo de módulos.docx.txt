@@ -1,0 +1,335 @@
+AK — Catálogo de módulos e valores
+Oct 3, 2026 · @Borela
+O sistema foi dividido em 21 módulos (a fundação técnica mais os 20 da reunião). O pacote principal soma 1.020 horas e R$ 48 mil; o complementar, 190 horas e R$ 9 mil, na referência de cerca de R$ 47 por hora. Este catálogo é interno: a proposta para a AK mostra escopo e preço, nunca as horas.
+Roteiro de iterações
+São seis documentos, e só os três primeiros precisam estar prontos para segunda. Cada iteração parte da anterior: o catálogo define o que a proposta vende, a proposta aceita define o contrato, e o contrato aponta para a especificação.
+#
+Documento
+Para quem
+Prazo
+Depende de
+1
+Catálogo de módulos e valores (esta aba)
+Você e o Participante 3
+Hoje, 3/10
+Suas decisões de preço e equipe
+2
+Proposta comercial com estimativa de custos de terceiros
+Cliente
+Domingo, 4/10
+Catálogo validado
+3
+Demo da IA de atendimento
+Cliente, na reunião
+Domingo, 4/10
+Lista de 3 imóveis do site atual
+4
+Contrato-mãe + ordem de serviço da Fase 1
+Cliente e advogado
+Até 9/10
+Proposta aceita
+5
+Especificação da Fase 1: fluxos da IA, base de imóveis, regras, critérios de aceite
+Você, Participante 3 e ponto focal da AK
+Até 9/10
+Entrevista com o setor de locação
+6
+Checklist de abertura de contas no nome da AK
+Cliente
+Até 9/10
+Contrato assinado
+Resumo dos módulos
+O financeiro da locação (módulo 5) é o maior item, com 150 horas e R$ 7.100; a IA de atendimento vem em seguida. A numeração segue a da reunião, com o módulo 0 acrescentado para a base técnica que todos usam.
+#
+Módulo
+Fase
+Pacote
+Horas
+Valor (R$)
+0
+Fundação técnica
+1
+Principal
+50
+2.400
+1
+Atendimento por IA (WhatsApp)
+1
+Principal
+110
+5.200
+2
+Controle de chaves
+2
+Principal
+30
+1.400
+3
+Cadastros e contratos
+2
+Principal
+120
+5.600
+4
+Financeiro do escritório
+2 e 3
+Principal
+60
+2.800
+5
+Financeiro da locação e repasses
+3
+Principal
+150
+7.100
+6
+Manutenções
+3
+Principal
+45
+2.100
+7
+Checklists e pós-venda
+3
+Principal
+35
+1.600
+8
+Vistoria pelo celular
+3
+Principal
+70
+3.300
+9
+Portais do proprietário e do inquilino + assinatura eletrônica
+3
+Principal
+85
+4.000
+10
+Agenda e gestor de tarefas
+3
+Principal
+50
+2.400
+11
+Histórico e auditoria
+2 e 3
+Principal
+20
+900
+12
+Usuários, permissões e dashboards
+2 e 3
+Principal
+60
+2.800
+13
+Documentos e arquivos
+2
+Principal
+25
+1.200
+14
+Fiscal: NFS-e da comissão
+3
+Principal
+50
+2.400
+15
+Limpeza predial e portaria
+Após a 3
+Complementar
+70
+3.300
+16
+Condomínio simplificado
+Após a 3
+Complementar
+60
+2.800
+17
+Vendas e CRM
+Após a 3
+Complementar
+40
+1.900
+18
+Comunicação automática + cobrança pela IA
+3
+Principal
+40
+1.900
+19
+Integração com o site
+2
+Principal
+20
+900
+20
+Consulta de crédito e antecedentes
+Após a 3
+Complementar
+20
+1.000
+Pacote principal
+1.020
+48.000
+Pacote complementar
+190
+9.000
+Total
+1.210
+57.000
+A Fase 1 isolada corresponde aos módulos 0 e 1: R$ 7.600. Os valores por módulo servem para negociar escopo (tirar ou trocar módulos); o pagamento segue os blocos quinzenais da última seção.
+Fase 1 — atendimento
+Os dois módulos da Fase 1 entregam a IA atendendo clientes reais em 6 de novembro, com a base técnica que o resto do sistema reaproveita.
+0. Fundação técnica · 50 h · R$ 2.400
+Base que todos os módulos usam: sem ela, cada módulo refaria login, permissões e registro de alterações.
+Entra: contas no nome da AK (Supabase, hospedagem, provedor de IA); login e perfis iniciais (administrador e atendente); registro de quem alterou o quê; armazenamento de arquivos; backup diário; ambiente de testes separado de produção; layout padrão das telas, no computador e no celular.
+Não entra: perfis por setor e dashboards configuráveis (módulo 12).
+Depende da AK: e-mail técnico da empresa e cartão cadastrado nas plataformas.
+Aceite: dois usuários da AK entram no sistema e uma alteração aparece no histórico com nome e data.
+1. Atendimento por IA no WhatsApp · 110 h · R$ 5.200
+Resolve a dor declarada na reunião: 160 mensagens após um post, sem resposta.
+Entra: integração oficial com a API da Meta (com coexistência, se o número for elegível); mini cadastro de imóveis com código, valor, bairro, quartos, fotos e status; busca por faixa de valor ou código; envio de fotos ou link da galeria; explicação de como alugar, garantias, vistoria e critérios; leitura do quadro de chaves no Trello; fila de interessados com aviso quando a chave volta; aviso de imóvel em fase de locação; pré-cadastro com resumo da conversa; link de formulário com upload de documentos e cobrança do que falta; transcrição de áudio; transbordo para atendente.
+Não entra: cobrança de inadimplentes (módulo 18); geração de contrato; Direct do Instagram; campanhas e aniversários; leitura automática de documentos por IA.
+Depende da AK: verificação da empresa na Meta; lista de imóveis com fotos; regras de locação por escrito; acesso ao Trello; nomes e horários dos atendentes.
+Aceite: 20 perguntas de teste escritas pela AK respondidas corretamente; imóvel alugado some das respostas em até 1 minuto; devolução de chave avisa o primeiro da fila; todo pedido de acordo vai para um humano.
+Fase 2 — cadastros para o mutirão
+A Fase 2 entrega até 18 de dezembro tudo o que a AK precisa para cadastrar a carteira e desligar o Trello das chaves. Também entram as primeiras partes dos módulos 4, 11 e 12, descritos na Fase 3.
+2. Controle de chaves · 30 h · R$ 1.400
+Entra: chaves vinculadas a imóveis de locação, de venda e de entrada dos prédios; status (liberada, emprestada, agendada, em fase de locação, indisponível, em reparo); registro de quem pegou, telefone, data e devolução; busca por status; a IA passa a ler daqui e o Trello é desligado.
+Não entra: agendamento de visitas pela própria IA.
+Aceite: um empréstimo e uma devolução feitos em menos de 30 segundos cada, com histórico visível.
+3. Cadastros e contratos · 120 h · R$ 5.600
+Entra: cadastro completo de imóveis (IPTU, seguro, taxas, características técnicas, voltagem, medidor) e de pessoas (proprietário, locatário, fiador, prestador), com data de aniversário; contrato com partes, garantia, valores e datas; geração do contrato a partir dos modelos .docx da AK, com revisão humana; criação automática dos lançamentos previstos (aluguel, IPTU, taxas); controle de reajustes com alerta de prazo; opção sim/não de NFS-e por contrato (usada no módulo 14); importação da planilha de contratos atual.
+Não entra: aditivos, distratos e confissões de dívida por modelo (orçamento à parte); geração de contrato por IA.
+Depende da AK: modelos de contrato em Word; planilha atual de contratos e reajustes.
+Aceite: um contrato real gerado pelo sistema sem nenhuma correção manual de dados.
+13. Documentos e arquivos · 25 h · R$ 1.200
+Entra: anexos vinculados a imóvel, contrato, pessoa e processo; organização por tipo; acesso conforme o perfil do usuário; documentos do formulário do lead vão para o cadastro quando ele vira inquilino.
+Não entra: leitura automática do conteúdo dos documentos.
+Aceite: um usuário sem permissão financeira não abre comprovantes financeiros.
+19. Integração com o site · 20 h · R$ 900
+Entra: API ou feed com os imóveis disponíveis (dados e fotos), atualizado quando o status muda.
+Não entra: alterações no site em si, que são do parceiro.
+Depende da AK: contato do parceiro e definição de quem consome a API.
+Aceite: imóvel marcado como alugado sai do feed na hora.
+Fase 3 — operação completa
+A Fase 3 vai de janeiro a junho de 2027 e começa pelo financeiro da locação, que depende das APIs do Sicoob liberadas. Os módulos 4, 11 e 12 têm uma primeira parte entregue na Fase 2.
+4. Financeiro do escritório · 60 h · R$ 2.800
+Entra (Fase 2): lançamento de despesas e contas a pagar, com alertas de vencimento e conferência manual contra o extrato.
+Entra (Fase 3): pagamento de boleto e Pix a prestadores cadastrados pelas APIs do Sicoob, com dupla aprovação; visão de lucro, retiradas e projeção simples.
+Depende da AK: APIs de pagamento liberadas pelo Sicoob.
+Aceite: um pagamento real feito pelo sistema aparece no extrato do banco e no histórico.
+5. Financeiro da locação e repasses · 150 h · R$ 7.100
+Entra: contas a receber geradas pelo contrato; emissão de boletos pela API de Cobrança do Sicoob após o &quot;ok&quot; do financeiro; baixa automática quando o banco confirma o pagamento; envio do boleto por WhatsApp e e-mail; comparação diária entre saldo do banco e saldo do sistema, com alerta de inconsistência no dashboard; repasse por proprietário com aluguéis recebidos, comissão, despesas marcadas como &quot;cobrar do proprietário&quot; e valor líquido na data de acerto; relatórios de inadimplência, recebimentos e repasses.
+Não entra: outros bancos além do Sicoob; pagamento do repasse pelo sistema (fica no módulo 4).
+Depende da AK: APIs de Cobrança e Conta Corrente liberadas; regras de comissão por proprietário.
+Aceite: dois ciclos mensais rodando em paralelo ao controle atual, com repasses idênticos.
+6. Manutenções · 45 h · R$ 2.100
+Entra: chamado aberto pela equipe ou pelo inquilino, com urgência, fotos, prestador, orçamento, status e custo; vínculo a imóvel, contrato e histórico; custo marcado como &quot;cobrar do proprietário&quot; vai para o próximo repasse; agendamento na agenda (módulo 10).
+Aceite: um chamado aberto pelo portal chega ao dashboard do responsável e o custo aparece no repasse.
+7. Checklists e pós-venda · 35 h · R$ 1.600
+Entra: checklist por contrato com responsável e data por item (contrato, firma, vistoria, energia, água, boleto); modelos editáveis pela AK; lembretes de pós-venda em 10 dias e 3 meses; prazos de notificação de reajuste.
+Aceite: um contrato novo gera o checklist completo sem ninguém criar os itens à mão.
+8. Vistoria pelo celular · 70 h · R$ 3.300
+Entra: solicitação pelo setor de locação; aviso ao vistoriador no WhatsApp e no sistema; checklist por cômodo com fotos e vídeos no celular; laudo em PDF; aviso automático ao setor de locação na conclusão; vínculo ao contrato.
+Não entra: funcionamento sem internet; comparação automática entre vistoria de entrada e de saída.
+Aceite: uma vistoria real feita pelo Mikael no celular gera o laudo sem retrabalho no escritório.
+9. Portais do proprietário e do inquilino + assinatura · 85 h · R$ 4.000
+Entra: área do proprietário com acertos, relatórios e provisão de recebíveis; área do inquilino com 2ª via, contrato, vistoria, manutenção, reclamações e sugestões; acesso pelo site no computador e no celular; assinatura eletrônica de contrato e vistoria via API (Autentique ou similar).
+Depende da AK: plataforma de assinatura escolhida e contratada.
+Aceite: um inquilino real assina o contrato pelo celular sem ir ao escritório.
+10. Agenda e gestor de tarefas · 50 h · R$ 2.400
+Entra: agenda por usuário e por equipe, no estilo Google Agenda; tarefas vinculadas a imóvel, contrato, manutenção, vistoria e visita; prazos, prioridade, comentários; o gestor vê tudo, cada funcionário vê o que é dele.
+Não entra: sincronização com o Google Agenda pessoal (orçamento à parte).
+11. Histórico e auditoria · 20 h · R$ 900
+Entra (Fase 2): registro de toda alteração com usuário, data e tipo, já ativo desde a fundação.
+Entra (Fase 3): tela de consulta com filtros e relatórios de movimentação por módulo.
+12. Usuários, permissões e dashboards · 60 h · R$ 2.800
+Entra (Fase 2): perfis por setor e nível; financeiro vê tudo, operacional e vendas não veem valores.
+Entra (Fase 3): dashboard por perfil com os indicadores da reunião (vencimentos, reajustes, manutenções, pintura, placa, divulgação, checklist, repasses, inconsistências); análises de mercado por bairro, cidade e quartos; imóveis com mais manutenção.
+14. Fiscal: NFS-e da comissão · 50 h · R$ 2.400
+Entra: emissão automática da NFS-e da comissão para contratos marcados com &quot;sim&quot;, pela API do Emissor Nacional; relatório mensal para a contadora.
+Não entra: cálculo de impostos.
+Depende da AK: certificado digital A1 da empresa e confirmação do regime tributário com a contadora.
+Aceite: um mês de notas emitidas pelo sistema conferido pela contadora.
+18. Comunicação automática + cobrança pela IA · 40 h · R$ 1.900
+Entra: cobrança de inadimplentes pela IA após o vencimento, conforme regras aprovadas pela AK, com encaminhamento ao atendente quando houver pedido de acordo; aniversários de clientes e funcionários; link de avaliação do serviço; avisos e comunicados com aprovação antes do envio.
+Depende de: módulo 5 em produção.
+Aceite: um aluguel vencido de teste recebe a sequência de cobrança e um pedido de acordo chega a um humano.
+Pacote complementar
+São quatro módulos fora do foco de locação, que o cliente pode contratar junto ou depois. Separá-los mantém o pacote principal abaixo da âncora de R$ 54 mil.
+15. Limpeza predial e portaria · 70 h · R$ 3.300
+Entra: produtos de limpeza com entrada por compra e saída por prédio; consumo por prédio e por mês; cadastro das funcionárias e escala visual por prédio e dia da semana; checklist periódico da fiscal no celular, no mesmo modelo da vistoria.
+Aceite: o relatório de consumo de um mês bate com as saídas lançadas.
+16. Condomínio simplificado · 60 h · R$ 2.800
+Entra: prédios administrados junto com a locação (como o prédio de 12 apartamentos do Carlos); contas do prédio; particularidades de cada empreendimento; rateio por fração, percentual ou valor fixo; registro das contas pagas pela AK e cobrança dos moradores; relatórios.
+Não entra: a versão completa com aplicativo para substituir o sistema de condomínio pago (projeto futuro).
+Aceite: o rateio de um mês real do prédio do Carlos confere com o cálculo manual.
+17. Vendas e CRM · 40 h · R$ 1.900
+Entra: imóveis à venda, corretor responsável, leads, status de atendimento e negociações; cadastro de interesses de investidores para o &quot;clube&quot;; lista para transmissão de lançamentos.
+Não entra: disparo em massa automático (usa o módulo 18, com aprovação).
+20. Consulta de crédito e antecedentes · 20 h · R$ 1.000
+Entra: botão de pesquisa aprofundada no cadastro do pretendente, integrado a um bureau de crédito; resultado salvo no cadastro.
+Depende da AK: contratação do bureau, com custo por consulta.
+Aceite: uma consulta real retorna e fica registrada com data e usuário.
+Entregas e pagamento
+Com você como único desenvolvedor, o pacote principal vira 10 parcelas de R$ 4.800: a assinatura, o aceite de cada uma das duas primeiras fases e sete entregas mensais na Fase 3. O valor por módulo continua servindo só para tirar ou trocar escopo.
+Parcela
+Quando
+Entrega aprovada (módulos)
+Valor (R$)
+1
+Assinatura, até 9/10
+—
+4.800
+2
+Aceite da Fase 1, cerca de 13/11
+Fundação e IA atendendo clientes (0, 1)
+4.800
+3
+Aceite da Fase 2, cerca de 18/12
+Cadastros, contratos, documentos, perfis por setor (3, 13, 12)
+4.800
+4
+Fevereiro de 2027
+Chaves no sistema; contas a receber e boletos pelo Sicoob (2, 5)
+4.800
+5
+Março de 2027
+Repasse e conferência de saldo; despesas do escritório; homologação em paralelo (5, 4)
+4.800
+6
+Abril de 2027
+Checklists, pós-venda e agenda (7, 10)
+4.800
+7
+Maio de 2027
+Manutenções e vistoria pelo celular (6, 8)
+4.800
+8
+Junho de 2027
+Portais, assinatura eletrônica e integração com o site (9, 19)
+4.800
+9
+Julho de 2027
+NFS-e, cobrança pela IA, comunicação automática, pagamentos pelo Sicoob (14, 18, 4)
+4.800
+10
+Agosto de 2027
+Dashboards, análises de mercado, relatórios de auditoria (12, 11)
+4.800
+Na Fase 3, cada mês concentra cerca de 95 horas, o que cabe em 22 a 25 horas por semana. Não prometa ao cliente o conteúdo exato de cada mês, só as datas de fase da proposta; a ordem dentro da Fase 3 pode mudar conforme a liberação das APIs do Sicoob.
+Regras para ajustar valores
+Na segunda, negocie escopo, não valor-hora. As regras abaixo deixam você responder na hora sem perder margem.
+Piso do pacote principal: R$ 42 mil. Abaixo disso, retire módulos usando a coluna de valor do resumo.
+Trocar, não descontar. Se o cliente quiser um módulo complementar dentro do pacote principal, some o valor dele ou retire outro de valor parecido.
+Desconto à vista de no máximo 10%. Pacote principal à vista: R$ 43.200. Principal + complementar à vista: R$ 51.300.
+Fase 1 isolada: R$ 7.600, abatida integralmente se ele fechar o pacote em até 30 dias.
+Mudança de escopo e suporte: R$ 120 por hora, orçados por escrito antes de começar.
+Feriados já estão na folga. 12/10, 20/11 e o carnaval de 2027 caem dentro de blocos; não prometa datas de bloco ao cliente, só as datas de fase.
+Recalibrar após a Fase 1. Compare horas gastas com as estimadas nos módulos 0 e 1. Se estourarem mais de 20%, revise as estimativas internas antes do bloco 3, mesmo sem mudar o preço já fechado.
+Combinar a divisão com o Participante 3 antes de apresentar. Os R$ 48 mil cobrem o trabalho dos dois; definam a parte de cada um.

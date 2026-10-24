@@ -1,0 +1,225 @@
+{
+  "w": 1080,
+  "h": 1920,
+  "fps": 60,
+  "dur": 21.784,
+  "pagina": "index.html",
+  "audio": "out/trilha.wav",
+  "seletor": "",
+  "controles": {
+    "gancho1": {
+      "tipo": "texto",
+      "valor": "Há 3 anos",
+      "rotulo": "Gancho · linha 1",
+      "trecho": "0–3,7 s"
+    },
+    "gancho2": {
+      "tipo": "texto",
+      "valor": "eu não sabia",
+      "rotulo": "Gancho · linha 2",
+      "trecho": "0,8–3,7 s"
+    },
+    "gancho3": {
+      "tipo": "texto",
+      "valor": "centralizar",
+      "rotulo": "Gancho · linha 3 (faixa azul)",
+      "trecho": "1,2–3,7 s"
+    },
+    "gancho4": {
+      "tipo": "texto",
+      "valor": "uma div.",
+      "rotulo": "Gancho · linha 4",
+      "trecho": "1,6–3,7 s"
+    },
+    "tentativas": {
+      "tipo": "texto",
+      "valor": "text-align: center; | margin: 0 auto; | vertical-align: middle; | top: 50%; left: 50%; | margin-top: 37%; | !important",
+      "rotulo": "Tentativas de CSS riscadas (separe com |)",
+      "trecho": "0,8–3,7 s"
+    },
+    "commit1n": {
+      "tipo": "numero",
+      "valor": 1,
+      "rotulo": "Commit 1 · número",
+      "passo": 1,
+      "trecho": "3,7–6,7 s"
+    },
+    "commit1": {
+      "tipo": "texto",
+      "valor": "centraliza a div",
+      "rotulo": "Commit 1 · mensagem",
+      "trecho": "3,7–6,7 s"
+    },
+    "commit2n": {
+      "tipo": "numero",
+      "valor": 2,
+      "rotulo": "Commit 2 · número",
+      "passo": 1,
+      "trecho": "4,6–6,7 s"
+    },
+    "commit2": {
+      "tipo": "texto",
+      "valor": "agora vai",
+      "rotulo": "Commit 2 · mensagem",
+      "trecho": "4,6–6,7 s"
+    },
+    "commit3n": {
+      "tipo": "numero",
+      "valor": 3,
+      "rotulo": "Commit 3 · número",
+      "passo": 1,
+      "trecho": "5,4–6,7 s"
+    },
+    "commit3": {
+      "tipo": "texto",
+      "valor": "agora foi",
+      "rotulo": "Commit 3 · mensagem",
+      "trecho": "5,4–6,7 s"
+    },
+    "commit4n": {
+      "tipo": "numero",
+      "valor": 47,
+      "rotulo": "Commit 4 · número",
+      "passo": 1,
+      "trecho": "7,1–10,5 s"
+    },
+    "commit4": {
+      "tipo": "texto",
+      "valor": "descobri o grid",
+      "rotulo": "Commit 4 · mensagem",
+      "trecho": "7,1–10,5 s"
+    },
+    "commit5n": {
+      "tipo": "numero",
+      "valor": 212,
+      "rotulo": "Commit 5 · número",
+      "passo": 1,
+      "trecho": "10,6–13,5 s"
+    },
+    "commit5": {
+      "tipo": "texto",
+      "valor": "o botão agora tem mola",
+      "rotulo": "Commit 5 · mensagem",
+      "trecho": "10,6–13,5 s"
+    },
+    "commit6n": {
+      "tipo": "numero",
+      "valor": 580,
+      "rotulo": "Commit 6 · número",
+      "passo": 1,
+      "trecho": "13,6–16,1 s"
+    },
+    "commit6": {
+      "tipo": "texto",
+      "valor": "o site inteiro respira",
+      "rotulo": "Commit 6 · mensagem",
+      "trecho": "13,6–16,1 s"
+    },
+    "commit7n": {
+      "tipo": "numero",
+      "valor": 1024,
+      "rotulo": "Commit 7 · número",
+      "passo": 1,
+      "trecho": "16,2–19,0 s"
+    },
+    "commit7": {
+      "tipo": "texto",
+      "valor": "tudo no lugar",
+      "rotulo": "Commit 7 · mensagem",
+      "trecho": "16,2–19,0 s"
+    },
+    "solucao": {
+      "tipo": "texto",
+      "valor": "display: flex; | justify-content: center; | align-items: center;",
+      "rotulo": "Código que centraliza (separe com |)",
+      "trecho": "5,9–6,7 s"
+    },
+    "botao": {
+      "tipo": "texto",
+      "valor": "Enviar",
+      "rotulo": "Botão antes do clique",
+      "trecho": "10,5–13,5 s"
+    },
+    "botaoClicado": {
+      "tipo": "texto",
+      "valor": "Enviado ✓",
+      "rotulo": "Botão depois do clique",
+      "trecho": "11,4–13,5 s"
+    },
+    "marca": {
+      "tipo": "texto",
+      "valor": "pedroborela.dev",
+      "rotulo": "Fim · marca centralizada",
+      "trecho": "19,5–21,8 s"
+    },
+    "comando": {
+      "tipo": "texto",
+      "valor": "git push --o-próximo-ano",
+      "rotulo": "Fim · comando digitado",
+      "trecho": "19,9–21,8 s"
+    },
+    "corPapel": {
+      "tipo": "cor",
+      "valor": "#D6D9E9",
+      "rotulo": "Cor · papel",
+      "trecho": "0–21,8 s"
+    },
+    "corFolha": {
+      "tipo": "cor",
+      "valor": "#F3F4F9",
+      "rotulo": "Cor · tiras de papel",
+      "trecho": "0–21,8 s"
+    },
+    "corTinta": {
+      "tipo": "cor",
+      "valor": "#0E0E10",
+      "rotulo": "Cor · tinta",
+      "trecho": "0–21,8 s"
+    },
+    "corEscuro": {
+      "tipo": "cor",
+      "valor": "#0E0E10",
+      "rotulo": "Cor · fundo escuro",
+      "trecho": "0–21,8 s"
+    },
+    "corDestaque": {
+      "tipo": "cor",
+      "valor": "#2B4BFF",
+      "rotulo": "Cor · destaque (azul)",
+      "trecho": "0–21,8 s"
+    },
+    "corStatus": {
+      "tipo": "cor",
+      "valor": "#22C55E",
+      "rotulo": "Cor · bolinha verde do site",
+      "trecho": "0–21,8 s"
+    },
+    "grao": {
+      "tipo": "numero",
+      "valor": 0.16,
+      "rotulo": "Grão de papel (0–0,4)",
+      "passo": 0.02,
+      "trecho": "0–21,8 s"
+    },
+    "tremorCamera": {
+      "tipo": "numero",
+      "valor": 1,
+      "rotulo": "Tremor da câmera nos graves",
+      "passo": 0.1,
+      "trecho": "0–21,8 s"
+    },
+    "desfoqueSubquadros": {
+      "tipo": "numero",
+      "valor": 6,
+      "rotulo": "Motion blur (subquadros)",
+      "passo": 1,
+      "trecho": "0–21,8 s"
+    },
+    "cta": {
+      "tipo": "texto",
+      "valor": "Me segue pra ver o commit #1025.",
+      "rotulo": "Fim · CTA (o trecho a partir do # fica azul)",
+      "trecho": "20,3–21,8 s"
+    }
+  }
+}

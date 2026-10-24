@@ -1,0 +1,376 @@
+{
+  "versao": 1,
+  "video": "animacaozinha/out/animacaozinha.mp4",
+  "dur": 20,
+  "resumo": "O pedido de “só uma animaçãozinha” abre a piada; “O DEV, 3 SEMANAS DEPOIS:” prepara a revelação de uma sequência 3D cada vez mais elaborada. O vídeo reúne os elementos em uma composição final, mostra pedroborela.dev como chamada para projetos e fecha com a designer pedindo apenas uma troca de cor.",
+  "cenas": [
+    {
+      "inicio": 0,
+      "fim": 1.82,
+      "titulo": "Gancho",
+      "oQueFaz": "Apresenta o pedido aparentemente simples da designer em um balão sobre uma prancheta de design, com uma bolinha cinza no centro.",
+      "como": "A função paintArtboard desenha a interface; a cena é enquadrada por câmera 3D com textura de tela e granulação no passe final.",
+      "efeitos": [
+        "granulação",
+        "leve aberração cromática"
+      ],
+      "som": "O código indica sincronização a 132 BPM, mas não define áudio.",
+      "quadro": -0.01
+    },
+    {
+      "inicio": 1.82,
+      "fim": 3.64,
+      "titulo": "Virada",
+      "oQueFaz": "Revela a escala exagerada do trabalho: aparece “O DEV, 3 SEMANAS DEPOIS:” enquanto a prancheta cai e a bolinha se transforma em estrela verde metálica.",
+      "como": "O bloco b < 8 inclina PIVOT, desloca a câmera e anima STAR; setStar interpola a geometria de esfera para estrela, enquanto styleStar aumenta metalização e reflexos.",
+      "efeitos": [
+        "flash",
+        "tremor",
+        "bloom",
+        "aberração cromática"
+      ],
+      "som": "Movimentos e pulsos visuais seguem as batidas de 132 BPM; o áudio específico não consta no código.",
+      "quadro": 2.27
+    },
+    {
+      "inicio": 3.64,
+      "fim": 5.46,
+      "titulo": "Estrela 3D",
+      "oQueFaz": "Exibe a estrela cromada como primeiro grande resultado visual, cercada por anel luminoso e faixa com “MOTION · 3D · WEB · DADOS”.",
+      "como": "No bloco b < 12, a estrela gira e a câmera avança em passos a cada batida; RING cresce, cometas percorrem o anel e BAND1 recebe texto em textura de canvas.",
+      "efeitos": [
+        "reflexos metálicos",
+        "bloom",
+        "trilhas luminosas",
+        "flash de entrada"
+      ],
+      "som": "Rotação e câmera são marcadas por batidas; o código não especifica a trilha.",
+      "quadro": 5
+    },
+    {
+      "inicio": 5.46,
+      "fim": 7.27,
+      "titulo": "Globo",
+      "oQueFaz": "Amplia o universo visual com um globo verde de linhas luminosas e texto orbital, sugerindo trabalho que vai do webhook ao painel.",
+      "como": "globeState revela paralelos e meridianos com geometry.setDrawRange; um cometa segue o equador enquanto a câmera acompanha sua órbita e depois abre o plano.",
+      "efeitos": [
+        "desenho progressivo de linhas",
+        "rastro de cometa",
+        "whip blur na transição",
+        "bloom"
+      ],
+      "som": "A entrada ocorre na batida 12; áudio não identificável pelo código.",
+      "quadro": 6.36
+    },
+    {
+      "inicio": 7.27,
+      "fim": 9.09,
+      "titulo": "Personagem",
+      "oQueFaz": "Introduz o urso branco de óculos e fones, que cai diante do globo e passa a dominar o quadro.",
+      "como": "No trecho b < 20, BEAR desce até B(17), comprime e recupera a escala com spring; a câmera segue a queda e realiza um dolly zoom com distância e campo de visão recalculados.",
+      "efeitos": [
+        "impacto com flash",
+        "tremor",
+        "dolly zoom",
+        "aberração cromática"
+      ],
+      "som": "A aterrissagem é marcada visualmente na batida 17; o código não informa voz ou efeito sonoro.",
+      "quadro": 7.73
+    },
+    {
+      "inicio": 9.09,
+      "fim": 10.91,
+      "titulo": "Full Stack",
+      "oQueFaz": "Eleva a apresentação do personagem com chamas rosa e laranja, faíscas e as palavras “FULL STACK”.",
+      "como": "A partir de B(20), FLAMES surgem em sequência, SPARKS têm vida curta e FULL/STACK aparecem em tempos separados; a câmera orbita suavemente.",
+      "efeitos": [
+        "chamas animadas",
+        "faíscas",
+        "bloom",
+        "flash de transição"
+      ],
+      "som": "Entradas visuais escalonadas pelas batidas; áudio específico não consta no código.",
+      "quadro": 10.46
+    },
+    {
+      "inicio": 10.91,
+      "fim": 12.73,
+      "titulo": "Cubo de serviços",
+      "oQueFaz": "Apresenta “SITES”, “3D”, “DADOS” e “MOTION” nas faces de um cubo, condensando as áreas de atuação.",
+      "como": "CUBE voa da profundidade para o centro; cubeQ aplica giros de 90 graus em batidas sucessivas para mostrar cada face.",
+      "efeitos": [
+        "contorno verde luminoso",
+        "giro com ultrapassagem elástica",
+        "whip blur"
+      ],
+      "som": "Cada virada do cubo é programada sobre uma batida; a trilha não é definida em main.js.",
+      "quadro": 11.82
+    },
+    {
+      "inicio": 12.73,
+      "fim": 14.55,
+      "titulo": "Mural",
+      "oQueFaz": "Mostra um espaço imersivo de telas com imagens do personagem, dados e interfaces, reforçando a variedade do portfólio.",
+      "como": "PANELS viram em onda dentro de um cilindro de telas; a câmera gira em passos de 30 graus por batida e depois atravessa o mural.",
+      "efeitos": [
+        "virada de painéis",
+        "movimento de câmera",
+        "whip blur"
+      ],
+      "som": "A movimentação da câmera segue as batidas 28 a 31; áudio não especificado.",
+      "quadro": 13.19
+    },
+    {
+      "inicio": 14.55,
+      "fim": 16.36,
+      "titulo": "Nuvem de pontos",
+      "oQueFaz": "Acrescenta outra técnica visual: uma figura formada por pontos se reorganiza até lembrar o urso.",
+      "como": "O bloco b < 36 usa CLOUD e interpola uAB de B(33.5) a B(35.6), transformando a distribuição dos pontos enquanto a câmera orbita.",
+      "efeitos": [
+        "morfose de partículas",
+        "brilho",
+        "flash de entrada"
+      ],
+      "som": "A transformação é alinhada à estrutura de batidas; som específico não consta no código.",
+      "quadro": 15.01
+    },
+    {
+      "inicio": 16.36,
+      "fim": 18.18,
+      "titulo": "Composição final",
+      "oQueFaz": "Reúne urso, globo, estrela e chamas em uma imagem síntese antes da assinatura.",
+      "como": "No bloco b < 40, os objetos voltam juntos; a câmera começa em close nos óculos e se afasta em espiral até revelar a composição completa.",
+      "efeitos": [
+        "recuo de câmera",
+        "bloom crescente",
+        "chamas animadas",
+        "whip blur de entrada"
+      ],
+      "som": "O recuo cobre as batidas 36 a 40; o código não define áudio.",
+      "quadro": 17.74
+    },
+    {
+      "inicio": 18.18,
+      "fim": 20,
+      "titulo": "CTA e piada final",
+      "oQueFaz": "Exibe pedroborela.dev e “Agenda aberta para novos projetos”; o balão da designer encerra a piada com “amei! só muda a cor?”, e a paleta muda para rosa.",
+      "como": "No bloco final, a nuvem de pontos se dispersa, ENDSTAR aparece e paintUI desenha título, linha de status e balão. Em B(42.5), o shader FIN troca o matiz verde por rosa via uSwap.",
+      "efeitos": [
+        "partículas",
+        "estrela cromada",
+        "flash",
+        "troca de cor por shader",
+        "granulação"
+      ],
+      "som": "A troca de cor recebe um pulso visual em B(42.5); voz e trilha não são descritas no código.",
+      "quadro": 19.1
+    }
+  ],
+  "quadros": [
+    {
+      "t": -0.01,
+      "arquivo": "animacaozinha/out/sheet/b00.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 0.45,
+      "arquivo": "animacaozinha/out/sheet/b01.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 0.9,
+      "arquivo": "animacaozinha/out/sheet/b02.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 1.36,
+      "arquivo": "animacaozinha/out/sheet/b03.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 1.81,
+      "arquivo": "animacaozinha/out/sheet/b04.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 2.27,
+      "arquivo": "animacaozinha/out/sheet/b05.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 2.72,
+      "arquivo": "animacaozinha/out/sheet/b06.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 3.18,
+      "arquivo": "animacaozinha/out/sheet/b07.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 3.63,
+      "arquivo": "animacaozinha/out/sheet/b08.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 4.09,
+      "arquivo": "animacaozinha/out/sheet/b09.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 5,
+      "arquivo": "animacaozinha/out/sheet/b11.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 5.45,
+      "arquivo": "animacaozinha/out/sheet/b12.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 5.91,
+      "arquivo": "animacaozinha/out/sheet/b13.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 6.36,
+      "arquivo": "animacaozinha/out/sheet/b14.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 6.82,
+      "arquivo": "animacaozinha/out/sheet/b15.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 7.27,
+      "arquivo": "animacaozinha/out/sheet/b16.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 7.73,
+      "arquivo": "animacaozinha/out/sheet/b17.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 8.18,
+      "arquivo": "animacaozinha/out/sheet/b18.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 8.64,
+      "arquivo": "animacaozinha/out/sheet/b19.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 9.09,
+      "arquivo": "animacaozinha/out/sheet/b20.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 10,
+      "arquivo": "animacaozinha/out/sheet/b22.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 10.46,
+      "arquivo": "animacaozinha/out/sheet/b23.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 10.91,
+      "arquivo": "animacaozinha/out/sheet/b24.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 11.37,
+      "arquivo": "animacaozinha/out/sheet/b25.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 11.82,
+      "arquivo": "animacaozinha/out/sheet/b26.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 12.28,
+      "arquivo": "animacaozinha/out/sheet/b27.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 12.73,
+      "arquivo": "animacaozinha/out/sheet/b28.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 13.19,
+      "arquivo": "animacaozinha/out/sheet/b29.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 13.64,
+      "arquivo": "animacaozinha/out/sheet/b30.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 14.1,
+      "arquivo": "animacaozinha/out/sheet/b31.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 15.01,
+      "arquivo": "animacaozinha/out/sheet/b33.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 15.46,
+      "arquivo": "animacaozinha/out/sheet/b34.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 15.92,
+      "arquivo": "animacaozinha/out/sheet/b35.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 16.37,
+      "arquivo": "animacaozinha/out/sheet/b36.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 16.83,
+      "arquivo": "animacaozinha/out/sheet/b37.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 17.28,
+      "arquivo": "animacaozinha/out/sheet/b38.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 17.74,
+      "arquivo": "animacaozinha/out/sheet/b39.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 18.19,
+      "arquivo": "animacaozinha/out/sheet/b40.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 18.65,
+      "arquivo": "animacaozinha/out/sheet/b41.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 19.1,
+      "arquivo": "animacaozinha/out/sheet/b42.jpg",
+      "fonte": "sheet"
+    }
+  ],
+  "fontes": [
+    "animacaozinha/src/main.js"
+  ],
+  "geradoEm": "2026-10-21T05:29:42.710Z",
+  "modelo": "gpt-6-sol"
+}

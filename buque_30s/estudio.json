@@ -1,0 +1,257 @@
+{
+  "w": 1080,
+  "h": 1920,
+  "fps": 30,
+  "dur": 40.1,
+  "pagina": "index.html",
+  "audio": "out/mix.wav",
+  "seletor": "#film",
+  "controles": {
+    "capa_topo": {
+      "tipo": "texto",
+      "valor": "como escolher um",
+      "rotulo": "Capa: linha de cima",
+      "trecho": "0,0–2,6 s"
+    },
+    "capa_titulo": {
+      "tipo": "texto",
+      "valor": "buquê",
+      "rotulo": "Capa: título gigante (atrás da cabeça)",
+      "trecho": "0,0–2,6 s"
+    },
+    "capa_base": {
+      "tipo": "texto",
+      "valor": "em 30 segundos",
+      "rotulo": "Capa: selo laranja",
+      "trecho": "0,0–2,6 s"
+    },
+    "capa_escala": {
+      "tipo": "numero",
+      "valor": 1,
+      "rotulo": "Capa: escala do título",
+      "trecho": "0,0–2,6 s"
+    },
+    "capa_zoom": {
+      "tipo": "numero",
+      "valor": 0.8,
+      "rotulo": "Capa: tamanho da atendente recortada",
+      "trecho": "0,0–2,6 s"
+    },
+    "tres_titulo": {
+      "tipo": "texto",
+      "valor": "detalhes",
+      "rotulo": "Etiqueta ao lado do 3",
+      "trecho": "2,6–7,3 s"
+    },
+    "lista_titulo": {
+      "tipo": "texto",
+      "valor": "antes de escolher",
+      "rotulo": "Checklist: título",
+      "trecho": "2,6–7,3 s e 31,6–40,1 s"
+    },
+    "item_1": {
+      "tipo": "texto",
+      "valor": "ocasião",
+      "rotulo": "Item 1 (checklist e capítulo 01)",
+      "trecho": "0–40,1 s"
+    },
+    "item_2": {
+      "tipo": "texto",
+      "valor": "personalidade",
+      "rotulo": "Item 2 (checklist e capítulo 02)",
+      "trecho": "0–40,1 s"
+    },
+    "item_3": {
+      "tipo": "texto",
+      "valor": "cor favorita",
+      "rotulo": "Item 3 (checklist e capítulo 03)",
+      "trecho": "0–40,1 s"
+    },
+    "encontro": {
+      "tipo": "texto",
+      "valor": "encontro",
+      "rotulo": "Tela dividida: lado delicado",
+      "trecho": "7,3–13,9 s"
+    },
+    "encontro_chip": {
+      "tipo": "texto",
+      "valor": "algo delicado",
+      "rotulo": "Tela dividida: selo do lado delicado",
+      "trecho": "7,3–13,9 s"
+    },
+    "celebracao": {
+      "tipo": "texto",
+      "valor": "celebração",
+      "rotulo": "Tela dividida: lado volumoso",
+      "trecho": "7,3–13,9 s"
+    },
+    "celebracao_chip": {
+      "tipo": "texto",
+      "valor": "mais presença",
+      "rotulo": "Tela dividida: selo do lado volumoso",
+      "trecho": "7,3–13,9 s"
+    },
+    "receber": {
+      "tipo": "texto",
+      "valor": "quem vai receber",
+      "rotulo": "Etiqueta do doodle",
+      "trecho": "13,9–17,2 s"
+    },
+    "discreta": {
+      "tipo": "texto",
+      "valor": "discreta",
+      "rotulo": "Slider: lado esquerdo",
+      "trecho": "17,2–25,5 s"
+    },
+    "marcante": {
+      "tipo": "texto",
+      "valor": "marcante",
+      "rotulo": "Slider: lado direito",
+      "trecho": "17,2–25,5 s"
+    },
+    "leve": {
+      "tipo": "texto",
+      "valor": "leve",
+      "rotulo": "Selo do buquê leve",
+      "trecho": "17,2–25,5 s"
+    },
+    "formas": {
+      "tipo": "texto",
+      "valor": "formas",
+      "rotulo": "Selo 1 do lado marcante",
+      "trecho": "17,2–25,5 s"
+    },
+    "contrastes": {
+      "tipo": "texto",
+      "valor": "contrastes",
+      "rotulo": "Selo 2 do lado marcante",
+      "trecho": "17,2–25,5 s"
+    },
+    "vertigo_forca": {
+      "tipo": "numero",
+      "valor": 1.5,
+      "rotulo": "Vertigo: quanto o fundo afasta (1 = nada)",
+      "trecho": "17,2–25,5 s"
+    },
+    "partida": {
+      "tipo": "texto",
+      "valor": "ponto de partida",
+      "rotulo": "Etiqueta da cor favorita",
+      "trecho": "25,5–31,6 s"
+    },
+    "paleta_txt": {
+      "tipo": "texto",
+      "valor": "a paleta se espalha",
+      "rotulo": "Selo da paleta",
+      "trecho": "25,5–31,6 s"
+    },
+    "cor_favorita": {
+      "tipo": "cor",
+      "valor": "#EE8418",
+      "rotulo": "Cor favorita (a que fica colorida)",
+      "trecho": "25,5–31,6 s"
+    },
+    "tolerancia_cor": {
+      "tipo": "numero",
+      "valor": 0.055,
+      "rotulo": "Cor favorita: tolerância do matiz (0,02–0,12)",
+      "trecho": "25,5–31,6 s"
+    },
+    "cinza_forca": {
+      "tipo": "numero",
+      "valor": 0,
+      "rotulo": "Cinza em volta da cor favorita (0 = cores originais; 0,86 = efeito antigo)",
+      "trecho": "25,5–31,6 s"
+    },
+    "cor_pele": {
+      "tipo": "numero",
+      "valor": 0.45,
+      "rotulo": "Quanto da cor da atendente volta (0–1)",
+      "trecho": "25,5–31,6 s"
+    },
+    "paleta_cores": {
+      "tipo": "texto",
+      "valor": "#F2C230,#C8202F,#F4B8C8,#FFFFFF,#5C8F3A",
+      "rotulo": "Cores da paleta que se espalha (vírgula)",
+      "trecho": "25,5–31,6 s"
+    },
+    "salva": {
+      "tipo": "texto",
+      "valor": "salva para a próxima escolha",
+      "rotulo": "CTA final",
+      "trecho": "31,6–40,1 s"
+    },
+    "legendas": {
+      "tipo": "booleano",
+      "valor": true,
+      "rotulo": "Legendas na tela",
+      "trecho": "0–40,1 s"
+    },
+    "tamanho_legenda": {
+      "tipo": "numero",
+      "valor": 78,
+      "rotulo": "Tamanho da legenda (px)",
+      "trecho": "0–40,1 s"
+    },
+    "legenda_y": {
+      "tipo": "numero",
+      "valor": 1440,
+      "rotulo": "Altura padrão da legenda (px do topo)",
+      "trecho": "0–40,1 s"
+    },
+    "destaques": {
+      "tipo": "texto",
+      "valor": "ocasiao,personalidade,cor,favorita,encontro,delicado,celebracao,marcante,discreta,leve,formas,contrastes,partida,salva,presente,pronto,detalhes,tres,3",
+      "rotulo": "Palavras em destaque laranja (sem acento, vírgula) — cada uma ganha um clique",
+      "trecho": "0–40,1 s"
+    },
+    "cor_papel": {
+      "tipo": "cor",
+      "valor": "#FBF3E6",
+      "rotulo": "Cor do papel",
+      "trecho": "0–40,1 s"
+    },
+    "cor_tinta": {
+      "tipo": "cor",
+      "valor": "#1D4F2A",
+      "rotulo": "Cor da tinta (verde da marca)",
+      "trecho": "0–40,1 s"
+    },
+    "cor_destaque": {
+      "tipo": "cor",
+      "valor": "#EE8418",
+      "rotulo": "Cor de destaque (laranja da marca)",
+      "trecho": "0–40,1 s"
+    },
+    "zoom_corte": {
+      "tipo": "numero",
+      "valor": 1.09,
+      "rotulo": "Zoom nos cortes de pausa",
+      "trecho": "0–40,1 s"
+    },
+    "grao": {
+      "tipo": "numero",
+      "valor": 0.07,
+      "rotulo": "Grão de papel por cima de tudo",
+      "trecho": "0–40,1 s"
+    },
+    "trilha": {
+      "tipo": "booleano",
+      "valor": true,
+      "rotulo": "Trilha leve sintetizada por baixo da voz (audio.mjs)",
+      "trecho": "0–40,1 s"
+    },
+    "volume_trilha": {
+      "tipo": "numero",
+      "valor": 0.5,
+      "rotulo": "Volume da trilha (0–1)",
+      "trecho": "0–40,1 s"
+    },
+    "volume_sfx": {
+      "tipo": "numero",
+      "valor": 1,
+      "rotulo": "Volume dos efeitos sonoros",
+      "trecho": "0–40,1 s"
+    }
+  }
+}

@@ -1,0 +1,277 @@
+AK Soluções Imobiliárias — ficha da empresa e kit de marca
+Oct 4, 2026 · @Borela
+Resumo da empresa
+A AK é uma imobiliária e administradora de Manhuaçu (MG) que concentra locação, venda, gestão de condomínios e limpeza predial num único escritório e num único WhatsApp. A locação é o núcleo do negócio, com cerca de 150 imóveis alugados sob administração.
+Item
+Informação
+Nomes em uso
+AK Soluções Imobiliárias (Instagram, anúncios, proposta); Akconcept imobiliária e AK Concept (site, domínio, redes)
+Cidade
+Manhuaçu, Minas Gerais
+Endereço provável
+Rua Desembargador Alonso Starling, 210, loja, Centro, CEP 36900-055 (diretórios; confirmar)
+Serviços
+Locação; compra e venda; administração de condomínios; conservação e limpeza predial e portaria; reformas, construções e incorporações (citado no Instagram)
+Carteira de locação
+Cerca de 150 imóveis alugados (dito na reunião)
+Condomínios
+Administra condomínios com sistema próprio pago (aplicativo SIN e portal do condômino) e alguns prédios junto com a locação, como um de 12 apartamentos de um único proprietário
+Cadastro jurídico
+CNPJ antigo da &quot;A K Concept Administração e Assessoria de Condomínio&quot; (aberto em 2018) consta como baixado. Razão social, CNPJ e representante legal atuais: confirmar
+Responsável
+O dono e gestor conduziu a reunião; o cadastro antigo registra Abraão Kleinpaul Barbosa como sócio-administrador, e o site usa uma caricatura identificada como &quot;Abraão&quot;. Confirmar quem assina o contrato
+Marca e assets
+A identidade da AK está no símbolo &quot;AK&quot; em tons de berinjela e ameixa, com efeito de dobra de papel. O site atual usa cores de um tema pronto (verde e amarelo) que não conversam com o logo; o sistema e o site novo devem partir da paleta do logo.
+Logo completo (símbolo + &quot;CONCEPT&quot;)
+Símbolo recortado, fundo transparente (para avatar do WhatsApp, favicon e cabeçalho do sistema)
+Paleta extraída do logo
+Cor
+Hex
+Uso sugerido no sistema
+Berinjela
+#43133F
+Cor principal: cabeçalho, botões primários, avatar
+Ameixa
+#4D2E50
+Destaques e estados ativos
+Ameixa clara
+#583D5C
+Fundos suaves e bordas de destaque, sempre com contraste checado
+Grafite
+#353535
+Textos e a palavra &quot;CONCEPT&quot;
+Branco
+#FFFFFF
+Fundo e texto sobre a berinjela
+Arquivos originais no site (baixados em 04/10):
+Arquivo
+Tamanho
+Observação
+Logo com &quot;CONCEPT&quot;
+355 × 256 px
+Fundo transparente
+Símbolo sem texto
+355 × 256 px
+Fundo transparente
+Símbolo em alta resolução
+1377 × 1377 px
+Melhor fonte para recortes
+Logo pequeno
+150 × 108 px
+Usado como ícone do site
+Tipografia. O site carrega Archivo, Montserrat, Roboto e Noto Sans JP, herdadas do tema. A palavra &quot;CONCEPT&quot; do logo é um sans-serif geométrico em caixa alta e espaçado. Para o sistema, uma única família como Montserrat (já usada no site) mantém coerência.
+Tom de voz (dos anúncios e do FAQ): próximo e direto, com emojis nos anúncios (🏡, 📍, 💰, 📲) e frases como &quot;Excelente oportunidade&quot;. A IA de atendimento pode usar o mesmo tom, com emojis com moderação.
+O que pedir à AK: o logo em vetor (SVG, AI ou PDF), o manual de marca se existir, e se o site novo muda a identidade visual.
+Operação
+A operação roda hoje em cinco ferramentas desconectadas e em controles manuais, com o WhatsApp como porta de entrada de tudo. Os dados abaixo vêm da reunião de 02–03/10; nomes e termos marcados com &quot;(?)&quot; ficaram incertos na transcrição.
+Setores e pessoas
+Setor
+Quem
+O que faz
+Gestão
+Dono e gestor
+Decide, acompanha o financeiro e conduziu a reunião
+Locação
+Mari (?) e equipe
+Atende interessados, solicita vistorias, faz contratos e checklists
+Financeiro
+Responsável pelo financeiro
+Emite e envia boletos, faz repasses, paga contas
+Vistoria
+Mikael
+Faz as vistorias, hoje no período da tarde
+Vendas
+Carlos, único corretor
+Imóveis à venda e negociações
+Limpeza e portaria
+Funcionárias e uma fiscal
+Limpeza dos prédios; a fiscal confere a execução em visitas periódicas
+Contabilidade
+Contadora externa
+Calcula impostos a partir dos relatórios
+Ferramentas em uso
+Ferramenta
+Uso
+Destino no projeto
+Sicoob
+Boletos (com remessa e retorno), conta
+Integração por API na Fase 3
+Trello
+Controle de chaves (colunas disponível e emprestada) e tarefas, incluindo pós-venda
+Lido pela IA na Fase 1; substituído no início da Fase 3
+Sistema de locação e vistoria (&quot;Pleno&quot; (?))
+Vistorias
+Substituído pelo módulo de vistoria
+Planilha
+Contratos e reajustes
+Importada na Fase 2
+Google Drive
+Escalas da limpeza
+Substituído no módulo de limpeza (complementar)
+Sistema de condomínio (app SIN e portal)
+Condomínios maiores, com mensalidade por unidade
+Mantido por enquanto
+Sistema atual de R$ 883/mês (implantação de R$ 1.400)
+Referência de custo que o cliente quer eliminar
+Substituído pelo sistema próprio
+Fluxo de locação hoje
+O interessado chega pelo WhatsApp, quase sempre depois de um post orgânico no Instagram (sem tráfego pago).
+A equipe responde, envia fotos e confere no Trello se a chave está livre.
+O interessado retira a chave e visita; mobiliados só com visita agendada.
+Documentos conforme a garantia, entregues em até 5 dias úteis após a aprovação.
+Contrato com firma reconhecida ou assinatura gov.br; vistoria registrada e assinada.
+Checklist em papel: contrato, firma, vistoria, transferência de energia e água, envio do boleto, cada item assinado e datado pelo responsável.
+Pós-venda: contato em 10 dias e em 3 meses, lembrado pelo Trello.
+Outros processos
+Repasse: cada proprietário tem uma data de acerto. A equipe confere os aluguéis recebidos, desconta comissão e manutenções e gera o relatório à mão.
+Manutenção: o inquilino pede por mensagem; a despesa paga pelo proprietário é descontada no repasse.
+Condomínio simplificado: prédios administrados junto com a locação, com rateio de contas por fração, percentual ou valor fixo.
+Limpeza: produtos comprados em lote, enviados aos prédios sem controle de consumo; escala montada no Google Drive.
+Nota fiscal: cerca de 150 notas de comissão por mês, nem todas necessárias; a contadora faz os cálculos.
+Números que importam
+Indicador
+Valor
+Imóveis alugados sob administração
+Cerca de 150
+Mensagens após um único post
+Cerca de 160 em poucas horas, parte sem resposta
+Imóveis para locação anunciados no site
+Cerca de 15
+Custo do sistema atual
+R$ 883 por mês
+Seguidores no Instagram
+Cerca de 3,3 mil
+Canais e contatos
+Todo atendimento converge para um único número de WhatsApp, que também é o telefone. É esse número que a IA vai atender.
+Canal
+Endereço
+Observação
+WhatsApp e telefone
+(33) 98424-2662
+Número de todos os setores; os botões do site abrem conversa com o código do imóvel
+E-mail
+imobiliaria@akconcept.com.br
+E-mail no domínio próprio, útil na verificação da Meta
+Site atual
+akconcept.com.br
+WordPress; site novo em construção por um parceiro
+Instagram
+@akconceptmanhuacu
+Principal canal de divulgação, com posts orgânicos
+Facebook
+AK Concept
+Pouca atividade aparente
+Portal do condômino
+Portal
+Do sistema de condomínio pago
+Horário
+8h30 às 18h
+Segundo o FAQ do site
+Carteira anunciada
+O site anuncia 14 imóveis para locação, de R$ 600 a R$ 4.000, concentrados no Centro e em bairros próximos. Os códigos seguem uma numeração única (&quot;Cód 960&quot;), que a IA e o sistema devem manter.
+Código
+Tipo
+Bairro
+Quartos
+Área
+Aluguel
+962
+Kitnet
+Ponte da Aldeia
+1
+45 m²
+R$ 600
+848
+Kitnet
+Todos os Santos
+1
+45 m²
+R$ 900
+911
+Kitnet
+Centro
+1
+45 m²
+R$ 900
+954
+Chácara (fins de semana)
+—
+—
+—
+R$ 1.000
+960
+Apartamento
+Coqueiro
+3
+75 m²
+R$ 1.200 + R$ 70 de condomínio
+670
+Imóvel comercial
+—
+—
+—
+R$ 1.200
+961
+Apartamento
+Centro
+2
+80 m²
+R$ 1.400
+953
+Apartamento
+Lajinha
+3
+—
+R$ 1.450
+938
+Apartamento
+Todos os Santos
+2
+70 m²
+R$ 1.700
+772
+Apartamento
+Alfa Sul (em frente ao SENAC)
+3
+95 m²
+R$ 2.300
+929
+Apartamento
+Centro
+3
+75 m²
+R$ 2.500
+964
+Casa
+Centro
+3
+360 m²
+R$ 2.800
+959
+Apartamento
+Centro
+—
+—
+R$ 4.000
+955
+Apartamento de alto padrão
+Bom Pastor
+—
+—
+R$ 4.000
+Para venda, o site anuncia cerca de 9 imóveis, de R$ 260 mil a R$ 1,2 milhão, a maioria apartamentos no Alfa Sul, Lajinha, Todos os Santos e Bom Pastor. Os dados são de 04/10/2026 e mudam com frequência; servem para a demo e a importação inicial, não como cadastro oficial.
+O que confirmar com a AK
+Estes itens completam a ficha e destravam o contrato e a Fase 1.
+☐ Razão social, CNPJ atual, endereço e representante legal (o CNPJ antigo consta como baixado).
+☐ Logo em vetor e manual de marca, se existir; se o site novo muda a identidade.
+☐ Nome correto do sistema de locação e vistoria usado hoje e do sistema de R$ 883/mês.
+☐ Nomes e funções da equipe que vai usar o sistema, para os perfis de acesso.
+☐ As três opções de garantia e os documentos de cada uma.
+☐ Contato do parceiro que faz o site novo.
+Fontes
+Transcrição da reunião de 02–03/10/2026.
+Site da Akconcept, FAQ, administração de condomínios e anúncio do Cód 960, consultados em 04/10/2026.
+Instagram @akconceptmanhuacu.
+Cylex — imobiliárias em Manhuaçu.
+Serasa — CNPJ da A K Concept Administração e Assessoria de Condomínio.
+Cores medidas nos arquivos de logo do site; fontes lidas no código da página inicial.

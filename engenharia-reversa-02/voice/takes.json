@@ -1,0 +1,52 @@
+[
+ {
+  "fala": 0,
+  "file": "take_Dossie-de-recriacao-audiovisua_002844.webm",
+  "video": true,
+  "src0": 0.16,
+  "t0": 0.0,
+  "dur": 17.42,
+  "frames": 518
+ },
+ {
+  "fala": 1,
+  "file": "voz_Dossie-de-recriacao-audiovisua_002936.webm",
+  "video": false,
+  "src0": 0.16,
+  "t0": 17.74,
+  "dur": 16.16
+ },
+ {
+  "fala": 2,
+  "file": "voz_Dossie-de-recriacao-audiovisua_003019.webm",
+  "video": false,
+  "src0": 0.16,
+  "t0": 34.22,
+  "dur": 12.98
+ },
+ {
+  "fala": 3,
+  "file": "voz_Dossie-de-recriacao-audiovisua_003038.webm",
+  "video": false,
+  "src0": 0.16,
+  "t0": 47.52,
+  "dur": 13.94
+ },
+ {
+  "fala": 4,
+  "file": "voz_Dossie-de-recriacao-audiovisua_003101.webm",
+  "video": false,
+  "src0": 0.34,
+  "t0": 61.78,
+  "dur": 18.74
+ },
+ {
+  "fala": 5,
+  "file": "take_Dossie-de-recriacao-audiovisua_003117.webm",
+  "video": true,
+  "src0": 0.18,
+  "t0": 80.84,
+  "dur": 7.2,
+  "frames": 211
+ }
+]

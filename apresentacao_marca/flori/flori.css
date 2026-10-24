@@ -1,0 +1,27 @@
+/* Telas fictícias do FloriEntregas (dados inventados), tokens --fe- do Pedro Borela Design System. */
+:root{--fe-forest:#1B5E20;--fe-green-900:#14532D;--fe-green-800:#166534;--fe-green-700:#15803D;--fe-green-100:#DCFCE7;--fe-orange-brand:#F08E1E;--fe-ivory:#F5F5F0;--fe-ink:#1A1A1A;
+--g100:#F3F4F6;--g200:#E5E7EB;--g300:#D1D5DB;--g400:#9CA3AF;--g500:#6B7280;--g700:#374151;
+--prep-bg:#FEF9C3;--prep-fg:#854D0E;--pronto-bg:#DBEAFE;--pronto-fg:#1E40AF;--saiu-bg:#FFEDD5;--saiu-fg:#9A3412;--ent-bg:#DCFCE7;--ent-fg:#166534}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--fe-ivory);font-family:Quicksand,system-ui,sans-serif;color:var(--g700);-webkit-font-smoothing:antialiased}
+.nav{height:64px;display:flex;align-items:center;gap:10px;padding:0 20px;background:#fff;border-bottom:1px solid var(--g100)}
+.logo{width:30px;height:30px;border-radius:8px;background:var(--fe-forest);display:grid;place-items:center;color:#fff;font-weight:700}
+.nav b{color:var(--fe-forest);font-size:17px}
+.nav span{margin-left:auto;font-size:13px;color:var(--g500)}
+main{padding:20px}
+h1{color:var(--fe-forest);font-size:24px;margin:4px 0 16px}
+.card{background:#fff;border:1px solid var(--g100);border-radius:12px;box-shadow:0 1px 2px rgba(0,0,0,.05);padding:16px;margin-bottom:14px}
+.lbl{font-size:12px;font-weight:700;color:var(--g500);text-transform:uppercase;letter-spacing:.04em;margin-bottom:6px}
+.field{height:46px;border:1px solid var(--g300);border-radius:8px;padding:0 12px;display:flex;align-items:center;font-size:16px;color:var(--fe-ink);margin-bottom:12px;background:#fff}
+.field.on{border-color:var(--fe-green-700);box-shadow:0 0 0 3px rgba(21,128,61,.18)}
+.btn{height:50px;border-radius:8px;background:var(--fe-green-900);color:#fff;font-weight:700;font-size:16px;display:flex;align-items:center;justify-content:center;gap:8px}
+.badge{display:inline-block;padding:4px 10px;border-radius:999px;font-size:13px;font-weight:700}
+.row{display:flex;justify-content:space-between;align-items:center}
+.toast{position:fixed;left:20px;right:20px;bottom:24px;height:54px;border-radius:10px;background:var(--fe-green-700);color:#fff;font-weight:700;display:flex;align-items:center;padding:0 16px;gap:10px}
+.thumb{width:64px;height:64px;border-radius:10px;background:linear-gradient(135deg,#F9D423,#F08E1E 55%,#C2410C);flex:none}
+.head{height:150px;padding:24px 20px;color:#fff;display:flex;flex-direction:column;justify-content:flex-end}
+.head h2{margin:0;font-size:26px}
+.step{display:flex;gap:14px;align-items:flex-start;position:relative;padding-bottom:26px}
+.dot{width:26px;height:26px;border-radius:50%;flex:none;display:grid;place-items:center;color:#fff;font-size:14px;font-weight:700;position:relative;z-index:1}
+.line{position:absolute;left:12px;top:26px;width:2px;bottom:0;background:var(--g200)}
+.ring{position:absolute;inset:-8px;border-radius:50%;border:2px solid rgba(34,197,94,.45)}

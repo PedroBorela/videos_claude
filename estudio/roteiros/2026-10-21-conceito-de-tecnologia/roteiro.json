@@ -1,0 +1,137 @@
+{
+  "id": "2026-10-21-conceito-de-tecnologia",
+  "titulo": "conceito de tecnologia",
+  "ambiente": "pedroborela",
+  "status": "rascunho",
+  "criadoEm": "2026-10-21T03:43:34.299Z",
+  "atualizadoEm": "2026-10-23T23:44:34.379Z",
+  "briefing": {
+    "assunto": "conceito de tecnologia"
+  },
+  "perguntas": [
+    {
+      "campo": "outro",
+      "pergunta": "Qual conceito de tecnologia você quer explicar?",
+      "padrao": "API (o garçom entre você e a cozinha)",
+      "opcoes": [
+        "API (o garçom entre você e a cozinha)",
+        "Cache (a água na mesa em vez de ir à geladeira)",
+        "JSON (o formulário que todo app entende)",
+        "Session replay (a câmera que mostra onde o usuário trava)"
+      ]
+    },
+    {
+      "campo": "formato",
+      "pergunta": "Qual formato?",
+      "padrao": "reel",
+      "opcoes": [
+        "reel",
+        "carrossel",
+        "imagem",
+        "story"
+      ]
+    },
+    {
+      "campo": "duracao",
+      "pergunta": "Qual a duração do reel, em segundos?",
+      "padrao": "30",
+      "opcoes": [
+        "22",
+        "30",
+        "40",
+        "56"
+      ]
+    },
+    {
+      "campo": "objetivo",
+      "pergunta": "Qual o objetivo principal?",
+      "padrao": "comments",
+      "opcoes": [
+        "comments",
+        "saves",
+        "shares",
+        "follows"
+      ]
+    },
+    {
+      "campo": "publico",
+      "pergunta": "Para quem é?",
+      "padrao": "pessoas curiosas, sem formação em programação",
+      "opcoes": [
+        "pessoas curiosas, sem formação em programação",
+        "donos de negócio que contratam site/vídeo",
+        "devs iniciantes",
+        "designers e editores de motion"
+      ]
+    }
+  ],
+  "ganchos": [
+    {
+      "texto": "Fala: \"cache é a gaveta de baixo da sua mesa.\" Texto na tela: \"cache, em 30 segundos\"",
+      "formula": "IG9",
+      "porque": "Analogia do dia a dia logo no início abre um loop curto e deixa o conceito fácil de mandar para quem está aprendendo a programar.",
+      "objetivo": "shares"
+    },
+    {
+      "texto": "Todo mundo explica API com cardápio de restaurante. Eu explico com o garçom, que é a parte que ninguém conta.",
+      "formula": "IG2",
+      "porque": "Pega uma analogia que o público já conhece e vira o ângulo, o que dá vontade de mandar para quem já ouviu a versão do cardápio.",
+      "objetivo": "shares"
+    },
+    {
+      "texto": "Fiz 3 anos de dev antes de entender o que é um endpoint. Foi a analogia do correio que destravou.",
+      "formula": "IG4",
+      "porque": "Confissão com número concreto, formato que mais passou da mediana nas referências, e convida quem passou pelo mesmo a contar nos comentários.",
+      "objetivo": "comments"
+    }
+  ],
+  "ganchoEscolhido": null,
+  "blocos": [],
+  "slides": [],
+  "legenda": "",
+  "cta": "",
+  "hashtags": [],
+  "auditoria": null,
+  "conversa": [
+    {
+      "quem": "ia",
+      "texto": "Pedro, \"conceito de tecnologia\" ainda é aberto. Preciso saber qual conceito e o formato. O resto eu assumo pelo padrão.",
+      "etapa": "briefing",
+      "em": "2026-10-21T03:43:41.151Z"
+    },
+    {
+      "quem": "ia",
+      "texto": "Falta saber qual conceito e o formato. O resto eu deduzi: conceito de programação, ~30 s, analogia do dia a dia, sem código na tela, CTA \"Comenta PALAVRA que eu te mando …\".",
+      "etapa": "briefing",
+      "em": "2026-10-21T03:44:08.824Z"
+    },
+    {
+      "quem": "ia",
+      "texto": "Pedro, \"conceito de tecnologia\" é amplo. Preciso saber qual conceito e o formato. Já deduzi o resto: analogia do dia a dia, sem código na tela, ~30 s, CTA \"Comenta PALAVRA que eu te mando …\".",
+      "etapa": "briefing",
+      "em": "2026-10-21T03:44:47.181Z"
+    },
+    {
+      "quem": "ia",
+      "texto": "Pedro, o assunto veio genérico (\"conceito de tecnologia\"), então usei exemplos de conceitos (cache, API, endpoint) como placeholder. Troque pelo conceito real. O gancho 3 tem um número (3 anos) que eu inventei como modelo: só use se for verdade, senão troque pelo seu número real.",
+      "etapa": "ganchos",
+      "em": "2026-10-21T04:19:21.627Z"
+    },
+    {
+      "quem": "ia",
+      "texto": "Pedro, \"conceito de tecnologia\" é amplo demais. Preciso saber qual conceito e o formato. O resto eu deduzo: educativo, ~30 s, analogia do dia a dia, sem código na tela, CTA \"Comenta PALAVRA que eu te mando …\".",
+      "etapa": "briefing",
+      "em": "2026-10-21T04:19:31.714Z"
+    }
+  ],
+  "contexto": {
+    "analiseRef": "2026-10-21-0036",
+    "analiseCom": "2026-10-21-0036",
+    "comentariosDe": "ayoships",
+    "reels": [
+      "https://www.instagram.com/p/DeZgoKJP__H/"
+    ]
+  },
+  "rev": 11,
+  "briefingOk": false
+}

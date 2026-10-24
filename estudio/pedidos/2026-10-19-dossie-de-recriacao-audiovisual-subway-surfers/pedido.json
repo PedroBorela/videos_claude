@@ -1,0 +1,527 @@
+{
+  "titulo": "Dossiê de recriação audiovisual — Subway Surfers",
+  "ambiente": "pedroborela",
+  "tipo": "reel",
+  "formato": "9:16",
+  "duracao": 30,
+  "duracaoLivre": true,
+  "brief": "Gancho: o jogo ainda fatura mais de 60 milhões de dólares por ano (segundo o narrador do reel original) porque muda conforme a forma de monetizar cada jogador. Mensagem: regras em JSON, até 158 informações do perfil e mais de 100 variantes em teste decidem preço, anúncios e melhorias; o exemplo do hoverboard (300 moedas com anúncio vs 1000 sem) mostra isso. CTA: perguntar nos comentários o que o público quer ver a seguir. Tudo atribuído à fonte original e com código reconstituído/fictício, nunca apresentado como extração literal.",
+  "paleta": "",
+  "estilo": "",
+  "efeitos": [
+    "crt-vhs",
+    "legendas-voz",
+    "digital-zoom",
+    "hud-holograma",
+    "ascii-terminal",
+    "transicoes-v1",
+    "vj-15-looks",
+    "swiss-grid",
+    "light-sweep",
+    "clawd-aquarela",
+    "hairline"
+  ],
+  "trilha": "ambiente",
+  "sons": [
+    "woosh",
+    "cinematic_boom",
+    "typing_soft",
+    "click",
+    "select",
+    "deep_whoosh",
+    "data_loading",
+    "ui_pop",
+    "notification",
+    "impact_ring",
+    "logo_sting",
+    "scitech"
+  ],
+  "voz": "anexo",
+  "assets": [
+    "sfx_lib/sounds/cinematic_boom.wav",
+    "sfx_lib/sounds/woosh.wav",
+    "sfx_lib/sounds/typing_soft.wav",
+    "sfx_lib/sounds/click.wav",
+    "sfx_lib/sounds/select.wav",
+    "sfx_lib/sounds/deep_whoosh.wav",
+    "sfx_lib/sounds/data_loading.wav",
+    "sfx_lib/sounds/ui_pop.wav",
+    "sfx_lib/sounds/notification.wav",
+    "sfx_lib/sounds/impact_ring.wav",
+    "sfx_lib/sounds/logo_sting.wav"
+  ],
+  "web": [],
+  "roteiro": {
+    "fonte": "Reel_01_Subway_Surfers_Dossie.docx",
+    "titulo": "Como o Subway Surfers decide quanto extrair de você",
+    "texto": "Dossiê de recriação audiovisual — Subway Surfers\nVídeo original: 55,93 s • 30 fps • Material de produção / referência técnica\nESCOPO E CONFIABILIDADE: transcrição reconstruída das legendas visíveis, não certificada por reconhecimento integral do áudio. Códigos são reconstituições parciais; não confundir com repositório ou código-fonte original. Os tempos são aproximados. A reprodução visual demanda edição e assets próprios.\n1. Narração — inglês e português\n00:00–00:11\nEN — I reverse-engineered Subway Surfers to figure out how, even 13 years later, the game still makes over $60 million a year. And it’s because the game itself changes depending on how you can make them money.\nPT-BR — Fiz engenharia reversa do Subway Surfers para descobrir como, mesmo 13 anos depois, o jogo ainda gera mais de 60 milhões de dólares por ano. Isso acontece porque o próprio jogo muda de acordo com a forma de ganhar dinheiro com você.\n00:11–00:21\nEN — I discovered the game runs a rules engine on the player profile for up to 158 different things, including whether you’ve ever paid, how much you’ve spent, how many hours since your last ad, and even whether you have any of their other games installed.\nPT-BR — Descobri que o jogo usa um mecanismo de regras que examina até 158 informações do jogador: compras, valores gastos, tempo desde o último anúncio e até outros jogos da empresa instalados.\n00:21–00:30\nEN — And that’s what decides the shop prices, every ad, which power-ups show up and when, and even the max speeds for your runs. And these rules ship as JSON files the game gets from the server.\nPT-BR — Essas regras determinam preços da loja, anúncios, quais melhorias aparecem e quando, e até a velocidade máxima das corridas. Elas chegam como arquivos JSON obtidos do servidor.\n00:30–00:40\nEN — And they can rewrite it for anyone at any time. Right now, there are 112 different versions being tested on players, and every ad you watch gets logged with exactly how much it made them and which test version you were on.\nPT-BR — Essas configurações podem ser alteradas para qualquer jogador. O narrador afirma que há 112 versões em teste e que cada anúncio registra a receita e a variante de experimento.\n00:40–00:51\nEN — For instance, depending on which version you get, the same power-ups in the shop can cost up to three times as many coins without any option to watch an ad for them. So it’s not just the game you grew up with. It’s been tuned for years across millions of players, over 100 versions at a time.\nPT-BR — Dependendo da variante, uma melhoria pode custar até três vezes mais moedas e perder a alternativa por anúncio. O jogo teria sido ajustado por anos em milhões de usuários e mais de cem versões simultâneas.\n00:51–00:55.93\nEN — To figure out exactly how much it can get out of you. Let me know in the comments what you’d like to see next.\nPT-BR — Para descobrir quanto o jogo consegue extrair de você. Diga nos comentários o que gostaria de ver a seguir.\n2. Storyboard e animações (sincronização)\n00–10 | Gancho: narrador, jogo e cifras\nMovimento e destaques: Corte rápido entre close do apresentador, título Subway Surfers, tela de jogo, palavras-chave e número de receita.\nCamadas / assets da cena: Gameplay de corrida, ícone/logo do jogo, rosto gravado, tipografia bold e números.\n11–16 | Enum: UserStatKind\nMovimento e destaques: Tela de código escuro; zoom progressivo no enum. Caixa de seleção/cor destaca o nome da enumeração, depois estatísticas individuais; restante permanece visível com menor contraste.\nCamadas / assets da cena: Captura do enum ou código reconstituído, realce arredondado, monoespaçada, camada sombra.\n16–21 | Enum: RequirementType\nMovimento e destaques: Mudança para novo bloco de código; destaque avança por nomes de requisitos ligados a pagamentos, anúncios e plataforma, acompanhando a fala.\nCamadas / assets da cena: Trecho de C# reconstituído, linha ativa, máscara de escurecimento.\n21–24 | JSON de regras\nMovimento e destaques: Código completo primeiro; retângulo luminoso recorta um objeto/condição e zoom acompanha a linha explicada.\nCamadas / assets da cena: adplacements.json, promotions.json, spawnchances.json em mockup de editor.\n24–30 | Parâmetros de velocidade e servidor\nMovimento e destaques: JSON e/ou arquivos de servidor alternam com gameplay; foco em speedConfigId e lista de arquivos; transição tipo zoom/corte.\nCamadas / assets da cena: runconfiguration.json; lista de arquivos; dois clipes demonstrativos de velocidade.\n30–35 | Variantes e testes\nMovimento e destaques: Demonstrações de gameplay e nomenclaturas de variantes; comparar situações com cortes de 1–2 segundos.\nCamadas / assets da cena: Clipes A/B; cartelas de rótulos e cronômetro.\n35–40 | Evento ad_impression\nMovimento e destaques: JSON ocupa quadro: campo relevante iluminado enquanto os demais são reduzidos; passagem por placement, rede e revenue.\nCamadas / assets da cena: JSON ilustrativo de analytics, marcação de receita, cursor/caixa de foco.\n40–50 | Comparativo de preço\nMovimento e destaques: Duas versões do item hoverboard: destaque em value:300, alternativeCost: Ads e depois value:1000; comparação visual 300→1000.\nCamadas / assets da cena: Mockup de loja/hoverboard; dois blocos JSON; etiqueta de preço e seta.\n50–55.93 | Fechamento\nMovimento e destaques: Sequência de jogo, fala final e CTA, com cortes e legendas grandes.\nCamadas / assets da cena: Clipes gameplay licenciáveis/próprios; overlay de legendas; CTA.\n3. Reprodução dinâmica dos quadros de código\nReceita de animação: (1) cena entra com código inteiro e legível; (2) máscara escura atenua áreas externas; (3) caixa de realce percorre linha ou identificador; (4) câmera virtual centraliza a região focal; (5) destaque sai e o próximo bloco entra por corte. Nunca destaque código não mostrado como se fosse extração literal.\nC# — enums exibidos (seleção de nomes)\npublic enum RequirementType {\n  None = 0, IsNonPayee = 1, InPeriodOfGrace = 2,\n  AccountCreationTime = 3, IsPayee = 4,\n  PlatformIOS = 5, PlatformAndroid = 6,\n  DefaultInterstitialRules = 7, Region = 8\n}\n\n// UserStatKind, apenas entradas visíveis/relatadas\nTotalGames; TotalIAPs; TotalIAPCurrencySpent;\nNumSessions; DaysPlayed; HoursSinceLastAdWatch;\nAnimação: Aparece bloco completo → zoom em declaração → faixa de destaque desloca linha a linha.\nJSON — regra de anúncio\n{\n  \"adOffer_keys_promo\": {\n    \"type\": \"HoursSinceLastAdWatch\",\n    \"operator\": \"GreaterEqual\",\n    \"value\": \"168\"\n  }\n}\nAnimação: Destacar type; depois operator/value em ritmo de narração.\nJSON — preços do hoverboard, variantes\n// Variante A\n{\"hoverboard_single\":{\"cost\":{\"currencyType\":\"Coins\",\"value\":300},\"alternativeCost\":{\"currencyType\":\"Ads\",\"value\":1}}}\n\n// Variante B\n{\"hoverboard_single\":{\"cost\":{\"currencyType\":\"Coins\",\"value\":1000}}}\nAnimação: Abrir A, realçar 300 e Ads; corte B, destacar 1000; split screen opcional.\nJSON — analytics (representação)\n{\"event_name\":\"ad_impression\", \"placement\":\"RewardDoubler\", \"ad_network\":\"Unity\", \"revenue\":0.1051064972}\nAnimação: Spotlight nos campos um a um; valor de revenue ganha microzoom.\n4. Checklist de assets para produzir o vídeo\nProjeto vertical 9:16, 1080×1920, 30 fps; FPS e duração iguais aos originais são referências de edição.\nVídeo de apresentador: câmera vertical, recortes para picture-in-picture, gravação de voz em inglês/português e legendas sincronizadas.\nEditor de código fictício/recriado (VS Code, Figma, HTML/CSS ou After Effects), tema quase preto, syntax highlighting JSON/C#/JS.\nFonte de código monoespaçada: JetBrains Mono / Fira Code / IBM Plex Mono; fonte de legenda sem serifa, peso 700–900.\nAnimações: retângulo de destaque com opacidade 15–25%, borda leve e/ou brilho; keyframes de posição/escala, zoom 105–160%, blur periférico discreto.\nCamadas: fundo gameplay/UI; captura do código; dimmer global; máscara/realce de 1–3 linhas; legendas; overlays, transições e efeitos sonoros.\nSons: cortes leves, whoosh, clique, ambiência discreta, música de fundo licenciada e voz principal limpa.\nIdentidade visual: fundo #0B0D12; código cinza claro; destaques amarelo/verde/azul (aproximação estética, não amostra exata).\nOs elementos do aplicativo/jogo e logos podem exigir direitos/autorização. Preferir demonstrações próprias e interfaces fictícias para uma recriação publicada.\nVídeo próprio/autorizado de gameplay de corrida: pelo menos 3 momentos distintos; mockup do menu da loja e hoverboard.\nArquivos de apoio sintéticos: user-stats.cs, requirements.cs, promotions.json, adplacements.json, runconfiguration.json, products.json e analytics.json.\nVariante A/B do item hoverboard, etiquetas 300 e 1000 moedas, indicador de anúncio opcional.\nMódulo de lista de arquivos de servidor (exemplo fictício); NÃO tentar reproduzir URL privada ou credenciais.\n5. Referências visuais do próprio vídeo\nFrames de referência extraídos do arquivo enviado. As capturas servem para estudar layout, ordem dos elementos e enquadramento; não constituem assets originais isolados.\n\nFrame em aproximadamente 2.0s\n\nFrame em aproximadamente 12.0s\n\nFrame em aproximadamente 17.0s\n\nFrame em aproximadamente 22.0s\n\nFrame em aproximadamente 28.0s\n\nFrame em aproximadamente 36.0s\n\nFrame em aproximadamente 43.0s\n\nFrame em aproximadamente 49.0s\n\nFrame em aproximadamente 53.0s\n6. Pipeline sugerido e entregáveis para edição\n01 • Criar sequência vertical e importar vídeo de apresentador/gameplay/UI e áudio.\n02 • Recriar cada quadro de código como texto editável em composição própria, não só screenshot.\n03 • Animar retângulo de foco, máscara dimmer e câmera/zoom separadamente; alinhar à narração.\n04 • Adicionar legendas por frase/palavra e transições curtas.\n05 • Validar sincronismo com a tabela de cenas e conferir legibilidade no smartphone.\n06 • Exportar MP4 H.264 1080×1920/30 fps e manter projeto fonte com fontes, imagens e JSON/JS organizados.",
+    "blocos": [
+      {
+        "tempo": "0:00–0:11",
+        "fala": "Eu fui atrás de entender como o Subway Surfers, mesmo 13 anos depois, ainda faz mais de 60 milhões de dólares por ano. Segundo uma análise de engenharia reversa, o motivo é que o próprio jogo muda de acordo com a forma de ganhar dinheiro com você.",
+        "tela": "Pedro em close vertical, corte seco para o título em tipografia bold e um número '$60M/ano' que sobe em contagem com microzoom; gameplay próprio ou fictício de corredor atrás, palavras-chave (13 anos, engenharia reversa) estouram no acento amarelo. Legendas grandes palavra por palavra. Novo elemento a cada 2 a 3 s."
+      },
+      {
+        "tempo": "0:11–0:21",
+        "fala": "Pelo que essa análise mostra, o jogo roda um mecanismo de regras em cima do perfil do jogador, com até 158 informações: se você já pagou, quanto gastou, quantas horas faz desde o último anúncio e até se tem outros jogos da empresa instalados.",
+        "tela": "Tela de código escura (#0B0D12) com o enum reconstituído legível por inteiro; dimmer atenua o resto, caixa de destaque (15–25% de opacidade, borda leve) percorre TotalGames, TotalIAPs, TotalIAPCurrencySpent, NumSessions, DaysPlayed, HoursSinceLastAdWatch; câmera virtual dá zoom progressivo a 105–160%. Contador '158' aparece no canto da região focal. Rótulo 'reconstituição ilustrativa'. · Novo bloco C# (requirements.cs): destaque desce por IsNonPayee, IsPayee, InPeriodOfGrace, PlatformIOS, PlatformAndroid, Region no ritmo da fala; linha ativa em amarelo, restante escurecido por máscara. Zoom suave acompanha a linha."
+      },
+      {
+        "tempo": "0:21–0:30",
+        "fala": "Essas regras definem o preço da loja, os anúncios, quais melhorias aparecem e quando, e até a velocidade máxima das corridas. E elas chegam como arquivos JSON, baixados do servidor.",
+        "tela": "Mockup de editor com abas adplacements.json, promotions.json, spawnchances.json. Código inteiro primeiro; retângulo luminoso recorta a regra adOffer_keys_promo e o zoom acompanha: type (HoursSinceLastAdWatch), depois operator (GreaterEqual) e value (168). · Alterna entre dois clipes de gameplay próprio (corrida lenta vs rápida, com indicador de velocidade) e runconfiguration.json com speedConfigId em foco. Lista de arquivos de servidor fictícia desliza e cada item acende; ícone de download. Sem URLs reais."
+      },
+      {
+        "tempo": "0:30–0:40",
+        "fala": "Isso pode ser alterado para qualquer jogador, a qualquer momento. Segundo o autor da análise, são 112 versões em teste agora, e cada anúncio que você vê é registrado com a receita e a variante do experimento.",
+        "tela": "Cortes de 1–2 s entre clipes A/B de gameplay com cartelas de rótulo (variante A, B, C) e contador 112 subindo; cronômetro curto. Atribuição visível 'segundo o autor da análise'. · JSON analytics.json ocupa o quadro; campos placement (RewardDoubler), ad_network (Unity) e revenue acendem um a um enquanto os demais reduzem; revenue ganha microzoom. Rótulo 'exemplo ilustrativo'."
+      },
+      {
+        "tempo": "0:40–0:51",
+        "fala": "Por exemplo: dependendo da variante, o mesmo hoverboard pode custar até três vezes mais moedas e ainda perder a opção de pagar assistindo anúncio. Ou seja, não é só o jogo que você conheceu. Ele foi ajustado por anos, com milhões de jogadores e mais de cem versões ao mesmo tempo.",
+        "tela": "Mockup fictício de loja com um hoverboard genérico. Split: variante A (300 moedas, alternativa Ads) e variante B (1000 moedas, sem anúncio) em dois blocos JSON; destaque em 300 e Ads, corte para 1000, seta e etiqueta '300 → 1000' com ×3 em acento. Fechamento da cena com 'milhões de jogadores, 100+ versões'. · Sequência de gameplay próprio acelerando, legendas grandes palavra por palavra, depois Pedro de volta em close para a pergunta; CTA 'O que você quer ver a seguir?' e marca @borelacoding."
+      },
+      {
+        "tempo": "0:51–0:56",
+        "fala": "Tudo para descobrir quanto o jogo consegue tirar de você. Me conta nos comentários o que você quer ver a seguir.",
+        "tela": "Sequência de gameplay próprio acelerando, legendas grandes palavra por palavra, depois Pedro de volta em close para a pergunta; CTA 'O que você quer ver a seguir?' e marca @borelacoding."
+      }
+    ],
+    "palavras": 230,
+    "wpm": 125,
+    "durEstimada": 113
+  },
+  "wpm": 125,
+  "modeloIA": "sonnet",
+  "plano": {
+    "plano": {
+      "titulo": "Como o Subway Surfers decide quanto extrair de você",
+      "resumo": "Gancho: o jogo ainda fatura mais de 60 milhões de dólares por ano (segundo o narrador do reel original) porque muda conforme a forma de monetizar cada jogador. Mensagem: regras em JSON, até 158 informações do perfil e mais de 100 variantes em teste decidem preço, anúncios e melhorias; o exemplo do hoverboard (300 moedas com anúncio vs 1000 sem) mostra isso. CTA: perguntar nos comentários o que o público quer ver a seguir. Tudo atribuído à fonte original e com código reconstituído/fictício, nunca apresentado como extração literal.",
+      "idioma": "pt-BR",
+      "duracao": 56,
+      "falas": [
+        {
+          "inicio": 0,
+          "fim": 11,
+          "texto": "Eu fui atrás de entender como o Subway Surfers, mesmo 13 anos depois, ainda faz mais de 60 milhões de dólares por ano. Segundo uma análise de engenharia reversa, o motivo é que o próprio jogo muda de acordo com a forma de ganhar dinheiro com você."
+        },
+        {
+          "inicio": 11,
+          "fim": 21,
+          "texto": "Pelo que essa análise mostra, o jogo roda um mecanismo de regras em cima do perfil do jogador, com até 158 informações: se você já pagou, quanto gastou, quantas horas faz desde o último anúncio e até se tem outros jogos da empresa instalados."
+        },
+        {
+          "inicio": 21,
+          "fim": 30,
+          "texto": "Essas regras definem o preço da loja, os anúncios, quais melhorias aparecem e quando, e até a velocidade máxima das corridas. E elas chegam como arquivos JSON, baixados do servidor."
+        },
+        {
+          "inicio": 30,
+          "fim": 40,
+          "texto": "Isso pode ser alterado para qualquer jogador, a qualquer momento. Segundo o autor da análise, são 112 versões em teste agora, e cada anúncio que você vê é registrado com a receita e a variante do experimento."
+        },
+        {
+          "inicio": 40,
+          "fim": 51,
+          "texto": "Por exemplo: dependendo da variante, o mesmo hoverboard pode custar até três vezes mais moedas e ainda perder a opção de pagar assistindo anúncio. Ou seja, não é só o jogo que você conheceu. Ele foi ajustado por anos, com milhões de jogadores e mais de cem versões ao mesmo tempo."
+        },
+        {
+          "inicio": 51,
+          "fim": 55.9,
+          "texto": "Tudo para descobrir quanto o jogo consegue tirar de você. Me conta nos comentários o que você quer ver a seguir."
+        }
+      ],
+      "cenas": [
+        {
+          "inicio": 0,
+          "fim": 11,
+          "titulo": "Gancho: 60 milhões por ano",
+          "fala": "Eu fui atrás de entender como o Subway Surfers, mesmo 13 anos depois, ainda faz mais de 60 milhões de dólares por ano...",
+          "naTela": "Pedro em close vertical, corte seco para o título em tipografia bold e um número '$60M/ano' que sobe em contagem com microzoom; gameplay próprio ou fictício de corredor atrás, palavras-chave (13 anos, engenharia reversa) estouram no acento amarelo. Legendas grandes palavra por palavra. Novo elemento a cada 2 a 3 s.",
+          "efeitos": [
+            "crt-vhs",
+            "legendas-voz",
+            "digital-zoom"
+          ],
+          "assets": [
+            {
+              "descricao": "Gravação do Pedro em vídeo vertical falando o gancho",
+              "acao": "gravar"
+            },
+            {
+              "descricao": "Gameplay de corrida de runner próprio/fictício (3 momentos distintos), sem usar imagens do jogo original",
+              "acao": "criar"
+            },
+            {
+              "descricao": "Impacto no número de receita",
+              "acao": "usar",
+              "caminho": "sfx_lib/sounds/cinematic_boom.wav"
+            },
+            {
+              "descricao": "Whoosh de corte entre close e título",
+              "acao": "usar",
+              "caminho": "sfx_lib/sounds/woosh.wav"
+            }
+          ],
+          "transicao": "Corte rápido com glitch curto para a tela de código"
+        },
+        {
+          "inicio": 11,
+          "fim": 16,
+          "titulo": "Enum UserStatKind",
+          "fala": "...o jogo roda um mecanismo de regras em cima do perfil do jogador, com até 158 informações...",
+          "naTela": "Tela de código escura (#0B0D12) com o enum reconstituído legível por inteiro; dimmer atenua o resto, caixa de destaque (15–25% de opacidade, borda leve) percorre TotalGames, TotalIAPs, TotalIAPCurrencySpent, NumSessions, DaysPlayed, HoursSinceLastAdWatch; câmera virtual dá zoom progressivo a 105–160%. Contador '158' aparece no canto da região focal. Rótulo 'reconstituição ilustrativa'.",
+          "efeitos": [
+            "hud-holograma",
+            "ascii-terminal"
+          ],
+          "assets": [
+            {
+              "descricao": "Editor de código fictício com user-stats.cs reconstituído (C#, JetBrains Mono), animado em canvas/HTML",
+              "acao": "criar"
+            },
+            {
+              "descricao": "Digitação do código",
+              "acao": "usar",
+              "caminho": "sfx_lib/sounds/typing_soft.wav"
+            },
+            {
+              "descricao": "Clique a cada item destacado",
+              "acao": "usar",
+              "caminho": "sfx_lib/sounds/click.wav"
+            }
+          ],
+          "transicao": "Corte seco para novo bloco de código"
+        },
+        {
+          "inicio": 16,
+          "fim": 21,
+          "titulo": "Enum RequirementType",
+          "fala": "...se você já pagou, quanto gastou, quantas horas faz desde o último anúncio e até se tem outros jogos da empresa instalados.",
+          "naTela": "Novo bloco C# (requirements.cs): destaque desce por IsNonPayee, IsPayee, InPeriodOfGrace, PlatformIOS, PlatformAndroid, Region no ritmo da fala; linha ativa em amarelo, restante escurecido por máscara. Zoom suave acompanha a linha.",
+          "efeitos": [
+            "hud-holograma"
+          ],
+          "assets": [
+            {
+              "descricao": "requirements.cs reconstituído como texto editável com realce de linha",
+              "acao": "criar"
+            },
+            {
+              "descricao": "Tique de seleção por linha",
+              "acao": "usar",
+              "caminho": "sfx_lib/sounds/select.wav"
+            }
+          ],
+          "transicao": "Push-in rápido para o JSON"
+        },
+        {
+          "inicio": 21,
+          "fim": 24,
+          "titulo": "JSON de regras",
+          "fala": "Essas regras definem o preço da loja, os anúncios, quais melhorias aparecem e quando...",
+          "naTela": "Mockup de editor com abas adplacements.json, promotions.json, spawnchances.json. Código inteiro primeiro; retângulo luminoso recorta a regra adOffer_keys_promo e o zoom acompanha: type (HoursSinceLastAdWatch), depois operator (GreaterEqual) e value (168).",
+          "efeitos": [
+            "transicoes-v1",
+            "hud-holograma"
+          ],
+          "assets": [
+            {
+              "descricao": "JSON sintético de regra de anúncio em editor fictício",
+              "acao": "criar"
+            },
+            {
+              "descricao": "Whoosh da transição de zoom",
+              "acao": "usar",
+              "caminho": "sfx_lib/sounds/deep_whoosh.wav"
+            }
+          ],
+          "transicao": "Zoom-through para o gameplay"
+        },
+        {
+          "inicio": 24,
+          "fim": 30,
+          "titulo": "Velocidade e arquivos do servidor",
+          "fala": "...e até a velocidade máxima das corridas. E elas chegam como arquivos JSON, baixados do servidor.",
+          "naTela": "Alterna entre dois clipes de gameplay próprio (corrida lenta vs rápida, com indicador de velocidade) e runconfiguration.json com speedConfigId em foco. Lista de arquivos de servidor fictícia desliza e cada item acende; ícone de download. Sem URLs reais.",
+          "efeitos": [
+            "transicoes-v1",
+            "vj-15-looks"
+          ],
+          "assets": [
+            {
+              "descricao": "Dois clipes demonstrativos de velocidade (gameplay próprio/fictício)",
+              "acao": "criar"
+            },
+            {
+              "descricao": "runconfiguration.json e lista de arquivos fictícia",
+              "acao": "criar"
+            },
+            {
+              "descricao": "Carregamento de dados",
+              "acao": "usar",
+              "caminho": "sfx_lib/sounds/data_loading.wav"
+            }
+          ],
+          "transicao": "Corte no beat para as variantes"
+        },
+        {
+          "inicio": 30,
+          "fim": 35,
+          "titulo": "112 variantes em teste",
+          "fala": "Isso pode ser alterado para qualquer jogador... 112 versões em teste agora.",
+          "naTela": "Cortes de 1–2 s entre clipes A/B de gameplay com cartelas de rótulo (variante A, B, C) e contador 112 subindo; cronômetro curto. Atribuição visível 'segundo o autor da análise'.",
+          "efeitos": [
+            "vj-15-looks",
+            "digital-zoom"
+          ],
+          "assets": [
+            {
+              "descricao": "Clipes A/B de gameplay próprio com cartelas",
+              "acao": "criar"
+            },
+            {
+              "descricao": "Pop a cada troca de variante",
+              "acao": "usar",
+              "caminho": "sfx_lib/sounds/ui_pop.wav"
+            }
+          ],
+          "transicao": "Corte seco para o JSON de analytics"
+        },
+        {
+          "inicio": 35,
+          "fim": 40,
+          "titulo": "Evento ad_impression",
+          "fala": "...cada anúncio que você vê é registrado com a receita e a variante do experimento.",
+          "naTela": "JSON analytics.json ocupa o quadro; campos placement (RewardDoubler), ad_network (Unity) e revenue acendem um a um enquanto os demais reduzem; revenue ganha microzoom. Rótulo 'exemplo ilustrativo'.",
+          "efeitos": [
+            "hud-holograma",
+            "ascii-terminal"
+          ],
+          "assets": [
+            {
+              "descricao": "JSON ilustrativo de ad_impression com cursor/caixa de foco",
+              "acao": "criar"
+            },
+            {
+              "descricao": "Notificação no campo de receita",
+              "acao": "usar",
+              "caminho": "sfx_lib/sounds/notification.wav"
+            }
+          ],
+          "transicao": "Push-in para a loja"
+        },
+        {
+          "inicio": 40,
+          "fim": 50,
+          "titulo": "Hoverboard: 300 contra 1000",
+          "fala": "Dependendo da variante, o mesmo hoverboard pode custar até três vezes mais moedas...",
+          "naTela": "Mockup fictício de loja com um hoverboard genérico. Split: variante A (300 moedas, alternativa Ads) e variante B (1000 moedas, sem anúncio) em dois blocos JSON; destaque em 300 e Ads, corte para 1000, seta e etiqueta '300 → 1000' com ×3 em acento. Fechamento da cena com 'milhões de jogadores, 100+ versões'.",
+          "efeitos": [
+            "swiss-grid",
+            "hud-holograma"
+          ],
+          "assets": [
+            {
+              "descricao": "Mockup de loja e hoverboard fictício, etiquetas de preço, indicador de anúncio",
+              "acao": "criar"
+            },
+            {
+              "descricao": "JSON das variantes A e B (products.json sintético)",
+              "acao": "criar"
+            },
+            {
+              "descricao": "Impacto na revelação do 1000",
+              "acao": "usar",
+              "caminho": "sfx_lib/sounds/impact_ring.wav"
+            }
+          ],
+          "transicao": "Light sweep para o fechamento"
+        },
+        {
+          "inicio": 50,
+          "fim": 55.93,
+          "titulo": "Fechamento e CTA",
+          "fala": "Tudo para descobrir quanto o jogo consegue tirar de você. Me conta nos comentários o que você quer ver a seguir.",
+          "naTela": "Sequência de gameplay próprio acelerando, legendas grandes palavra por palavra, depois Pedro de volta em close para a pergunta; CTA 'O que você quer ver a seguir?' e marca @borelacoding.",
+          "efeitos": [
+            "light-sweep",
+            "legendas-voz",
+            "glass-blob"
+          ],
+          "assets": [
+            {
+              "descricao": "Pedro em close com CTA",
+              "acao": "gravar"
+            },
+            {
+              "descricao": "Gameplay próprio final",
+              "acao": "criar"
+            },
+            {
+              "descricao": "Assinatura final",
+              "acao": "usar",
+              "caminho": "sfx_lib/sounds/logo_sting.wav"
+            }
+          ],
+          "transicao": "Fim com logo sting"
+        }
+      ],
+      "precisa": [
+        {
+          "item": "Gravar as falas em PT-BR (close vertical, voz limpa)",
+          "quem": "voce",
+          "tipo": "gravar",
+          "detalhe": "Seguir o texto de 'falas', mantendo as atribuições ('segundo…').",
+          "feito": true
+        },
+        {
+          "item": "Decidir se o Pedro aparece em vídeo ou só voz",
+          "quem": "voce",
+          "tipo": "decidir",
+          "detalhe": "O original tem close do apresentador; sem vídeo, o gancho vira tipografia + gameplay.",
+          "feito": true
+        },
+        {
+          "item": "Confirmar a fonte da análise e se pode citá-la",
+          "quem": "voce",
+          "tipo": "verificar",
+          "detalhe": "Nome/autor do reel original para o crédito na legenda e na descrição.",
+          "feito": true
+        },
+        {
+          "item": "Gameplay de runner próprio ou fictício (3 momentos)",
+          "quem": "claude",
+          "tipo": "criar",
+          "detalhe": "Corredor genérico em código, sem assets do Subway Surfers.",
+          "feito": false
+        },
+        {
+          "item": "Editor de código fictício com C# e JSON reconstituídos",
+          "quem": "claude",
+          "tipo": "criar",
+          "detalhe": "Fundo #0B0D12, JetBrains Mono, destaque 15–25%, zoom 105–160%.",
+          "feito": true
+        },
+        {
+          "item": "Mockup de loja, hoverboard genérico e variantes A/B",
+          "quem": "claude",
+          "tipo": "criar",
+          "detalhe": "Sem logos nem arte do jogo."
+        },
+        {
+          "item": "Alinhar legendas e cenas à voz gravada",
+          "quem": "claude",
+          "tipo": "criar",
+          "detalhe": "Usar legendas-voz palavra por palavra e a tabela de cenas.",
+          "feito": true
+        },
+        {
+          "item": "Trilha sintetizada no beat e SFX da biblioteca",
+          "quem": "claude",
+          "tipo": "criar",
+          "detalhe": "trilha-numpy em beats.json, -14 LUFS.",
+          "feito": true
+        },
+        {
+          "item": "Contact sheet por batida e notas 1–10 antes do render final",
+          "quem": "claude",
+          "tipo": "verificar",
+          "detalhe": "Corrigir os 3 piores até tudo 8+; render com node render.mjs, H.264 yuv420p CRF 16, 1080x1920 a 30 fps.",
+          "feito": true
+        }
+      ],
+      "riscos": [
+        "Marca, nome, ícone e gameplay do Subway Surfers pertencem a terceiros: não usar imagens ou capturas do jogo; usar runner e loja fictícios.",
+        "Os números (60 milhões por ano, 158 informações, 112 variantes, 3x no preço) vêm de uma análise de terceiros, não verificada; o dossiê diz que a transcrição é reconstruída e os tempos aproximados. Sempre dizer 'segundo a análise'.",
+        "Código e JSON são reconstituições parciais, não o código-fonte original: rotular como ilustrativos e não apresentar como extração literal.",
+        "Não reproduzir URLs privadas, credenciais ou arquivos reais de servidor.",
+        "Crédito ao autor do reel original na legenda e na descrição; confirmar se a recriação exige autorização.",
+        "Música de fundo licenciada do original não pode ser usada; usar trilha própria sintetizada.",
+        "Tom: não insinuar manipulação ilegal; é teste A/B comum e o vídeo deve dizer isso com neutralidade."
+      ],
+      "perguntas": [
+        "Qual é o nome/autor do reel original para citar a fonte, e você tem autorização para recriá-lo?",
+        "O Pedro aparece em vídeo (close) ou só voz com visuais em código?"
+      ],
+      "estilo": "dark-keynote",
+      "trilha": "eletronica",
+      "sfx": [
+        "woosh",
+        "cinematic_boom",
+        "typing_soft",
+        "click",
+        "select",
+        "deep_whoosh",
+        "data_loading",
+        "ui_pop",
+        "notification",
+        "impact_ring",
+        "logo_sting"
+      ]
+    },
+    "nome": "Reel_01_Subway_Surfers_Dossie.docx",
+    "modelo": "sonnet",
+    "segundos": 44,
+    "custo": 1.3134301,
+    "criadoEm": "2026-10-19T02:29:35.298Z"
+  },
+  "anexos": [
+    {
+      "nome": "take_Dossie-de-recriacao-audiovisua_000211.webm",
+      "tipo": "voz",
+      "nota": "vídeo com câmera · fala 1 · 0:15",
+      "tamanho": 10278927
+    },
+    {
+      "nome": "voz_Dossie-de-recriacao-audiovisua_000253.webm",
+      "tipo": "voz",
+      "nota": "voz · fala 2 · 0:16",
+      "tamanho": 387929
+    },
+    {
+      "nome": "voz_Dossie-de-recriacao-audiovisua_000322.webm",
+      "tipo": "voz",
+      "nota": "voz · fala 3 · 0:13",
+      "tamanho": 321381
+    },
+    {
+      "nome": "voz_Dossie-de-recriacao-audiovisua_000340.webm",
+      "tipo": "voz",
+      "nota": "voz · fala 4 · 0:13",
+      "tamanho": 337287
+    },
+    {
+      "nome": "voz_Dossie-de-recriacao-audiovisua_000402.webm",
+      "tipo": "voz",
+      "nota": "voz · fala 5 · 0:18",
+      "tamanho": 448709
+    },
+    {
+      "nome": "take_Dossie-de-recriacao-audiovisua_000533.webm",
+      "tipo": "voz",
+      "nota": "vídeo com câmera · fala 6 · 0:08",
+      "tamanho": 5200630
+    },
+    {
+      "nome": "Subway-surfers-SnapYT.App.mp4",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 1215308
+    },
+    {
+      "nome": "FirstAvatar.webp",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 43668
+    },
+    {
+      "nome": "81OeYgXXBJS._UF1000,1000_QL80_.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 120355
+    }
+  ],
+  "criadoEm": "2026-10-19T03:10:25.618Z",
+  "status": "novo"
+}

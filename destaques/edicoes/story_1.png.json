@@ -1,0 +1,18 @@
+{
+  "ajustes": {
+    "brilho": 100,
+    "contraste": 100,
+    "saturacao": 100
+  },
+  "itens": [
+    {
+      "id": "qf99fgu",
+      "tipo": "nota",
+      "x": 0.084,
+      "y": 0.779,
+      "texto": "trocar o @ pro mais atual, @pedroborela.dev"
+    }
+  ],
+  "imagem": "destaques/out/01_comece-aqui/story_1.png",
+  "salvoEm": "2026-10-19T03:50:57.265Z"
+}

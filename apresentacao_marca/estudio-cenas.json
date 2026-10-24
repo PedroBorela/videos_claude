@@ -1,0 +1,347 @@
+{
+  "versao": 1,
+  "video": "apresentacao_marca/out/reel_upload.mp4",
+  "dur": 46,
+  "resumo": "O reel abre com a identidade visual de Pedro e apresenta quem ele é. Em seguida, mostra projetos concretos para provar a variedade do trabalho e fecha com a agenda aberta e o endereço do site.",
+  "cenas": [
+    {
+      "inicio": 0,
+      "fim": 1.5,
+      "titulo": "Gancho",
+      "oQueFaz": "Prende a atenção com um close abstrato de uma bolha de vidro que refrata o site de Pedro.",
+      "como": "A função hook recua a câmera visualmente ao reduzir a escala da bolha, enquanto uma faixa de luz percorre a cena; há grade e moldura de foco.",
+      "efeitos": [
+        "refração",
+        "brilho varrendo a tela",
+        "zoom de saída"
+      ],
+      "som": "Abertura musical; a fala ainda não começou.",
+      "quadro": 0
+    },
+    {
+      "inicio": 1.5,
+      "fim": 7,
+      "titulo": "Apresentação",
+      "oQueFaz": "Identifica Pedro Borela como desenvolvedor full-stack de Manhuaçu e antecipa seu portfólio com miniaturas de sites.",
+      "como": "A função name amplia a bolha até ela sair do quadro; glyphText monta nome e subtítulo por glifos, e uma faixa de painéis desliza pela parte inferior.",
+      "efeitos": [
+        "tipografia animada",
+        "miniaturas deslizantes",
+        "grade sutil"
+      ],
+      "som": "Voz de Pedro se apresenta e diz que faz sites e sistemas sob medida, sobre música.",
+      "quadro": 5.5
+    },
+    {
+      "inicio": 7,
+      "fim": 13,
+      "titulo": "Natureza em Cura",
+      "oQueFaz": "Mostra um site de terapias e evidencia serviços e agendamento pelo WhatsApp.",
+      "como": "A função cura expande uma miniatura até o painel principal; a sequência do site rola, enquanto lockTo marca áreas da interface e liga os destaques aos textos explicativos.",
+      "efeitos": [
+        "expansão de painel",
+        "rolagem do site",
+        "molduras de foco",
+        "linhas indicadoras"
+      ],
+      "som": "A voz descreve o site e o agendamento; a música continua.",
+      "quadro": 11.5
+    },
+    {
+      "inicio": 13,
+      "fim": 19,
+      "titulo": "Campanha acessível",
+      "oQueFaz": "Apresenta o site da campanha de André Português, com propostas, agenda e tradução em Libras.",
+      "como": "A função andre troca os sites por um whip-pan com cópias de rastro; o painel principal rola, um painel de celular entra por baixo e lockTo destaca cada recurso.",
+      "efeitos": [
+        "whip-pan",
+        "rastro",
+        "sobreposição de celular",
+        "destaques sincronizados"
+      ],
+      "som": "A voz enumera propostas, agenda e acessibilidade em Libras.",
+      "quadro": 18
+    },
+    {
+      "inicio": 19,
+      "fim": 20,
+      "titulo": "Respiro",
+      "oQueFaz": "Dá uma pausa entre os cases e prepara visualmente a entrada da floricultura.",
+      "como": "A função bridge desenha em linhas finas o contorno da próxima vitrine; fibers cria traços de luz e a imagem do novo site acende ao fim.",
+      "efeitos": [
+        "wireframe progressivo",
+        "fibras de luz",
+        "revelação do painel"
+      ],
+      "som": "Respiro de fala, com música.",
+      "quadro": 19.5
+    },
+    {
+      "inicio": 20,
+      "fim": 29.5,
+      "titulo": "Sistema da floricultura",
+      "oQueFaz": "Demonstra que o projeto cobre a loja, os pedidos, a produção e o acompanhamento da entrega em um mesmo sistema.",
+      "como": "A função flori começa com a loja em painel único; aos 23 s o painel se divide em quatro células. Cada módulo ilumina conforme a palavra da narração, uma moldura passa entre eles e, aos 28 s, abraça o conjunto.",
+      "efeitos": [
+        "divisão em quatro painéis",
+        "acendimento sequencial",
+        "moldura móvel",
+        "junção visual"
+      ],
+      "som": "A voz percorre loja, pedidos, produção e entrega; a música sustenta a sequência.",
+      "quadro": 28.5
+    },
+    {
+      "inicio": 29.5,
+      "fim": 35,
+      "titulo": "Animação sob medida",
+      "oQueFaz": "Mostra que Pedro também cria movimento integrado ao site, usando um projeto de temática gamer como prova visual.",
+      "como": "A função gsap faz o painel girar para entrar; aos 32 s, divide a imagem em cinco fatias que giram 360° em sequência e depois se recompõem.",
+      "efeitos": [
+        "rotação 3D",
+        "flip de cinco fatias",
+        "zoom de câmera"
+      ],
+      "som": "A voz fala da animação que nasce junto com o site, sobre música.",
+      "quadro": 33
+    },
+    {
+      "inicio": 35,
+      "fim": 39.5,
+      "titulo": "Portfólio",
+      "oQueFaz": "Amplia a percepção de variedade com uma grade de projetos e a lista de formatos: landing pages, catálogos, acervos e painéis.",
+      "como": "A função mosaic reduz o painel anterior a um bloco da grade; os demais entram pelas laterais, com whip de transição, e os itens textuais aparecem em sequência.",
+      "efeitos": [
+        "mosaico de sites",
+        "entrada lateral",
+        "texto sequencial"
+      ],
+      "som": "A voz enumera os tipos de projeto; a música continua.",
+      "quadro": 39
+    },
+    {
+      "inicio": 39.5,
+      "fim": 46,
+      "titulo": "CTA",
+      "oQueFaz": "Converte a apresentação em convite: anuncia a agenda aberta e fixa pedroborela.dev na tela.",
+      "como": "A função close colapsa os mosaicos em um ponto de luz, recria a bolha refrativa do início e monta o endereço com glyphText; lockBox e um indicador verde destacam o convite.",
+      "efeitos": [
+        "colapso dos painéis",
+        "pulso de luz",
+        "refração",
+        "moldura de confirmação"
+      ],
+      "som": "A voz encerra com a agenda aberta e o endereço do site; a música fecha o reel.",
+      "quadro": 44.5
+    }
+  ],
+  "quadros": [
+    {
+      "t": 0,
+      "arquivo": "apresentacao_marca/out/sheet/b00.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 1,
+      "arquivo": "apresentacao_marca/out/sheet/b02.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 2,
+      "arquivo": "apresentacao_marca/out/sheet/b04.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 3,
+      "arquivo": "apresentacao_marca/out/sheet/b06.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 4.5,
+      "arquivo": "apresentacao_marca/out/sheet/b09.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 5.5,
+      "arquivo": "apresentacao_marca/out/sheet/b11.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 6.5,
+      "arquivo": "apresentacao_marca/out/sheet/b13.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 8,
+      "arquivo": "apresentacao_marca/out/sheet/b16.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 9,
+      "arquivo": "apresentacao_marca/out/sheet/b18.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 10,
+      "arquivo": "apresentacao_marca/out/sheet/b20.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 11.5,
+      "arquivo": "apresentacao_marca/out/sheet/b23.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 12.5,
+      "arquivo": "apresentacao_marca/out/sheet/b25.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 13.5,
+      "arquivo": "apresentacao_marca/out/sheet/b27.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 14.5,
+      "arquivo": "apresentacao_marca/out/sheet/b29.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 16,
+      "arquivo": "apresentacao_marca/out/sheet/b32.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 17,
+      "arquivo": "apresentacao_marca/out/sheet/b34.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 18,
+      "arquivo": "apresentacao_marca/out/sheet/b36.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 19.5,
+      "arquivo": "apresentacao_marca/out/sheet/b39.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 20.5,
+      "arquivo": "apresentacao_marca/out/sheet/b41.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 21.5,
+      "arquivo": "apresentacao_marca/out/sheet/b43.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 23,
+      "arquivo": "apresentacao_marca/out/sheet/b46.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 24,
+      "arquivo": "apresentacao_marca/out/sheet/b48.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 25,
+      "arquivo": "apresentacao_marca/out/sheet/b50.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 26,
+      "arquivo": "apresentacao_marca/out/sheet/b52.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 27.5,
+      "arquivo": "apresentacao_marca/out/sheet/b55.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 28.5,
+      "arquivo": "apresentacao_marca/out/sheet/b57.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 29.5,
+      "arquivo": "apresentacao_marca/out/sheet/b59.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 31,
+      "arquivo": "apresentacao_marca/out/sheet/b62.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 32,
+      "arquivo": "apresentacao_marca/out/sheet/b64.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 33,
+      "arquivo": "apresentacao_marca/out/sheet/b66.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 34.5,
+      "arquivo": "apresentacao_marca/out/sheet/b69.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 35.5,
+      "arquivo": "apresentacao_marca/out/sheet/b71.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 36.5,
+      "arquivo": "apresentacao_marca/out/sheet/b73.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 37.5,
+      "arquivo": "apresentacao_marca/out/sheet/b75.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 39,
+      "arquivo": "apresentacao_marca/out/sheet/b78.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 40,
+      "arquivo": "apresentacao_marca/out/sheet/b80.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 41,
+      "arquivo": "apresentacao_marca/out/sheet/b82.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 42.5,
+      "arquivo": "apresentacao_marca/out/sheet/b85.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 43.5,
+      "arquivo": "apresentacao_marca/out/sheet/b87.jpg",
+      "fonte": "sheet"
+    },
+    {
+      "t": 44.5,
+      "arquivo": "apresentacao_marca/out/sheet/b89.jpg",
+      "fonte": "sheet"
+    }
+  ],
+  "fontes": [
+    "apresentacao_marca/ROTEIRO.md",
+    "apresentacao_marca/roteiro.md",
+    "apresentacao_marca/src/main.js"
+  ],
+  "geradoEm": "2026-10-21T05:44:43.066Z",
+  "modelo": "gpt-6-sol"
+}

@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Só uma animaçãozinha</title>
+<style>
+  @font-face { font-family: GS; src: url(fonts/GeneralSans-500.woff2) format('woff2'); font-weight: 500; }
+  @font-face { font-family: GS; src: url(fonts/GeneralSans-600.woff2) format('woff2'); font-weight: 600; }
+  @font-face { font-family: GS; src: url(fonts/GeneralSans-700.woff2) format('woff2'); font-weight: 700; }
+  @font-face { font-family: JB; src: url(fonts/jetbrains-mono-latin-400-normal.woff2) format('woff2'); font-weight: 400; }
+  @font-face { font-family: JB; src: url(fonts/jetbrains-mono-latin-500-normal.woff2) format('woff2'); font-weight: 500; }
+  html, body { margin: 0; background: #030504; overflow: hidden; }
+  canvas { display: block; width: 1080px; height: 1920px; }
+  body.play canvas { width: auto; height: 100vh; margin: 0 auto; cursor: pointer; }
+</style>
+<script type="importmap">
+{ "imports": { "three": "./node_modules/three/build/three.module.js", "three/addons/": "./node_modules/three/examples/jsm/" } }
+</script>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script src="out/beats.js"></script>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

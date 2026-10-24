@@ -1,0 +1,52 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  html, body { margin: 0; background: transparent; overflow: hidden; }
+  #fig { position: absolute; left: 0; top: 0; }
+  :root {
+    --hairline-plate: #0B0B0E; --hairline-hi: #E8622C; --hairline-edge: #CFCBC4;
+    --hairline-mid: #6E6B66; --hairline-lo: #2A2830; --hairline-stroke: 1.6;
+  }
+</style>
+<script>
+  // Virtual clock for the Hairline engine: its rAF loop and performance.now only advance when the parent steps them,
+  // so a figure's pose is a pure function of (scene start, pointer path, t).
+  window.__VT = 0;
+  const rafQ = [];
+  Object.defineProperty(performance, 'now', { value: () => window.__VT, configurable: true });
+  window.requestAnimationFrame = (cb) => { rafQ.push(cb); return rafQ.length; };
+  window.cancelAnimationFrame = () => {};
+  window.matchMedia = (q) => ({ matches: false, media: q, addEventListener() {}, removeEventListener() {}, addListener() {}, removeListener() {} });
+  window.IntersectionObserver = class {
+    constructor(cb) { this.cb = cb; }
+    observe(el) { this.cb([{ isIntersecting: true, intersectionRatio: 1, target: el }], this); }
+    unobserve() {} disconnect() {}
+  };
+  window.__step = (dtMs) => { window.__VT += dtMs; const q = rafQ.splice(0); for (const cb of q) cb(window.__VT); };
+</script>
+<script type="module">
+  import * as H from './node_modules/@lucasmarkes/hairline/dist/index.js';
+  let fig = null, cur = null;
+  // mount(name, {x, y, w, intensity, vars}) -> fresh figure at virtual time 0
+  window.__mount = (name, o) => {
+    if (fig) fig.destroy();
+    document.body.innerHTML = '<div id="fig"></div>';
+    const el = document.getElementById('fig');
+    el.style.left = o.x + 'px'; el.style.top = o.y + 'px'; el.style.width = o.w + 'px';
+    for (const [k, v] of Object.entries(o.vars || {})) el.style.setProperty(k, v);
+    window.__VT = 0;
+    fig = H[name](el, { intensity: o.intensity ?? 0.8, theme: 'dark' });
+    cur = el;
+  };
+  window.__unmount = () => { if (fig) fig.destroy(); fig = null; document.body.innerHTML = ''; };
+  window.__pointer = (x, y, type = 'pointermove') => {
+    const target = document.elementFromPoint(x, y) || cur;
+    target.dispatchEvent(new PointerEvent(type, { clientX: x, clientY: y, bubbles: true, pointerType: 'mouse', isPrimary: true }));
+  };
+  window.__hairReady = true;
+</script>
+</head>
+<body></body>
+</html>

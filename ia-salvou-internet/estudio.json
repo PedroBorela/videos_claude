@@ -1,0 +1,17 @@
+{
+  "w": 1080, "h": 1920, "fps": 30, "dur": 88.208, "pagina": "index.html", "audio": "out/mix.wav", "seletor": "#film",
+  "controles": {
+    "capa_linha1": { "tipo": "texto", "rotulo": "Capa · linha 1 (última palavra vai na fita verde)", "valor": "A IA salvou", "trecho": "0–3 s" },
+    "capa_linha2": { "tipo": "texto", "rotulo": "Capa · linha 2", "valor": "a internet", "trecho": "0–3 s" },
+    "capa_emoji": { "tipo": "texto", "rotulo": "Capa · emojis", "valor": "😳🚨", "trecho": "0–3 s" },
+    "legendas": { "tipo": "booleano", "rotulo": "Legendas na tela", "valor": true, "trecho": "filme todo" },
+    "tamanho_legenda": { "tipo": "numero", "rotulo": "Tamanho da legenda (px)", "valor": 68, "trecho": "filme todo" },
+    "legenda_y": { "tipo": "numero", "rotulo": "Altura da legenda (px a partir do topo)", "valor": 1540, "trecho": "filme todo" },
+    "destaques": { "tipo": "texto", "rotulo": "Palavras da legenda em verde (vírgula, sem acento)", "valor": "ia,internet,milhoes,sites,maior,ameaca,alertas,php,70%,21,duas,falhas,hackers,controle,senha,nsa,arquivos,clientes,facebook,grave,governo,imediatamente,tirar,belgica,holanda,finlandia,republica,tcheca,louca,14,anos,catastrofe,ferramentas,maos,futuro", "trecho": "filme todo" },
+    "cor_destaque": { "tipo": "cor", "rotulo": "Cor de destaque (capa, legenda, checks)", "valor": "#3DDC84", "trecho": "filme todo" },
+    "cor_marcador_azul": { "tipo": "cor", "rotulo": "Marcador azul nos prints", "valor": "#2563FF", "trecho": "prints" },
+    "cor_marcador_vermelho": { "tipo": "cor", "rotulo": "Marcador vermelho nos prints", "valor": "#E5162B", "trecho": "prints" },
+    "cta": { "tipo": "texto", "rotulo": "Chamada final (| quebra linha)", "valor": "Me segue pra mais|notícias de tecnologia", "trecho": "85–88 s" },
+    "handle": { "tipo": "texto", "rotulo": "@ do Instagram", "valor": "@pedroborela.dev", "trecho": "85–88 s" }
+  }
+}

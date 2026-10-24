@@ -1,0 +1,318 @@
+{
+  "versao": 1,
+  "video": "centralizar_div/out/centralizar_div.mp4",
+  "dur": 21.784,
+  "resumo": "O gancho mostra uma div fora do centro e transforma tentativas de CSS em uma pequena história de erros e acerto. A sequência de commits amplia essa conquista em grid, botão, site e composição organizada; o fecho centraliza a marca e convida o público a acompanhar o próximo commit.",
+  "cenas": [
+    {
+      "inicio": 0,
+      "fim": 3.73,
+      "titulo": "Gancho: a div rebelde",
+      "oQueFaz": "Apresenta a frase “Há 3 anos eu não sabia centralizar uma div” enquanto a caixa azul insiste em ficar fora do centro.",
+      "como": "Em sPagina, tiras de papel entram com slam; drawDiv desenha a caixa como seleção de DevTools, e boxPos a desloca sobre um fundo quadriculado.",
+      "efeitos": [
+        "colagem de papel rasgado",
+        "tremor stop motion",
+        "granulação"
+      ],
+      "som": "A trilha marca as entradas de texto e os saltos da div; não há voz indicada no código.",
+      "quadro": 1.6
+    },
+    {
+      "inicio": 3.73,
+      "fim": 7.13,
+      "titulo": "Tentativas e acerto",
+      "oQueFaz": "Mostra tentativas de CSS e commits falhos até a div encaixar no centro; as linhas de flexbox tornam o acerto visível.",
+      "como": "sPagina espalha tiras com TENT e risca commits anteriores em commitStrip. BOXK leva a caixa ao centro, guides mede as margens e SOLUCAO entra em sequência.",
+      "efeitos": [
+        "riscado à mão",
+        "snap com oscilação",
+        "guias tracejadas",
+        "tiras lançadas para fora"
+      ],
+      "som": "Batidas acompanham os commits; o encaixe recebe ênfase visual sincronizada ao ritmo.",
+      "quadro": 6.6
+    },
+    {
+      "inicio": 7.13,
+      "fim": 10.54,
+      "titulo": "Commit #47: grid",
+      "oQueFaz": "A div centralizada vira uma grade de módulos com imagens, site e botão, sugerindo evolução de habilidade.",
+      "como": "sGrade distribui TILES em células; cada módulo troca a moldura azul por uma peça de colagem com slam. tileRect espelha a ordem em B(21), e a câmera aproxima o bloco do botão no fim.",
+      "efeitos": [
+        "mosaico",
+        "reorganização da grade",
+        "zoom de transição"
+      ],
+      "som": "A montagem de peças e a mudança de direção seguem as batidas da trilha.",
+      "quadro": 9.69
+    },
+    {
+      "inicio": 10.54,
+      "fim": 13.52,
+      "titulo": "Commit #212: botão com mola",
+      "oQueFaz": "Demonstra uma interação mais refinada: o cursor aciona um botão preso a uma mola, que comprime, muda de estado e rebate.",
+      "como": "sBotao desenha a mola com coil e anima o botão com spring e kick; o cursor é um sticker, e o clique produz um anel expansivo.",
+      "efeitos": [
+        "compressão elástica",
+        "rebote",
+        "anel de clique",
+        "ícones saltitantes"
+      ],
+      "som": "Clique e rebotes são sugeridos visualmente sobre a batida; o código não especifica efeitos sonoros separados.",
+      "quadro": 11.39
+    },
+    {
+      "inicio": 13.52,
+      "fim": 16.07,
+      "titulo": "Commit #580: site que respira",
+      "oQueFaz": "Revela o site de Pedro em um celular segurado por uma mão, entre céu, nuvens e recortes; depois aproxima a interface.",
+      "como": "sCeu monta a colagem e projeta siteUI na tela inclinada do celular com intoQuad. O blob de vidro pulsa com breath; um push aproxima a tela antes de sSite ocupar o quadro.",
+      "efeitos": [
+        "colagem",
+        "brilho",
+        "pulso orgânico",
+        "zoom para a tela"
+      ],
+      "som": "A entrada do celular e a aproximação acompanham a pulsação da trilha.",
+      "quadro": 15.22
+    },
+    {
+      "inicio": 16.07,
+      "fim": 19.46,
+      "titulo": "Commit #1024: tudo no lugar",
+      "oQueFaz": "A interface se parte, elementos caem espalhados e depois se alinham em uma grade de nove peças com espaçamento igual.",
+      "como": "shards recorta o quadro anterior em fragmentos; sLugar posiciona stickers aleatoriamente e os move com tidyU para uma grade 3×3. Guias tracejadas e etiquetas “50” comprovam o alinhamento; ao fim, tudo é sugado ao centro.",
+      "efeitos": [
+        "estilhaçamento",
+        "colagem dispersa",
+        "arrumação elástica",
+        "medidas de espaçamento"
+      ],
+      "som": "A quebra e a arrumação têm acentos ritmados pelas batidas; o código visual não confirma sons isolados.",
+      "quadro": 18.2
+    },
+    {
+      "inicio": 19.46,
+      "fim": 21.78,
+      "titulo": "Marca e CTA",
+      "oQueFaz": "Fecha com pedroborela.dev perfeitamente centralizado, um comando de git digitado e convite para acompanhar o commit #1025.",
+      "como": "sFim expande a div até a moldura da marca, usa guides para exibir distâncias iguais, anima as letras individualmente, digita CMD por caracteres e faz o CTA entrar com slam.",
+      "efeitos": [
+        "centralização medida",
+        "letras em pop",
+        "digitação com cursor",
+        "brilhos"
+      ],
+      "som": "Fecho sustentado pela trilha; entradas de marca, comando e CTA seguem os marcos de batida B(45) a B(48).",
+      "quadro": 20.6
+    }
+  ],
+  "quadros": [
+    {
+      "t": 0.2,
+      "arquivo": "centralizar_div/out/still_0.20.png",
+      "fonte": "still"
+    },
+    {
+      "t": 0.75,
+      "arquivo": "centralizar_div/out/sheet/b01.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 1.18,
+      "arquivo": "centralizar_div/out/sheet/b02.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 1.6,
+      "arquivo": "centralizar_div/out/sheet/b03.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 2.45,
+      "arquivo": "centralizar_div/out/sheet/b05.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 3.3,
+      "arquivo": "centralizar_div/out/sheet/b07.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 3.73,
+      "arquivo": "centralizar_div/out/sheet/b08.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 4.15,
+      "arquivo": "centralizar_div/out/sheet/b09.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 4.5,
+      "arquivo": "centralizar_div/out/still_4.50.png",
+      "fonte": "still"
+    },
+    {
+      "t": 5,
+      "arquivo": "centralizar_div/out/still_5.00.png",
+      "fonte": "still"
+    },
+    {
+      "t": 5.86,
+      "arquivo": "centralizar_div/out/sheet/b13.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 6.2,
+      "arquivo": "centralizar_div/out/still_6.20.png",
+      "fonte": "still"
+    },
+    {
+      "t": 6.6,
+      "arquivo": "centralizar_div/out/still_6.60.png",
+      "fonte": "still"
+    },
+    {
+      "t": 7.13,
+      "arquivo": "centralizar_div/out/sheet/b16.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 7.56,
+      "arquivo": "centralizar_div/out/sheet/b17.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 8.41,
+      "arquivo": "centralizar_div/out/sheet/b19.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 8.84,
+      "arquivo": "centralizar_div/out/sheet/b20.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 9.26,
+      "arquivo": "centralizar_div/out/sheet/b21.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 9.69,
+      "arquivo": "centralizar_div/out/sheet/b22.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 9.95,
+      "arquivo": "centralizar_div/out/still_9.95.png",
+      "fonte": "still"
+    },
+    {
+      "t": 10.96,
+      "arquivo": "centralizar_div/out/sheet/b25.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 11.39,
+      "arquivo": "centralizar_div/out/sheet/b26.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 12.24,
+      "arquivo": "centralizar_div/out/sheet/b28.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 12.67,
+      "arquivo": "centralizar_div/out/sheet/b29.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 13.09,
+      "arquivo": "centralizar_div/out/sheet/b30.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 13.94,
+      "arquivo": "centralizar_div/out/sheet/b32.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 14.37,
+      "arquivo": "centralizar_div/out/sheet/b33.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 14.79,
+      "arquivo": "centralizar_div/out/sheet/b34.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 15.22,
+      "arquivo": "centralizar_div/out/sheet/b35.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 15.6,
+      "arquivo": "centralizar_div/out/still_15.60.png",
+      "fonte": "still"
+    },
+    {
+      "t": 16.5,
+      "arquivo": "centralizar_div/out/sheet/b38.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 16.92,
+      "arquivo": "centralizar_div/out/sheet/b39.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 17.35,
+      "arquivo": "centralizar_div/out/sheet/b40.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 17.77,
+      "arquivo": "centralizar_div/out/sheet/b41.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 18.2,
+      "arquivo": "centralizar_div/out/sheet/b42.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 19.48,
+      "arquivo": "centralizar_div/out/sheet/b45.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 19.9,
+      "arquivo": "centralizar_div/out/sheet/b46.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 20.33,
+      "arquivo": "centralizar_div/out/sheet/b47.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 20.6,
+      "arquivo": "centralizar_div/out/still_20.60.png",
+      "fonte": "still"
+    },
+    {
+      "t": 21.18,
+      "arquivo": "centralizar_div/out/sheet/b49.png",
+      "fonte": "sheet"
+    }
+  ],
+  "fontes": [
+    "centralizar_div/film.js"
+  ],
+  "geradoEm": "2026-10-21T05:24:26.204Z",
+  "modelo": "gpt-6-sol"
+}

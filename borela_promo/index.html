@@ -1,0 +1,23 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Borela promo</title>
+<style>
+  @font-face { font-family: GS; src: url(fonts/GeneralSans-500.woff2) format('woff2'); font-weight: 500; }
+  @font-face { font-family: GS; src: url(fonts/GeneralSans-600.woff2) format('woff2'); font-weight: 600; }
+  @font-face { font-family: GS; src: url(fonts/GeneralSans-700.woff2) format('woff2'); font-weight: 700; }
+  @font-face { font-family: Mono; src: url(/sysfonts/consola.ttf); font-weight: 400; }
+  @font-face { font-family: Mono; src: url(/sysfonts/consolab.ttf); font-weight: 700; }
+  html, body { margin: 0; background: #0E0E10; overflow: hidden; }
+  canvas { display: block; width: 1080px; height: 1920px; }
+  body.play canvas { width: auto; height: 100vh; margin: 0 auto; cursor: pointer; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<script src="out/beats.js"></script>
+<script src="lib/brush.js"></script>
+<script type="module" src="film.js"></script>
+</body>
+</html>

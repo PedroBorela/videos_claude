@@ -1,0 +1,196 @@
+[
+  {
+    "arquivo": "estudio/pedidos/2026-10-19-dossie-de-recriacao-audiovisual-subway-surfers/arquivos/assets/Subway-surfers-SnapYT.App.mp4",
+    "nome": "Subway-surfers-SnapYT.App.mp4",
+    "nota": "recuperado de Downloads",
+    "destino": "assets",
+    "tamanho": 1215308,
+    "data": "2026-10-19T03:14:17.290Z"
+  },
+  {
+    "arquivo": "estudio/pedidos/2026-10-19-dossie-de-recriacao-audiovisual-subway-surfers/arquivos/assets/FirstAvatar.webp",
+    "nome": "FirstAvatar.webp",
+    "nota": "recuperado de Downloads",
+    "destino": "assets",
+    "tamanho": 43668,
+    "data": "2026-10-19T03:14:17.437Z"
+  },
+  {
+    "arquivo": "estudio/pedidos/2026-10-19-dossie-de-recriacao-audiovisual-subway-surfers/arquivos/assets/81OeYgXXBJS._UF1000,1000_QL80_.jpg",
+    "nome": "81OeYgXXBJS._UF1000,1000_QL80_.jpg",
+    "nota": "recuperado de Downloads",
+    "destino": "assets",
+    "tamanho": 120355,
+    "data": "2026-10-19T03:14:17.590Z"
+  },
+  {
+    "arquivo": "estudio/pedidos/2026-10-19-dossie-de-recriacao-audiovisual-subway-surfers/arquivos/voz/take_Dossie-de-recriacao-audiovisua_002822.webm",
+    "nome": "take_Dossie-de-recriacao-audiovisua_002822.webm",
+    "nota": "vídeo com câmera · fala 1 · 0:03",
+    "destino": "voz",
+    "tamanho": 2298600,
+    "data": "2026-10-19T03:28:22.965Z",
+    "meta": {
+      "take": {
+        "de": 0,
+        "ate": 0,
+        "video": true,
+        "dur": "0:03"
+      }
+    },
+    "adendo": true
+  },
+  {
+    "arquivo": "estudio/pedidos/2026-10-19-dossie-de-recriacao-audiovisual-subway-surfers/arquivos/voz/take_Dossie-de-recriacao-audiovisua_002844.webm",
+    "nome": "take_Dossie-de-recriacao-audiovisua_002844.webm",
+    "nota": "vídeo com câmera · fala 1 · 0:17",
+    "destino": "voz",
+    "tamanho": 11426091,
+    "data": "2026-10-19T03:28:44.307Z",
+    "meta": {
+      "take": {
+        "de": 0,
+        "ate": 0,
+        "video": true,
+        "dur": "0:17"
+      }
+    },
+    "adendo": true
+  },
+  {
+    "arquivo": "estudio/pedidos/2026-10-19-dossie-de-recriacao-audiovisual-subway-surfers/arquivos/voz/voz_Dossie-de-recriacao-audiovisua_002916.webm",
+    "nome": "voz_Dossie-de-recriacao-audiovisua_002916.webm",
+    "nota": "voz · fala 2 · 0:01",
+    "destino": "voz",
+    "tamanho": 30543,
+    "data": "2026-10-19T03:29:16.568Z",
+    "meta": {
+      "take": {
+        "de": 1,
+        "ate": 1,
+        "video": false,
+        "dur": "0:01"
+      }
+    },
+    "adendo": true
+  },
+  {
+    "arquivo": "estudio/pedidos/2026-10-19-dossie-de-recriacao-audiovisual-subway-surfers/arquivos/voz/voz_Dossie-de-recriacao-audiovisua_002936.webm",
+    "nome": "voz_Dossie-de-recriacao-audiovisua_002936.webm",
+    "nota": "voz · fala 2 · 0:16",
+    "destino": "voz",
+    "tamanho": 393713,
+    "data": "2026-10-19T03:29:36.502Z",
+    "meta": {
+      "take": {
+        "de": 1,
+        "ate": 1,
+        "video": false,
+        "dur": "0:16"
+      }
+    },
+    "adendo": true
+  },
+  {
+    "arquivo": "estudio/pedidos/2026-10-19-dossie-de-recriacao-audiovisual-subway-surfers/arquivos/voz/voz_Dossie-de-recriacao-audiovisua_002943.webm",
+    "nome": "voz_Dossie-de-recriacao-audiovisua_002943.webm",
+    "nota": "voz · fala 3 · 0:03",
+    "destino": "voz",
+    "tamanho": 81185,
+    "data": "2026-10-19T03:29:43.949Z",
+    "meta": {
+      "take": {
+        "de": 2,
+        "ate": 2,
+        "video": false,
+        "dur": "0:03"
+      }
+    },
+    "adendo": true
+  },
+  {
+    "arquivo": "estudio/pedidos/2026-10-19-dossie-de-recriacao-audiovisual-subway-surfers/arquivos/voz/voz_Dossie-de-recriacao-audiovisua_002956.webm",
+    "nome": "voz_Dossie-de-recriacao-audiovisua_002956.webm",
+    "nota": "voz · fala 3 · 0:04",
+    "destino": "voz",
+    "tamanho": 118797,
+    "data": "2026-10-19T03:29:56.984Z",
+    "meta": {
+      "take": {
+        "de": 2,
+        "ate": 2,
+        "video": false,
+        "dur": "0:04"
+      }
+    },
+    "adendo": true
+  },
+  {
+    "arquivo": "estudio/pedidos/2026-10-19-dossie-de-recriacao-audiovisual-subway-surfers/arquivos/voz/voz_Dossie-de-recriacao-audiovisua_003019.webm",
+    "nome": "voz_Dossie-de-recriacao-audiovisua_003019.webm",
+    "nota": "voz · fala 3 · 0:13",
+    "destino": "voz",
+    "tamanho": 317027,
+    "data": "2026-10-19T03:30:19.968Z",
+    "meta": {
+      "take": {
+        "de": 2,
+        "ate": 2,
+        "video": false,
+        "dur": "0:13"
+      }
+    },
+    "adendo": true
+  },
+  {
+    "arquivo": "estudio/pedidos/2026-10-19-dossie-de-recriacao-audiovisual-subway-surfers/arquivos/voz/voz_Dossie-de-recriacao-audiovisua_003038.webm",
+    "nome": "voz_Dossie-de-recriacao-audiovisua_003038.webm",
+    "nota": "voz · fala 4 · 0:14",
+    "destino": "voz",
+    "tamanho": 340179,
+    "data": "2026-10-19T03:30:38.192Z",
+    "meta": {
+      "take": {
+        "de": 3,
+        "ate": 3,
+        "video": false,
+        "dur": "0:14"
+      }
+    },
+    "adendo": true
+  },
+  {
+    "arquivo": "estudio/pedidos/2026-10-19-dossie-de-recriacao-audiovisual-subway-surfers/arquivos/voz/voz_Dossie-de-recriacao-audiovisua_003101.webm",
+    "nome": "voz_Dossie-de-recriacao-audiovisua_003101.webm",
+    "nota": "voz · fala 5 · 0:19",
+    "destino": "voz",
+    "tamanho": 460277,
+    "data": "2026-10-19T03:31:01.693Z",
+    "meta": {
+      "take": {
+        "de": 4,
+        "ate": 4,
+        "video": false,
+        "dur": "0:19"
+      }
+    },
+    "adendo": true
+  },
+  {
+    "arquivo": "estudio/pedidos/2026-10-19-dossie-de-recriacao-audiovisual-subway-surfers/arquivos/voz/take_Dossie-de-recriacao-audiovisua_003117.webm",
+    "nome": "take_Dossie-de-recriacao-audiovisua_003117.webm",
+    "nota": "vídeo com câmera · fala 6 · 0:07",
+    "destino": "voz",
+    "tamanho": 4899307,
+    "data": "2026-10-19T03:31:17.851Z",
+    "meta": {
+      "take": {
+        "de": 5,
+        "ate": 5,
+        "video": true,
+        "dur": "0:07"
+      }
+    },
+    "adendo": true
+  }
+]

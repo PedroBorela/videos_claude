@@ -1,0 +1,197 @@
+{
+  "versao": 1,
+  "video": "showreel/out/showreel.mp4",
+  "dur": 15,
+  "resumo": "Uma bolinha e a frase “EU FAÇO TUDO SE MOVER” criam o gancho. O filme demonstra formas, curvas, espaço, traços e microanimações em cenas sincronizadas à batida, depois fecha com o nome Pedro Borela e a assinatura “MOTION EM CÓDIGO”.",
+  "cenas": [
+    {
+      "inicio": 0,
+      "fim": 3.75,
+      "titulo": "Gancho tipográfico",
+      "oQueFaz": "Prende a atenção com uma bolinha que cai e revela “EU FAÇO TUDO SE MOVER”; a frase se multiplica em faixas de palavras ligadas a movimento.",
+      "como": "sOpen anima a queda e o quique com bounce, faz as linhas de texto entrarem com outBack e transforma a composição em faixas inclinadas que deslizam. A faixa laranja se expande para cobrir a tela e abrir a cena seguinte.",
+      "efeitos": [
+        "quique e compressão",
+        "tipografia cinética",
+        "faixas em rolagem",
+        "transição por expansão de cor",
+        "desfoque de movimento por subquadros"
+      ],
+      "som": "A entrada das palavras e os impactos são marcados pelas batidas da trilha.",
+      "quadro": 2
+    },
+    {
+      "inicio": 3.75,
+      "fim": 5.63,
+      "titulo": "Forma",
+      "oQueFaz": "Mostra a capacidade de transformar uma forma: círculo, quadrado, triângulo e estrela aparecem sobre uma grade de pontos, acompanhados da palavra “FORMA”.",
+      "como": "sMorph interpola o raio de 240 pontos do contorno em shapePath, com rotação, leve deformação e rastros. Ondas deslocam a grade a cada batida; uma íris circular leva à próxima cena.",
+      "efeitos": [
+        "morfismo de formas",
+        "rastros",
+        "ondas na grade",
+        "íris circular"
+      ],
+      "som": "As mudanças de forma seguem as batidas da trilha.",
+      "quadro": 5
+    },
+    {
+      "inicio": 5.63,
+      "fim": 7.5,
+      "titulo": "Curvas",
+      "oQueFaz": "Explica visualmente o controle do ritmo: a curva de animação muda enquanto uma bolinha percorre o gráfico e a faixa inferior.",
+      "como": "sEase desenha o gráfico e seus controles; cpAt alterna quatro conjuntos de pontos cubic-bezier, e bzY calcula a posição da bolinha. Círculos na faixa mostram espaçamentos sucessivos; um zoom na bolinha faz a passagem.",
+      "efeitos": [
+        "gráfico animado",
+        "curva cubic-bezier",
+        "rastro de posições",
+        "zoom de transição"
+      ],
+      "som": "Cada troca de curva é sincronizada à batida da trilha.",
+      "quadro": 7
+    },
+    {
+      "inicio": 7.5,
+      "fim": 9.38,
+      "titulo": "Espaço",
+      "oQueFaz": "Acelera o reel com uma viagem por um túnel de quadrados, atravessando palavras como “ESPAÇO”, “VELOCIDADE” e “ESCALA”.",
+      "como": "sTunnel projeta quadrados 2D conforme a distância da câmera calculada por zc; escala, rotação e deslocamento do ponto de fuga simulam profundidade. Uma abertura na superfície laranja inicia a viagem.",
+      "efeitos": [
+        "túnel em perspectiva simulada",
+        "paralaxe",
+        "aceleração",
+        "passagem de palavras"
+      ],
+      "som": "A progressão da câmera recebe impulsos nas batidas da trilha.",
+      "quadro": 8
+    },
+    {
+      "inicio": 9.38,
+      "fim": 11.25,
+      "titulo": "Traço",
+      "oQueFaz": "Demonstra desenho procedural: linhas curvas surgem e se sobrepõem enquanto “TRAÇO” passa de contorno a texto preenchido.",
+      "como": "sDraw usa pen para revelar trechos das curvas hg1 e hg2; drawState controla início e fim do traço. A palavra é desenhada com lineDashOffset e preenchida por uma máscara horizontal.",
+      "efeitos": [
+        "traço progressivo",
+        "linhas sobrepostas",
+        "texto em contorno",
+        "revelação por máscara"
+      ],
+      "som": "A rotação dos traços avança em impulsos ligados às batidas.",
+      "quadro": 11
+    },
+    {
+      "inicio": 11.25,
+      "fim": 13.13,
+      "titulo": "Prova em grade",
+      "oQueFaz": "Reúne doze exemplos de microanimação, como quique, carregamento, check, toggle e contador, antes de condensá-los numa bolinha.",
+      "como": "sGrid divide a cena anterior em cartões, vira cada um por escala horizontal, executa as animações da função micro, reorganiza os cartões e os reduz a pontos que convergem para o centro.",
+      "efeitos": [
+        "mosaico de cartões",
+        "virada",
+        "microanimações em loop",
+        "rearranjo",
+        "colapso em pontos"
+      ],
+      "som": "Os microelementos e a convergência acompanham a pulsação da trilha.",
+      "quadro": 12
+    },
+    {
+      "inicio": 13.13,
+      "fim": 15,
+      "titulo": "Assinatura",
+      "oQueFaz": "Fecha com “PEDRO BORELA”, “MOTION EM CÓDIGO” e o endereço @pedroborela.dev, identificando o autor e oferecendo um contato.",
+      "como": "sOutro faz as três linhas subirem com outBack; typeLine digita os textos menores com cursor. A bolinha vinda da grade pousa ao lado da assinatura, quica e desacelera.",
+      "efeitos": [
+        "entrada escalonada de texto",
+        "digitação com cursor",
+        "quique final",
+        "leve deslocamento vertical"
+      ],
+      "som": "A chegada da bolinha e das linhas finais é marcada pela trilha; o fechamento perde intensidade visual até o fim.",
+      "quadro": 14
+    }
+  ],
+  "quadros": [
+    {
+      "t": 0,
+      "arquivo": "showreel/out/estudio/quadros/f00000.jpg",
+      "fonte": "ensaio"
+    },
+    {
+      "t": 1,
+      "arquivo": "showreel/out/estudio/quadros/f00060.jpg",
+      "fonte": "ensaio"
+    },
+    {
+      "t": 2,
+      "arquivo": "showreel/out/estudio/quadros/f00120.jpg",
+      "fonte": "ensaio"
+    },
+    {
+      "t": 3,
+      "arquivo": "showreel/out/estudio/quadros/f00180.jpg",
+      "fonte": "ensaio"
+    },
+    {
+      "t": 4,
+      "arquivo": "showreel/out/estudio/quadros/f00240.jpg",
+      "fonte": "ensaio"
+    },
+    {
+      "t": 5,
+      "arquivo": "showreel/out/estudio/quadros/f00300.jpg",
+      "fonte": "ensaio"
+    },
+    {
+      "t": 6,
+      "arquivo": "showreel/out/estudio/quadros/f00360.jpg",
+      "fonte": "ensaio"
+    },
+    {
+      "t": 7,
+      "arquivo": "showreel/out/estudio/quadros/f00420.jpg",
+      "fonte": "ensaio"
+    },
+    {
+      "t": 8,
+      "arquivo": "showreel/out/estudio/quadros/f00480.jpg",
+      "fonte": "ensaio"
+    },
+    {
+      "t": 9,
+      "arquivo": "showreel/out/estudio/quadros/f00540.jpg",
+      "fonte": "ensaio"
+    },
+    {
+      "t": 10,
+      "arquivo": "showreel/out/estudio/quadros/f00600.jpg",
+      "fonte": "ensaio"
+    },
+    {
+      "t": 11,
+      "arquivo": "showreel/out/estudio/quadros/f00660.jpg",
+      "fonte": "ensaio"
+    },
+    {
+      "t": 12,
+      "arquivo": "showreel/out/estudio/quadros/f00720.jpg",
+      "fonte": "ensaio"
+    },
+    {
+      "t": 13,
+      "arquivo": "showreel/out/estudio/quadros/f00780.jpg",
+      "fonte": "ensaio"
+    },
+    {
+      "t": 14,
+      "arquivo": "showreel/out/estudio/quadros/f00840.jpg",
+      "fonte": "ensaio"
+    }
+  ],
+  "fontes": [
+    "showreel/film.js"
+  ],
+  "geradoEm": "2026-10-21T04:19:30.306Z",
+  "modelo": "gpt-6-sol"
+}

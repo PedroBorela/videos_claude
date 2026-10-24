@@ -1,0 +1,289 @@
+{
+  "plano": {
+    "titulo": "Railway: o incidente, as chaves expostas e o que fazer",
+    "resumo": "Em 21 de outubro de 2026, a Railway divulgou possível acesso indevido a variáveis de ambiente de clientes, incluindo valores descriptografados de algumas contas. O vídeo reconstrói a cronologia, explica o risco para credenciais e orienta a revogá-las nos serviços que as emitiram. Fecha com um convite para acompanhar o @borelacoding.",
+    "idioma": "pt-BR",
+    "duracao": 99,
+    "falas": [
+      {
+        "inicio": 0,
+        "fim": 7,
+        "texto": "A Railway divulgou um incidente de segurança: um terceiro pode ter acessado variáveis de ambiente de clientes, inclusive valores descriptografados de algumas contas."
+      },
+      {
+        "inicio": 7,
+        "fim": 18,
+        "texto": "No dia 21 de outubro, a página de status começou registrando uma falha na plataforma. Dashboard, API e CLI ficaram indisponíveis, e os builds foram pausados em todas as regiões."
+      },
+      {
+        "inicio": 18,
+        "fim": 29,
+        "texto": "Durante horas, as atualizações falavam da indisponibilidade, sem explicar o risco às credenciais. O fundador do Postiz relatou que suspendeu o aplicativo após receber alertas sobre chaves comprometidas."
+      },
+      {
+        "inicio": 29,
+        "fim": 43,
+        "texto": "Depois, a Railway publicou o aviso de segurança. Segundo a empresa, o acesso pode ter atingido o sistema que guarda variáveis de ambiente. Ela ainda investigava quais contas foram afetadas e recomendou que todos trocassem suas credenciais."
+      },
+      {
+        "inicio": 43,
+        "fim": 56,
+        "texto": "Essas variáveis podem guardar chaves de API, senhas de banco e credenciais de registros privados. Criptografia em repouso não elimina o risco quando o serviço precisa usar o valor descriptografado."
+      },
+      {
+        "inicio": 56,
+        "fim": 66,
+        "texto": "Havia um impasse: a Railway pediu a troca das chaves enquanto os deploys estavam pausados. Essa parte já mudou: segundo a página de status, builds e deploys voltaram para todos os planos."
+      },
+      {
+        "inicio": 66,
+        "fim": 79,
+        "texto": "A Railway acredita que o caso faça parte de uma campanha contra plataformas para atingir provedores de inteligência artificial. A Fireworks também confirmou, em outubro, acesso indevido a variáveis de alguns clientes. O OpenCode comunicou outro incidente envolvendo usuários do Console."
+      },
+      {
+        "inicio": 79,
+        "fim": 94,
+        "texto": "Se você usa Railway, revogue as chaves no serviço que as emitiu, gere novas credenciais, atualize as variáveis e faça um novo deploy. Confira os registros de uso e configure limites de gasto onde o provedor oferecer essa opção."
+      },
+      {
+        "inicio": 94,
+        "fim": 99,
+        "texto": "Acompanhe o @borelacoding para mais notícias de tecnologia."
+      }
+    ],
+    "cenas": [
+      {
+        "inicio": 0,
+        "fim": 7,
+        "titulo": "Alerta",
+        "fala": "A Railway divulgou um incidente de segurança: um terceiro pode ter acessado variáveis de ambiente de clientes, inclusive valores descriptografados de algumas contas.",
+        "naTela": "Em 9:16, manchete 'RAILWAY: INCIDENTE DE SEGURANÇA' entra em dois cortes. Um cartão 'variáveis de ambiente' se abre e revela valores mascarados; alguns perdem a máscara. Rodapé: 'Segundo a Railway · 21/10/2026'.",
+        "efeitos": [
+          "swiss-grid",
+          "hud-holograma",
+          "legendas-voz"
+        ],
+        "assets": [
+          {
+            "descricao": "Manchete, cartões e variáveis fictícias desenhados em código",
+            "acao": "criar"
+          }
+        ],
+        "transicao": "Corte seco para a linha do tempo."
+      },
+      {
+        "inicio": 7,
+        "fim": 18,
+        "titulo": "A plataforma para",
+        "fala": "No dia 21 de outubro, a página de status começou registrando uma falha na plataforma. Dashboard, API e CLI ficaram indisponíveis, e os builds foram pausados em todas as regiões.",
+        "naTela": "Linha do tempo de 21 de outubro avança da primeira ocorrência até os serviços indisponíveis. Os rótulos 'dashboard', 'API', 'CLI' e 'builds' passam de ativos a indisponíveis, um por vez. Exibir 'Fonte: status.railway.com'.",
+        "efeitos": [
+          "hud-holograma",
+          "checklist",
+          "legendas-voz"
+        ],
+        "assets": [
+          {
+            "descricao": "Linha do tempo e indicadores dos serviços",
+            "acao": "criar"
+          },
+          {
+            "descricao": "Trecho público da cronologia na página de status da Railway, com data e URL visíveis",
+            "acao": "capturar"
+          }
+        ],
+        "transicao": "A linha do tempo continua, com redução da trilha."
+      },
+      {
+        "inicio": 18,
+        "fim": 29,
+        "titulo": "O alerta de um cliente",
+        "fala": "Durante horas, as atualizações falavam da indisponibilidade, sem explicar o risco às credenciais. O fundador do Postiz relatou que suspendeu o aplicativo após receber alertas sobre chaves comprometidas.",
+        "naTela": "Atualizações resumidas da página de status passam verticalmente. Surge um cartão de texto atribuído ao fundador do Postiz, identificado como relato dele, sem simular postagem original. Nenhuma chave ou mensagem privada aparece.",
+        "efeitos": [
+          "swiss-grid",
+          "transicoes-v1",
+          "legendas-voz"
+        ],
+        "assets": [
+          {
+            "descricao": "Cartão tipográfico com o relato atribuído ao fundador do Postiz",
+            "acao": "criar"
+          }
+        ],
+        "transicao": "O cartão desliza para revelar o comunicado oficial."
+      },
+      {
+        "inicio": 29,
+        "fim": 43,
+        "titulo": "O comunicado",
+        "fala": "Depois, a Railway publicou o aviso de segurança. Segundo a empresa, o acesso pode ter atingido o sistema que guarda variáveis de ambiente. Ela ainda investigava quais contas foram afetadas e recomendou que todos trocassem suas credenciais.",
+        "naTela": "Captura do aviso oficial entra em perspectiva leve. Destaques animados isolam 'may have accessed', 'decrypted contents' e a recomendação de troca. Rodapé: 'blog.railway.com/p/security-disclosure-wednesday-october-21st'.",
+        "efeitos": [
+          "captura-sites",
+          "hud-holograma",
+          "legendas-voz"
+        ],
+        "assets": [
+          {
+            "descricao": "Comunicado público da Railway sobre o incidente",
+            "acao": "capturar"
+          }
+        ],
+        "transicao": "A captura se transforma em um diagrama de armazenamento."
+      },
+      {
+        "inicio": 43,
+        "fim": 56,
+        "titulo": "Por que as credenciais importam",
+        "fala": "Essas variáveis podem guardar chaves de API, senhas de banco e credenciais de registros privados. Criptografia em repouso não elimina o risco quando o serviço precisa usar o valor descriptografado.",
+        "naTela": "Diagrama isométrico: cofre de variáveis, aplicação e provedores externos. Linhas animadas mostram a credencial chegando à aplicação. Todos os exemplos têm valores fictícios e mascarados.",
+        "efeitos": [
+          "iso-engine",
+          "hairline",
+          "legendas-voz"
+        ],
+        "assets": [
+          {
+            "descricao": "Diagrama de cofre, aplicação e provedores, com credenciais fictícias",
+            "acao": "criar"
+          }
+        ],
+        "transicao": "O diagrama recolhe para um painel de status."
+      },
+      {
+        "inicio": 56,
+        "fim": 66,
+        "titulo": "Status atualizado",
+        "fala": "Havia um impasse: a Railway pediu a troca das chaves enquanto os deploys estavam pausados. Essa parte já mudou: segundo a página de status, builds e deploys voltaram para todos os planos.",
+        "naTela": "Comparação com datas: '21/10 · deploys pausados' muda para '23/10 · builds e deploys disponíveis'. Manter a data da consulta na tela para que o estado operacional não pareça permanente.",
+        "efeitos": [
+          "swiss-grid",
+          "checklist",
+          "legendas-voz"
+        ],
+        "assets": [
+          {
+            "descricao": "Atualização pública da página de status da Railway informando a retomada dos builds e deploys",
+            "acao": "capturar"
+          }
+        ],
+        "transicao": "Corte para três cartões cronológicos."
+      },
+      {
+        "inicio": 66,
+        "fim": 79,
+        "titulo": "Outros incidentes",
+        "fala": "A Railway acredita que o caso faça parte de uma campanha contra plataformas para atingir provedores de inteligência artificial. A Fireworks também confirmou, em outubro, acesso indevido a variáveis de alguns clientes. O OpenCode comunicou outro incidente envolvendo usuários do Console.",
+        "naTela": "Três cartões datados surgem em sequência: 'Fireworks · 6/10', 'OpenCode · 16/10' e 'Railway · 21/10'. Uma linha pontilhada acompanha a hipótese atribuída à Railway, sem afirmar ligação comprovada entre os incidentes.",
+        "efeitos": [
+          "swiss-grid",
+          "hairline",
+          "legendas-voz"
+        ],
+        "assets": [
+          {
+            "descricao": "Cartões cronológicos e linha pontilhada",
+            "acao": "criar"
+          },
+          {
+            "descricao": "Boletim público da Fireworks AI sobre o incidente de outubro",
+            "acao": "capturar"
+          }
+        ],
+        "transicao": "Os cartões se alinham em uma lista de ações."
+      },
+      {
+        "inicio": 79,
+        "fim": 94,
+        "titulo": "O que fazer",
+        "fala": "Se você usa Railway, revogue as chaves no serviço que as emitiu, gere novas credenciais, atualize as variáveis e faça um novo deploy. Confira os registros de uso e configure limites de gasto onde o provedor oferecer essa opção.",
+        "naTela": "Checklist marca, no ritmo da voz: 'revogar no provedor', 'gerar nova chave', 'atualizar na Railway', 'fazer deploy', 'revisar uso'. Aviso pequeno: 'Excluir uma variável não revoga a chave no provedor'.",
+        "efeitos": [
+          "checklist",
+          "legendas-voz"
+        ],
+        "assets": [
+          {
+            "descricao": "Checklist e ícones genéricos desenhados em código",
+            "acao": "criar"
+          }
+        ],
+        "transicao": "A lista se fecha e dá lugar ao cartão final."
+      },
+      {
+        "inicio": 94,
+        "fim": 99,
+        "titulo": "Encerramento",
+        "fala": "Acompanhe o @borelacoding para mais notícias de tecnologia.",
+        "naTela": "Cartão simples com '@borelacoding' e 'Fontes: Railway Status, Railway Blog, Fireworks AI'. Entrada suave, sem sugerir que quickfinesse.dev pertence ao Pedro.",
+        "efeitos": [
+          "swiss-grid",
+          "legendas-voz"
+        ],
+        "assets": [
+          {
+            "descricao": "Cartão final de texto e fontes",
+            "acao": "criar"
+          }
+        ],
+        "transicao": "Fade-out."
+      }
+    ],
+    "precisa": [
+      {
+        "item": "Gravar a narração",
+        "quem": "voce",
+        "tipo": "gravar",
+        "detalhe": "Gravar as falas em PT-BR, separadas por blocos; a duração final será ajustada à voz."
+      },
+      {
+        "item": "Confirmar a versão mais recente do incidente antes de publicar",
+        "quem": "claude",
+        "tipo": "verificar",
+        "detalhe": "Reconsultar https://status.railway.com/ e https://blog.railway.com/p/security-disclosure-wednesday-october-21st, pois a investigação e o status podem mudar."
+      },
+      {
+        "item": "Conferir a atribuição do relato do Postiz e o comunicado do OpenCode",
+        "quem": "claude",
+        "tipo": "verificar",
+        "detalhe": "Usar fonte primária para qualquer citação, número ou captura dessas empresas; retirar detalhes sem confirmação."
+      },
+      {
+        "item": "Capturar as fontes públicas",
+        "quem": "claude",
+        "tipo": "capturar",
+        "detalhe": "Capturar apenas trechos necessários do status e dos comunicados, preservando título, data e origem."
+      },
+      {
+        "item": "Criar a composição vertical",
+        "quem": "claude",
+        "tipo": "criar",
+        "detalhe": "1080 × 1920, cenas em código, legendas sincronizadas à voz, trilha ambiente sintetizada e revisão da folha de contato."
+      }
+    ],
+    "riscos": [
+      "O roteiro original dizia que os builds 'ainda estão pausados'. A página oficial de status já informa retomada de builds e deploys para todos os planos; verificar novamente antes da publicação: https://status.railway.com/.",
+      "A Railway usa linguagem provisória: um terceiro 'pode ter' acessado variáveis, e a investigação do alcance continua. Não apresentar todas as contas como comprometidas: https://blog.railway.com/p/security-disclosure-wednesday-october-21st.",
+      "A ligação entre os incidentes é uma hipótese declarada pela Railway, não uma conclusão independente. A Fireworks confirmou seu próprio incidente: https://fireworks.ai/security/bulletins/october-2026-security-incident.",
+      "O valor de US$ 1.700, o número de dois milhões de desenvolvedores e os relatos individuais de uso indevido foram retirados da fala por falta de confirmação suficiente para este roteiro.",
+      "Postiz, Railway, Fireworks, OpenCode, Anthropic e Stripe são marcas de terceiros. Usar nomes apenas para identificação editorial; capturas e declarações de pessoas exigem atribuição e revisão antes de publicar.",
+      "quickfinesse.dev aparece no texto de origem e não foi tratado como site do Pedro. O CTA foi adaptado para @borelacoding."
+    ],
+    "perguntas": [],
+    "estilo": "dark-keynote",
+    "trilha": "ambiente",
+    "sfx": [
+      "notification",
+      "data_loading",
+      "snap_click",
+      "static_power_off",
+      "logo_sting"
+    ]
+  },
+  "nome": "texto colado",
+  "criadoEm": "2026-10-23T04:09:42.357Z",
+  "modelo": "gpt-6-sol",
+  "segundos": 73,
+  "custo": null
+}

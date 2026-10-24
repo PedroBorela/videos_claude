@@ -1,0 +1,29 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="flori.css"></head><body>
+<div class="nav"><div class="logo">✿</div><b>Painel da Florista</b><span>Produção</span></div>
+<main><h1>Pedido #0142</h1>
+<div class="card" style="display:grid;place-items:center;padding:22px"><canvas id="qr" width="220" height="220"></canvas><div style="margin-top:10px;font-size:14px" id="scan"></div></div>
+<div class="card"><div class="row"><b style="color:var(--fe-ink)">Buquê Girassol e Rosas</b><span class="badge" id="badge"></span></div>
+  <div style="font-size:14px;margin-top:8px">Entrega 24/10 — 14h · Cartão: “Feliz aniversário, mãe!”</div></div>
+<div class="btn" id="btn"></div></main>
+<script type="module">
+import { loop, k, $ } from './anim.js';
+const c = $('qr').getContext('2d');
+// QR ilustrativo: padrão semeado com os 3 quadrados-guia, não codifica nada.
+let a = 142; const rnd = () => { a = (a * 1103515245 + 12345) & 0x7fffffff; return a / 0x7fffffff; };
+const cells = Array.from({ length: 625 }, rnd);
+const finder = (x, y) => { for (const [fx, fy] of [[0, 0], [18, 0], [0, 18]]) if (x >= fx && x < fx + 7 && y >= fy && y < fy + 7) { const dx = Math.min(x - fx, fx + 6 - x), dy = Math.min(y - fy, fy + 6 - y); return Math.min(dx, dy) !== 1 ? 1 : 0; } return -1; };
+loop((t) => {
+  c.fillStyle = '#fff'; c.fillRect(0, 0, 220, 220); c.fillStyle = '#14532D';
+  for (let i = 0; i < 625; i++) { const x = i % 25, y = (i / 25) | 0, f = finder(x, y); if (f === 1 || (f === -1 && cells[i] > 0.52)) c.fillRect(10 + x * 8, 10 + y * 8, 8, 8); }
+  if (t < 1.0) { c.fillStyle = 'rgba(21,128,61,.55)'; c.fillRect(6, 10 + ((Math.sin(t * 5) + 1) / 2) * 200, 208, 3); }
+  const ok = t >= 1.0; $('scan').textContent = ok ? '✓ Pedido lido' : 'Aponte para o QR do pedido'; $('scan').style.color = ok ? '#15803D' : '';
+  const prep = t >= 1.9, pronto = t >= 3.0, b = $('badge');
+  b.textContent = pronto ? 'Pronto' : prep ? 'Em preparo' : 'Pendente';
+  b.style.background = pronto ? 'var(--pronto-bg)' : prep ? 'var(--prep-bg)' : 'var(--g100)';
+  b.style.color = pronto ? 'var(--pronto-fg)' : prep ? 'var(--prep-fg)' : 'var(--g700)';
+  $('btn').textContent = prep ? 'Pedido Pronto' : 'Iniciar Preparo';
+  const press = (k(t, 1.6, 1.75) - k(t, 1.75, 1.9)) + (k(t, 2.7, 2.85) - k(t, 2.85, 3.0));
+  $('btn').style.transform = `scale(${1 - 0.05 * press})`; $('btn').style.opacity = pronto ? 0.55 : 1;
+});
+</script></body></html>

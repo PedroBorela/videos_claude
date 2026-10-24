@@ -1,0 +1,403 @@
+// Estúdio: servidor local do visualizador. `node estudio/server.mjs` → http://127.0.0.1:4321
+// Sem dependências. Serve a interface (public/), o catálogo (/api/catalogo), os arquivos do videos_claude (/f/…)
+// com Range para vídeo, e grava edições de status/agenda em meta.json.
+import http from 'node:http';
+import fs from 'node:fs';
+import path from 'node:path';
+import { spawn } from 'node:child_process';
+import { scan, readMeta, META_FILE, ROOT, OPUSCAR } from './scan.mjs';
+import { analisar, jobIA } from './ia.mjs';
+import * as Ensaio from './ensaio.mjs';
+import * as Rot from './roteiros.mjs';
+import * as An from './analytics.mjs';
+import * as Meta from './meta.mjs';
+import * as Ref from './apify.mjs';
+import * as Cenas from './cenas.mjs';
+import * as Codex from './codex.mjs';
+import * as Video from './videoia.mjs';
+import * as Recriar from './recriar.mjs';
+import * as Assistente from './assistente.mjs';
+import { jobClaude } from './claude.mjs';
+import { buscar, baixar, config, salvarConfig } from './banco.mjs';
+import { paraLixeira, restaurar, excluirDeVez, listarLixeira } from './lixeira.mjs';
+import { receberArquivo, listarArquivos, listarFrames, beatsDe, lerEdicao, salvarEdicao, exportarNotas, lerEdicaoImg, salvarEdicaoImg, salvarImagemEditada, exportar, job, criarPedido, extrairTexto } from './oficina.mjs';
+
+const PORT = Number(process.env.PORT) || 4321;
+// ESTUDIO_DADOS (testes): pasta-base alternativa para roteiros/ e analytics/
+const DADOS = process.env.ESTUDIO_DADOS || null;
+const DIR_ROT = DADOS ? path.join(DADOS, 'roteiros') : undefined;
+const DIR_AN = DADOS ? path.join(DADOS, 'analytics') : undefined;
+const META = { arquivo: process.env.ESTUDIO_META || undefined };
+const REF = { arquivo: process.env.ESTUDIO_APIFY || undefined, dir: DADOS ? path.join(DADOS, 'referencias') : undefined };
+const jobsRef = new Map();
+// busca no Apify em segundo plano (um ator leva de 20 s a 2 min)
+// referências separadas por projeto = ambiente do Estúdio: referencias/<ambiente>/{perfis,hashtags,comentarios,analises,…}
+const REF_RAIZ = REF.dir || path.join(import.meta.dirname, 'referencias');
+const ambientesRef = () => Object.keys(readMeta().ambientes || {}).filter((k) => k !== 'kit');
+function refDir(amb) {
+  const ok = ambientesRef();
+  return path.join(REF_RAIZ, ok.includes(amb) ? amb : ok.includes('pedroborela') ? 'pedroborela' : ok[0] || 'geral');
+}
+function projetosRef() {
+  const meta = readMeta();
+  return ambientesRef().map((id) => {
+    const d = path.join(REF_RAIZ, id), l = Ref.listarReferencias(d);
+    return { id, nome: meta.ambientes[id]?.nome || id, cor: meta.ambientes[id]?.cor || '', perfis: l.perfis.length, hashtags: l.hashtags.length, analises: Ref.listarAnalisesRef(d).length };
+  });
+}
+function buscarRef(b, dirRef) {
+  const tipo = b.tipo === 'perfil' ? 'perfil' : 'hashtag';
+  const nome = tipo === 'perfil' ? Ref.nomePerfil(b.nome) : Ref.nomeTag(b.nome);
+  if (!Ref.status(REF).conectado) throw new Error('Apify não conectado: cole a chave em Referências primeiro (inválido)');
+  const limite = Math.min(100, Math.max(5, Number(b.limite) || (tipo === 'perfil' ? 20 : 30)));
+  const carrosseis = b.formato === 'carrosseis';
+  const j = { id: Date.now().toString(36) + Math.random().toString(36).slice(2, 5), estado: 'rodando', tipo, nome, formato: carrosseis ? 'carrosseis' : 'reels', inicio: Date.now() };
+  jobsRef.set(j.id, j);
+  (carrosseis ? (n, o) => Ref.buscarCarrosseis(tipo, n, o) : tipo === 'perfil' ? Ref.buscarPerfil : Ref.buscarHashtag)(nome, { ...REF, dir: dirRef, limite, forcar: !!b.forcar })
+    .then(async (r) => { Object.assign(j, { estado: 'pronto', doCache: !!r.doCache, reels: r.reels.length, carrosseis: r.carrosseis?.length || 0, custoEstimado: carrosseis ? r.custoCarrosseis : r.custoEstimado, segundos: Math.round((Date.now() - j.inicio) / 1000) }); if (!r.doCache) await Ref.atualizarUso(REF).catch(() => {}); })
+    .catch((e) => Object.assign(j, { estado: 'erro', erro: e.message }));
+  return j;
+}
+const jobsMeta = new Map();
+// sincroniza em segundo plano, com progresso (cada post são 1 a 8 pedidos à API)
+function sincronizarMeta() {
+  if (!Meta.status(META).conectado) throw new Error('Instagram não conectado: conecte a conta (inválido)');
+  const corrente = [...jobsMeta.values()].find((j) => j.estado === 'rodando');
+  if (corrente) return corrente;
+  const j = { id: Date.now().toString(36), estado: 'rodando', feitos: 0, total: 0, inicio: Date.now() };
+  jobsMeta.set(j.id, j);
+  Meta.sincronizar({ ...META, dir: DIR_AN, progresso: (f, t) => { j.feitos = f; j.total = t; } })
+    .then((r) => Object.assign(j, { estado: 'pronto', ...r, segundos: Math.round((Date.now() - j.inicio) / 1000) }))
+    .catch((e) => Object.assign(j, { estado: 'erro', erro: e.message }));
+  return j;
+}
+async function bruto(req, limite) {
+  const partes = []; let n = 0;
+  for await (const c of req) { n += c.length; if (n > limite) throw new Error('arquivo grande demais (inválido)'); partes.push(c); }
+  return Buffer.concat(partes);
+}
+// o que a análise sabe da peça do Estúdio ligada a um post
+function pecaInfo(rel) {
+  const pc = scan().pecas.find((x) => x.pasta === rel || x.id === rel);
+  if (!pc) return null;
+  let roteiro = '';
+  try { roteiro = fs.readFileSync(path.join(ROOT, pc.pasta, 'ROTEIRO.md'), 'utf8').slice(0, 600); } catch { /* sem roteiro */ }
+  return { titulo: pc.titulo, tipo: pc.tipo, dur: pc.dur || null, roteiro };
+}
+// erros de validação e de skills ausentes viram 400/503 em vez de 500
+const ERRO_400 = /inválid|não existe|diga o assunto|precisa de pelo menos|imagem|vazio|cole o link|escreva o tema|não conectado|não é um vídeo|não devolveu/;
+function falhou(res, e) {
+  const m = String(e.message || e);
+  if (/skills de Instagram não encontradas/.test(m)) return json(res, 503, { erro: m });
+  if (ERRO_400.test(m)) return json(res, 400, { erro: m });
+  console.error(e); return json(res, 500, { erro: m });
+}
+const PUBLIC = path.join(import.meta.dirname, 'public');
+const EDITAVEIS = ['status', 'agendado', 'publicado', 'link', 'notas', 'titulo', 'marca', 'tipo', 'serie', 'ambiente'];
+const MIME = {
+  html: 'text/html; charset=utf-8', js: 'text/javascript; charset=utf-8', css: 'text/css; charset=utf-8',
+  json: 'application/json; charset=utf-8', md: 'text/plain; charset=utf-8', srt: 'text/plain; charset=utf-8', txt: 'text/plain; charset=utf-8',
+  mp4: 'video/mp4', mov: 'video/quicktime', webm: 'video/webm',
+  png: 'image/png', jpg: 'image/jpeg', jpeg: 'image/jpeg', webp: 'image/webp', gif: 'image/gif', svg: 'image/svg+xml',
+  wav: 'audio/wav', mp3: 'audio/mpeg', ogg: 'audio/ogg', m4a: 'audio/mp4', flac: 'audio/flac',
+  pdf: 'application/pdf', woff: 'font/woff', woff2: 'font/woff2', ttf: 'font/ttf', otf: 'font/otf',
+};
+
+// "@opuscar/…" aponta para a biblioteca lemo-opuscar; o resto é relativo ao videos_claude.
+function resolver(rel) {
+  const [base, sub] = rel.startsWith('@opuscar/') ? [OPUSCAR, rel.slice(9)] : [ROOT, rel];
+  const abs = path.resolve(base, sub);
+  return abs === base || abs.startsWith(base + path.sep) ? abs : null;
+}
+
+function enviarArquivo(req, res, abs) {
+  let st;
+  try { st = fs.statSync(abs); } catch { res.writeHead(404).end('não encontrado'); return; }
+  if (!st.isFile()) { res.writeHead(404).end('não é arquivo'); return; }
+  const type = MIME[path.extname(abs).slice(1).toLowerCase()] || 'application/octet-stream';
+  const range = req.headers.range && /bytes=(\d*)-(\d*)/.exec(req.headers.range);
+  if (range) {
+    const start = range[1] ? Number(range[1]) : st.size - Number(range[2]);
+    const end = range[1] && range[2] ? Math.min(Number(range[2]), st.size - 1) : st.size - 1;
+    if (start >= st.size || start > end) { res.writeHead(416, { 'Content-Range': `bytes */${st.size}` }).end(); return; }
+    res.writeHead(206, { 'Content-Type': type, 'Accept-Ranges': 'bytes', 'Content-Range': `bytes ${start}-${end}/${st.size}`, 'Content-Length': end - start + 1, 'Cache-Control': 'no-cache' });
+    fs.createReadStream(abs, { start, end }).pipe(res);
+    return;
+  }
+  res.writeHead(200, { 'Content-Type': type, 'Accept-Ranges': 'bytes', 'Content-Length': st.size, 'Cache-Control': 'no-cache' });
+  if (req.method === 'HEAD') { res.end(); return; }
+  fs.createReadStream(abs).pipe(res);
+}
+
+function json(res, code, obj) {
+  res.writeHead(code, { 'Content-Type': MIME.json, 'Cache-Control': 'no-store' });
+  res.end(JSON.stringify(obj));
+}
+
+function corpo(req, limite = 1e6) {
+  return new Promise((ok, err) => {
+    // junta os bytes e decodifica uma vez só (decodificar pedaço a pedaço corrompe acentos cortados no meio)
+    const partes = []; let n = 0, estourou = false;
+    req.on('data', (c) => { n += c.length; if (n > limite) { estourou = true; req.pause(); return err(new Error('pedido grande demais (inválido)')); } partes.push(c); });
+    req.on('end', () => { if (estourou) return; try { ok(JSON.parse(Buffer.concat(partes).toString('utf8') || '{}')); } catch (e) { err(e); } });
+  });
+}
+
+const server = http.createServer(async (req, res) => {
+  const url = new URL(req.url, 'http://x');
+  const p = decodeURIComponent(url.pathname);
+  try {
+    if (p === '/api/catalogo') return json(res, 200, scan());
+
+    if (p.startsWith('/api/peca/') && req.method === 'PUT') {
+      const id = p.slice('/api/peca/'.length);
+      const body = await corpo(req);
+      const meta = readMeta();
+      const item = meta.pecas[id] || (meta.pecas[id] = {});
+      for (const k of EDITAVEIS) if (k in body) {
+        const v = typeof body[k] === 'string' ? body[k].trim() : body[k];
+        if (v === '' || v == null) delete item[k]; else item[k] = v;
+      }
+      fs.writeFileSync(META_FILE, JSON.stringify(meta, null, 2) + '\n');
+      return json(res, 200, { ok: true, item });
+    }
+
+    if (p === '/api/upload' && req.method === 'POST') return json(res, 200, await receberArquivo(req, url));
+    if (p === '/api/arquivos') return json(res, 200, listarArquivos(url.searchParams));
+    if (p === '/api/pedido-info') { const slug = url.searchParams.get('pedido') || ''; if (!/^[a-z0-9][a-z0-9_-]*$/.test(slug)) return json(res, 400, { erro: 'pedido inválido' }); const f2 = path.join(import.meta.dirname, 'pedidos', slug, 'pedido.json'); return json(res, fs.existsSync(f2) ? 200 : 404, fs.existsSync(f2) ? { slug, ...JSON.parse(fs.readFileSync(f2, 'utf8')) } : { erro: 'não existe' }); }
+    if (p === '/api/lista') return json(res, 200, listarFrames(url.searchParams.get('dir')));
+    if (p === '/api/beats') return json(res, 200, beatsDe(url.searchParams.get('projeto'), Number(url.searchParams.get('dur')) || 180));
+    if (p === '/api/edicao' && req.method === 'GET') return json(res, 200, lerEdicao(url.searchParams.get('video')));
+    // ensaio ao vivo + render por trechos
+    if (p === '/api/ensaio' && req.method === 'GET') {
+      const q = url.searchParams, projeto = q.get('projeto'), dica = { fps: q.get('fps'), dur: q.get('dur') };
+      return json(res, 200, { ...Ensaio.estado(projeto, dica), porta: await Ensaio.hospedar(projeto) });
+    }
+    if (p === '/api/ensaio/config' && req.method === 'PUT') { const b = await corpo(req); return json(res, 200, Ensaio.salvarConfig(b.projeto, b.config || {})); }
+    if (p === '/api/ensaio/render' && req.method === 'POST') { const b = await corpo(req); return json(res, 200, Ensaio.iniciar(b.projeto, b)); }
+    if (p.startsWith('/api/ensaio/job/')) { const j = Ensaio.job(p.slice(16)); return json(res, 200, j ? { ...j, proc: undefined } : { estado: 'sumiu' }); }
+    if (p.startsWith('/api/ensaio/cancelar/')) { const j = Ensaio.cancelar(p.slice(21)); return json(res, 200, { ok: !!j }); }
+    if (p === '/api/notas' && req.method === 'POST') { const b = await corpo(req, 5e6); return json(res, 200, exportarNotas(b.video, b.edicao, +b.dur || 0)); }
+    if (p === '/api/edicao' && req.method === 'PUT') {
+      const b = await corpo(req);
+      return json(res, 200, { ok: true, arquivo: salvarEdicao(b.video, b.edicao) });
+    }
+    if (p === '/api/edicao-img' && req.method === 'GET') return json(res, 200, lerEdicaoImg(url.searchParams.get('imagem')));
+    if (p === '/api/edicao-img' && req.method === 'PUT') { const b = await corpo(req); return json(res, 200, { ok: true, arquivo: salvarEdicaoImg(b.imagem, b.edicao) }); }
+    if (p === '/api/salvar-imagem' && req.method === 'POST') return json(res, 200, salvarImagemEditada(await corpo(req, 120e6)));
+    if (p === '/api/exportar' && req.method === 'POST') return json(res, 200, exportar(await corpo(req, 200e6)));
+    if (p.startsWith('/api/job/')) return json(res, 200, job(p.slice(9)) || { estado: 'sumiu' });
+    if (p === '/api/lixeira' && req.method === 'GET') return json(res, 200, listarLixeira());
+    if (p === '/api/lixeira' && req.method === 'POST') return json(res, 200, await paraLixeira((await corpo(req)).caminho));
+    if (p === '/api/restaurar' && req.method === 'POST') return json(res, 200, await restaurar((await corpo(req)).id));
+    if (p === '/api/excluir-de-vez' && req.method === 'POST') return json(res, 200, excluirDeVez((await corpo(req)).id));
+    if (p === '/api/buscar' && req.method === 'POST') return json(res, 200, await buscar(await corpo(req)));
+    if (p === '/api/baixar' && req.method === 'POST') return json(res, 200, await baixar(await corpo(req)));
+    if (p === '/api/config' && req.method === 'GET') return json(res, 200, config());
+    if (p === '/api/config' && req.method === 'PUT') return json(res, 200, salvarConfig(await corpo(req)));
+    if (p === '/api/analisar' && req.method === 'POST') return json(res, 200, analisar(await corpo(req, 5e6)));
+    if (p.startsWith('/api/analise/')) return json(res, 200, jobIA(p.slice(13)) || { estado: 'sumiu' });
+    if (p === '/api/extrair-texto' && req.method === 'POST') {
+      const partes = []; for await (const c of req) partes.push(c);
+      return json(res, 200, { texto: extrairTexto(url.searchParams.get('nome'), Buffer.concat(partes)) });
+    }
+    if (p === '/api/pedido' && req.method === 'POST') return json(res, 200, criarPedido(await corpo(req)));
+
+    // ── Criar roteiro ──
+    if (p === '/api/roteiros' || p.startsWith('/api/roteiros/') || p === '/api/roteiros-semana' || p.startsWith('/api/ia-job/')) {
+      try {
+        if (p.startsWith('/api/ia-job/')) { const j = jobClaude(p.slice(12)); return json(res, 200, j || { estado: 'sumiu' }); }
+        if (p === '/api/roteiros' && req.method === 'GET') return json(res, 200, Rot.listarRoteiros(DIR_ROT));
+        if (p === '/api/roteiros' && req.method === 'POST') return json(res, 200, Rot.novoRoteiro(await corpo(req, 2e6), DIR_ROT));
+        if (p === '/api/roteiros-semana' && req.method === 'POST') { const b = await corpo(req); return json(res, 200, Rot.planejarSemana(b, { modelo: b.modelo, dir: DIR_ROT })); }
+        const [id, acao, ...resto] = p.slice('/api/roteiros/'.length).split('/');
+        if (!id || resto.length || (acao && acao !== 'etapa')) return json(res, 400, { erro: 'roteiro inválido' });
+        if (!acao && req.method === 'GET') return json(res, 200, Rot.lerRoteiro(id, DIR_ROT));
+        if (!acao && req.method === 'PUT') { const b = await corpo(req, 2e6); return json(res, 200, Rot.salvarRoteiro({ ...Rot.lerRoteiro(id, DIR_ROT), ...b, id }, DIR_ROT)); }
+        if (acao === 'etapa' && req.method === 'POST') { const b = await corpo(req, 2e6); return json(res, 200, Rot.rodarEtapa(id, b.etapa, { pedido: b.pedido, alvo: b.alvo }, { modelo: b.modelo, dir: DIR_ROT, dirRef: REF_RAIZ })); }
+        return json(res, 404, { erro: 'rota de roteiro desconhecida' });
+      } catch (e) { return falhou(res, e); }
+    }
+
+    // ── Assistente flutuante: responde em qualquer tela com o contexto dela ──
+    if (p === '/api/assistente' && req.method === 'POST') {
+      try { const b = await corpo(req, 1e6); return json(res, 200, Assistente.responder({ mensagens: b.mensagens, contexto: b.contexto, modelo: b.modelo })); } catch (e) { return falhou(res, e); }
+    }
+
+    // ── Analisar vídeo (ChatGPT): transcrição, cena por cena, ganchos, ritmo, transpor para um vídeo do Pedro ──
+    if (p === '/api/videoia' || p.startsWith('/api/videoia/')) {
+      try {
+        // só a lista das análises (o painel de referências do roteiro não precisa do resto)
+        if (p === '/api/videoia' && req.method === 'GET' && url.searchParams.get('so') === 'analises') return json(res, 200, Video.listarAnalisesVideo(undefined, { refRaiz: REF_RAIZ }));
+        if (p === '/api/videoia' && req.method === 'GET') {
+          const meus = An.listarPosts().filter((x) => x.mediaId && x.formato === 'reel').slice(0, 30).map((x) => ({ mediaId: x.mediaId, url: x.url, data: x.data, legenda: String(x.legenda || '').split(String.fromCharCode(10))[0].slice(0, 90), views: x.metricas?.visualizacoes ?? null }));
+          return json(res, 200, { analises: Video.listarAnalisesVideo(undefined, { refRaiz: REF_RAIZ }), banco: Video.bancoGanchos(undefined, REF_RAIZ), refs: Video.reelsDasReferencias(undefined, refDir(url.searchParams.get('amb'))), carrosseis: Video.carrosseisDasReferencias(undefined, refDir(url.searchParams.get('amb'))), roteiros: Rot.listarRoteiros(), meus, apify: Ref.status().conectado, codex: Codex.status() });
+        }
+        if (p === '/api/videoia' && req.method === 'POST') { const b = await corpo(req); if (b.formato === 'carrossel') return json(res, 200, Video.analisarCarrossel({ url: b.url, modelo: b.modelo, projeto: path.basename(refDir(b.amb)), refDir: refDir(b.amb) })); return json(res, 200, Video.analisarVideo({ url: b.url, mediaId: b.mediaId, arquivo: b.arquivo, modelo: b.modelo, whisper: b.whisper, projeto: path.basename(refDir(b.amb)) })); }
+        if (p.startsWith('/api/videoia/job/')) return json(res, 200, Video.jobVideo(p.slice(17)) || { estado: 'sumiu' });
+        const [, , , id, acao, rid] = p.split('/');
+        if (!acao && req.method === 'GET') return json(res, 200, Video.lerAnaliseVideo(decodeURIComponent(id)));
+        // mover para outro projeto: GET mostra o que vai junto, POST move
+        if (acao === 'mover' && req.method === 'GET') return json(res, 200, Video.planoMover(decodeURIComponent(id), { refRaiz: REF_RAIZ }));
+        if (acao === 'mover' && req.method === 'POST') {
+          const b = await corpo(req);
+          if (!ambientesRef().includes(b.projeto)) return json(res, 400, { erro: 'projeto desconhecido' });
+          return json(res, 200, Video.moverAnalise(decodeURIComponent(id), b.projeto, { perfil: !!b.perfil, refRaiz: REF_RAIZ }));
+        }
+        if (acao === 'brainstorm' && req.method === 'POST') { const b = await corpo(req); return json(res, 200, Video.brainstorm(decodeURIComponent(id), { foco: b.foco, quantidade: b.quantidade, modelo: b.modelo, projeto: path.basename(refDir(b.amb)), refDir: refDir(b.amb) })); }
+        // recriar este vídeo: o plano (roteiro em PT-BR, código e assets por cena), a revisão e a ida para o Criador
+        if (acao === 'recriar' && !rid && req.method === 'POST') { const b = await corpo(req); return json(res, 200, Recriar.recriar(decodeURIComponent(id), { modelo: b.modelo, observacao: b.observacao, projeto: path.basename(refDir(b.amb)) })); }
+        if (acao === 'recriar' && rid && req.method === 'PUT') { const b = await corpo(req, 2e6); return json(res, 200, Recriar.salvarRecriacao(decodeURIComponent(id), decodeURIComponent(rid), b)); }
+        if (acao === 'criador' && rid && req.method === 'GET') return json(res, 200, Recriar.recriacaoParaCriador(decodeURIComponent(id), decodeURIComponent(rid), { tipo: url.searchParams.get('tipo') || 'reel' }));
+        if (acao === 'transpor' && req.method === 'POST') { const b = await corpo(req); return json(res, 200, Video.transpor(decodeURIComponent(id), { alvo: b.alvo || {}, modelo: b.modelo, refDir: refDir(b.amb) })); }
+        return json(res, 404, { erro: 'rota de vídeo desconhecida' });
+      } catch (e) { return falhou(res, e); }
+    }
+
+    // ── Quadros-chave por imagem: Codex CLI com o login do ChatGPT ──
+    if (p.startsWith('/api/codex/')) {
+      try {
+        if (p === '/api/codex/status') return json(res, 200, Codex.status({ forcar: url.searchParams.has('forcar') }));
+        if (p.startsWith('/api/codex/job/')) return json(res, 200, Codex.jobCodex(p.slice(15)) || { estado: 'sumiu' });
+        if (p === '/api/codex/quadro' && req.method === 'POST') {
+          const b = await corpo(req);
+          const refs = (Array.isArray(b.refs) ? b.refs : []).map(String);
+          const prompt = Codex.promptQuadro({ cena: b.bloco || {}, n: (Number(b.cena) || 0) + 1, total: b.total, titulo: b.titulo, formato: b.formato, estilo: b.estilo, paleta: b.paleta, extra: b.extra, refs: Math.min(refs.length, 8), refsNomes: refs.slice(0, 8).map((r) => path.basename(r)), usoAssets: b.usoAssets, entrega: b.entrega, tipo: b.tipo });
+          return json(res, 200, Codex.gerarQuadro({ rascunho: b.rascunho, cena: Number(b.cena) || 0, prompt, refs, modelo: b.modelo || Codex.status().padrao }));
+        }
+        return json(res, 404, { erro: 'rota do Codex desconhecida' });
+      } catch (e) { return falhou(res, e); }
+    }
+
+    // ── Estrutura de cenas de um vídeo ──
+    if (p === '/api/cenas' || p === '/api/cenas/gerar') {
+      try {
+        const b = req.method === 'POST' ? await corpo(req) : {};
+        const nome = b.peca || url.searchParams.get('peca') || '';
+        const pc = scan().pecas.find((x) => x.id === nome || x.pasta === nome);
+        if (!pc) throw new Error('peça não existe');
+        const video = pc.principal && /\.(mp4|webm|mov)$/i.test(pc.principal) ? pc.principal : null;
+        if (p === '/api/cenas') return json(res, 200, { peca: pc.pasta, titulo: pc.titulo, video, dur: pc.dur, estrutura: Cenas.lerCenas(pc.pasta), quadros: Cenas.previaQuadros(pc.pasta, { dur: pc.dur }) });
+        if (!video) throw new Error('esta peça não tem vídeo principal (inválido)');
+        return json(res, 200, Cenas.gerarCenas(pc.pasta, { dur: pc.dur, video, modelo: b.modelo }));
+      } catch (e) { return falhou(res, e); }
+    }
+
+    // ── Referências (Apify) ──
+    if (p.startsWith('/api/ref/')) {
+      try {
+        const r = p.slice('/api/ref/'.length), m = req.method;
+        const DR = refDir(url.searchParams.get('amb'));   // pasta do projeto (ambiente)
+        if (r === 'projetos') return json(res, 200, projetosRef());
+        if (r === 'status') return json(res, 200, Ref.status(REF));
+        if (r === 'uso') return json(res, 200, await Ref.atualizarUso(REF));
+        if (r === 'conectar' && m === 'POST') return json(res, 200, await Ref.conectar((await corpo(req)).token, REF));
+        if (r === 'desconectar' && m === 'POST') return json(res, 200, Ref.desconectar(REF));
+        if (r === 'lista') return json(res, 200, Ref.listarReferencias(DR));
+        if (r === 'buscar' && m === 'POST') return json(res, 200, buscarRef(await corpo(req), DR));
+        if (r.startsWith('job/')) return json(res, 200, jobsRef.get(r.slice(4)) || { estado: 'sumiu' });
+        if (r === 'analisar' && m === 'POST') { const b = await corpo(req); return json(res, 200, Ref.analisarReferencias({ modelo: b.modelo, dir: DR })); }
+        if (r === 'analises') return json(res, 200, Ref.listarAnalisesRef(DR));
+        // comentários
+        if (r === 'comentarios' && m === 'GET') { const filtro = { reel: url.searchParams.get('reel') || null, dono: url.searchParams.get('dono') || null }; return json(res, 200, { ranking: Ref.rankingComentarios(DR, filtro).slice(0, 400), reels: Ref.resumoComentarios(DR), ...Ref.repeticoesComentarios(DR, filtro), filtro }); }
+        if (r === 'comentarios/buscar' && m === 'POST') {
+          const b = await corpo(req);
+          if (!Ref.status(REF).conectado) throw new Error('Apify não conectado: cole a chave em Referências primeiro (inválido)');
+          const urls = (Array.isArray(b.urls) ? b.urls : []).slice(0, 20);
+          urls.forEach(Ref.codigoReel);   // valida antes de gastar
+          const porReel = Math.min(200, Math.max(5, Number(b.porReel) || 30));
+          const j = { id: 'c' + Date.now().toString(36), estado: 'rodando', tipo: 'comentarios', reels: urls.length, inicio: Date.now() };
+          jobsRef.set(j.id, j);
+          Ref.buscarComentarios({ urls, porReel, forcar: !!b.forcar, ...REF, dir: DR })
+            .then(async (x) => { Object.assign(j, { estado: 'pronto', ...x, segundos: Math.round((Date.now() - j.inicio) / 1000) }); if (x.buscados) await Ref.atualizarUso(REF).catch(() => {}); })
+            .catch((e) => Object.assign(j, { estado: 'erro', erro: e.message }));
+          return json(res, 200, j);
+        }
+        if (r === 'comentarios/analisar' && m === 'POST') { const b = await corpo(req); return json(res, 200, Ref.analisarComentarios({ modelo: b.modelo, dir: DR, filtro: { reel: b.reel || null, dono: b.dono || null } })); }
+        if (r === 'comentarios/analises') return json(res, 200, Ref.listarAnalisesComentarios(DR));
+        if (r.startsWith('comentarios/') && m === 'DELETE') return json(res, 200, Ref.excluirComentarios(r.slice(12), DR));
+        const [tipo, nome] = r.split('/');
+        if ((tipo === 'perfil' || tipo === 'hashtag') && nome && m === 'GET') return json(res, 200, Ref.lerReferencia(tipo, nome, DR));
+        if ((tipo === 'perfil' || tipo === 'hashtag') && nome && m === 'DELETE') return json(res, 200, Ref.excluirReferencia(tipo, nome, DR));
+        return json(res, 404, { erro: 'rota de referências desconhecida' });
+      } catch (e) {
+        console.warn(`[referências] ${p}: ${e.message}`);   // o motivo no log (a chave nunca entra na mensagem)
+        return /^Apify: /.test(e.message) ? json(res, 400, { erro: e.message }) : falhou(res, e);
+      }
+    }
+
+    // ── Instagram (API da Meta) ──
+    if (p.startsWith('/api/meta/')) {
+      try {
+        const r = p.slice('/api/meta/'.length), m = req.method;
+        if (r === 'status') return json(res, 200, Meta.status(META));
+        if (r === 'conectar' && m === 'POST') return json(res, 200, await Meta.conectar((await corpo(req)).token, META));
+        if (r === 'desconectar' && m === 'POST') return json(res, 200, Meta.desconectar(META));
+        if (r === 'sincronizar' && m === 'POST') return json(res, 200, sincronizarMeta());
+        if (r.startsWith('job/')) return json(res, 200, jobsMeta.get(r.slice(4)) || { estado: 'sumiu' });
+        return json(res, 404, { erro: 'rota da Meta desconhecida' });
+      } catch (e) { return e.code ? json(res, 400, { erro: 'Instagram: ' + e.message }) : falhou(res, e); }   // erro da API da Meta (token, permissão…)
+    }
+
+    // ── Analytics ──
+    if (p.startsWith('/api/analytics/')) {
+      try {
+        const r = p.slice('/api/analytics/'.length), m = req.method;
+        if (r === 'print' && m === 'POST') return json(res, 200, { arquivo: An.salvarPrint(url.searchParams.get('nome') || 'print.png', await bruto(req, 25e6), DIR_AN) });
+        if (r === 'ler' && m === 'POST') { const b = await corpo(req); return json(res, 200, An.lerPrints(b.arquivos, { modelo: b.modelo })); }
+        if (r === 'ler-app' && m === 'POST') { const b = await corpo(req); return json(res, 200, An.lerPrintsApp(b.arquivos, { modelo: b.modelo })); }
+        if (r.startsWith('app/') && m === 'PUT') return json(res, 200, An.salvarApp(r.slice(4), await corpo(req, 2e6), DIR_AN));
+        if (r === 'csv' && m === 'POST') return json(res, 200, An.importarCsv(String(await bruto(req, 10e6))));
+        if (r === 'posts' && m === 'GET') return json(res, 200, An.listarPosts(DIR_AN));
+        if (r === 'posts' && m === 'POST') return json(res, 200, An.salvarPost(await corpo(req), DIR_AN));
+        if (r.startsWith('posts/') && m === 'PUT') return json(res, 200, An.atualizarPost(r.slice(6), await corpo(req), DIR_AN));
+        if (r.startsWith('posts/') && m === 'DELETE') return json(res, 200, An.excluirPost(r.slice(6), DIR_AN));
+        if (r === 'ocultos' && m === 'GET') return json(res, 200, An.listarOcultos(DIR_AN));
+        if (r === 'ocultos' && m === 'DELETE') return json(res, 200, An.restaurarOcultos(DIR_AN));
+        if (r === 'conta' && m === 'GET') return json(res, 200, An.listarConta(DIR_AN));
+        if (r === 'conta' && m === 'POST') return json(res, 200, An.salvarConta(await corpo(req), DIR_AN));
+        if (r === 'resumo') { const ps = An.listarPosts(DIR_AN), cs = An.listarConta(DIR_AN); return json(res, 200, { resumo: An.resumo(ps, cs), posts: An.comTaxas(ps, cs), minimo: An.MINIMO, serie: An.listarSerieConta(DIR_AN) }); }
+        if (r === 'analisar' && m === 'POST') { const b = await corpo(req); return json(res, 200, An.analisar({ modelo: b.modelo, dir: DIR_AN, pecaInfo })); }
+        if (r === 'analises') return json(res, 200, An.listarAnalises(DIR_AN));
+        if (r.startsWith('analises/')) return json(res, 200, An.lerAnalise(r.slice(9), DIR_AN));
+        return json(res, 404, { erro: 'rota de analytics desconhecida' });
+      } catch (e) { return falhou(res, e); }
+    }
+
+    if (p === '/api/abrir' && req.method === 'POST') {
+      const { caminho } = await corpo(req);
+      const abs = caminho && (path.isAbsolute(caminho) ? path.resolve(caminho) : resolver(caminho));
+      if (!abs || !fs.existsSync(abs)) return json(res, 404, { ok: false });
+      const pasta = fs.statSync(abs).isDirectory();
+      spawn('explorer.exe', [pasta ? abs : `/select,"${abs}"`], { windowsVerbatimArguments: !pasta, detached: true, stdio: 'ignore' }).unref();
+      return json(res, 200, { ok: true });
+    }
+
+    if (p.startsWith('/f/')) {
+      const abs = resolver(p.slice(3));
+      if (!abs) { res.writeHead(403).end(); return; }
+      return enviarArquivo(req, res, abs);
+    }
+
+    const estatico = path.resolve(PUBLIC, '.' + (p === '/' ? '/index.html' : p));
+    if (estatico.startsWith(PUBLIC + path.sep)) return enviarArquivo(req, res, estatico);
+    res.writeHead(404).end();
+  } catch (e) {
+    console.error(e);
+    json(res, 500, { erro: String(e.message || e) });
+  }
+});
+
+// token do Instagram: renova antes de vencer e sincroniza ao subir e a cada 12 h (só se estiver conectado)
+function manterInstagram() {
+  if (DADOS || !Meta.status(META).conectado) return;
+  Meta.renovarSePreciso(META).catch((e) => console.error('Instagram: renovação do token falhou —', e.message));
+  try { sincronizarMeta(); } catch { /* sem conexão */ }
+}
+setTimeout(manterInstagram, 5000);
+setInterval(manterInstagram, 12 * 3600e3).unref();
+
+server.listen(PORT, '127.0.0.1', () => {
+  console.log(`Estúdio no ar: http://127.0.0.1:${PORT}`);
+  if (process.argv.includes('--abrir')) spawn('cmd', ['/c', 'start', '', `http://127.0.0.1:${PORT}`], { detached: true, stdio: 'ignore' }).unref();
+});

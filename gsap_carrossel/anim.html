@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>3 animações GSAP · carrossel animado</title>
+<link rel="stylesheet" href="style.css">
+<style>
+/* film stage: one 1080x1350 frame, the active slide on top */
+html, body { margin: 0; padding: 0; width: 1080px; height: 1350px; overflow: hidden; background: #121013; }
+body:not(.sheet) { display: block; padding: 0; gap: 0; }
+.slide { position: absolute; left: 0; top: 0; }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+  <filter id="grainF" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="7" stitchTiles="stitch"/>
+    <feColorMatrix type="matrix" values=".4 .4 .4 0 -.1  .4 .4 .4 0 -.1  .4 .4 .4 0 -.1  0 0 0 0 1"/>
+  </filter>
+  <filter id="fiberF" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".012 .05" numOctaves="4" seed="11"/>
+    <feColorMatrix type="matrix" values="0 0 0 0 .95  0 0 0 0 .94  0 0 0 0 .95  -.6 -.6 -.6 0 1.25"/>
+  </filter>
+</svg>
+<script>window.__FILM = true;</script>
+<script type="module" src="film.js"></script>
+</body>
+</html>

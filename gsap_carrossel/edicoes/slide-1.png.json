@@ -1,0 +1,18 @@
+{
+  "ajustes": {
+    "brilho": 100,
+    "contraste": 100,
+    "saturacao": 100
+  },
+  "itens": [
+    {
+      "id": "ms0nuip",
+      "tipo": "nota",
+      "x": 0.637,
+      "y": 0.225,
+      "texto": "eu quero que voce faça os slides animados "
+    }
+  ],
+  "imagem": "gsap_carrossel/out/slide-1.png",
+  "salvoEm": "2026-10-22T12:57:12.917Z"
+}

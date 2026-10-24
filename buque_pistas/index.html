@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Um buquê a partir de 3 pistas</title>
+<style>
+  @font-face { font-family: Disp; src: url(assets/fonts/Fraunces.ttf); font-weight: 100 900; font-style: normal; }
+  @font-face { font-family: Disp; src: url(assets/fonts/Fraunces-Italic.ttf); font-weight: 100 900; font-style: italic; }
+  @font-face { font-family: UIF; src: url(assets/fonts/Outfit.ttf); font-weight: 100 900; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #777; display: flex; flex-direction: column; gap: 40px; padding: 40px; align-items: flex-start; }
+  .s { position: relative; width: 1080px; height: 1350px; overflow: hidden; background: var(--papel); color: var(--tinta); flex: none; }
+  .s.verde { background: var(--tinta); color: var(--papel); }
+  .abs { position: absolute; }
+  .foto { position: absolute; background-size: cover; background-repeat: no-repeat; }
+  .grao { position: absolute; inset: 0; pointer-events: none; mix-blend-mode: multiply; opacity: .22; }
+  .verde .grao { mix-blend-mode: screen; opacity: .07; }
+  h1 { font-family: Disp; font-weight: 600; font-variation-settings: 'opsz' 144, 'SOFT' 100, 'WONK' 0; letter-spacing: -0.02em; line-height: .96; }
+  h1 em { font-style: italic; font-weight: 600; color: var(--destaque); }
+  h1 .num { color: var(--destaque); }
+  p.apoio { font-family: UIF; font-weight: 400; line-height: 1.24; }
+  p.apoio b { font-weight: 600; }
+  .topo { position: absolute; left: 72px; right: 72px; top: 64px; display: flex; align-items: center; justify-content: space-between; }
+  .pista { font-family: UIF; font-weight: 600; font-size: 29px; letter-spacing: .14em; text-transform: uppercase; display: flex; align-items: center; gap: 18px; }
+  .pontos { display: flex; gap: 10px; }
+  .pontos i { width: 16px; height: 16px; border-radius: 50%; border: 2.5px solid currentColor; }
+  .pontos i.on { background: var(--destaque); border-color: var(--destaque); }
+  .logo { height: 86px; }
+  .selo { width: 132px; height: 132px; border-radius: 50%; background: var(--destaque); display: grid; place-items: center; }
+  .selo svg { width: 78px; height: 78px; }
+  .chip { font-family: UIF; font-weight: 500; font-size: 30px; display: inline-flex; align-items: center; gap: 12px; padding: 12px 24px 12px 14px; border-radius: 999px; background: var(--papel); color: var(--tinta); }
+  .chip .ic { width: 52px; height: 52px; border-radius: 50%; background: var(--destaque); display: grid; place-items: center; }
+  .chip .ic svg { width: 32px; height: 32px; }
+  .orn { position: absolute; pointer-events: none; }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+  <filter id="papelGrao" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="3" seed="7" />
+    <feColorMatrix values="0 0 0 0 .45  0 0 0 0 .38  0 0 0 0 .28  0 0 0 .9 0" />
+  </filter>
+</svg>
+<div id="slides"></div>
+<script>
+const CTRL = window.CONTROLES || {};
+const C = (k, d) => (CTRL[k] !== undefined && CTRL[k] !== null && CTRL[k] !== '' ? CTRL[k] : d);
+const root = document.documentElement.style;
+root.setProperty('--papel', C('papel', '#FBF3E6'));
+root.setProperty('--tinta', C('tinta', '#1D4F2A'));
+root.setProperty('--destaque', C('destaque', '#EE8418'));
+
+const T = {
+  s1: [C('s1_titulo', 'Não sabe a flor favorita dela?'), C('s1_apoio', 'Comece por 3 pistas sobre quem vai receber.')],
+  s2: [C('s2_titulo', '1. Quais cores ela costuma escolher?'), C('s2_apoio', 'Se ela gosta de cores suaves, comece por flores em tons claros.')],
+  s3: [C('s3_titulo', '2. Quanto espaço ela tem?'), C('s3_apoio', 'Se mora num lugar pequeno, monte um arranjo compacto que caiba numa mesa.')],
+  s4: [C('s4_titulo', '3. Ela gosta de plantas?'), C('s4_apoio', 'Inclua algumas folhagens entre as flores, sem aumentar muito o volume.')],
+  s5: [C('s5_titulo', 'E o papel de presente?'), C('s5_apoio', 'Escolha um papel que combine com as cores e deixe as flores aparecerem.')],
+  s6: [C('s6_titulo', 'As pistas ajudam a começar'), C('s6_apoio', 'A escolha final depende do gosto de quem vai receber.')],
+};
+// palavra do título que ganha o itálico laranja (se não existir no texto editado, nada acontece)
+const REALCE = { s1: 'flor favorita', s2: 'cores', s3: 'espaço', s4: 'plantas', s5: 'papel', s6: 'pistas' };
+
+const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function titulo(id) {
+  let h = esc(T[id][0]);
+  h = h.replace(/^(\d+\.)\s*/, '<span class="num">$1</span> ');
+  const r = REALCE[id];
+  if (r && h.includes(r)) h = h.replace(r, `<em>${r}</em>`);
+  return h;
+}
+// apoio: as palavras-chave em negrito
+const NEGRITO = { s2: 'tons claros', s3: 'compacto', s4: 'algumas folhagens', s5: 'deixe as flores aparecerem' };
+function apoio(id) {
+  let h = esc(T[id][1]);
+  const b = NEGRITO[id];
+  if (b && h.includes(b)) h = h.replace(b, `<b>${b}</b>`);
+  return h;
+}
+
+// ícones de linha (traço na cor indicada)
+const IC = {
+  cores: (c) => `<svg viewBox="0 0 64 64" fill="none" stroke="${c}" stroke-width="5"><circle cx="24" cy="25" r="14"/><circle cx="40" cy="25" r="14"/><circle cx="32" cy="40" r="14"/></svg>`,
+  espaco: (c) => `<svg viewBox="0 0 64 64" fill="none" stroke="${c}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 44h52M14 44v14M50 44v14"/><path d="M25 44l2-11h10l2 11"/><path d="M32 33V20M32 26l-8-7M32 26l8-7"/><circle cx="32" cy="12" r="4.5"/><circle cx="21" cy="15" r="4.5"/><circle cx="43" cy="15" r="4.5"/></svg>`,
+  plantas: (c) => `<svg viewBox="0 0 64 64" fill="none" stroke="${c}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 52C12 28 28 12 54 10c0 26-16 42-42 42z"/><path d="M12 52L40 24M26 38h12M33 31v-10"/></svg>`,
+  papel: (c) => `<svg viewBox="0 0 64 64" fill="none" stroke="${c}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 16l22 42 22-42"/><path d="M10 16c8 6 36 6 44 0"/><path d="M24 44c4-3 12-3 16 0M28 52l4-8 4 8"/></svg>`,
+  enviar: (c) => `<svg viewBox="0 0 64 64" fill="none" stroke="${c}" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><path d="M56 8L28 36M56 8L38 56l-10-20-20-10z"/></svg>`,
+};
+
+const grao = () => `<svg class="grao" width="1080" height="1350"><rect width="1080" height="1350" filter="url(#papelGrao)"/></svg>`;
+const foto = (src, css) => `<div class="foto" style="background-image:url(${src});${css}"></div>`;
+const topo = (n, cor) => `<div class="topo"><div class="pista"><div class="pontos">${[1, 2, 3].map((i) => `<i class="${i <= n ? 'on' : ''}"></i>`).join('')}</div>pista ${n} de 3</div><img class="logo" src="assets/${cor === 'claro' ? 'logo_claro.png' : 'logo.png'}"></div>`;
+const orn = (cor, css) => `<img class="orn" src="assets/sym_${cor}.png" style="${css}">`;
+
+// borda ondulada (onda suave) de um painel: path SVG da largura toda
+function onda(y, amp, fase, cor, baixo = true) {
+  let d = `M0 ${y}`;
+  for (let x = 0; x <= 1080; x += 20) d += ` L${x} ${(y + Math.sin(x / 1080 * Math.PI * 1.6 + fase) * amp).toFixed(1)}`;
+  d += baixo ? ' L1080 1350 L0 1350 Z' : ' L1080 0 L0 0 Z';
+  return `<svg class="abs" style="left:0;top:0" width="1080" height="1350"><path d="${d}" fill="${cor}"/></svg>`;
+}
+
+const S = [];
+
+// 1 · CAPA — bancada em tela cheia, painel de papel com onda embaixo
+S.push(`<section class="s" id="s1">
+  ${foto('assets/placas/placa01.png', 'left:0;top:0;width:1080px;height:900px;background-size:1340px auto;background-position:100% 22%')}
+  ${onda(740, 34, 0.4, 'var(--papel)')}
+  ${orn('or', 'width:280px;right:-120px;top:600px;transform:rotate(12deg)')}
+  <h1 class="abs" style="left:72px;top:796px;width:900px;font-size:120px">${titulo('s1')}</h1>
+  <p class="apoio abs" style="left:76px;top:1060px;width:940px;font-size:42px">${apoio('s1')}</p>
+  <div class="abs" style="left:72px;top:1166px;display:flex;gap:16px">
+    ${[['cores', 'cores'], ['espaco', 'espaço'], ['plantas', 'plantas']].map(([k, t]) => `<span class="chip" style="background:var(--tinta);color:var(--papel);font-size:34px;padding:14px 30px 14px 14px"><span class="ic" style="width:64px;height:64px">${IC[k]('#FBF3E6').replace('<svg ', '<svg style="width:40px;height:40px" ')}</span>${t}</span>`).join('')}
+  </div>
+  <img class="logo abs" style="right:60px;top:1180px;height:70px" src="assets/logo.png">
+  ${grao()}
+</section>`);
+
+// 2 · PISTA 1 — cores: arco com a foto, amostras de tons claros
+S.push(`<section class="s" id="s2">
+  ${orn('or', 'width:420px;left:-170px;top:1090px;transform:rotate(-8deg)')}
+  ${topo(1)}
+  <h1 class="abs" style="left:72px;top:190px;width:900px;font-size:100px">${titulo('s2')}</h1>
+  <p class="apoio abs" style="left:76px;top:418px;width:640px;font-size:38px">${apoio('s2')}</p>
+  <div class="abs" style="left:760px;top:420px;display:flex;flex-direction:column;gap:12px;align-items:flex-end">
+    <div style="display:flex;gap:10px">${['#FFFDF8', '#F9D9BF', '#F4D3D8', '#F2E7B6'].map((c) => `<i style="width:52px;height:52px;border-radius:50%;background:${c};box-shadow:inset 0 0 0 2.5px rgba(29,79,42,.35)"></i>`).join('')}</div>
+    <span style="font-family:UIF;font-weight:600;font-size:28px;letter-spacing:.12em;text-transform:uppercase">tons claros</span>
+  </div>
+  ${foto('assets/placas/placa02.png', 'left:96px;top:572px;width:888px;height:860px;border-radius:444px 444px 0 0;background-position:50% 70%')}
+  ${grao()}
+</section>`);
+
+// 3 · PISTA 2 — espaço: coluna de foto com borda ondulada à direita
+S.push(`<section class="s" id="s3">
+  <div class="foto" style="background-image:url(assets/placas/placa03.png);left:0;top:0;width:1080px;height:1350px;background-size:auto 1350px;background-position:right 0 top 0;clip-path:url(#corte3)"></div>
+  <svg width="0" height="0" style="position:absolute"><clipPath id="corte3"><path d="${(() => { let d = 'M1080 0 L560 0'; for (let y = 0; y <= 1350; y += 18) d += ` L${(560 + Math.sin(y / 1350 * Math.PI * 2.2 + .6) * 30).toFixed(1)} ${y}`; return d + ' L1080 1350 Z'; })()}"/></clipPath></svg>
+  ${orn('gr', 'width:300px;left:-130px;top:1130px;transform:rotate(18deg)')}
+  <div class="abs pista" style="left:72px;top:64px"><div class="pontos"><i class="on"></i><i class="on"></i><i></i></div>pista 2 de 3</div>
+  <div class="abs" style="left:72px;top:150px"><div class="selo">${IC.espaco('#FBF3E6')}</div></div>
+  <h1 class="abs" style="left:72px;top:310px;width:480px;font-size:112px">${titulo('s3')}</h1>
+  <p class="apoio abs" style="left:76px;top:690px;width:430px;font-size:39px">${apoio('s3')}</p>
+  <img class="logo abs" style="left:72px;top:990px;height:84px" src="assets/logo.png">
+  ${grao()}
+</section>`);
+
+// 4 · PISTA 3 — plantas: fundo verde, foto em círculo que sai pela esquerda
+S.push(`<section class="s verde" id="s4">
+  ${orn('or', 'width:300px;right:-120px;top:-110px;transform:rotate(20deg)')}
+  ${foto('assets/placas/placa04.png', 'left:-400px;top:300px;width:1000px;height:1000px;border-radius:50%;background-size:1180px auto;background-position:0% 55%;transform:scaleX(-1)')}
+  <div class="abs pista" style="left:72px;top:64px"><div class="pontos"><i class="on"></i><i class="on"></i><i class="on"></i></div>pista 3 de 3</div>
+  <div class="abs" style="left:640px;top:330px"><div class="selo">${IC.plantas('#1D4F2A')}</div></div>
+  <h1 class="abs" style="left:640px;top:500px;width:400px;font-size:96px">${titulo('s4')}</h1>
+  <p class="apoio abs" style="left:644px;top:820px;width:380px;font-size:39px">${apoio('s4')}</p>
+  <img class="logo abs" style="right:60px;top:1210px;height:80px" src="assets/logo_claro.png">
+  ${grao()}
+</section>`);
+
+// 5 · PAPEL — antes e depois, foto larga com onda em cima
+S.push(`<section class="s" id="s5">
+  ${foto('assets/placas/placa05.png', 'left:0;top:420px;width:1080px;height:930px;background-position:50% 80%')}
+  ${onda(470, 26, 2.2, 'var(--papel)', false)}
+  <img class="logo abs" style="right:60px;top:70px;height:80px" src="assets/logo.png">
+  ${orn('gr', 'width:240px;left:-110px;top:1150px;transform:rotate(-14deg)')}
+  <h1 class="abs" style="left:72px;top:84px;width:700px;font-size:108px">${titulo('s5')}</h1>
+  <p class="apoio abs" style="left:76px;top:326px;width:820px;font-size:40px">${apoio('s5')}</p>
+  <span class="chip abs" style="left:196px;top:590px;font-size:36px;padding:14px 34px;font-weight:600">antes</span>
+  <svg class="abs" style="left:430px;top:596px" width="190" height="60" viewBox="0 0 190 60" fill="none" stroke="var(--papel)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 34c50-26 110-26 166 0M150 18l24 16-26 12"/></svg>
+  <span class="chip abs" style="left:660px;top:590px;font-size:36px;padding:14px 18px 14px 14px;font-weight:600;background:var(--destaque);color:#fff"><span class="ic" style="background:var(--papel)">${IC.papel('#EE8418')}</span>depois</span>
+  ${grao()}
+</section>`);
+
+// 6 · FINAL — presente pronto, recapitulação das pistas e chamada
+S.push(`<section class="s" id="s6">
+  ${foto('assets/placas/placa06.png', 'left:0;top:0;width:1080px;height:820px;background-position:50% 45%')}
+  ${onda(720, 30, 3.4, 'var(--papel)')}
+  <h1 class="abs" style="left:72px;top:770px;width:940px;font-size:104px">${titulo('s6')}</h1>
+  <p class="apoio abs" style="left:76px;top:1000px;width:960px;font-size:39px">${apoio('s6')}</p>
+  ${C('mostrar_cta', true) ? `<div class="abs" style="left:72px;top:1150px;display:inline-flex;align-items:center;gap:16px;padding:20px 32px 20px 22px;border-radius:999px;background:var(--destaque);color:#fff;font-family:UIF;font-weight:600;font-size:34px"><span style="width:44px;height:44px;display:grid;place-items:center">${IC.enviar('#FFFFFF')}</span>${esc(C('s6_cta', 'Manda pra quem sempre fica em dúvida'))}</div>` : ''}
+  <img class="logo abs" style="right:60px;top:1150px;height:80px" src="assets/logo.png">
+  ${grao()}
+</section>`);
+
+document.getElementById('slides').innerHTML = S.join('\n');
+Promise.all([...document.images].map((i) => i.decode().catch(() => {})))
+  .then(() => Promise.all([document.fonts.load('600 100px Disp'), document.fonts.load('italic 600 100px Disp'), document.fonts.load('400 40px UIF'), document.fonts.load('600 40px UIF')]))
+  .then(() => document.fonts.ready).then(() => { window.__ready = true; });
+</script>
+</body>
+</html>

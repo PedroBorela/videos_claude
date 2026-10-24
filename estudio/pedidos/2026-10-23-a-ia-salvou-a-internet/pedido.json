@@ -1,0 +1,781 @@
+{
+  "titulo": "A IA Salvou a Internet",
+  "ambiente": "pedroborela",
+  "tipo": "reel",
+  "formato": "9:16",
+  "duracao": 52,
+  "duracaoLivre": true,
+  "brief": "Duas falhas críticas no PHP levaram equipes a atualizar sistemas e alguns sites a sair do ar por precaução. O vídeo explica o risco, o papel da IA na pesquisa e o que administradores de sites precisam fazer. CTA: acompanhe para mais notícias de tecnologia.",
+  "paleta": "",
+  "estilo": "dark-keynote",
+  "efeitos": [
+    "swiss-grid",
+    "light-sweep",
+    "legendas-voz",
+    "hairline",
+    "checklist",
+    "folha-contato",
+    "iso-engine"
+  ],
+  "trilha": "sem",
+  "sons": [
+    "ui_triple_beep",
+    "typing_short",
+    "negative_glitch_1",
+    "snap_click",
+    "logo_sting"
+  ],
+  "voz": "anexo",
+  "assets": [],
+  "web": [],
+  "roteiro": {
+    "fonte": "texto colado",
+    "titulo": "Falhas críticas no PHP: onde a IA entrou nessa história",
+    "texto": "[0:00] Did AI just quietly save the internet?\n[0:03] Yesterday, millions of websites around the world went dark, in what experts are calling\n[0:08] the biggest cybersecurity threat in recent times, even triggering urgent warnings from\n[0:13] cyber security officials in the US, Europe, and UK.\n[0:16] You see, this is PHP, a programming language which runs about 70% of all websites on\n[0:22] the internet.\n[0:23] But yesterday we found out that they discovered two major flaws which could allow hackers\n[0:27] to take control of a website's servers without even needing a password.\n[0:33] And once in, the NSA say hackers would have access to a website's files and customer\n[0:38] information.\n[0:39] Keep in mind, companies like Facebook use PHP.\n[0:41] It's so serious that companies and even government websites were told if they can't\n[0:46] update their systems right away with the latest security patch fixing these flaws,\n[0:50] they need to take their websites down immediately.\n[0:53] And many were forced to do exactly that, including the governments like Belgium, Netherlands,\n[0:58] Finland and Czech Republic.\n[0:59] But here's the craziest part.\n[1:01] One of these flaws has been hiding inside PHP for over 14 years and it was only discovered\n[1:07] before catastrophe because of the use of AI.\n[1:11] Only problem is, the tools that saved us this time are also in the hands of the\n[1:15] hackers that could be used to discover more vulnerabilities in the future.",
+    "blocos": [
+      {
+        "tempo": "0:00–0:03",
+        "fala": "A IA ajudou a evitar um problema enorme na internet?",
+        "tela": "Em 9:16, a pergunta surge em três linhas sobre uma malha de sites desenhada em código. Um ponto luminoso percorre a malha e para sobre as letras PHP."
+      },
+      {
+        "tempo": "0:03–0:16",
+        "fala": "Em 21 de outubro, duas falhas críticas no PHP colocaram sites em alerta. Órgãos de segurança recomendaram atualização imediata. Alguns serviços saíram do ar por precaução enquanto corrigiam o problema.",
+        "tela": "Linha do tempo marca 21 OUT 2026. Dois avisos entram lado a lado; ícones de sites ficam cinza, com rótulo “fora do ar por precaução”. Rodapé identifica as fontes: PHP e NSA."
+      },
+      {
+        "tempo": "0:16–0:23",
+        "fala": "O PHP é uma linguagem usada em grande parte dos sites da internet, por isso o alcance potencial era grande.",
+        "tela": "Um servidor isométrico envia páginas a uma grade de navegadores. A legenda distingue “sites que usam PHP” de “sites efetivamente afetados”."
+      },
+      {
+        "tempo": "0:23–0:39",
+        "fala": "Segundo a equipe do PHP, as falhas podiam permitir a execução de código no servidor sem login. Dependendo do sistema afetado, isso poderia expor dados. É um risco sério, mas não significa que todos esses sites foram invadidos.",
+        "tela": "Diagrama simplificado mostra uma requisição chegando ao servidor e uma área de memória instável. Surge “execução de código sem autenticação”. Em seguida, a tela separa “vulnerável” de “invadido”. Nenhum código de exploração aparece."
+      },
+      {
+        "tempo": "0:39–0:53",
+        "fala": "A orientação da equipe do PHP é atualizar a versão instalada. A agência de segurança dos Estados Unidos também recomendou tirar sistemas afetados do ar quando a atualização imediata não fosse possível.",
+        "tela": "Checklist de duas etapas: “Atualizar PHP” e “Se não for possível, considerar retirar o sistema afetado do ar”. Datas e versões ficam reservadas para conferência no aviso oficial antes da renderização."
+      },
+      {
+        "tempo": "0:53–0:59",
+        "fala": "Foi o que alguns órgãos fizeram, incluindo sites do governo holandês.",
+        "tela": "Cartão editorial cita o comunicado do governo dos Países Baixos; um ícone de site apaga e retorna com a palavra “precaução”."
+      },
+      {
+        "tempo": "0:59–1:11",
+        "fala": "E a IA? Ela ajudou pesquisadores a encontrar ou analisar essas falhas e a testar as correções. Só que ferramentas parecidas também podem acelerar a busca por falhas por quem quer explorá-las.",
+        "tela": "Dois fluxos abstratos partem de uma mesma ferramenta: pesquisa defensiva e busca por falhas. O lado defensivo termina em um patch; o outro termina em um ponto de interrogação, sem sugerir um ataque confirmado."
+      },
+      {
+        "tempo": "1:11–1:18",
+        "fala": "Se você administra um site em PHP, confira a versão e o aviso oficial de segurança. Me acompanha para mais notícias de tecnologia.",
+        "tela": "Cartão final com “Confira sua versão do PHP”, referência a php.net e @borelacoding. A legenda acompanha a voz sem cobrir o endereço."
+      }
+    ],
+    "palavras": 197,
+    "wpm": 150,
+    "durEstimada": 82
+  },
+  "wpm": 150,
+  "entrega": "video",
+  "slides": [],
+  "rascunhoId": "q7v0wwc33",
+  "quadros": [],
+  "plano": {
+    "plano": {
+      "titulo": "Falhas críticas no PHP: onde a IA entrou nessa história",
+      "resumo": "Duas falhas críticas no PHP levaram equipes a atualizar sistemas e alguns sites a sair do ar por precaução. O vídeo explica o risco, o papel da IA na pesquisa e o que administradores de sites precisam fazer. CTA: acompanhe para mais notícias de tecnologia.",
+      "idioma": "pt-BR",
+      "duracao": 78,
+      "falas": [
+        {
+          "inicio": 0,
+          "fim": 3,
+          "texto": "A IA ajudou a evitar um problema enorme na internet?"
+        },
+        {
+          "inicio": 3,
+          "fim": 16,
+          "texto": "Em 21 de outubro, duas falhas críticas no PHP colocaram sites em alerta. Órgãos de segurança recomendaram atualização imediata. Alguns serviços saíram do ar por precaução enquanto corrigiam o problema."
+        },
+        {
+          "inicio": 16,
+          "fim": 23,
+          "texto": "O PHP é uma linguagem usada em grande parte dos sites da internet, por isso o alcance potencial era grande."
+        },
+        {
+          "inicio": 23,
+          "fim": 39,
+          "texto": "Segundo a equipe do PHP, as falhas podiam permitir a execução de código no servidor sem login. Dependendo do sistema afetado, isso poderia expor dados. É um risco sério, mas não significa que todos esses sites foram invadidos."
+        },
+        {
+          "inicio": 39,
+          "fim": 53,
+          "texto": "A orientação da equipe do PHP é atualizar a versão instalada. A agência de segurança dos Estados Unidos também recomendou tirar sistemas afetados do ar quando a atualização imediata não fosse possível."
+        },
+        {
+          "inicio": 53,
+          "fim": 59,
+          "texto": "Foi o que alguns órgãos fizeram, incluindo sites do governo holandês."
+        },
+        {
+          "inicio": 59,
+          "fim": 71,
+          "texto": "E a IA? Ela ajudou pesquisadores a encontrar ou analisar essas falhas e a testar as correções. Só que ferramentas parecidas também podem acelerar a busca por falhas por quem quer explorá-las."
+        },
+        {
+          "inicio": 71,
+          "fim": 78,
+          "texto": "Se você administra um site em PHP, confira a versão e o aviso oficial de segurança. Me acompanha para mais notícias de tecnologia."
+        }
+      ],
+      "cenas": [
+        {
+          "inicio": 0,
+          "fim": 3,
+          "titulo": "Pergunta de abertura",
+          "fala": "A IA ajudou a evitar um problema enorme na internet?",
+          "naTela": "Em 9:16, a pergunta surge em três linhas sobre uma malha de sites desenhada em código. Um ponto luminoso percorre a malha e para sobre as letras PHP.",
+          "efeitos": [
+            "swiss-grid",
+            "light-sweep",
+            "legendas-voz"
+          ],
+          "assets": [
+            {
+              "descricao": "Malha de sites e tipografia animadas",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Corte no acento de “internet”."
+        },
+        {
+          "inicio": 3,
+          "fim": 16,
+          "titulo": "O alerta",
+          "fala": "Em 21 de outubro, duas falhas críticas no PHP colocaram sites em alerta. Órgãos de segurança recomendaram atualização imediata. Alguns serviços saíram do ar por precaução enquanto corrigiam o problema.",
+          "naTela": "Linha do tempo marca 21 OUT 2026. Dois avisos entram lado a lado; ícones de sites ficam cinza, com rótulo “fora do ar por precaução”. Rodapé identifica as fontes: PHP e NSA.",
+          "efeitos": [
+            "hud-holograma",
+            "hairline",
+            "legendas-voz"
+          ],
+          "assets": [
+            {
+              "descricao": "Linha do tempo, avisos e ícones de sites genéricos",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "A linha do tempo se expande até preencher a tela."
+        },
+        {
+          "inicio": 16,
+          "fim": 23,
+          "titulo": "Por que o PHP importa",
+          "fala": "O PHP é uma linguagem usada em grande parte dos sites da internet, por isso o alcance potencial era grande.",
+          "naTela": "Um servidor isométrico envia páginas a uma grade de navegadores. A legenda distingue “sites que usam PHP” de “sites efetivamente afetados”.",
+          "efeitos": [
+            "iso-engine",
+            "legendas-voz"
+          ],
+          "assets": [
+            {
+              "descricao": "Servidor e navegadores genéricos em código",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "A câmera aproxima um dos servidores."
+        },
+        {
+          "inicio": 23,
+          "fim": 39,
+          "titulo": "O risco técnico",
+          "fala": "Segundo a equipe do PHP, as falhas podiam permitir a execução de código no servidor sem login. Dependendo do sistema afetado, isso poderia expor dados. É um risco sério, mas não significa que todos esses sites foram invadidos.",
+          "naTela": "Diagrama simplificado mostra uma requisição chegando ao servidor e uma área de memória instável. Surge “execução de código sem autenticação”. Em seguida, a tela separa “vulnerável” de “invadido”. Nenhum código de exploração aparece.",
+          "efeitos": [
+            "ascii-terminal",
+            "hud-holograma",
+            "legendas-voz"
+          ],
+          "assets": [
+            {
+              "descricao": "Diagrama didático do servidor e da memória",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Corte seco para o aviso de atualização."
+        },
+        {
+          "inicio": 39,
+          "fim": 53,
+          "titulo": "O que fazer",
+          "fala": "A orientação da equipe do PHP é atualizar a versão instalada. A agência de segurança dos Estados Unidos também recomendou tirar sistemas afetados do ar quando a atualização imediata não fosse possível.",
+          "naTela": "Checklist de duas etapas: “Atualizar PHP” e “Se não for possível, considerar retirar o sistema afetado do ar”. Datas e versões ficam reservadas para conferência no aviso oficial antes da renderização.",
+          "efeitos": [
+            "checklist",
+            "swiss-grid",
+            "legendas-voz"
+          ],
+          "assets": [
+            {
+              "descricao": "Checklist e cartões de orientação",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "O segundo item vira um cartão de site temporariamente indisponível."
+        },
+        {
+          "inicio": 53,
+          "fim": 59,
+          "titulo": "Exemplo confirmado",
+          "fala": "Foi o que alguns órgãos fizeram, incluindo sites do governo holandês.",
+          "naTela": "Cartão editorial cita o comunicado do governo dos Países Baixos; um ícone de site apaga e retorna com a palavra “precaução”.",
+          "efeitos": [
+            "swiss-grid",
+            "legendas-voz"
+          ],
+          "assets": [
+            {
+              "descricao": "Cartão com texto atribuído ao comunicado oficial, sem copiar identidade visual do órgão",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "O cartão se recolhe e revela o fluxo de pesquisa."
+        },
+        {
+          "inicio": 59,
+          "fim": 71,
+          "titulo": "O papel da IA",
+          "fala": "E a IA? Ela ajudou pesquisadores a encontrar ou analisar essas falhas e a testar as correções. Só que ferramentas parecidas também podem acelerar a busca por falhas por quem quer explorá-las.",
+          "naTela": "Dois fluxos abstratos partem de uma mesma ferramenta: pesquisa defensiva e busca por falhas. O lado defensivo termina em um patch; o outro termina em um ponto de interrogação, sem sugerir um ataque confirmado.",
+          "efeitos": [
+            "thinking-orbs",
+            "hairline",
+            "legendas-voz"
+          ],
+          "assets": [
+            {
+              "descricao": "Fluxos abstratos e ícones de patch desenhados em código",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Os fluxos convergem em um cartão final."
+        },
+        {
+          "inicio": 71,
+          "fim": 78,
+          "titulo": "Fecho",
+          "fala": "Se você administra um site em PHP, confira a versão e o aviso oficial de segurança. Me acompanha para mais notícias de tecnologia.",
+          "naTela": "Cartão final com “Confira sua versão do PHP”, referência a php.net e @borelacoding. A legenda acompanha a voz sem cobrir o endereço.",
+          "efeitos": [
+            "swiss-grid",
+            "legendas-voz",
+            "folha-contato"
+          ],
+          "assets": [
+            {
+              "descricao": "Cartão final e tipografia da marca pessoal",
+              "acao": "criar"
+            },
+            {
+              "descricao": "Voz final do Pedro",
+              "acao": "gravar"
+            }
+          ],
+          "transicao": "Encerramento em corte seco."
+        }
+      ],
+      "precisa": [
+        {
+          "item": "Gravar as falas em português",
+          "quem": "voce",
+          "tipo": "gravar",
+          "detalhe": "Gravar em ambiente silencioso, seguindo os blocos de tempo; o alinhamento final das legendas será feito pela voz."
+        },
+        {
+          "item": "Conferir avisos oficiais imediatamente antes de publicar",
+          "quem": "claude",
+          "tipo": "verificar",
+          "detalhe": "Checar https://www.php.net/archive/2026.php, https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4630238/nsa-advisory-php-updates/ e https://www.rijksoverheid.nl/actueel/nieuws/2026/10/21/aantal-websites-rijksoverheid-preventief-offline-na-kwetsbaarheden-php."
+        },
+        {
+          "item": "Criar a animação vertical",
+          "quem": "claude",
+          "tipo": "criar",
+          "detalhe": "Compor em código a 1080 × 1920, gerar trilha ambiente discreta, aplicar SFX pontuais e alinhar legendas à gravação."
+        },
+        {
+          "item": "Revisar a narração e o corte final",
+          "quem": "voce",
+          "tipo": "verificar",
+          "detalhe": "Confirmar clareza técnica, pronúncia e leitura das fontes na tela antes da publicação."
+        }
+      ],
+      "riscos": [
+        "O documento mistura risco potencial com dano confirmado: não afirmar que milhões de sites foram invadidos ou ficaram fora do ar.",
+        "A afirmação de que uma falha ficou oculta por exatamente 14 anos requer confirmação específica antes de entrar no vídeo.",
+        "A lista de países do documento precisa de comprovação individual; o roteiro usa apenas o caso dos Países Baixos respaldado por comunicado oficial.",
+        "O papel da IA variou entre as equipes de pesquisa; atribuir descobertas, análise e testes às respectivas fontes ao detalhar esse ponto.",
+        "A observação do Pedro descreve outro assunto, Railway. Este plano segue o documento sobre PHP.",
+        "Evitar capturas, marcas e logos de terceiros sem necessidade; caso sejam usados, conferir licença, contexto e crédito exigido."
+      ],
+      "perguntas": [],
+      "estilo": "dark-keynote",
+      "trilha": "ambiente",
+      "sfx": [
+        "ui_triple_beep",
+        "typing_short",
+        "negative_glitch_1",
+        "snap_click",
+        "logo_sting"
+      ]
+    },
+    "nome": "texto colado",
+    "modelo": "gpt-6-sol",
+    "segundos": 59,
+    "custo": null,
+    "criadoEm": "2026-10-23T04:19:11.827Z"
+  },
+  "origem": null,
+  "modeloIA": "gpt-6-sol",
+  "obsIA": "[0:00] Breaking News, Railway, a hosting service where over 2 million developers run their [0:03] apps has just been hacked and they told absolutely nobody for hours. [0:07] This started a little after 3am Eastern with an incident on Railway's status page, and [0:12] by 5.30 the dashboard, the API, and the CLI were all down, with builds paused in every [0:17] region. [0:18] For the rest of the day, the updates just said they were still working on it, nothing [0:20] about security. [0:21] Then a little after 5pm, the founder of Post-It's posted that he was shutting down [0:25] his app for every customer, because Anthropic and Stripe had emailed him saying his keys [0:28] were compromised. [0:29] About 40 minutes later, Railway confirmed it, someone had gotten into the store that holds [0:33] customer environment variables and walked out with decrypted values for some accounts. [0:37] By then, developers were already saying keys that they'd ever only put in Railway were [0:41] running up usage. [0:43] Encryption at rest doesn't help much here, since the platform has to decrypt everything [0:46] to inject it into your containers at boot. [0:48] Even sealed variables get decrypted into every deploy. [0:51] Private registry credentials were in there too, which means anything in your private [0:54] registry should be treated as readable. [0:56] So here's the issue, Railway is telling people to rotate all your environment variables. [1:00] Well that's great and makes a lot of sense, but the new keys need a redeploy, and the [1:03] builds are currently still paused. [1:05] Railway also says this is part of a bigger campaign against platform companies, where [1:09] the real target is AI inference providers. [1:11] Fireworks AI got hit on October 6th when someone used internal credentials to dump [1:15] ENVs out of a customer evaluation job. [1:17] OpenCode was next on the 16th, where provider keys stored in its console leaked [1:21] and one user reported $1,700 in charges. [1:23] If I were you and you're still on Railway, I would revoke all of your keys on the provider [1:27] level, but also try to delete them out of Railway itself and put a hard spending [1:31] limit on all of your third party services. [1:34] More information is on my website, quickfinesse.dev. [1:37] Follow for more tech news.. Aplique esse roteiro",
+  "usoAssets": "logo da natureza em flores e icones tambem\n",
+  "rascunho": "q7v0wwc33",
+  "arquivosMeta": [
+    {
+      "arquivo": "estudio/rascunhos/q7v0wwc33/assets/378341ad-35f4-441c-a0c5-40d52524f8ea.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/q7v0wwc33/assets/a5409152-262a-4d56-ae07-a9c0b0f50da2.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/q7v0wwc33/assets/d08e36ad-f1af-4734-a1c4-d4d151a45d98.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/q7v0wwc33/assets/82bb22bd-a6f5-409f-9cfb-bf000f575298.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/q7v0wwc33/assets/7dc449bc-12ac-4d4a-a117-992e42cad9fb.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/q7v0wwc33/assets/e3eb2086-b334-41aa-8332-c8b6a2c74b57.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/q7v0wwc33/assets/2386f100-fc17-48d9-9989-0b3cc902ab59.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/q7v0wwc33/assets/781bc29c-aa8c-4649-9717-1acaa98ef56e.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/q7v0wwc33/assets/7d9c63ae-0c86-403e-ab1a-806685de7488.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/q7v0wwc33/assets/d9dcc890-4e89-4e4a-b605-d46721876523.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/q7v0wwc33/assets/ac8022c1-78e7-484f-97d1-f8f6f2c14e4b.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/q7v0wwc33/assets/5cec70fb-8006-4525-b7ab-f218f7ddf5c6.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/q7v0wwc33/assets/8859f7df9237faa5fcb8b6f2aebdf8f3.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/q7v0wwc33/assets/9d752d8dbee0dce69d0a2401ee5605e1.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/q7v0wwc33/assets/249383cf7c5179e133ad5b17646bb130.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/q7v0wwc33/assets/0_AEL1TcsaeSFxxKU8.webp",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/q7v0wwc33/assets/2025-06-27T201913Z_1013863546_RC2U7AAXG5T5_RTRMADP_3_META-PLATFORMS-AI.webp",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/q7v0wwc33/assets/channels4_profile.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/q7v0wwc33/assets/fortune-logo-2016-840x485.webp",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/q7v0wwc33/assets/images.png",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/q7v0wwc33/assets/PHP2Shell [jBJS5rzJwXg].mp4",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/q7v0wwc33/voz/voz_A-IA-Salvou-a-Internet_013715.webm",
+      "tipo": "voz",
+      "nota": "voz · fala 1 · 0:03"
+    },
+    {
+      "arquivo": "estudio/rascunhos/q7v0wwc33/voz/voz_A-IA-Salvou-a-Internet_014036.webm",
+      "tipo": "voz",
+      "nota": "voz · falas 2–3 · 0:16"
+    },
+    {
+      "arquivo": "estudio/rascunhos/q7v0wwc33/voz/voz_A-IA-Salvou-a-Internet_014046.webm",
+      "tipo": "voz",
+      "nota": "voz · fala 3 · 0:07"
+    },
+    {
+      "arquivo": "estudio/rascunhos/q7v0wwc33/voz/voz_A-IA-Salvou-a-Internet_014131.webm",
+      "tipo": "voz",
+      "nota": "voz · falas 3–4 · 0:10"
+    },
+    {
+      "arquivo": "estudio/rascunhos/q7v0wwc33/voz/voz_A-IA-Salvou-a-Internet_014145.webm",
+      "tipo": "voz",
+      "nota": "voz · fala 4 · 0:08"
+    },
+    {
+      "arquivo": "estudio/rascunhos/q7v0wwc33/voz/voz_A-IA-Salvou-a-Internet_014154.webm",
+      "tipo": "voz",
+      "nota": "voz · fala 4 · 0:04"
+    },
+    {
+      "arquivo": "estudio/rascunhos/q7v0wwc33/voz/voz_A-IA-Salvou-a-Internet_014216.webm",
+      "tipo": "voz",
+      "nota": "voz · falas 4–5 · 0:16"
+    },
+    {
+      "arquivo": "estudio/rascunhos/q7v0wwc33/voz/voz_A-IA-Salvou-a-Internet_014232.webm",
+      "tipo": "voz",
+      "nota": "voz · fala 5 · 0:09"
+    },
+    {
+      "arquivo": "estudio/rascunhos/q7v0wwc33/voz/voz_A-IA-Salvou-a-Internet_014238.webm",
+      "tipo": "voz",
+      "nota": "voz · fala 5 · 0:03"
+    },
+    {
+      "arquivo": "estudio/rascunhos/q7v0wwc33/voz/voz_A-IA-Salvou-a-Internet_014256.webm",
+      "tipo": "voz",
+      "nota": "voz · fala 5 · 0:10"
+    },
+    {
+      "arquivo": "estudio/rascunhos/q7v0wwc33/voz/voz_A-IA-Salvou-a-Internet_014312.webm",
+      "tipo": "voz",
+      "nota": "voz · fala 5 · 0:10"
+    },
+    {
+      "arquivo": "estudio/rascunhos/q7v0wwc33/assets/Forbes-2000x1333.webp",
+      "tipo": "assets",
+      "nota": ""
+    }
+  ],
+  "criadoEm": "2026-10-23T04:46:00.328Z",
+  "status": "novo",
+  "anexos": [
+    {
+      "nome": "378341ad-35f4-441c-a0c5-40d52524f8ea.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 30225
+    },
+    {
+      "nome": "a5409152-262a-4d56-ae07-a9c0b0f50da2.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 31092
+    },
+    {
+      "nome": "d08e36ad-f1af-4734-a1c4-d4d151a45d98.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 54039
+    },
+    {
+      "nome": "82bb22bd-a6f5-409f-9cfb-bf000f575298.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 109985
+    },
+    {
+      "nome": "7dc449bc-12ac-4d4a-a117-992e42cad9fb.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 46646
+    },
+    {
+      "nome": "e3eb2086-b334-41aa-8332-c8b6a2c74b57.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 115043
+    },
+    {
+      "nome": "2386f100-fc17-48d9-9989-0b3cc902ab59.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 128021
+    },
+    {
+      "nome": "781bc29c-aa8c-4649-9717-1acaa98ef56e.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 203019
+    },
+    {
+      "nome": "7d9c63ae-0c86-403e-ab1a-806685de7488.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 43463
+    },
+    {
+      "nome": "d9dcc890-4e89-4e4a-b605-d46721876523.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 30056
+    },
+    {
+      "nome": "ac8022c1-78e7-484f-97d1-f8f6f2c14e4b.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 64542
+    },
+    {
+      "nome": "5cec70fb-8006-4525-b7ab-f218f7ddf5c6.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 42587
+    },
+    {
+      "nome": "8859f7df9237faa5fcb8b6f2aebdf8f3.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 133467
+    },
+    {
+      "nome": "9d752d8dbee0dce69d0a2401ee5605e1.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 6868
+    },
+    {
+      "nome": "249383cf7c5179e133ad5b17646bb130.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 22909
+    },
+    {
+      "nome": "0_AEL1TcsaeSFxxKU8.webp",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 8262
+    },
+    {
+      "nome": "2025-06-27T201913Z_1013863546_RC2U7AAXG5T5_RTRMADP_3_META-PLATFORMS-AI.webp",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 66794
+    },
+    {
+      "nome": "channels4_profile.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 99599
+    },
+    {
+      "nome": "fortune-logo-2016-840x485.webp",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 5096
+    },
+    {
+      "nome": "images.png",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 3619
+    },
+    {
+      "nome": "PHP2Shell [jBJS5rzJwXg].mp4",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 1116665
+    },
+    {
+      "nome": "voz_A-IA-Salvou-a-Internet_013715.webm",
+      "tipo": "voz",
+      "nota": "voz · fala 1 · 0:03",
+      "tamanho": 88415,
+      "take": {
+        "de": 0,
+        "ate": 0,
+        "video": false,
+        "dur": "0:03"
+      }
+    },
+    {
+      "nome": "voz_A-IA-Salvou-a-Internet_014036.webm",
+      "tipo": "voz",
+      "nota": "voz · falas 2–3 · 0:16",
+      "tamanho": 390821,
+      "take": {
+        "de": 1,
+        "ate": 2,
+        "video": false,
+        "dur": "0:16"
+      }
+    },
+    {
+      "nome": "voz_A-IA-Salvou-a-Internet_014046.webm",
+      "tipo": "voz",
+      "nota": "voz · fala 3 · 0:07",
+      "tamanho": 179577,
+      "take": {
+        "de": 2,
+        "ate": 2,
+        "video": false,
+        "dur": "0:07"
+      }
+    },
+    {
+      "nome": "voz_A-IA-Salvou-a-Internet_014131.webm",
+      "tipo": "voz",
+      "nota": "voz · falas 3–4 · 0:10",
+      "tamanho": 262047,
+      "take": {
+        "de": 2,
+        "ate": 3,
+        "video": false,
+        "dur": "0:10"
+      }
+    },
+    {
+      "nome": "voz_A-IA-Salvou-a-Internet_014145.webm",
+      "tipo": "voz",
+      "nota": "voz · fala 4 · 0:08",
+      "tamanho": 207067,
+      "take": {
+        "de": 3,
+        "ate": 3,
+        "video": false,
+        "dur": "0:08"
+      }
+    },
+    {
+      "nome": "voz_A-IA-Salvou-a-Internet_014154.webm",
+      "tipo": "voz",
+      "nota": "voz · fala 4 · 0:04",
+      "tamanho": 120243,
+      "take": {
+        "de": 3,
+        "ate": 3,
+        "video": false,
+        "dur": "0:04"
+      }
+    },
+    {
+      "nome": "voz_A-IA-Salvou-a-Internet_014216.webm",
+      "tipo": "voz",
+      "nota": "voz · falas 4–5 · 0:16",
+      "tamanho": 393713,
+      "take": {
+        "de": 3,
+        "ate": 4,
+        "video": false,
+        "dur": "0:16"
+      }
+    },
+    {
+      "nome": "voz_A-IA-Salvou-a-Internet_014232.webm",
+      "tipo": "voz",
+      "nota": "voz · fala 5 · 0:09",
+      "tamanho": 236003,
+      "take": {
+        "de": 4,
+        "ate": 4,
+        "video": false,
+        "dur": "0:09"
+      }
+    },
+    {
+      "nome": "voz_A-IA-Salvou-a-Internet_014238.webm",
+      "tipo": "voz",
+      "nota": "voz · fala 5 · 0:03",
+      "tamanho": 86969,
+      "take": {
+        "de": 4,
+        "ate": 4,
+        "video": false,
+        "dur": "0:03"
+      }
+    },
+    {
+      "nome": "voz_A-IA-Salvou-a-Internet_014256.webm",
+      "tipo": "voz",
+      "nota": "voz · fala 5 · 0:10",
+      "tamanho": 257709,
+      "take": {
+        "de": 4,
+        "ate": 4,
+        "video": false,
+        "dur": "0:10"
+      }
+    },
+    {
+      "nome": "voz_A-IA-Salvou-a-Internet_014312.webm",
+      "tipo": "voz",
+      "nota": "voz · fala 5 · 0:10",
+      "tamanho": 257709,
+      "take": {
+        "de": 4,
+        "ate": 4,
+        "video": false,
+        "dur": "0:10"
+      }
+    },
+    {
+      "nome": "Forbes-2000x1333.webp",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 18256
+    }
+  ]
+}

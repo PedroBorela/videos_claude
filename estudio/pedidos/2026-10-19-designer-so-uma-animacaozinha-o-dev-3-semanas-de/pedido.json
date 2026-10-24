@@ -1,0 +1,126 @@
+{
+  "titulo": "Designer: ‘só uma animaçãozinha’. O dev, 3 semanas depois:",
+  "ambiente": "pedroborela",
+  "tipo": "reel",
+  "formato": "9:16",
+  "duracao": 30,
+  "duracaoLivre": true,
+  "brief": "\nMake a dynamic 20-second motion graphics video for a full demonstration of what we can do in pedroborela.dev, do, with the energy\nof a motion designer's showreel. Go all out. Dont want to use much of the animations we've already used. Want you to be creativa with 3d, perspectives, following animations, using some of the assets ive added.",
+  "paleta": "",
+  "estilo": "",
+  "efeitos": [],
+  "trilha": "sem",
+  "sons": [],
+  "voz": "sem",
+  "assets": [],
+  "web": [],
+  "roteiro": null,
+  "wpm": 150,
+  "rascunhoId": "070pvgx3q",
+  "rascunho": "070pvgx3q",
+  "arquivosMeta": [
+    {
+      "arquivo": "estudio/rascunhos/070pvgx3q/assets/856952f2-9142-42df-bf01-75452a0aca1b.png",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/070pvgx3q/assets/4e841867-0eac-4778-84b4-b15922efa284.png",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/070pvgx3q/assets/b910ded4-9c2a-407a-a4e1-4da682eba037.png",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/070pvgx3q/assets/7de8147b-ebdb-48b6-87be-885dac40777c.png",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/070pvgx3q/assets/421b2335-63c1-41e5-bb2b-f05ce06666e5.png",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/070pvgx3q/assets/0e09ae65-235b-4334-b329-06057e10015c.png",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/070pvgx3q/assets/30746646-e534-466b-bd5a-ebc9894dc949.png",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/070pvgx3q/assets/46f204e3-33b2-46f1-a3de-73fba7d829d4.png",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/070pvgx3q/assets/cdb8d0e1-4efe-456f-b13b-1005b631533f.png",
+      "tipo": "assets",
+      "nota": ""
+    }
+  ],
+  "criadoEm": "2026-10-19T16:04:38.363Z",
+  "status": "novo",
+  "anexos": [
+    {
+      "nome": "856952f2-9142-42df-bf01-75452a0aca1b.png",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 3343608
+    },
+    {
+      "nome": "4e841867-0eac-4778-84b4-b15922efa284.png",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 455293
+    },
+    {
+      "nome": "b910ded4-9c2a-407a-a4e1-4da682eba037.png",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 214764
+    },
+    {
+      "nome": "7de8147b-ebdb-48b6-87be-885dac40777c.png",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 3813897
+    },
+    {
+      "nome": "421b2335-63c1-41e5-bb2b-f05ce06666e5.png",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 8642
+    },
+    {
+      "nome": "0e09ae65-235b-4334-b329-06057e10015c.png",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 493679
+    },
+    {
+      "nome": "30746646-e534-466b-bd5a-ebc9894dc949.png",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 158820
+    },
+    {
+      "nome": "46f204e3-33b2-46f1-a3de-73fba7d829d4.png",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 892451
+    },
+    {
+      "nome": "cdb8d0e1-4efe-456f-b13b-1005b631533f.png",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 599712
+    }
+  ]
+}

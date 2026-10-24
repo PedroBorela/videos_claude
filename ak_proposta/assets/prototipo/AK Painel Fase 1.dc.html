@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="_ds/pedro-borela-design-system-05061567-1d74-4f8c-912a-91aad5f30932/tokens/fonts.css">
+<link rel="stylesheet" href="_ds/pedro-borela-design-system-05061567-1d74-4f8c-912a-91aad5f30932/tokens/base.css">
+<link rel="stylesheet" href="_ds/pedro-borela-design-system-05061567-1d74-4f8c-912a-91aad5f30932/styles.css">
+<script src="_ds/pedro-borela-design-system-05061567-1d74-4f8c-912a-91aad5f30932/_ds_bundle.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>body{margin:0;background:#F6F4F7;color:#353535;font-family:Montserrat,system-ui,sans-serif;-webkit-font-smoothing:antialiased}a{color:#43133F}a:hover{color:#583D5C}*{box-sizing:border-box}</style>
+</helmet>
+<div style="display:flex;flex-direction:column;min-height:100vh">
+<div style="display:flex;justify-content:center;gap:4px;padding:10px;background:#353535">
+<button onClick="{{ goPainel }}" style="{{ tabPainelStyle }}">Painel interno</button>
+<button onClick="{{ goPublico }}" style="{{ tabPublicoStyle }}">Páginas públicas (celular)</button>
+</div>
+
+<sc-if value="{{ isPainel }}" hint-placeholder-val="{{ true }}">
+<div style="display:flex;flex:1;min-height:0">
+<aside style="width:236px;flex:none;background:#fff;border-right:1px solid #E8E3EA;display:flex;flex-direction:column;padding:22px 14px;gap:24px">
+<div style="display:flex;align-items:center;gap:10px;padding:0 8px">
+<img src="assets/ak-logo-simbolo.png" alt="AK" style="width:44px;height:auto;display:block">
+<div style="display:flex;flex-direction:column;line-height:1.15"><span style="font-weight:800;font-size:14px;color:#43133F">AK Soluções</span><span style="font-size:10px;letter-spacing:.22em;color:#353535;font-weight:600">IMOBILIÁRIAS</span></div>
+</div>
+<nav style="display:flex;flex-direction:column;gap:2px">
+<sc-for list="{{ nav }}" as="n" hint-placeholder-count="6">
+<button onClick="{{ n.go }}" style="{{ n.style }}"><span>{{ n.label }}</span><span style="{{ n.countStyle }}">{{ n.count }}</span></button>
+</sc-for>
+</nav>
+<div style="display:flex;flex-direction:column;gap:2px;padding-top:14px;border-top:1px solid #E8E3EA">
+<span style="font-size:10px;font-weight:700;letter-spacing:.16em;color:#6B6470;padding:0 12px 6px">ADMIN</span>
+<sc-for list="{{ navAdmin }}" as="n" hint-placeholder-count="4">
+<div style="padding:9px 12px;font-size:13px;font-weight:500;color:#6B6470;border-radius:8px">{{ n }}</div>
+</sc-for>
+</div>
+<div style="margin-top:auto;display:flex;flex-direction:column;gap:10px">
+<div style="background:#F1EBF2;border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:6px">
+<div style="display:flex;align-items:center;gap:8px;font-size:12px;font-weight:700;color:#43133F"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A"></span>IA atendendo</div>
+<span style="font-size:11px;line-height:1.45;color:#4D2E50">WhatsApp conectado · Trello sincronizado há 3 min</span>
+</div>
+<div style="display:flex;align-items:center;gap:10px;padding:4px 8px">
+<div style="width:32px;height:32px;border-radius:50%;background:#43133F;color:#fff;font-size:12px;font-weight:700;display:grid;place-items:center">MA</div>
+<div style="display:flex;flex-direction:column;line-height:1.3"><span style="font-size:12px;font-weight:700">Mariana</span><span style="font-size:11px;color:#6B6470">Atendente · Locação</span></div>
+</div>
+</div>
+</aside>
+
+<main style="flex:1;min-width:0;display:flex;flex-direction:column">
+<header style="height:64px;flex:none;background:#fff;border-bottom:1px solid #E8E3EA;display:flex;align-items:center;justify-content:space-between;padding:0 28px;gap:16px">
+<div style="display:flex;flex-direction:column;line-height:1.25"><h1 style="margin:0;font-size:18px;font-weight:800;color:#43133F">{{ screenTitle }}</h1><span style="font-size:12px;color:#6B6470">{{ screenSub }}</span></div>
+<div style="display:flex;align-items:center;gap:10px">
+<div style="display:flex;align-items:center;gap:8px;height:38px;padding:0 12px;border:1px solid #E8E3EA;border-radius:8px;background:#F6F4F7;width:260px;max-width:30vw"><span style="font-size:12px;color:#6B6470">Buscar código, nome ou resumo…</span></div>
+</div>
+</header>
+
+<div style="flex:1;padding:24px 28px 40px;display:flex;flex-direction:column;gap:18px;min-width:0">
+
+<sc-if value="{{ isImoveis }}" hint-placeholder-val="{{ true }}">
+<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px">
+<div style="display:flex;flex-wrap:wrap;gap:6px">
+<sc-for list="{{ statusChips }}" as="c" hint-placeholder-count="5">
+<button onClick="{{ c.go }}" style="{{ c.style }}"><span>{{ c.label }}</span><span style="opacity:.7;font-weight:600">{{ c.count }}</span></button>
+</sc-for>
+</div>
+<div style="display:flex;gap:8px">
+<button style="height:38px;padding:0 14px;border-radius:8px;border:1px solid #E8E3EA;background:#fff;font:600 13px Montserrat;color:#353535;cursor:pointer;white-space:nowrap;flex:none" style-hover="background:#F6F4F7">Importar planilha</button>
+<button style="height:38px;padding:0 16px;border-radius:8px;border:0;background:#43133F;font:700 13px Montserrat;color:#fff;cursor:pointer;white-space:nowrap;flex:none" style-hover="background:#4D2E50">+ Novo imóvel</button>
+</div>
+</div>
+<div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,340px);gap:18px;align-items:start">
+<div style="background:#fff;border:1px solid #E8E3EA;border-radius:12px;overflow:auto;box-shadow:0 1px 2px rgba(67,19,63,.05)">
+<div style="display:grid;grid-template-columns:52px 72px minmax(140px,1fr) 40px 84px 110px 150px;gap:12px;padding:12px 16px;font-size:11px;font-weight:700;letter-spacing:.08em;color:#6B6470;border-bottom:1px solid #E8E3EA;min-width:720px">
+<span>FOTO</span><span>CÓDIGO</span><span>IMÓVEL</span><span>QTOS</span><span>ALUGUEL</span><span>CHAVE (TRELLO)</span><span>STATUS</span>
+</div>
+<sc-for list="{{ imoveisView }}" as="i" hint-placeholder-count="6">
+<div onClick="{{ i.select }}" style="{{ i.rowStyle }}">
+<div style="width:52px;height:40px;border-radius:6px;background:repeating-linear-gradient(135deg,#F1EBF2 0 6px,#E8E3EA 6px 12px);display:grid;place-items:center;font-size:9px;font-weight:600;color:#583D5C"><span>{{ i.fotosLabel }}</span></div>
+<span style="font-weight:800;font-size:13px;color:#43133F;font-variant-numeric:tabular-nums">{{ i.codigo }}</span>
+<div style="display:flex;flex-direction:column;gap:2px;min-width:0"><span style="font-weight:600;font-size:13px">{{ i.tipo }} · {{ i.bairro }}</span><span style="font-size:11px;color:#6B6470">{{ i.area }} m² · {{ i.vagas }} vaga(s) · atualizado {{ i.atualizado }}</span></div>
+<span style="font-size:13px;font-weight:600">{{ i.quartos }}</span>
+<span style="font-size:13px;font-weight:700;font-variant-numeric:tabular-nums">{{ i.valorFmt }}</span>
+<div style="display:flex;flex-direction:column;gap:2px"><span style="{{ i.chaveStyle }}">{{ i.chaveLabel }}</span><span style="font-size:10px;color:#6B6470">{{ i.chaveCom }}</span></div>
+<button onClick="{{ i.cycle }}" title="Clique para mudar o status" style="{{ i.statusStyle }}">{{ i.statusLabel }} ▾</button>
+</div>
+</sc-for>
+</div>
+
+<div style="background:#fff;border:1px solid #E8E3EA;border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:16px;position:sticky;top:16px;box-shadow:0 1px 2px rgba(67,19,63,.05)">
+<div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px">
+<div style="display:flex;flex-direction:column;gap:3px"><span style="font-size:11px;font-weight:700;letter-spacing:.12em;color:#583D5C">{{ sel.codigo }}</span><span style="font-size:16px;font-weight:800;color:#43133F">{{ sel.tipo }} · {{ sel.bairro }}</span></div>
+<span style="{{ sel.statusStyle }}">{{ sel.statusLabel }}</span>
+</div>
+<div style="display:grid;grid-template-columns:2fr 1fr;grid-template-rows:84px 84px;gap:6px">
+<div style="grid-row:span 2;border-radius:8px;background:repeating-linear-gradient(135deg,#F1EBF2 0 8px,#E8E3EA 8px 16px);position:relative;display:grid;place-items:center;font-size:11px;color:#583D5C;font-weight:600">foto da sala<span style="position:absolute;top:8px;left:8px;background:#43133F;color:#fff;font-size:10px;font-weight:700;padding:3px 7px;border-radius:4px">CAPA</span></div>
+<div style="border-radius:8px;background:repeating-linear-gradient(135deg,#F1EBF2 0 8px,#E8E3EA 8px 16px);display:grid;place-items:center;font-size:10px;color:#583D5C">quarto</div>
+<div style="border-radius:8px;background:#43133F;display:grid;place-items:center;font-size:12px;color:#fff;font-weight:700"><span>{{ sel.fotosMaisLabel }}</span></div>
+</div>
+<span style="font-size:11px;color:#6B6470;margin-top:-8px">Arraste para reordenar · a primeira vira capa</span>
+<div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px">
+<div style="display:flex;flex-direction:column;gap:4px"><span style="font-size:10px;font-weight:700;color:#6B6470;letter-spacing:.06em">ALUGUEL</span><div style="height:36px;border:1px solid #E8E3EA;border-radius:8px;padding:0 10px;display:flex;align-items:center;font-size:13px;font-weight:700">{{ sel.valorFmt }}</div></div>
+<div style="display:flex;flex-direction:column;gap:4px"><span style="font-size:10px;font-weight:700;color:#6B6470;letter-spacing:.06em">CONDOMÍNIO</span><div style="height:36px;border:1px solid #E8E3EA;border-radius:8px;padding:0 10px;display:flex;align-items:center;font-size:13px">{{ sel.condFmt }}</div></div>
+<div style="display:flex;flex-direction:column;gap:4px"><span style="font-size:10px;font-weight:700;color:#6B6470;letter-spacing:.06em">IPTU/MÊS</span><div style="height:36px;border:1px solid #E8E3EA;border-radius:8px;padding:0 10px;display:flex;align-items:center;font-size:13px">{{ sel.iptuFmt }}</div></div>
+</div>
+<div style="display:flex;flex-direction:column;gap:4px"><span style="font-size:10px;font-weight:700;color:#6B6470;letter-spacing:.06em">CONDIÇÕES (A IA USA ESTE TEXTO)</span><div style="border:1px solid #E8E3EA;border-radius:8px;padding:10px;font-size:12px;line-height:1.5;text-wrap:pretty">{{ sel.condicoes }}</div></div>
+<div style="display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 12px;background:#F6F4F7;border-radius:8px">
+<div style="display:flex;flex-direction:column;gap:2px"><span style="font-size:11px;font-weight:700">Chave · cartão no Trello</span><span style="font-size:11px;color:#6B6470">{{ sel.chaveLabel }} {{ sel.chaveCom }}</span></div>
+<span style="font-size:11px;font-weight:700;color:#43133F">Fila: {{ sel.fila }}</span>
+</div>
+<div style="display:flex;gap:8px">
+<button style="flex:1;height:38px;border-radius:8px;border:1px solid #E8E3EA;background:#fff;font:600 13px Montserrat;color:#353535;cursor:pointer">Ver galeria pública</button>
+<button style="flex:1;height:38px;border-radius:8px;border:0;background:#43133F;font:700 13px Montserrat;color:#fff;cursor:pointer" style-hover="background:#4D2E50">Editar imóvel</button>
+</div>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ isLeads }}" hint-placeholder-val="{{ false }}">
+<div style="display:flex;flex-wrap:wrap;gap:6px">
+<sc-for list="{{ etapaChips }}" as="c" hint-placeholder-count="6">
+<button onClick="{{ c.go }}" style="{{ c.style }}"><span>{{ c.label }}</span><span style="opacity:.7;font-weight:600">{{ c.count }}</span></button>
+</sc-for>
+</div>
+<div style="display:grid;grid-template-columns:320px minmax(0,1fr);gap:18px;align-items:start">
+<div style="background:#fff;border:1px solid #E8E3EA;border-radius:12px;overflow:hidden;display:flex;flex-direction:column">
+<sc-for list="{{ leadsView }}" as="l" hint-placeholder-count="5">
+<div onClick="{{ l.select }}" style="{{ l.rowStyle }}">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span style="font-size:13px;font-weight:700">{{ l.nome }}</span><span style="font-size:11px;color:#6B6470">{{ l.quando }}</span></div>
+<span style="font-size:12px;color:#6B6470;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden">{{ l.resumo }}</span>
+<div style="display:flex;gap:6px;flex-wrap:wrap"><span style="{{ l.etapaStyle }}">{{ l.etapaLabel }}</span><span style="{{ l.modoStyle }}">{{ l.modoLabel }}</span></div>
+</div>
+</sc-for>
+</div>
+
+<div style="display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:18px;align-items:start">
+<div style="background:#fff;border:1px solid #E8E3EA;border-radius:12px;display:flex;flex-direction:column;overflow:hidden">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 18px;border-bottom:1px solid #E8E3EA;flex-wrap:wrap">
+<div style="display:flex;align-items:center;gap:12px">
+<div style="width:40px;height:40px;border-radius:50%;background:#F1EBF2;color:#43133F;font-weight:800;font-size:14px;display:grid;place-items:center">{{ lead.iniciais }}</div>
+<div style="display:flex;flex-direction:column;line-height:1.3"><span style="font-size:15px;font-weight:800;color:#43133F">{{ lead.nome }}</span><span style="font-size:12px;color:#6B6470">{{ lead.fone }} · {{ lead.janela }}</span></div>
+</div>
+<div style="display:flex;align-items:center;gap:8px">
+<span style="{{ lead.modoStyle }}">{{ lead.modoLabel }}</span>
+<button onClick="{{ toggleModo }}" style="{{ modoBtnStyle }}">{{ modoBtnLabel }}</button>
+</div>
+</div>
+<div style="background:#F6F4F7;padding:18px;display:flex;flex-direction:column;gap:10px;min-height:420px">
+<sc-for list="{{ lead.msgs }}" as="m" hint-placeholder-count="5">
+<div style="{{ m.wrapStyle }}">
+<span style="font-size:10px;font-weight:700;letter-spacing:.06em;color:#6B6470">{{ m.autorLabel }} · {{ m.hora }}</span>
+<div style="{{ m.bubbleStyle }}">{{ m.texto }}</div>
+</div>
+</sc-for>
+</div>
+<div style="display:flex;align-items:center;gap:10px;padding:12px 14px;border-top:1px solid #E8E3EA">
+<div style="flex:1;height:40px;border:1px solid #E8E3EA;border-radius:8px;padding:0 12px;display:flex;align-items:center;font-size:13px;color:#6B6470">{{ composerHint }}</div>
+<button style="{{ sendStyle }}">Enviar</button>
+</div>
+</div>
+
+<div style="display:flex;flex-direction:column;gap:14px">
+<div style="background:#fff;border:1px solid #E8E3EA;border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:8px">
+<span style="font-size:10px;font-weight:700;letter-spacing:.14em;color:#583D5C">RESUMO DA IA</span>
+<p style="margin:0;font-size:13px;line-height:1.55;text-wrap:pretty">{{ lead.resumo }}</p>
+</div>
+<div style="background:#fff;border:1px solid #E8E3EA;border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:10px">
+<span style="font-size:10px;font-weight:700;letter-spacing:.14em;color:#583D5C">INTERESSE</span>
+<div style="display:flex;flex-wrap:wrap;gap:6px">
+<sc-for list="{{ lead.interesse }}" as="t" hint-placeholder-count="3"><span style="font-size:12px;font-weight:600;padding:5px 10px;border-radius:999px;background:#F1EBF2;color:#43133F">{{ t }}</span></sc-for>
+</div>
+<div style="display:flex;flex-direction:column;gap:6px">
+<sc-for list="{{ lead.imoveis }}" as="c" hint-placeholder-count="2"><div style="display:flex;justify-content:space-between;font-size:12px;padding:8px 10px;border:1px solid #E8E3EA;border-radius:8px"><span style="font-weight:800;color:#43133F">{{ c.codigo }}</span><span style="color:#6B6470">{{ c.bairro }} · {{ c.valorFmt }}</span></div></sc-for>
+</div>
+</div>
+<div style="background:#fff;border:1px solid #E8E3EA;border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:10px">
+<div style="display:flex;justify-content:space-between;align-items:center"><span style="font-size:10px;font-weight:700;letter-spacing:.14em;color:#583D5C">DOCUMENTOS</span><span style="font-size:11px;font-weight:700;color:#353535">{{ lead.docsOk }}</span></div>
+<sc-for list="{{ lead.docs }}" as="d" hint-placeholder-count="4">
+<div style="display:flex;align-items:center;gap:10px;font-size:12px"><span style="{{ d.iconStyle }}">{{ d.icon }}</span><span style="flex:1">{{ d.nome }}</span></div>
+</sc-for>
+<span style="font-size:11px;color:#6B6470;line-height:1.45">Arquivos ficam no bucket privado e nunca vão para a IA.</span>
+</div>
+</div>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ isFilas }}" hint-placeholder-val="{{ false }}">
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px">
+<sc-for list="{{ filas }}" as="f" hint-placeholder-count="3">
+<div style="background:#fff;border:1px solid #E8E3EA;border-radius:12px;display:flex;flex-direction:column;overflow:hidden">
+<div style="padding:14px 16px;display:flex;justify-content:space-between;align-items:flex-start;gap:10px;border-bottom:1px solid #E8E3EA">
+<div style="display:flex;flex-direction:column;gap:3px"><span style="font-size:13px;font-weight:800;color:#43133F">{{ f.codigo }}</span><span style="font-size:12px;color:#6B6470">{{ f.tipo }} · {{ f.bairro }} · {{ f.valorFmt }}</span></div>
+<div style="display:flex;flex-direction:column;align-items:flex-end;gap:3px"><span style="{{ f.chaveStyle }}">Chave {{ f.chaveLabel }}</span><span style="font-size:10px;color:#6B6470">{{ f.chaveCom }}</span></div>
+</div>
+<div style="display:flex;flex-direction:column">
+<sc-for list="{{ f.pessoas }}" as="p" hint-placeholder-count="3">
+<div style="display:flex;align-items:center;gap:12px;padding:11px 16px;border-bottom:1px solid #F1EBF2">
+<span style="{{ p.posStyle }}">{{ p.pos }}</span>
+<div style="flex:1;display:flex;flex-direction:column;line-height:1.3;min-width:0"><span style="font-size:13px;font-weight:600">{{ p.nome }}</span><span style="font-size:11px;color:#6B6470">{{ p.obs }}</span></div>
+<span style="{{ p.statusStyle }}">{{ p.statusLabel }}</span>
+</div>
+</sc-for>
+</div>
+<div style="padding:10px 16px;font-size:11px;color:#6B6470;background:#F6F4F7;line-height:1.45">{{ f.rodape }}</div>
+</div>
+</sc-for>
+</div>
+</sc-if>
+
+<sc-if value="{{ isConsumo }}" hint-placeholder-val="{{ false }}">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px">
+<sc-for list="{{ kpis }}" as="k" hint-placeholder-count="4">
+<div style="background:#fff;border:1px solid #E8E3EA;border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:6px">
+<span style="font-size:11px;font-weight:700;letter-spacing:.08em;color:#6B6470">{{ k.label }}</span>
+<span style="font-size:26px;font-weight:800;color:#43133F;font-variant-numeric:tabular-nums;letter-spacing:-.02em">{{ k.valor }}</span>
+<span style="font-size:12px;color:#6B6470">{{ k.sub }}</span>
+</div>
+</sc-for>
+</div>
+<div style="display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:16px;align-items:start">
+<div style="background:#fff;border:1px solid #E8E3EA;border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:14px">
+<div style="display:flex;justify-content:space-between;align-items:baseline"><span style="font-size:14px;font-weight:800;color:#43133F">Mensagens por dia · outubro</span><span style="font-size:11px;color:#6B6470">recebidas</span></div>
+<div style="display:flex;align-items:flex-end;gap:5px;height:160px">
+<sc-for list="{{ dias }}" as="d" hint-placeholder-count="20"><div title="{{ d.tip }}" style="{{ d.style }}"></div></sc-for>
+</div>
+<div style="display:flex;justify-content:space-between;font-size:10px;color:#6B6470"><span>01/10</span><span>post no Instagram · 12/10</span><span>31/10</span></div>
+</div>
+<div style="background:#fff;border:1px solid #E8E3EA;border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:12px">
+<span style="font-size:14px;font-weight:800;color:#43133F">Custo estimado por serviço</span>
+<sc-for list="{{ custos }}" as="c" hint-placeholder-count="4">
+<div style="display:flex;flex-direction:column;gap:5px">
+<div style="display:flex;justify-content:space-between;font-size:12px"><span style="font-weight:600">{{ c.label }}</span><span style="font-weight:700;font-variant-numeric:tabular-nums">{{ c.valor }}</span></div>
+<div style="height:8px;border-radius:4px;background:#F1EBF2;overflow:hidden"><div style="{{ c.barStyle }}"></div></div>
+<span style="font-size:11px;color:#6B6470">{{ c.sub }}</span>
+</div>
+</sc-for>
+</div>
+</div>
+</sc-if>
+
+</div>
+</main>
+</div>
+</sc-if>
+
+<sc-if value="{{ isPublico }}" hint-placeholder-val="{{ false }}">
+<div style="display:flex;flex-wrap:wrap;justify-content:center;gap:48px;padding:40px 24px 64px">
+<div style="display:flex;flex-direction:column;gap:12px;align-items:center">
+<span style="font-size:12px;font-weight:700;color:#583D5C;letter-spacing:.08em">/imoveis/AK-0142 · GALERIA</span>
+<div style="width:375px;height:780px;border-radius:40px;border:10px solid #353535;background:#fff;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 24px 60px rgba(67,19,63,.18)">
+<div style="height:56px;flex:none;display:flex;align-items:center;justify-content:space-between;padding:0 18px;border-bottom:1px solid #E8E3EA">
+<img src="assets/ak-logo-simbolo.png" alt="AK" style="height:26px;width:auto">
+<span style="font-size:10px;font-weight:700;letter-spacing:.2em;color:#353535">AK CONCEPT</span>
+</div>
+<div style="flex:1;overflow:auto;display:flex;flex-direction:column">
+<div style="height:250px;flex:none;background:repeating-linear-gradient(135deg,#F1EBF2 0 10px,#E8E3EA 10px 20px);position:relative;display:grid;place-items:center;font-size:12px;color:#583D5C;font-weight:600">foto de capa
+<span style="position:absolute;bottom:12px;right:12px;background:rgba(53,53,53,.85);color:#fff;font-size:11px;font-weight:600;padding:4px 9px;border-radius:999px">1 / 12</span>
+<span style="position:absolute;top:12px;left:12px;background:#fff;color:#166534;font-size:11px;font-weight:700;padding:4px 9px;border-radius:999px">Disponível</span>
+</div>
+<div style="display:flex;gap:6px;padding:8px 16px 0">
+<div style="flex:1;height:52px;border-radius:6px;border:2px solid #43133F;background:#F1EBF2"></div><div style="flex:1;height:52px;border-radius:6px;background:#F1EBF2"></div><div style="flex:1;height:52px;border-radius:6px;background:#F1EBF2"></div><div style="flex:1;height:52px;border-radius:6px;background:#43133F;color:#fff;font-size:11px;font-weight:700;display:grid;place-items:center">+9</div>
+</div>
+<div style="padding:18px 18px 8px;display:flex;flex-direction:column;gap:6px">
+<span style="font-size:11px;font-weight:700;letter-spacing:.14em;color:#583D5C">AK-0142 · LOCAÇÃO</span>
+<span style="font-size:20px;font-weight:800;color:#43133F;line-height:1.2">Apartamento 2 quartos no Centro</span>
+<div style="display:flex;align-items:baseline;gap:6px;margin-top:4px"><span style="font-size:26px;font-weight:800;color:#353535;letter-spacing:-.02em">R$ 1.350</span><span style="font-size:13px;color:#6B6470">/mês</span></div>
+<span style="font-size:12px;color:#6B6470">+ condomínio R$ 220 · IPTU R$ 45/mês</span>
+</div>
+<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding:10px 18px">
+<sc-for list="{{ galeriaFicha }}" as="g" hint-placeholder-count="4"><div style="border:1px solid #E8E3EA;border-radius:10px;padding:10px 4px;display:flex;flex-direction:column;align-items:center;gap:2px"><span style="font-size:16px;font-weight:800;color:#43133F">{{ g.v }}</span><span style="font-size:10px;color:#6B6470">{{ g.l }}</span></div></sc-for>
+</div>
+<p style="margin:0;padding:8px 18px 18px;font-size:13px;line-height:1.6;color:#353535;text-wrap:pretty">Apartamento arejado no 3º andar, a duas quadras da praça. Sala com varanda, cozinha com armários e área de serviço. Aceita pet de pequeno porte.</p>
+</div>
+<div style="flex:none;padding:12px 16px 18px;border-top:1px solid #E8E3EA;display:flex;flex-direction:column;gap:8px">
+<button style="height:48px;border:0;border-radius:10px;background:#43133F;color:#fff;font:700 14px Montserrat">Quero visitar este imóvel</button>
+<span style="font-size:11px;color:#6B6470;text-align:center">Volta para a conversa no WhatsApp da AK</span>
+</div>
+</div>
+</div>
+
+<div style="display:flex;flex-direction:column;gap:12px;align-items:center">
+<span style="font-size:12px;font-weight:700;color:#583D5C;letter-spacing:.08em">/cadastro/[token] · FORMULÁRIO</span>
+<div style="width:375px;height:780px;border-radius:40px;border:10px solid #353535;background:#F6F4F7;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 24px 60px rgba(67,19,63,.18)">
+<div style="flex:none;background:#43133F;color:#fff;padding:18px 18px 16px;display:flex;flex-direction:column;gap:10px">
+<div style="display:flex;justify-content:space-between;align-items:center"><span style="font-size:11px;font-weight:700;letter-spacing:.2em">AK SOLUÇÕES</span><span style="font-size:11px;opacity:.85">Link válido até 19/10</span></div>
+<span style="font-size:19px;font-weight:800;line-height:1.25">Olá, Allan! Falta pouco para o seu cadastro.</span>
+<div style="display:flex;gap:4px"><div style="flex:1;height:4px;border-radius:2px;background:#fff"></div><div style="flex:1;height:4px;border-radius:2px;background:#fff"></div><div style="flex:1;height:4px;border-radius:2px;background:rgba(255,255,255,.3)"></div></div>
+<span style="font-size:11px;opacity:.85">Etapa 2 de 3 · Documentos do inquilino</span>
+</div>
+<div style="flex:1;overflow:auto;padding:16px;display:flex;flex-direction:column;gap:12px">
+<div style="display:flex;background:#fff;border:1px solid #E8E3EA;border-radius:10px;padding:4px">
+<div style="flex:1;text-align:center;padding:9px;border-radius:7px;background:#43133F;color:#fff;font-size:12px;font-weight:700">Inquilino</div>
+<div style="flex:1;text-align:center;padding:9px;font-size:12px;font-weight:600;color:#6B6470">Fiador</div>
+</div>
+<sc-for list="{{ formDocs }}" as="d" hint-placeholder-count="4">
+<div style="background:#fff;border:1px solid #E8E3EA;border-radius:12px;padding:14px;display:flex;align-items:center;gap:12px">
+<span style="{{ d.iconStyle }}">{{ d.icon }}</span>
+<div style="flex:1;display:flex;flex-direction:column;gap:2px;min-width:0"><span style="font-size:13px;font-weight:700">{{ d.nome }}</span><span style="font-size:11px;color:#6B6470">{{ d.sub }}</span></div>
+<span style="{{ d.btnStyle }}">{{ d.btn }}</span>
+</div>
+</sc-for>
+<span style="font-size:11px;color:#6B6470;line-height:1.5;padding:0 2px">PDF, JPG ou PNG de até 10 MB. Seus documentos ficam guardados com segurança e só a equipe da AK tem acesso.</span>
+<div style="display:flex;gap:10px;align-items:flex-start;padding:12px;background:#fff;border:1px solid #E8E3EA;border-radius:12px">
+<span style="width:20px;height:20px;flex:none;border-radius:5px;background:#43133F;color:#fff;font-size:12px;font-weight:800;display:grid;place-items:center">✓</span>
+<span style="font-size:12px;line-height:1.5">Li e aceito a <a href="#" style="font-weight:700">política de privacidade</a> da AK Soluções Imobiliárias.</span>
+</div>
+</div>
+<div style="flex:none;padding:12px 16px 18px;background:#fff;border-top:1px solid #E8E3EA">
+<button style="width:100%;height:48px;border:0;border-radius:10px;background:#43133F;color:#fff;font:700 14px Montserrat">Continuar</button>
+</div>
+</div>
+</div>
+</div>
+</sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+const BRL = v => 'R$ ' + v.toLocaleString('pt-BR');
+const pill = (bg, fg) => ({display:'inline-flex',alignItems:'center',gap:4,fontSize:11,fontWeight:700,padding:'4px 9px',borderRadius:999,background:bg,color:fg,border:0,whiteSpace:'nowrap',fontFamily:'Montserrat',width:'fit-content'});
+const ST = {
+  disponivel:['Disponível','#DCFCE7','#166534'],
+  em_fase_de_locacao:['Em fase de locação','#FEF3C7','#92400E'],
+  alugado:['Alugado','#F1EBF2','#43133F'],
+  indisponivel:['Indisponível','#F3F4F6','#374151']
+};
+const CH = { disponivel:['Disponível','#166534'], emprestada:['Emprestada','#B45309'], agendada:['Agendada','#1D4ED8'], indisponivel:['Indisponível','#6B7280'] };
+const ET = { novo:['Novo','#DBEAFE','#1E40AF'], qualificado:['Qualificado','#F1EBF2','#43133F'], documentacao:['Documentação','#FEF3C7','#92400E'], encaminhado:['Encaminhado','#DCFCE7','#166534'], perdido:['Perdido','#F3F4F6','#374151'] };
+const IMOVEIS = [
+  {codigo:'AK-0142',tipo:'Apartamento',bairro:'Centro',quartos:2,vagas:1,area:68,valor:1350,cond:220,iptu:45,status:'disponivel',chave:'emprestada',chaveCom:'com Allan · desde 14h',fila:2,fotos:12,atualizado:'hoje',condicoes:'Garantia: fiador com imóvel em Manhuaçu ou seguro-fiança. Aceita pet de pequeno porte. Vistoria na entrega das chaves.'},
+  {codigo:'AK-0137',tipo:'Casa',bairro:'Coqueiro',quartos:3,vagas:2,area:120,valor:1900,cond:0,iptu:60,status:'disponivel',chave:'disponivel',chaveCom:'no escritório',fila:0,fotos:9,atualizado:'ontem',condicoes:'Garantia: fiador ou caução de 3 aluguéis. Quintal amplo, não aceita pet de grande porte.'},
+  {codigo:'AK-0129',tipo:'Apartamento',bairro:'Bom Pastor',quartos:2,vagas:1,area:62,valor:1100,cond:180,iptu:38,status:'em_fase_de_locacao',chave:'agendada',chaveCom:'visita amanhã 10h',fila:1,fotos:8,atualizado:'hoje',condicoes:'Documentação de outro interessado em análise. Garantia: fiador ou seguro-fiança.'},
+  {codigo:'AK-0118',tipo:'Kitnet',bairro:'Engenho da Serra',quartos:1,vagas:0,area:32,valor:850,cond:0,iptu:20,status:'disponivel',chave:'disponivel',chaveCom:'no escritório',fila:0,fotos:6,atualizado:'há 3 dias',condicoes:'Água inclusa. Garantia: caução de 2 aluguéis.'},
+  {codigo:'AK-0111',tipo:'Sala comercial',bairro:'Centro',quartos:0,vagas:0,area:45,valor:1600,cond:250,iptu:90,status:'disponivel',chave:'emprestada',chaveCom:'com Carlos · desde ontem',fila:1,fotos:5,atualizado:'há 2 dias',condicoes:'Uso comercial. Garantia: fiador com renda comprovada.'},
+  {codigo:'AK-0104',tipo:'Apartamento',bairro:'Petrina',quartos:3,vagas:1,area:85,valor:1500,cond:200,iptu:52,status:'alugado',chave:'indisponivel',chaveCom:'com o inquilino',fila:0,fotos:10,atualizado:'há 1 semana',condicoes:'Contrato vigente até 03/2027.'},
+  {codigo:'AK-0098',tipo:'Casa',bairro:'Santana',quartos:2,vagas:1,area:90,valor:1250,cond:0,iptu:40,status:'indisponivel',chave:'indisponivel',chaveCom:'em reforma',fila:0,fotos:4,atualizado:'há 2 semanas',condicoes:'Em reforma. Previsão de liberação: novembro.'},
+  {codigo:'AK-0091',tipo:'Apartamento',bairro:'São Vicente',quartos:2,vagas:1,area:70,valor:1200,cond:160,iptu:40,status:'disponivel',chave:'disponivel',chaveCom:'no escritório',fila:0,fotos:7,atualizado:'ontem',condicoes:'Garantia: fiador ou seguro-fiança. Prédio com portaria.'}
+];
+const LEADS = [
+  {id:1,nome:'Allan Ribeiro',fone:'(33) 99912-3456',etapa:'documentacao',modo:'ia',quando:'14:32',janela:'janela aberta · 21h restantes',
+   resumo:'Procura apartamento de 2 quartos até R$ 1.400 no Centro ou Bom Pastor. Visitou o AK-0142 hoje e quer alugar. Preencheu o formulário; falta o comprovante de renda do fiador.',
+   interesse:['Até R$ 1.400','Centro','Bom Pastor','2 quartos'],imoveis:['AK-0142','AK-0129'],docs:[['RG ou CNH',1],['Comprovante de renda',1],['Comprovante de endereço',1],['Renda do fiador',0]],
+   msgs:[['cliente','14:20','Oi, gostei muito do apartamento do centro, como faço pra alugar?'],['ia','14:20','Que bom, Allan! Para seguir com o AK-0142, preencha seu cadastro neste link: ak.imob.br/cadastro/… Ele vale por 7 dias e você envia os documentos por lá mesmo.'],['cliente','14:29','Pronto, mandei quase tudo. Meu fiador vai mandar a renda dele amanhã'],['ia','14:30','Recebi seu cadastro! Só falta o comprovante de renda do fiador. Assim que chegar, passo tudo para a equipe de locação analisar.'],['cliente','14:32','Show, obrigado!']]},
+  {id:2,nome:'Juliana Costa',fone:'(33) 98845-1022',etapa:'novo',modo:'ia',quando:'14:18',janela:'janela aberta · 23h restantes',
+   resumo:'Primeiro contato. Perguntou por imóveis até R$ 1.000. Recebeu 2 opções (AK-0118 e uma kitnet no Coqueiro).',
+   interesse:['Até R$ 1.000','1 quarto'],imoveis:['AK-0118'],docs:[['Cadastro não enviado',0]],
+   msgs:[['cliente','14:15','Boa tarde, vi o post de vocês. Tem algo até mil reais?'],['ia','14:16','Boa tarde, Juliana! Encontrei estas opções até R$ 1.000:\n• AK-0118 · Kitnet no Engenho da Serra · R$ 850\nQuer ver as fotos?'],['cliente','14:18','[áudio transcrito] Quero sim, e dá pra visitar quando?']]},
+  {id:3,nome:'Roberto Almeida',fone:'(33) 99701-8870',etapa:'qualificado',modo:'humano',quando:'13:51',janela:'janela aberta · 19h restantes',
+   resumo:'Quer a casa AK-0137 no Coqueiro e pediu desconto no aluguel para contrato de 30 meses. Transferido para atendente: negociação.',
+   interesse:['Até R$ 2.000','Coqueiro','3 quartos'],imoveis:['AK-0137'],docs:[['Cadastro não enviado',0]],
+   msgs:[['cliente','13:40','Se eu fechar por 30 meses vocês fazem 1.700?'],['ia','13:41','Entendo, Roberto. Valores e condições especiais são tratados pela nossa equipe. Já passei seu pedido com o resumo da conversa, e uma atendente responde em seguida.'],['atendente','13:51','Oi Roberto, aqui é a Mariana. Vou conversar com o proprietário e te retorno ainda hoje, combinado?']]},
+  {id:4,nome:'Fernanda Lima',fone:'(33) 98432-7781',etapa:'qualificado',modo:'ia',quando:'12:07',janela:'janela aberta · 17h restantes',
+   resumo:'Interesse no AK-0129, que está em fase de locação. Aceitou entrar na fila de visita (posição 1).',
+   interesse:['Até R$ 1.200','Bom Pastor'],imoveis:['AK-0129'],docs:[['Cadastro não enviado',0]],
+   msgs:[['cliente','12:02','Esse do Bom Pastor ainda tá disponível?'],['ia','12:03','O AK-0129 está em fase de locação: outro interessado está com a documentação em análise. Se quiser, coloco você na fila e aviso caso ele fique livre.'],['cliente','12:07','Pode colocar sim'],['ia','12:07','Pronto, você é a 1ª da fila do AK-0129. Te aviso por aqui!']]},
+  {id:5,nome:'Paulo Henrique',fone:'(33) 99120-4455',etapa:'encaminhado',modo:'encerrada',quando:'ontem',janela:'janela fechada · só templates',
+   resumo:'Documentação completa para o AK-0091. Encaminhado para a equipe de locação montar o contrato.',
+   interesse:['Até R$ 1.300','São Vicente'],imoveis:['AK-0091'],docs:[['RG ou CNH',1],['Comprovante de renda',1],['Comprovante de endereço',1],['Seguro-fiança',1]],
+   msgs:[['ia','ontem 17:40','Recebemos todos os seus documentos, Paulo! A equipe de locação vai analisar e entra em contato no próximo dia útil.']]},
+  {id:6,nome:'Camila Souza',fone:'(33) 98877-0012',etapa:'perdido',modo:'encerrada',quando:'há 3 dias',janela:'janela fechada · só templates',
+   resumo:'Procurava casa com 4 quartos até R$ 1.500. Nenhum imóvel compatível no momento.',
+   interesse:['Até R$ 1.500','4 quartos'],imoveis:[],docs:[['Cadastro não enviado',0]],
+   msgs:[['ia','há 3 dias','No momento não encontrei casas com 4 quartos nessa faixa, Camila. Guardei seu interesse e aviso se entrar alguma.']]}
+];
+const FILAS = [
+  {codigo:'AK-0142',pessoas:[['Allan Ribeiro','visitou','visitou hoje às 14h'],['Bruno Martins','aguardando','entrou ontem 18:20'],['Letícia Prado','aguardando','entrou hoje 09:12']],rodape:'Quando a chave voltar ao Trello como disponível, o 1º aguardando recebe o aviso.'},
+  {codigo:'AK-0129',pessoas:[['Fernanda Lima','aguardando','entrou hoje 12:07']],rodape:'Imóvel em fase de locação · a fila só anda se a documentação atual não for aprovada.'},
+  {codigo:'AK-0111',pessoas:[['Marcos Teixeira','avisado','avisado às 13:10 · template chave_disponivel'],['Rita Andrade','aguardando','entrou ontem 16:45']],rodape:'Sem resposta em 2 horas úteis (até 15:10), Rita é avisada automaticamente.'}
+];
+const FQ = { aguardando:['Aguardando','#F1EBF2','#43133F'], avisado:['Avisado','#FEF3C7','#92400E'], visitou:['Visitou','#DCFCE7','#166534'] };
+const NAV = [['imoveis','Imóveis'],['leads','Leads'],['filas','Filas de visita'],['consumo','Consumo']];
+const TITLES = {imoveis:['Imóveis','8 cadastrados · a IA consulta estes dados em tempo real'],leads:['Leads','Captados pela IA no WhatsApp'],filas:['Filas de visita','Por imóvel, na ordem em que a IA vai avisar'],consumo:['Consumo · outubro','Estimativa de custos de terceiros no mês']};
+const DIAS = [22,18,25,20,31,14,12,27,24,30,29,160,118,74,52,44,38,41,35,30];
+
+class Component extends DCLogic {
+  state = { screen:'imoveis', view:'painel', sel:'AK-0142', lead:1, statusF:'todos', etapaF:'todos', statusOver:{}, modoOver:{} };
+  stOf(i){ return this.state.statusOver[i.codigo] || i.status; }
+  modoOf(l){ return this.state.modoOver[l.id] || l.modo; }
+  chip(active){ return {height:34,padding:'0 14px',borderRadius:999,border:active?'1px solid #43133F':'1px solid #E8E3EA',background:active?'#43133F':'#fff',color:active?'#fff':'#353535',font:'600 12px Montserrat',cursor:'pointer',display:'flex',alignItems:'center',gap:6,whiteSpace:'nowrap',flex:'none'}; }
+  modoPill(m){ return m==='ia'?['IA respondendo',pill('#F1EBF2','#43133F')]:m==='humano'?['Atendente',pill('#FEF3C7','#92400E')]:['Encerrada',pill('#F3F4F6','#374151')]; }
+  renderVals() {
+    const s = this.state, set = o => () => this.setState(o);
+    const imv = IMOVEIS.map(i => {
+      const st = this.stOf(i), [sl,sb,sf] = ST[st], [cl,cc] = CH[i.chave], active = s.sel===i.codigo;
+      return {...i, valorFmt:BRL(i.valor), condFmt:i.cond?BRL(i.cond):'—', iptuFmt:BRL(i.iptu), statusLabel:sl, statusKey:st, statusStyle:{...pill(sb,sf),cursor:'pointer'},
+        chaveLabel:cl, chaveStyle:{fontSize:12,fontWeight:700,color:cc}, fotosMaisLabel:'+'+Math.max(0,i.fotos-2), fotosLabel:i.fotos+' fotos', fila:i.fila?i.fila+' pessoa(s)':'vazia',
+        select:set({sel:i.codigo}),
+        cycle:e => { e.stopPropagation(); const k=Object.keys(ST); this.setState(p=>({statusOver:{...p.statusOver,[i.codigo]:k[(k.indexOf(st)+1)%k.length]}})); },
+        rowStyle:{display:'grid',gridTemplateColumns:'52px 72px minmax(140px,1fr) 40px 84px 110px 150px',gap:12,alignItems:'center',padding:'12px 16px',borderBottom:'1px solid #F1EBF2',cursor:'pointer',minWidth:720,background:active?'#F6F4F7':'#fff',boxShadow:active?'inset 3px 0 0 #43133F':'none'} };
+    });
+    const counts = {todos:imv.length}; imv.forEach(i=>counts[i.statusKey]=(counts[i.statusKey]||0)+1);
+    const statusChips = [['todos','Todos'],...Object.keys(ST).map(k=>[k,ST[k][0]])].map(([k,l])=>({label:l,count:counts[k]||0,go:set({statusF:k}),style:this.chip(s.statusF===k)}));
+    const imoveisView = imv.filter(i=>s.statusF==='todos'||i.statusKey===s.statusF);
+    const sel = imv.find(i=>i.codigo===s.sel);
+    const leadsAll = LEADS.map(l => { const m=this.modoOf(l), [ml,ms]=this.modoPill(m), [el,eb,ef]=ET[l.etapa], act=s.lead===l.id;
+      return {...l, modo:m, modoLabel:ml, modoStyle:ms, etapaLabel:el, etapaStyle:pill(eb,ef), select:set({lead:l.id}),
+        rowStyle:{padding:'14px 16px',display:'flex',flexDirection:'column',gap:7,borderBottom:'1px solid #F1EBF2',cursor:'pointer',background:act?'#F6F4F7':'#fff',boxShadow:act?'inset 3px 0 0 #43133F':'none'}}; });
+    const ecount={todos:LEADS.length}; LEADS.forEach(l=>ecount[l.etapa]=(ecount[l.etapa]||0)+1);
+    const etapaChips=[['todos','Todas'],...Object.keys(ET).map(k=>[k,ET[k][0]])].map(([k,l])=>({label:l,count:ecount[k]||0,go:set({etapaF:k}),style:this.chip(s.etapaF===k)}));
+    const leadsView = leadsAll.filter(l=>s.etapaF==='todos'||l.etapa===s.etapaF);
+    const L = leadsAll.find(l=>l.id===s.lead);
+    const AUT = {cliente:'CLIENTE',ia:'IA AK',atendente:'MARIANA'};
+    const lead = {...L, iniciais:L.nome.split(' ').map(w=>w[0]).slice(0,2).join(''),
+      imoveis:L.imoveis.map(c=>{const i=IMOVEIS.find(x=>x.codigo===c);return {codigo:c,bairro:i.bairro,valorFmt:BRL(i.valor)};}),
+      docsOk: L.docs[0][0].startsWith('Cadastro')?'—':L.docs.filter(d=>d[1]).length+'/'+L.docs.length,
+      docs:L.docs.map(([n,ok])=>({nome:n,icon:ok?'✓':'!',iconStyle:{width:20,height:20,borderRadius:'50%',flex:'none',display:'grid',placeItems:'center',fontSize:11,fontWeight:800,background:ok?'#DCFCE7':'#FEF3C7',color:ok?'#166534':'#92400E'}})),
+      msgs:L.msgs.map(([a,h,t])=>{const me=a!=='cliente';return {autorLabel:AUT[a],hora:h,texto:t,
+        wrapStyle:{display:'flex',flexDirection:'column',gap:4,alignItems:me?'flex-end':'flex-start'},
+        bubbleStyle:{maxWidth:'78%',padding:'10px 13px',borderRadius:12,fontSize:13,lineHeight:1.5,whiteSpace:'pre-line',textWrap:'pretty',
+          background:a==='cliente'?'#fff':a==='ia'?'#43133F':'#583D5C',color:a==='cliente'?'#353535':'#fff',border:a==='cliente'?'1px solid #E8E3EA':'0',
+          borderBottomRightRadius:me?4:12,borderBottomLeftRadius:me?12:4}};})};
+    const hum = L.modo==='humano', enc = L.modo==='encerrada';
+    const filas = FILAS.map(f=>{const i=IMOVEIS.find(x=>x.codigo===f.codigo),[cl,cc]=CH[i.chave];return {...f,tipo:i.tipo,bairro:i.bairro,valorFmt:BRL(i.valor),chaveLabel:cl.toLowerCase(),chaveCom:i.chaveCom,chaveStyle:{fontSize:12,fontWeight:700,color:cc},
+      pessoas:f.pessoas.map(([n,st,o],k)=>{const [sl,sb,sf]=FQ[st];return {nome:n,obs:o,pos:k+1+'º',statusLabel:sl,statusStyle:pill(sb,sf),
+        posStyle:{width:30,height:30,borderRadius:'50%',flex:'none',display:'grid',placeItems:'center',fontSize:12,fontWeight:800,background:st==='aguardando'&&k===f.pessoas.findIndex(p=>p[1]==='aguardando')?'#43133F':'#F1EBF2',color:st==='aguardando'&&k===f.pessoas.findIndex(p=>p[1]==='aguardando')?'#fff':'#43133F'}};})};});
+    const mx = Math.max(...DIAS);
+    const navCounts = {imoveis:IMOVEIS.length, leads:LEADS.filter(l=>this.modoOf(l)==='humano').length||'', filas:FILAS.reduce((a,f)=>a+f.pessoas.length,0), consumo:''};
+    const tab = a => ({height:32,padding:'0 14px',borderRadius:999,border:0,background:a?'#fff':'transparent',color:a?'#43133F':'#fff',font:'700 12px Montserrat',cursor:'pointer'});
+    return {
+      isPainel:s.view==='painel', isPublico:s.view==='publico', goPainel:set({view:'painel'}), goPublico:set({view:'publico'}),
+      tabPainelStyle:tab(s.view==='painel'), tabPublicoStyle:tab(s.view==='publico'),
+      nav:NAV.map(([k,l])=>{const a=s.screen===k;return {label:l,count:navCounts[k],go:set({screen:k}),
+        style:{display:'flex',justifyContent:'space-between',alignItems:'center',padding:'10px 12px',borderRadius:8,border:0,cursor:'pointer',font:(a?'700':'500')+' 13px Montserrat',background:a?'#43133F':'transparent',color:a?'#fff':'#353535',textAlign:'left'},
+        countStyle:{fontSize:11,fontWeight:700,padding:navCounts[k]?'2px 7px':0,borderRadius:999,background:a?'rgba(255,255,255,.18)':(k==='leads'?'#FEF3C7':'#F1EBF2'),color:a?'#fff':(k==='leads'?'#92400E':'#43133F')}};}),
+      navAdmin:['Importação','Configurações','Usuários'],
+      screenTitle:TITLES[s.screen][0], screenSub:TITLES[s.screen][1],
+      isImoveis:s.screen==='imoveis', isLeads:s.screen==='leads', isFilas:s.screen==='filas', isConsumo:s.screen==='consumo',
+      statusChips, imoveisView, sel, etapaChips, leadsView, lead, filas,
+      toggleModo:()=>this.setState(p=>({modoOver:{...p.modoOver,[L.id]:hum?'ia':'humano'}})),
+      modoBtnLabel: hum?'Devolver para a IA':'Assumir atendimento',
+      modoBtnStyle:{height:36,padding:'0 14px',borderRadius:8,border:hum?'1px solid #E8E3EA':0,background:hum?'#fff':'#43133F',color:hum?'#43133F':'#fff',font:'700 12px Montserrat',cursor:'pointer'},
+      composerHint: hum?'Responder como Mariana…':enc?'Fora da janela de 24 h · enviar template':'A IA está respondendo · assuma para escrever',
+      sendStyle:{height:40,padding:'0 16px',borderRadius:8,border:0,background:hum?'#43133F':'#E8E3EA',color:hum?'#fff':'#6B6470',font:'700 13px Montserrat'},
+      kpis:[{label:'MENSAGENS',valor:'1.042',sub:'612 recebidas · 430 enviadas'},{label:'CONVERSAS COM IA',valor:'214',sub:'31 transferidas para atendente'},{label:'ÁUDIOS TRANSCRITOS',valor:'96 min',sub:'148 áudios'},{label:'CUSTO ESTIMADO',valor:'R$ 187,40',sub:'previsão do mês: R$ 260'}],
+      dias:DIAS.map((v,k)=>({tip:String(k+1).padStart(2,'0')+'/10 · '+v+' mensagens',style:{flex:1,height:Math.max(4,v/mx*100)+'%',borderRadius:'4px 4px 0 0',background:k===11?'#43133F':'#583D5C',opacity:k===11?1:.45}})),
+      custos:[['WhatsApp (Meta)',92.1,'38 conversas de utilidade · templates fora da janela'],['IA (Claude Haiku)',61.8,'2,1 mi tokens · 64% via cache'],['Transcrição de áudio',18.5,'96 minutos'],['Hospedagem e banco',15,'rateio do plano mensal']].map(([l,v,sub])=>({label:l,sub,valor:'R$ '+v.toFixed(2).replace('.',','),barStyle:{height:'100%',width:(v/92.1*100)+'%',background:'#43133F',borderRadius:4}})),
+      galeriaFicha:[{v:'2',l:'quartos'},{v:'1',l:'banheiro'},{v:'1',l:'vaga'},{v:'68',l:'m²'}],
+      formDocs:[['RG ou CNH','enviado · rg-frente.jpg',1],['Comprovante de renda','enviado · holerite-set.pdf',1],['Comprovante de endereço','enviado · conta-luz.pdf',1],['Certidão de casamento','opcional',0]].map(([n,sub,ok])=>({nome:n,sub,icon:ok?'✓':'+',btn:ok?'Trocar':'Enviar',
+        iconStyle:{width:34,height:34,borderRadius:10,flex:'none',display:'grid',placeItems:'center',fontSize:15,fontWeight:800,background:ok?'#DCFCE7':'#F1EBF2',color:ok?'#166534':'#43133F'},
+        btnStyle:{fontSize:12,fontWeight:700,color:ok?'#6B6470':'#fff',background:ok?'transparent':'#43133F',padding:'7px 12px',borderRadius:8}}))
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,118 @@
+{
+  "w": 1080,
+  "h": 1920,
+  "fps": 30,
+  "dur": 27.16,
+  "pagina": "index.html",
+  "audio": "out/mix.wav",
+  "controles": {
+    "preco": {
+      "tipo": "texto",
+      "valor": "R$ 99",
+      "rotulo": "Preço dos dois negócios",
+      "trecho": [
+        3.35,
+        18.25
+      ]
+    },
+    "produto": {
+      "tipo": "texto",
+      "valor": "Caixa de som",
+      "rotulo": "Produto",
+      "trecho": [
+        6.37,
+        18.25
+      ]
+    },
+    "contato": {
+      "tipo": "texto",
+      "valor": "Quero pedir",
+      "rotulo": "Botão de contato",
+      "trecho": [
+        10.59,
+        18.25
+      ]
+    },
+    "mensagem": {
+      "tipo": "texto",
+      "valor": "Oi! Quero fazer um pedido",
+      "rotulo": "Mensagem no celular",
+      "trecho": [
+        13.34,
+        18.25
+      ]
+    },
+    "nome": {
+      "tipo": "texto",
+      "valor": "Pedro Borela",
+      "rotulo": "Nome",
+      "trecho": [
+        18.25,
+        27.16
+      ]
+    },
+    "handle": {
+      "tipo": "texto",
+      "valor": "@pedroborela.dev",
+      "rotulo": "Perfil",
+      "trecho": [
+        18.25,
+        27.16
+      ]
+    },
+    "rosa": {
+      "tipo": "cor",
+      "valor": "#f30789",
+      "rotulo": "Rosa",
+      "trecho": [
+        0,
+        27.16
+      ]
+    },
+    "lima": {
+      "tipo": "cor",
+      "valor": "#d5ff22",
+      "rotulo": "Lima (destaque)",
+      "trecho": [
+        0,
+        27.16
+      ]
+    },
+    "legendas": {
+      "tipo": "booleano",
+      "valor": true,
+      "rotulo": "Legendas",
+      "trecho": [
+        0,
+        27.16
+      ]
+    },
+    "movimento": {
+      "tipo": "numero",
+      "valor": 1,
+      "rotulo": "Intensidade do movimento",
+      "trecho": [
+        0,
+        27.16
+      ]
+    },
+    "linha_marca": {
+      "tipo": "texto",
+      "valor": "dev full-stack · sites para negócios",
+      "rotulo": "Linha da marca (fechamento)",
+      "trecho": [
+        18.25,
+        27.16
+      ]
+    },
+    "atraso_final": {
+      "tipo": "numero",
+      "valor": 0,
+      "rotulo": "Fechamento da marca: atraso em segundos",
+      "trecho": [
+        18.25,
+        27.16
+      ]
+    }
+  }
+}

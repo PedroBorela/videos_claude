@@ -1,0 +1,262 @@
+{
+  "id": "2026-10-21-5-perguntas-simples-para-alinhar-o-escop",
+  "titulo": "5 perguntas para definir o escopo do seu site",
+  "ambiente": "pedroborela",
+  "status": "producao",
+  "criadoEm": "2026-10-21T05:01:56.023Z",
+  "atualizadoEm": "2026-10-21T05:05:36.408Z",
+  "briefing": {
+    "assunto": "5 perguntas simples para alinhar o escopo de um site antes de contratar quem vai desenvolvê-lo.",
+    "formato": "carrossel",
+    "objetivo": "saves",
+    "pilar": "Educativo",
+    "formulaSugerida": "IG5"
+  },
+  "perguntas": [],
+  "ganchos": [
+    {
+      "texto": "5 perguntas para levar à primeira conversa sobre seu site. A 4ª ajuda a evitar retrabalho.",
+      "formula": "IG5",
+      "porque": "Promete uma lista prática para consultar antes de contratar e abre uma razão para continuar deslizando.",
+      "objetivo": "saves"
+    },
+    {
+      "texto": "Antes de pedir um orçamento para o site, responda estas 5 perguntas.",
+      "formula": "IG5",
+      "porque": "Liga as perguntas a uma tarefa concreta que o leitor pode salvar e usar na hora de pedir propostas.",
+      "objetivo": "saves"
+    },
+    {
+      "texto": "5 perguntas para definir o que entra no seu site antes de fechar com um desenvolvedor.",
+      "formula": "IG5",
+      "porque": "Mostra o benefício direto do carrossel e entrega uma referência útil para a conversa de contratação.",
+      "objetivo": "saves"
+    }
+  ],
+  "ganchoEscolhido": 2,
+  "blocos": [],
+  "slides": [
+    {
+      "titulo": "Antes de fechar com um desenvolvedor",
+      "texto": "5 perguntas para definir o que entra no seu site. A última evita muita dúvida no orçamento.",
+      "nota": "Slide 1: abre o loop com o gancho escolhido."
+    },
+    {
+      "titulo": "1. O que a pessoa deve fazer?",
+      "texto": "Pedir orçamento? Agendar? Comprar? Escolha a ação principal.",
+      "nota": "A resposta orienta a estrutura e os recursos do site."
+    },
+    {
+      "titulo": "2. Quais páginas são necessárias?",
+      "texto": "Liste as páginas essenciais para a primeira versão.",
+      "nota": "Exemplo: início, serviços e contato, se fizerem sentido para o negócio."
+    },
+    {
+      "titulo": "3. Quem fornece o conteúdo?",
+      "texto": "Defina quem entrega textos, fotos e identidade visual.",
+      "nota": "Deixe claro o que já existe e o que ainda precisa ser criado."
+    },
+    {
+      "titulo": "4. O site precisa de alguma função?",
+      "texto": "Formulário, agenda, pagamento ou área de login?",
+      "nota": "Separe o que é essencial agora do que pode ficar para depois."
+    },
+    {
+      "titulo": "5. Quem cuida do site depois?",
+      "texto": "Combine quem atualiza o conteúdo e resolve problemas após a entrega.",
+      "nota": "Inclua essa responsabilidade na conversa antes de fechar."
+    },
+    {
+      "titulo": "Leve estas 5 respostas para a conversa",
+      "texto": "Objetivo • páginas • conteúdo • funções • manutenção\nSalve para consultar antes de pedir orçamento.",
+      "nota": "Slide final: resumo para salvar."
+    }
+  ],
+  "legenda": "Vai contratar alguém para fazer seu site? Responda estas 5 perguntas antes de pedir orçamento.\n\nQual é a ação principal do visitante? Quais páginas entram na primeira versão? Quem entrega os textos e as fotos? Que funções são essenciais? E quem cuida do site depois da entrega?\n\nCom essas respostas, fica mais fácil explicar o projeto e comparar propostas com o mesmo escopo.\n\nComenta ESCOPO que eu te mando a lista de perguntas para preencher.\n\n#escopodesite #contratardesenvolvedor #criacaodesites #desenvolvimentoweb",
+  "cta": "Comenta ESCOPO que eu te mando a lista de perguntas para preencher.",
+  "hashtags": [
+    {
+      "tag": "#escopodesite",
+      "tamanho": "nicho"
+    },
+    {
+      "tag": "#contratardesenvolvedor",
+      "tamanho": "nicho"
+    },
+    {
+      "tag": "#criacaodesites",
+      "tamanho": "medio"
+    },
+    {
+      "tag": "#desenvolvimentoweb",
+      "tamanho": "amplo"
+    }
+  ],
+  "auditoria": {
+    "correcoes": [
+      {
+        "antes": "Salve para consultar e siga @pedroborela.dev.",
+        "depois": "Salve para consultar antes de pedir orçamento.",
+        "regra": "Um objetivo principal e um pedido por vez; o motivo para salvar fica explícito. O convite para seguir competia com o CTA da legenda."
+      }
+    ],
+    "nota": 9
+  },
+  "conversa": [
+    {
+      "quem": "ia",
+      "texto": "Pedro, o briefing já define formato, objetivo e pilar. O público são pessoas que vão contratar o desenvolvimento de um site. Dá para seguir com o roteiro.",
+      "etapa": "briefing",
+      "em": "2026-10-21T05:02:33.665Z"
+    },
+    {
+      "quem": "ia",
+      "texto": "Pedro, eu usaria o gancho 2: é direto e coloca as perguntas no momento em que elas serão úteis.",
+      "etapa": "ganchos",
+      "em": "2026-10-21T05:04:02.940Z"
+    },
+    {
+      "quem": "ia",
+      "texto": "Pedro, montei um carrossel de 7 slides com as 5 perguntas e um resumo para salvar no final.",
+      "etapa": "roteiro",
+      "em": "2026-10-21T05:04:36.286Z"
+    },
+    {
+      "quem": "ia",
+      "texto": "Pedro, o roteiro já estava direto e útil. Ajustei só o último slide para concentrar o pedido em salvar.",
+      "etapa": "auditoria",
+      "em": "2026-10-21T05:04:49.792Z"
+    }
+  ],
+  "origem": {
+    "semana": "2026-10-21",
+    "dia": "Terça",
+    "horario": "12h"
+  },
+  "contexto": null,
+  "rev": 9,
+  "briefingOk": true,
+  "versoes": [
+    {
+      "em": "2026-10-21T05:04:36.286Z",
+      "antesDe": "roteiro",
+      "titulo": "5 perguntas simples para alinhar o escopo de um site antes de contratar quem vai desenvolv",
+      "perguntas": [],
+      "briefingOk": true,
+      "ganchos": [
+        {
+          "texto": "5 perguntas para levar à primeira conversa sobre seu site. A 4ª ajuda a evitar retrabalho.",
+          "formula": "IG5",
+          "porque": "Promete uma lista prática para consultar antes de contratar e abre uma razão para continuar deslizando.",
+          "objetivo": "saves"
+        },
+        {
+          "texto": "Antes de pedir um orçamento para o site, responda estas 5 perguntas.",
+          "formula": "IG5",
+          "porque": "Liga as perguntas a uma tarefa concreta que o leitor pode salvar e usar na hora de pedir propostas.",
+          "objetivo": "saves"
+        },
+        {
+          "texto": "5 perguntas para definir o que entra no seu site antes de fechar com um desenvolvedor.",
+          "formula": "IG5",
+          "porque": "Mostra o benefício direto do carrossel e entrega uma referência útil para a conversa de contratação.",
+          "objetivo": "saves"
+        }
+      ],
+      "ganchoEscolhido": 2,
+      "blocos": [],
+      "slides": [],
+      "legenda": "",
+      "cta": "",
+      "hashtags": [],
+      "auditoria": null
+    },
+    {
+      "em": "2026-10-21T05:04:49.792Z",
+      "antesDe": "auditoria",
+      "titulo": "5 perguntas para definir o escopo do seu site",
+      "perguntas": [],
+      "briefingOk": true,
+      "ganchos": [
+        {
+          "texto": "5 perguntas para levar à primeira conversa sobre seu site. A 4ª ajuda a evitar retrabalho.",
+          "formula": "IG5",
+          "porque": "Promete uma lista prática para consultar antes de contratar e abre uma razão para continuar deslizando.",
+          "objetivo": "saves"
+        },
+        {
+          "texto": "Antes de pedir um orçamento para o site, responda estas 5 perguntas.",
+          "formula": "IG5",
+          "porque": "Liga as perguntas a uma tarefa concreta que o leitor pode salvar e usar na hora de pedir propostas.",
+          "objetivo": "saves"
+        },
+        {
+          "texto": "5 perguntas para definir o que entra no seu site antes de fechar com um desenvolvedor.",
+          "formula": "IG5",
+          "porque": "Mostra o benefício direto do carrossel e entrega uma referência útil para a conversa de contratação.",
+          "objetivo": "saves"
+        }
+      ],
+      "ganchoEscolhido": 2,
+      "blocos": [],
+      "slides": [
+        {
+          "titulo": "Antes de fechar com um desenvolvedor",
+          "texto": "5 perguntas para definir o que entra no seu site. A última evita muita dúvida no orçamento.",
+          "nota": "Slide 1: abre o loop com o gancho escolhido."
+        },
+        {
+          "titulo": "1. O que a pessoa deve fazer?",
+          "texto": "Pedir orçamento? Agendar? Comprar? Escolha a ação principal.",
+          "nota": "A resposta orienta a estrutura e os recursos do site."
+        },
+        {
+          "titulo": "2. Quais páginas são necessárias?",
+          "texto": "Liste as páginas essenciais para a primeira versão.",
+          "nota": "Exemplo: início, serviços e contato, se fizerem sentido para o negócio."
+        },
+        {
+          "titulo": "3. Quem fornece o conteúdo?",
+          "texto": "Defina quem entrega textos, fotos e identidade visual.",
+          "nota": "Deixe claro o que já existe e o que ainda precisa ser criado."
+        },
+        {
+          "titulo": "4. O site precisa de alguma função?",
+          "texto": "Formulário, agenda, pagamento ou área de login?",
+          "nota": "Separe o que é essencial agora do que pode ficar para depois."
+        },
+        {
+          "titulo": "5. Quem cuida do site depois?",
+          "texto": "Combine quem atualiza o conteúdo e resolve problemas após a entrega.",
+          "nota": "Inclua essa responsabilidade na conversa antes de fechar."
+        },
+        {
+          "titulo": "Leve estas 5 respostas para a conversa",
+          "texto": "Objetivo • páginas • conteúdo • funções • manutenção\nSalve para consultar e siga @pedroborela.dev.",
+          "nota": "Slide final: resumo para salvar e convite para acompanhar."
+        }
+      ],
+      "legenda": "Vai contratar alguém para fazer seu site? Responda estas 5 perguntas antes de pedir orçamento.\n\nQual é a ação principal do visitante? Quais páginas entram na primeira versão? Quem entrega os textos e as fotos? Que funções são essenciais? E quem cuida do site depois da entrega?\n\nCom essas respostas, fica mais fácil explicar o projeto e comparar propostas com o mesmo escopo.\n\nComenta ESCOPO que eu te mando a lista de perguntas para preencher.\n\n#escopodesite #contratardesenvolvedor #criacaodesites #desenvolvimentoweb",
+      "cta": "Comenta ESCOPO que eu te mando a lista de perguntas para preencher.",
+      "hashtags": [
+        {
+          "tag": "#escopodesite",
+          "tamanho": "nicho"
+        },
+        {
+          "tag": "#contratardesenvolvedor",
+          "tamanho": "nicho"
+        },
+        {
+          "tag": "#criacaodesites",
+          "tamanho": "medio"
+        },
+        {
+          "tag": "#desenvolvimentoweb",
+          "tamanho": "amplo"
+        }
+      ],
+      "auditoria": null
+    }
+  ]
+}

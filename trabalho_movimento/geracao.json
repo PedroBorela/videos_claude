@@ -1,0 +1,79 @@
+{
+  "ferramenta": "image_gen built-in",
+  "pedido": "C:/projetos_dev/videos_claude/estudio/pedidos/2026-10-21-o-trabalho-por-tras-do-movimento/PEDIDO.md",
+  "slides": [
+    {
+      "slide": 1,
+      "path": "C:\\Users\\pbore\\.codex\\generated_images\\01a15ef7-62e3-7b71-b5a2-0e2cd4aadb34\\exec-0f710083-62fb-4f76-b634-d06aa876ced2.png",
+      "prompt": "Use case: ads-marketing. Create ONE finished Portuguese Instagram carousel slide in portrait 4:5, 1120x1400 or larger. Direct image-based editorial design, not an HTML mockup. Reuse input 1 as the primary composition and style reference, other inputs are actual supporting collage assets to integrate. Campaign art direction: tactile crumpled cream graph paper, torn edges, electric cobalt blue, clouds, black halftone screenprint, black pen scribbles, pink accent with occasional small lime, bold heavy grotesk typography. Sophisticated richly layered handmade digital-zine collage, all images integrated through tactile print texture. Avoid clean generic vector, basic boxes, stock business look. Integrate all text directly in final image with superb mobile readability and Portuguese accents. Safe 60px margins. Small footer \"@pedroborela.dev\" with slide number. No unrelated text or watermark. ONE complete final artwork, no grid of multiple slides.\nSlide 1/5. Preserve reference's art-above/title-below composition, cream graph paper, blue cloud tears, halftones and orbiting star. Main very large black title \"Por trás do movimento\". Readable intro \"Vídeo curto mostra o movimento.\" and supporting copy \"Minha nova página mostra o trabalho por trás dele.\" Top artwork a rich rectangular collage with blue wave from supporting liquid asset, halftone star, clouds and geometric shards. Strong typography integrated in paper, no crowding. Footer number \"01 / 05\".",
+      "refs": [
+        "C:/projetos_dev/videos_claude/estudio/pedidos/2026-10-21-o-trabalho-por-tras-do-movimento/quadros/cena01.png",
+        "C:/projetos_dev/videos_claude/estudio/pedidos/2026-10-21-o-trabalho-por-tras-do-movimento/arquivos/assets/1d89554e1ffa07410614f10720d5b2fd.jpg",
+        "C:/projetos_dev/videos_claude/estudio/pedidos/2026-10-21-o-trabalho-por-tras-do-movimento/arquivos/assets/9ebaa181216d81e4416354e54db48a4e.jpg"
+      ],
+      "correcao": null
+    },
+    {
+      "slide": 2,
+      "path": "C:\\Users\\pbore\\.codex\\generated_images\\01a15ef7-62e3-7b71-b5a2-0e2cd4aadb34\\exec-009e9205-5f7a-4231-95b6-bd625dfc88b6.png",
+      "prompt": "Use case: ads-marketing. Create ONE finished Portuguese Instagram carousel slide in portrait 4:5, 1120x1400 or larger. Direct image-based editorial design, not an HTML mockup. Reuse input 1 as the primary composition and style reference, other inputs are actual supporting collage assets to integrate. Campaign art direction: tactile crumpled cream graph paper, torn edges, electric cobalt blue, clouds, black halftone screenprint, black pen scribbles, pink accent with occasional small lime, bold heavy grotesk typography. Sophisticated richly layered handmade digital-zine collage, all images integrated through tactile print texture. Avoid clean generic vector, basic boxes, stock business look. Integrate all text directly in final image with superb mobile readability and Portuguese accents. Safe 60px margins. Small footer \"@pedroborela.dev\" with slide number. No unrelated text or watermark. ONE complete final artwork, no grid of multiple slides.\nSlide 2/5. Preserve reference's black smartphone on crumpled paper with cobalt cloud cutouts, pink and lime paper strips, hand-drawn orbit and black stars. Recompose phone to occupy middle and lower area leaving large readable headline at top \"Aqui, você vê a peça pronta.\" Supporting line \"Tudo passa em alguns segundos.\" Phone screen contains a striking collage of clouds from supporting sky asset and glossy blue-green orb from supporting sphere asset, printed into the same halftone zine style. The image communicates a captured final frame, static carousel. Footer number \"02 / 05\".",
+      "refs": [
+        "C:/projetos_dev/videos_claude/estudio/pedidos/2026-10-21-o-trabalho-por-tras-do-movimento/quadros/cena02.png",
+        "C:/projetos_dev/videos_claude/estudio/pedidos/2026-10-21-o-trabalho-por-tras-do-movimento/arquivos/assets/602cd54386c3c02acb631d5595624991.jpg",
+        "C:/projetos_dev/videos_claude/estudio/pedidos/2026-10-21-o-trabalho-por-tras-do-movimento/arquivos/assets/cd5bef37c07c68c93b88d0cd6bb5f511.jpg"
+      ],
+      "correcao": {
+        "prompt": "Edit image 1, preserve all its text and artwork, recompose the canvas from its too-tall portrait format to portrait FOUR TO FIVE (4:5 width:height), specifically 1120 wide by 1400 high. Image 2 is ONLY a reference for the target canvas aspect ratio and campaign style. Do not copy its content. Fit image 1's whole composition within the wider 4:5 canvas by extending graph paper at left and right, adjusting placement minimally. No stretching, no text cutoffs. Preserve exact Portuguese text, footer and number 02 / 05. Bold typography, richly printed blue/pink collage unchanged. Output a single 4:5 image, 1120x1400.",
+        "refs": [
+          "C:\\Users\\pbore\\.codex\\generated_images\\01a15ef7-62e3-7b71-b5a2-0e2cd4aadb34\\exec-e50fa54c-0007-4359-ac38-f1b63b6b8c07.png",
+          "C:\\Users\\pbore\\.codex\\generated_images\\01a15ef7-62e3-7b71-b5a2-0e2cd4aadb34\\exec-0f710083-62fb-4f76-b634-d06aa876ced2.png"
+        ]
+      }
+    },
+    {
+      "slide": 3,
+      "path": "C:\\Users\\pbore\\.codex\\generated_images\\01a15ef7-62e3-7b71-b5a2-0e2cd4aadb34\\exec-ae057f7a-7f02-4d3e-b12e-3690a9b39b45.png",
+      "prompt": "Use case: ads-marketing. Create ONE finished Portuguese Instagram carousel slide in portrait 4:5, 1120x1400 or larger. Direct image-based editorial design, not an HTML mockup. Reuse input 1 as the primary composition and style reference, other inputs are actual supporting collage assets to integrate. Campaign art direction: tactile crumpled cream graph paper, torn edges, electric cobalt blue, clouds, black halftone screenprint, black pen scribbles, pink accent with occasional small lime, bold heavy grotesk typography. Sophisticated richly layered handmade digital-zine collage, all images integrated through tactile print texture. Avoid clean generic vector, basic boxes, stock business look. Integrate all text directly in final image with superb mobile readability and Portuguese accents. Safe 60px margins. Small footer \"@pedroborela.dev\" with slide number. No unrelated text or watermark. ONE complete final artwork, no grid of multiple slides.\nSlide 3/5. Retain reference's dynamic left-to-right progression: rough pencil sketch of jumping person on torn graph paper, translucent blue repeated motion trials, then crisp monochrome final jumping figure with blue and pink geometric collage and sky. Leave upper region for big title \"O movimento começa antes.\" Under title supporting text \"Uma ideia. Algumas tentativas. Muitos ajustes.\" Add three clear, restrained stage labels aligned with artworks: \"Rascunho\", \"Teste\", \"Peça final\". Integrate supporting blue starburst as a small collage accent. Dynamic action composition with clear typographic space, conceptual process not invented real project evidence. Footer number \"03 / 05\".",
+      "refs": [
+        "C:/projetos_dev/videos_claude/estudio/pedidos/2026-10-21-o-trabalho-por-tras-do-movimento/quadros/cena03.png",
+        "C:/projetos_dev/videos_claude/estudio/pedidos/2026-10-21-o-trabalho-por-tras-do-movimento/arquivos/assets/1d89554e1ffa07410614f10720d5b2fd.jpg",
+        "C:/projetos_dev/videos_claude/estudio/pedidos/2026-10-21-o-trabalho-por-tras-do-movimento/arquivos/assets/105abc658594072653a71cb04b90f335.jpg"
+      ],
+      "correcao": {
+        "prompt": "Edit image 1, preserve all its text and artwork, recompose the canvas from its too-tall portrait format to portrait FOUR TO FIVE (4:5 width:height), specifically 1120 wide by 1400 high. Image 2 is ONLY a reference for the target canvas aspect ratio and campaign style. Do not copy its content. Fit image 1's whole composition within the wider 4:5 canvas by extending graph paper at left and right, adjusting placement minimally. No stretching, no text cutoffs. Preserve exact Portuguese text, footer and number 03 / 05. Bold typography, richly printed blue/pink collage unchanged. Output a single 4:5 image, 1120x1400.",
+        "refs": [
+          "C:\\Users\\pbore\\.codex\\generated_images\\01a15ef7-62e3-7b71-b5a2-0e2cd4aadb34\\exec-100bb00c-74f8-46e7-8525-297825a8dd3c.png",
+          "C:\\Users\\pbore\\.codex\\generated_images\\01a15ef7-62e3-7b71-b5a2-0e2cd4aadb34\\exec-0f710083-62fb-4f76-b634-d06aa876ced2.png"
+        ]
+      }
+    },
+    {
+      "slide": 4,
+      "path": "C:\\Users\\pbore\\.codex\\generated_images\\01a15ef7-62e3-7b71-b5a2-0e2cd4aadb34\\exec-c556ba9c-1637-4fe0-89ee-97ac7e9b47a5.png",
+      "prompt": "undefined\nSlide 4/5. Reference 1 owns composition: tangible collage portfolio gallery on cream paper, large central browser with vintage computer and pointing halftone hand, surrounded by smaller project tiles. Reference 2 is a SOURCE ASSET SHEET: extract only individual wave, keyboard hands, scribble, blue tentacles and retro computer visual motifs; NEVER reproduce its grid labels, filenames or tiny text. Reference 3 cloud paper is an insert texture. This is a conceptual illustration of a portfolio, not a claimed real screenshot. Recompose gallery lower two-thirds leaving clear top typography \"Reuni os projetos e o caminho até eles.\" Supporting copy \"Foi para isso que montei minha nova página.\" A mix of polished artwork tiles and pencil process tiles; no fake project names or metrics. Footer number \"04 / 05\".",
+      "refs": [
+        "C:/projetos_dev/videos_claude/estudio/pedidos/2026-10-21-o-trabalho-por-tras-do-movimento/quadros/cena04.png",
+        "C:/projetos_dev/videos_claude/dois-negocios-iguais/out/assets-sheet.jpg",
+        "C:/projetos_dev/videos_claude/estudio/pedidos/2026-10-21-o-trabalho-por-tras-do-movimento/arquivos/assets/7df5bcbd7d8252d938c2085ee35f6f84.jpg"
+      ],
+      "correcao": {
+        "prompt": "Edit image 1, a finished carousel slide. Make a single targeted typography correction: replace the headline's serif typography with VERY BOLD BLACK SANS SERIF GROTESK matching the typography of reference image 2. Exact headline remains \"Reuni os projetos e o caminho até eles.\" Arrange cleanly in two or three lines. Supporting copy remains \"Foi para isso que montei minha nova página.\" Also add small \"@pedroborela.dev\" at bottom left, retaining \"04 / 05\". Preserve every collage element, materials, colors, gallery layout, images, and paper texture from image 1. Portrait 4:5, same canvas proportion as image 2, 1120x1400 pixels. Do not use serif type anywhere. Output one final slide.",
+        "refs": [
+          "C:\\Users\\pbore\\.codex\\generated_images\\01a15ef7-62e3-7b71-b5a2-0e2cd4aadb34\\exec-3e204ed9-3de3-4567-9806-010013974ec1.png",
+          "C:\\Users\\pbore\\.codex\\generated_images\\01a15ef7-62e3-7b71-b5a2-0e2cd4aadb34\\exec-0f710083-62fb-4f76-b634-d06aa876ced2.png"
+        ]
+      }
+    },
+    {
+      "slide": 5,
+      "path": "C:\\Users\\pbore\\.codex\\generated_images\\01a15ef7-62e3-7b71-b5a2-0e2cd4aadb34\\exec-48aa8be0-3790-4bd9-8809-3745a520015f.png",
+      "prompt": "undefined\nSlide 5/5, call to action. Preserve reference's large stack of tangible paper browser windows, blue clouds, graph paper, pink marks, lime hand-drawn strokes and big pixel cursor. Supporting vintage window asset informs layered browser chrome; glossy blue START asset informs a small follow button labeled \"SEGUIR\" instead of start. User specifically requests invitation to follow: headline on foremost cream window \"Segue para ver o que vem depois.\" Handle \"@pedroborela.dev\" very legible within prominent outlined pill. Secondary but readable CTA \"Quer conhecer a página?\" followed by \"Comenta PÁGINA que eu te mando o link.\" Word PÁGINA prominently pink with exact accent Á. Retain high impact and rich tactile collage, avoid cluttered tiny copy. Footer number \"05 / 05\".",
+      "refs": [
+        "C:/projetos_dev/videos_claude/estudio/pedidos/2026-10-21-o-trabalho-por-tras-do-movimento/quadros/cena05.png",
+        "C:/projetos_dev/videos_claude/estudio/pedidos/2026-10-21-o-trabalho-por-tras-do-movimento/arquivos/assets/06c99a767f840e91819bdbce3b07b8a0.jpg",
+        "C:/projetos_dev/videos_claude/estudio/pedidos/2026-10-21-o-trabalho-por-tras-do-movimento/arquivos/assets/bb157e8bf0760fff7dd97bd1dc2a0585.jpg"
+      ],
+      "correcao": null
+    }
+  ]
+}

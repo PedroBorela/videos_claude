@@ -1,0 +1,340 @@
+{
+  "versao": 1,
+  "id": "DeXnbhxurWk",
+  "projeto": "pedroborela",
+  "fonte": {
+    "id": "DeXnbhxurWk",
+    "tipo": "referencia",
+    "audioUrl": "https://scontent-mia3-3.cdninstagram.com/o1/v/t2/f2/m78/AQPc_wVxi0FlgJ_TWXuV5A54nQZb-K_If5NKQB0qTPiHFPuHp9huvJoBS6hM4SH103c8eCPjfKMXONLRRIrahYyW_f6kjA6mc5P-0G8.mp4?_nc_cat=107&_nc_sid=9ca052&_nc_ht=scontent-mia3-3.cdninstagram.com&_nc_ohc=yiBNeb8w1hcQ7kNvwGP9i_G&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmMyLUMzLmRhc2hfbG5faGVhYWNfdmJyM19hdWRpbyIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoyODg5NDM4ODg4Njg0NDIwNywiYXNzZXRfYWdlX2RheXMiOjExLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MjEsImJpdHJhdGUiOjUxNDg1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=9YNaVFG1FOJiI5zSisxrVg&_nc_ss=7a20f&_nc_zt=28&oh=00_AQPngmproDSNMw95FhGgwo-aA-7S2Mxur3xdjrayLZK2XQ&oe=6ADC6450",
+    "url": "https://www.instagram.com/p/DeXnbhxurWk/",
+    "titulo": "Your hook isn't the problem. It's what comes right after.👇",
+    "legenda": "Your hook isn't the problem. It's what comes right after.👇\n\nOnce people get what they came for, they leave. So the longer you can make them want the answer, the longer they watch, and ending the second you give it to them means nobody drops off before the end.\n\nTry it on your next video and check the graph after.\n\nFollow @viewcci for more tips and DM us your video for a chance to get reviewed📲\n\n#contentcreator #personalbranding #videoediting #hooks #reelstrategy",
+    "data": "2026-10-11",
+    "views": 26971,
+    "curtidas": 568,
+    "comentarios": 12,
+    "dono": "viewcci",
+    "musica": "Original audio — viewcci"
+  },
+  "video": "estudio/videoia/DeXnbhxurWk/video.mp4",
+  "dur": 21.62,
+  "cortes": [
+    5.76667,
+    5.8,
+    9.83333,
+    11.1667,
+    16.9667,
+    18.7667
+  ],
+  "transcricao": {
+    "idioma": "en",
+    "certeza": 0.999,
+    "segmentos": [
+      {
+        "inicio": 0,
+        "fim": 3.64,
+        "texto": "If your graph looks like this, here's the easiest way to get it looking like this."
+      },
+      {
+        "inicio": 3.64,
+        "fim": 5.84,
+        "texto": "And 90% of you get this completely wrong."
+      },
+      {
+        "inicio": 5.84,
+        "fim": 9.2,
+        "texto": "Your hook was fine and you teased something that people wanted to know, but then you immediately"
+      },
+      {
+        "inicio": 9.2,
+        "fim": 10.2,
+        "texto": "answered it."
+      },
+      {
+        "inicio": 10.2,
+        "fim": 11.2,
+        "texto": "They had no reason to stay."
+      },
+      {
+        "inicio": 11.2,
+        "fim": 14.8,
+        "texto": "If you're gonna answer your hook, first ask another question or delay the solution."
+      },
+      {
+        "inicio": 14.8,
+        "fim": 17.96,
+        "texto": "Throw in a re-hook to remind them what they're watching for or even give them a second"
+      },
+      {
+        "inicio": 17.96,
+        "fim": 18.96,
+        "texto": "reason to stay."
+      },
+      {
+        "inicio": 18.96,
+        "fim": 21.52,
+        "texto": "And when you finally reveal the payoff, immediately end the video."
+      }
+    ]
+  },
+  "dinamica": {
+    "dur": 21.6,
+    "cortes": 6,
+    "cortesPorMin": 16.7,
+    "planoMedio": 3.1,
+    "planoMaisLongo": 5.8,
+    "primeiroCorte": 5.8,
+    "palavras": 98,
+    "palavrasPorMin": 273,
+    "primeiraFala": 0,
+    "fala": 100
+  },
+  "cenas": [
+    {
+      "n": 1,
+      "inicio": 0,
+      "fim": 2.89,
+      "corte": true,
+      "quadro": 1.45,
+      "arquivo": "estudio/videoia/DeXnbhxurWk/quadros/c01.jpg",
+      "titulo": "Curva ruim",
+      "naTela": "Dois apresentadores de camiseta preta em um estúdio escuro, atrás de uma mesa com tablet. Um gráfico flutuante mostra uma curva magenta despencando e o número 67.",
+      "textoNaTela": "67; 100%; 50%; 0; 0:00; 0:33; legenda dinâmica da fala, incluindo “here's”.",
+      "funcao": "Materializa o problema de retenção antes de explicá-lo e cria reconhecimento imediato.",
+      "tecnica": "Plano médio vertical, composição em dupla, gráfico sobreposto no topo e legenda grande sincronizada.",
+      "fala": "If your graph looks like this, here's the easiest way to get it looking like this."
+    },
+    {
+      "n": 2,
+      "inicio": 2.89,
+      "fim": 5.77,
+      "corte": false,
+      "quadro": 4.33,
+      "arquivo": "estudio/videoia/DeXnbhxurWk/quadros/c02.jpg",
+      "titulo": "Curva desejada",
+      "naTela": "O mesmo plano com os dois apresentadores; o apresentador da direita gesticula em direção a um segundo gráfico, mais estável, no alto.",
+      "textoNaTela": "2.1M; escala percentual e temporal do gráfico; legenda dinâmica, incluindo “of”.",
+      "funcao": "Mostra o resultado desejado e completa o contraste visual que sustenta a promessa do gancho.",
+      "tecnica": "Continuação do plano inicial até 5,8 s, troca do gráfico por motion graphic e gestos apontando para o elemento visual.",
+      "fala": "If your graph looks like this, here's the easiest way to get it looking like this. And 90% of you get this completely wrong."
+    },
+    {
+      "n": 3,
+      "inicio": 5.77,
+      "fim": 9.83,
+      "corte": true,
+      "quadro": 7.8,
+      "arquivo": "estudio/videoia/DeXnbhxurWk/quadros/c03.jpg",
+      "titulo": "Resposta antecipada",
+      "naTela": "Close no gráfico escuro de retenção: linha magenta, ponto verde destacado e um recorte desfocado de vídeo no topo.",
+      "textoNaTela": "wanted; marcações horizontais do gráfico.",
+      "funcao": "Explica visualmente onde a atenção começa a cair e prepara a revelação de que a resposta foi entregue cedo.",
+      "tecnica": "Corte do talking head para gráfico em tela cheia, zoom de detalhe e ponto verde como marcador de atenção.",
+      "fala": "And 90% of you get this completely wrong. Your hook was fine and you teased something that people wanted to know, but then you immediately answered it."
+    },
+    {
+      "n": 4,
+      "inicio": 9.83,
+      "fim": 11.17,
+      "corte": true,
+      "quadro": 10.5,
+      "arquivo": "estudio/videoia/DeXnbhxurWk/quadros/c04.jpg",
+      "titulo": "Sem razão para ficar",
+      "naTela": "Apresentador sozinho, centralizado no estúdio, segurando um microfone e gesticulando; tablet permanece sobre a mesa.",
+      "textoNaTela": "reason.",
+      "funcao": "Conclui o diagnóstico com uma frase curta: depois da resposta, a audiência perde o motivo para continuar.",
+      "tecnica": "Retorno ao talking head em plano médio, corte seco e legenda palavra a palavra no centro.",
+      "fala": "answered it. They had no reason to stay."
+    },
+    {
+      "n": 5,
+      "inicio": 11.17,
+      "fim": 14.07,
+      "corte": true,
+      "quadro": 12.62,
+      "arquivo": "estudio/videoia/DeXnbhxurWk/quadros/c05.jpg",
+      "titulo": "Linha básica do roteiro",
+      "naTela": "Tela dividida: na metade superior, uma barra temporal com Hook no início e Answer no fim; na inferior, o apresentador fala para a câmera.",
+      "textoNaTela": "Hook; Answer; 0:00; 0:30; ask.",
+      "funcao": "Converte a explicação abstrata em um modelo temporal simples, deixando claro que existe espaço entre gancho e resposta.",
+      "tecnica": "Split screen, infográfico em fundo quadriculado, códigos de cor amarelo e verde e legenda central.",
+      "fala": "They had no reason to stay. If you're gonna answer your hook, first ask another question or delay the solution."
+    },
+    {
+      "n": 6,
+      "inicio": 14.07,
+      "fim": 16.97,
+      "corte": false,
+      "quadro": 15.52,
+      "arquivo": "estudio/videoia/DeXnbhxurWk/quadros/c06.jpg",
+      "titulo": "Delay e re-hook",
+      "naTela": "A barra temporal ganha blocos intermediários: Question/Delay #1, Rehook e um bloco roxo, com seta laranja apontando para a nova estrutura; apresentador continua abaixo.",
+      "textoNaTela": "Hook; Question/Delay #1; Rehook; Answer; 0:00; 0:30; to.",
+      "funcao": "Demonstra exatamente como preencher o intervalo entre promessa e payoff para prolongar a retenção.",
+      "tecnica": "Continuação do split screen, animação progressiva dos blocos, seta indicativa e cores diferentes para cada função narrativa.",
+      "fala": "If you're gonna answer your hook, first ask another question or delay the solution. Throw in a re-hook to remind them what they're watching for or even give them a second"
+    },
+    {
+      "n": 7,
+      "inicio": 16.97,
+      "fim": 18.77,
+      "corte": true,
+      "quadro": 17.87,
+      "arquivo": "estudio/videoia/DeXnbhxurWk/quadros/c07.jpg",
+      "titulo": "Segundo motivo",
+      "naTela": "Apresentador sozinho inclina-se para a câmera, com microfone em uma mão e a outra aberta sobre o tablet.",
+      "textoNaTela": "second.",
+      "funcao": "Reforça verbalmente que o espectador precisa receber uma nova razão para permanecer.",
+      "tecnica": "Plano médio mais fechado, contato visual direto, gesto enfático e legenda isolando a palavra-chave.",
+      "fala": "Throw in a re-hook to remind them what they're watching for or even give them a second reason to stay."
+    },
+    {
+      "n": 8,
+      "inicio": 18.77,
+      "fim": 21.62,
+      "corte": true,
+      "quadro": 20.2,
+      "arquivo": "estudio/videoia/DeXnbhxurWk/quadros/c08.jpg",
+      "titulo": "Payoff no fim",
+      "naTela": "Close em um gráfico escuro com linha magenta e ponto verde próximo ao fim da curva; o tempo 0:18 aparece no canto.",
+      "textoNaTela": "payoff; 0:18.",
+      "funcao": "Fecha a tese mostrando o payoff no final e faz o próprio vídeo terminar logo após a entrega.",
+      "tecnica": "Corte para infográfico em tela cheia, marcador verde no ponto final e encerramento imediato, sem cauda explicativa.",
+      "fala": "reason to stay. And when you finally reveal the payoff, immediately end the video."
+    }
+  ],
+  "ia": {
+    "resumo": "O vídeo ensina que um bom gancho não basta: é preciso adiar a resposta, inserir uma nova pergunta e usar um re-hook antes do payoff. Segura pela promessa de transformar uma curva de retenção ruim em boa, mostra visualmente a lógica e encerra assim que entrega a solução.",
+    "formato": "Talking head com legendas palavra a palavra, gráficos de retenção e motion graphics explicando a estrutura Hook → Delay → Re-hook → Answer.",
+    "gancho": {
+      "ate": 5.8,
+      "fala": "If your graph looks like this, here's the easiest way to get it looking like this. And 90% of you get this completely wrong.",
+      "naTela": "Dois apresentadores diante da câmera; acima deles, a curva de retenção muda de uma queda brusca com 67 visualizações para uma curva mais estável com 2,1 milhões. Legendas grandes destacam palavras da fala.",
+      "formula": "Resultado antes + contraste visual + erro da maioria",
+      "porQueFunciona": "Mostra imediatamente o problema e o resultado desejado, criando uma lacuna sobre como fazer a transformação. A afirmação de que 90% erram adiciona contradição e pressão para continuar assistindo."
+    },
+    "hooks": [
+      {
+        "inicio": 5.8,
+        "fim": 11.2,
+        "trecho": "Your hook was fine... but then you immediately answered it. They had no reason to stay.",
+        "porque": "Contraria o diagnóstico mais comum: o problema não é o gancho, mas entregar a resposta cedo demais.",
+        "comoUsar": "Seu gancho pode estar ótimo — o que derruba sua retenção é responder cedo demais."
+      },
+      {
+        "inicio": 11.2,
+        "fim": 14.8,
+        "trecho": "If you're gonna answer your hook, first ask another question or delay the solution.",
+        "porque": "Entrega uma regra prática simples, aplicável imediatamente e que abre curiosidade sobre sua execução.",
+        "comoUsar": "Antes de responder ao seu gancho, faça uma destas duas coisas: crie outra pergunta ou atrase a solução."
+      },
+      {
+        "inicio": 14.8,
+        "fim": 19,
+        "trecho": "Throw in a re-hook... or even give them a second reason to stay.",
+        "porque": "Apresenta uma técnica nomeável e promete duas formas concretas de prolongar a atenção.",
+        "comoUsar": "Quer segurar a audiência por mais tempo? Dê a ela um segundo motivo para ficar."
+      },
+      {
+        "inicio": 19,
+        "fim": 21.5,
+        "trecho": "When you finally reveal the payoff, immediately end the video.",
+        "porque": "É uma regra contraintuitiva e direta sobre encerramento, forte o bastante para abrir uma explicação.",
+        "comoUsar": "Entregou o payoff? Termine o vídeo imediatamente — cada segundo depois disso pode derrubar sua retenção."
+      }
+    ],
+    "estrutura": [
+      {
+        "parte": "Gancho e transformação prometida",
+        "de": 0,
+        "ate": 3.6,
+        "oQueFaz": "Contrasta uma curva de retenção ruim com outra melhor e promete o caminho mais fácil entre as duas."
+      },
+      {
+        "parte": "Amplificação do problema",
+        "de": 3.6,
+        "ate": 5.8,
+        "oQueFaz": "Afirma que 90% das pessoas executam essa etapa de forma errada, aumentando curiosidade e relevância."
+      },
+      {
+        "parte": "Diagnóstico e virada",
+        "de": 5.8,
+        "ate": 11.2,
+        "oQueFaz": "Explica que o gancho funcionou, mas a resposta veio cedo demais; sem pergunta aberta, não existe razão para permanecer."
+      },
+      {
+        "parte": "Solução 1: atraso",
+        "de": 11.2,
+        "ate": 14.8,
+        "oQueFaz": "Recomenda criar outra pergunta ou atrasar a solução antes de responder ao gancho."
+      },
+      {
+        "parte": "Solução 2: re-hook",
+        "de": 14.8,
+        "ate": 19,
+        "oQueFaz": "Sugere relembrar a promessa inicial ou oferecer um segundo motivo para continuar."
+      },
+      {
+        "parte": "Payoff e encerramento",
+        "de": 19,
+        "ate": 21.6,
+        "oQueFaz": "Instrui a revelar a resposta apenas no fim e encerrar imediatamente, aplicando no próprio vídeo a regra ensinada."
+      }
+    ],
+    "ritmo": {
+      "leitura": "Em 21,6 s, o vídeo usa 6 cortes, equivalentes a 16,7 cortes por minuto, com plano médio de 3,1 s e máximo de 5,8 s. O primeiro corte só ocorre em 5,8 s porque a abertura sustenta o interesse com a troca de gráficos e gestos dentro do mesmo plano; depois, alterna talking head, close de gráfico e infográfico para renovar o estímulo. As 98 palavras são faladas a 273 palavras por minuto, com fala desde 0 s e durante 100% do vídeo, reduzindo espaços mortos e mantendo alta densidade de informação.",
+      "observacoes": [
+        "As cenas 1–2 e 5–6 prolongam o mesmo plano, mas mudam elementos gráficos internos; há renovação visual mesmo sem corte.",
+        "As legendas destacam uma palavra por vez e ajudam a acompanhar a fala acelerada.",
+        "Os gráficos não são decorativos: mostram o problema, a estrutura proposta e o payoff nos momentos exatos da explicação.",
+        "O vídeo pratica a própria tese: mantém a resposta completa para 19,0–21,5 s e encerra em 21,6 s.",
+        "A variação entre dupla, apresentador solo, split screen e gráfico em tela cheia compensa a alta velocidade verbal."
+      ]
+    },
+    "audio": {
+      "voz": "Voz masculina direta e acelerada, a 273 palavras por minuto, presente durante 100% dos 21,6 s.",
+      "musica": "Áudio original; não há evidência suficiente nos dados fornecidos para caracterizar uma trilha musical separada.",
+      "efeitos": "Não há efeitos sonoros identificáveis nos dados; a ênfase vem da cadência da fala, dos cortes e das mudanças gráficas."
+    },
+    "cta": "CTA falado implícito: aplicar a sequência Hook → pergunta/atraso → re-hook → payoff e terminar imediatamente. Na legenda, o CTA é testar no próximo vídeo, conferir o gráfico, seguir @viewcci e enviar um vídeo por DM para possível análise.",
+    "padroes": [
+      {
+        "padrao": "Mostrar antes e depois no primeiro segundo",
+        "comoAplicar": "Abra com o estado ruim e o resultado desejado lado a lado — por exemplo, código lento versus rápido, layout comum versus refinado ou animação travada versus fluida."
+      },
+      {
+        "padrao": "Diagnóstico contraintuitivo",
+        "comoAplicar": "Conteste a explicação óbvia: “o problema não é X; é o que acontece logo depois”. Isso cria uma lacuna que pede justificativa."
+      },
+      {
+        "padrao": "Adiar a resposta sem enrolação",
+        "comoAplicar": "Depois da promessa, introduza uma pergunta necessária, uma condição ou um erro intermediário que aumente o valor da resposta final."
+      },
+      {
+        "padrao": "Re-hook no meio",
+        "comoAplicar": "Retome explicitamente o benefício prometido ou apresente uma segunda consequência antes de a atenção cair."
+      },
+      {
+        "padrao": "Transformar a ideia em diagrama",
+        "comoAplicar": "Use uma barra temporal, fluxo ou comparação animada para visualizar a lógica enquanto a narração explica cada etapa."
+      },
+      {
+        "padrao": "Mudança visual sem depender de muitos cortes",
+        "comoAplicar": "Dentro de um plano mais longo, troque gráficos, destaques, enquadramentos internos ou blocos de informação para renovar a atenção."
+      },
+      {
+        "padrao": "Legenda por palavra-chave",
+        "comoAplicar": "Destaque termos decisivos no centro do quadro, sincronizados com a fala, principalmente em vídeos com alta densidade verbal."
+      },
+      {
+        "padrao": "Payoff como último beat",
+        "comoAplicar": "Entregue a conclusão no trecho final e corte assim que ela estiver compreensível, evitando resumo, despedida ou repetição."
+      }
+    ]
+  },
+  "modelo": "gpt-5.6-sol",
+  "whisper": "small",
+  "segundosIA": 32,
+  "criadoEm": "2026-10-22T23:20:59.330Z",
+  "transposicoes": []
+}

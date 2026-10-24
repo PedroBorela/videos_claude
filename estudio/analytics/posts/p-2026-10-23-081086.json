@@ -1,0 +1,63 @@
+{
+  "id": "p-2026-10-23-081086",
+  "fonte": "api",
+  "data": "2026-10-23",
+  "formato": "reel",
+  "legenda": "A inteligência artificial ajudou a descobrir duas falhas críticas no PHP, linguagem que sustenta grande parte da web e plataformas como WordPress, Drupal e Wikipédia. 🌐🔐\n\nAs vulnerabilidades poderiam permitir que invasores controlassem servidores sem precisar de senha, colocando sites e informações sensíveis em risco. A descoberta iniciou uma corrida por correções e levou alguns serviços a saírem do ar por precaução.\n\nParte do problema estava no código havia mais de uma década. A IA ajudou pesquisadores a entender como essas falhas poderiam ser exploradas e a trabalhar nas correções.\n\nMas essa capacidade também pode ser usada por criminosos. Quanto mais rápido a IA encontra vulnerabilidades, menor pode ser o tempo para proteger os sistemas. 🤖⚠️\n\nA tecnologia avança dos dois lados. A diferença está em quem consegue agir primeiro.\n\n#InteligenciaArtificial #Ciberseguranca #PHP #Tecnologia #SegurancaDigital",
+  "duracaoSeg": null,
+  "url": "https://www.instagram.com/reel/De1kNJPRzyK/",
+  "metricas": {
+    "visualizacoes": 2558,
+    "alcance": 1815,
+    "curtidas": 87,
+    "comentarios": 5,
+    "salvamentos": 19,
+    "compartilhamentos": 18,
+    "seguidoresGanhos": null,
+    "visitasPerfil": null,
+    "tempoMedioSeg": 15.8,
+    "retencao3s": 0.407
+  },
+  "prints": [],
+  "peca": "ia-salvou-internet",
+  "roteiro": null,
+  "mediaId": "17937871842126070",
+  "coletadoEm": "2026-10-24T02:33:19.986Z",
+  "extras": {
+    "interacoes": 136,
+    "tempoTotalSeg": 31948,
+    "skipRate": 59.3,
+    "reposts": 7
+  },
+  "historico": [
+    {
+      "em": "2026-10-23T23:25:19.141Z",
+      "visualizacoes": 2130,
+      "alcance": 1458,
+      "curtidas": 73,
+      "comentarios": 4,
+      "salvamentos": 12,
+      "compartilhamentos": 14
+    },
+    {
+      "em": "2026-10-24T02:19:33.484Z",
+      "visualizacoes": 2544,
+      "alcance": 1784,
+      "curtidas": 87,
+      "comentarios": 5,
+      "salvamentos": 19,
+      "compartilhamentos": 18
+    },
+    {
+      "em": "2026-10-24T02:33:19.681Z",
+      "visualizacoes": 2558,
+      "alcance": 1815,
+      "curtidas": 87,
+      "comentarios": 5,
+      "salvamentos": 19,
+      "compartilhamentos": 18
+    }
+  ],
+  "app": null,
+  "comentarios": []
+}

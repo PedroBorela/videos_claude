@@ -1,0 +1,26 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="flori.css"></head><body>
+<div class="head" id="head"><div style="font-size:13px;opacity:.85">Natureza em Flores · pedido #0142</div><h2 id="ttl"></h2></div>
+<main><div class="card" id="steps"></div>
+<div class="card" style="font-size:14px">Buquê Girassol e Rosas · entrega 24/10 — 14h</div></main>
+<script type="module">
+import { loop, $ } from './anim.js';
+// [nome, quando acende (s), horário fictício]
+const S = [['Pedido recebido', 0, '13:02'], ['Em preparo', 0, '13:20'], ['Saiu p/ entrega', 1.4, '13:41'], ['Entregue', 3.2, '14:03']];
+$('steps').innerHTML = S.map((s, i) => `<div class="step">${i < 3 ? '<div class="line"></div>' : ''}<div class="dot" id="d${i}"><div class="ring" id="r${i}"></div><span id="c${i}"></span></div><div><div style="font-weight:700" id="n${i}">${s[0]}</div><div style="font-size:13px" id="h${i}"></div></div></div>`).join('');
+loop((t) => {
+  const cur = S.reduce((c, s, i) => (t >= s[1] ? i : c), 0), done = t >= 3.2;
+  $('head').style.background = done ? '#15803D' : cur >= 2 ? '#C2410C' : '#14532D';
+  $('ttl').textContent = done ? 'Entregue' : cur >= 2 ? 'Saiu para entrega' : 'Em preparo';
+  const p = (t * 1.2) % 1;
+  S.forEach((s, i) => {
+    const on = i <= cur, active = i === cur && !done;
+    $('d' + i).style.background = on ? (active ? '#16A34A' : '#14532D') : 'var(--g200)';
+    $('c' + i).textContent = on && !active ? '✓' : '';
+    $('r' + i).style.display = active ? 'block' : 'none';
+    $('r' + i).style.transform = `scale(${1 + p * 0.6})`; $('r' + i).style.opacity = 1 - p;
+    $('h' + i).textContent = on ? s[2] : '';
+    $('n' + i).style.color = on ? 'var(--fe-ink)' : 'var(--g400)';
+  });
+});
+</script></body></html>

@@ -1,0 +1,10 @@
+/* Campanha Crivella 100 (andreportugues) — tailwind.config.mjs + styles/*.css */
+:root{
+--cp-blue:#1443CB;--cp-blue-dark:#005EB8;--cp-green:#00A551;--cp-yellow:#FFC400;--cp-surface:#F3EFE6;--cp-ink:#3A3F4B;--cp-white:#FFFFFF;
+--cp-font:"Plus Jakarta Sans",ui-sans-serif,system-ui,sans-serif;--cp-tracking-eyebrow:.18em;/* @kind other */--cp-nav-height:5.5rem;/* @kind other */
+--cp-shadow-lift:0 18px 40px rgb(20 67 203 / .12);--cp-shadow-yellow:0 12px 30px rgb(255 196 0 / .22);--cp-shadow-green:0 12px 30px rgb(0 165 81 / .18);--cp-shadow-material:0 18px 40px rgb(0 0 0 / .2);
+--cp-hero-overlay:linear-gradient(180deg,rgb(20 67 203 / .78) 0%,rgb(20 67 203 / .62) 42%,rgb(20 67 203 / .48) 100%);/* @kind other */
+--cp-materials-overlay:linear-gradient(180deg,rgb(20 67 203 / .96) 0%,rgb(20 67 203 / .82) 56%,rgb(20 67 203 / .94) 100%);/* @kind other */
+/* semantic */
+--cp-surface-page:var(--cp-surface);--cp-text-title:var(--cp-blue);--cp-text-body:var(--cp-ink);--cp-action-primary:var(--cp-yellow);--cp-action-secondary:var(--cp-green);
+}

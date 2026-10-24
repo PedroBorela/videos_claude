@@ -1,0 +1,482 @@
+{
+  "source": "faster-whisper-small; supplied-script spelling corrections; recorded CTA take 6",
+  "dur": 30,
+  "lines": [
+    {
+      "id": 1,
+      "t": 0,
+      "end": 4,
+      "voiceStart": 0.2,
+      "d": 3.6,
+      "source": "voz_Dois-negocios-iguais-Qual-voce_013258.webm",
+      "text": "Vou te mostrar como a apresentação no site muda essa escolha.",
+      "words": [
+        [
+          "Vou",
+          0.2,
+          0.68
+        ],
+        [
+          "te",
+          0.68,
+          0.74
+        ],
+        [
+          "mostrar",
+          0.74,
+          1
+        ],
+        [
+          "como",
+          1,
+          1.28
+        ],
+        [
+          "a",
+          1.28,
+          1.36
+        ],
+        [
+          "apresentação",
+          1.36,
+          2
+        ],
+        [
+          "no",
+          2,
+          2.1
+        ],
+        [
+          "site",
+          2.1,
+          2.38
+        ],
+        [
+          "muda",
+          2.38,
+          3.04
+        ],
+        [
+          "essa",
+          3.04,
+          3.26
+        ],
+        [
+          "escolha.",
+          3.26,
+          3.74
+        ]
+      ]
+    },
+    {
+      "id": 2,
+      "t": 4,
+      "end": 7.7,
+      "voiceStart": 4.05,
+      "d": 3.42,
+      "source": "voz_Dois-negocios-iguais-Qual-voce_013306.webm",
+      "text": "Imagina duas lojas com o mesmo produto e o mesmo preço.",
+      "words": [
+        [
+          "Imagina",
+          4.57,
+          4.97
+        ],
+        [
+          "duas",
+          4.97,
+          5.19
+        ],
+        [
+          "lojas",
+          5.19,
+          5.53
+        ],
+        [
+          "com",
+          5.53,
+          5.71
+        ],
+        [
+          "o",
+          5.71,
+          5.79
+        ],
+        [
+          "mesmo",
+          5.79,
+          5.89
+        ],
+        [
+          "produto",
+          5.89,
+          6.33
+        ],
+        [
+          "e",
+          6.33,
+          6.51
+        ],
+        [
+          "o",
+          6.51,
+          6.57
+        ],
+        [
+          "mesmo",
+          6.57,
+          6.73
+        ],
+        [
+          "preço.",
+          6.73,
+          7.07
+        ]
+      ]
+    },
+    {
+      "id": 3,
+      "t": 7.7,
+      "end": 12.7,
+      "voiceStart": 7.9,
+      "d": 4.68,
+      "source": "voz_Dois-negocios-iguais-Qual-voce_013313.webm",
+      "text": "Na primeira, você entra e precisa procurar o que ela vende, quanto custa e como pedir.",
+      "words": [
+        [
+          "Na",
+          7.9,
+          8.48
+        ],
+        [
+          "primeira,",
+          8.48,
+          8.82
+        ],
+        [
+          "você",
+          9.02,
+          9.24
+        ],
+        [
+          "entra",
+          9.24,
+          9.48
+        ],
+        [
+          "e",
+          9.48,
+          9.58
+        ],
+        [
+          "precisa",
+          9.58,
+          9.82
+        ],
+        [
+          "procurar",
+          9.82,
+          10.28
+        ],
+        [
+          "o",
+          10.28,
+          10.38
+        ],
+        [
+          "que",
+          10.38,
+          10.44
+        ],
+        [
+          "ela",
+          10.44,
+          10.54
+        ],
+        [
+          "vende,",
+          10.54,
+          10.98
+        ],
+        [
+          "quanto",
+          11.06,
+          11.22
+        ],
+        [
+          "custa",
+          11.22,
+          11.68
+        ],
+        [
+          "e",
+          11.68,
+          11.72
+        ],
+        [
+          "como",
+          11.72,
+          11.92
+        ],
+        [
+          "pedir.",
+          11.92,
+          12.2
+        ]
+      ]
+    },
+    {
+      "id": 4,
+      "t": 12.7,
+      "end": 16.2,
+      "voiceStart": 12.9,
+      "d": 3.06,
+      "source": "voz_Dois-negocios-iguais-Qual-voce_013319.webm",
+      "text": "Na segunda, você bate o olho e já entende tudo isso.",
+      "words": [
+        [
+          "Na",
+          12.9,
+          13.5
+        ],
+        [
+          "segunda,",
+          13.5,
+          13.82
+        ],
+        [
+          "você",
+          14.06,
+          14.12
+        ],
+        [
+          "bate",
+          14.12,
+          14.42
+        ],
+        [
+          "o",
+          14.42,
+          14.62
+        ],
+        [
+          "olho",
+          14.62,
+          14.76
+        ],
+        [
+          "e",
+          14.76,
+          14.84
+        ],
+        [
+          "já",
+          14.84,
+          14.92
+        ],
+        [
+          "entende",
+          14.92,
+          15.24
+        ],
+        [
+          "tudo",
+          15.24,
+          15.44
+        ],
+        [
+          "isso.",
+          15.44,
+          15.8
+        ]
+      ]
+    },
+    {
+      "id": 5,
+      "t": 16.2,
+      "end": 22.3,
+      "voiceStart": 16.4,
+      "d": 5.22,
+      "source": "voz_Dois-negocios-iguais-Qual-voce_013327.webm",
+      "text": "O site funciona como a vitrine da loja: ele ajuda a pessoa a decidir se vale entrar em contato.",
+      "words": [
+        [
+          "O",
+          16.4,
+          16.9
+        ],
+        [
+          "site",
+          16.9,
+          17.16
+        ],
+        [
+          "funciona",
+          17.16,
+          17.52
+        ],
+        [
+          "como",
+          17.52,
+          17.78
+        ],
+        [
+          "a",
+          17.78,
+          17.88
+        ],
+        [
+          "vitrine",
+          17.88,
+          18.18
+        ],
+        [
+          "da",
+          18.18,
+          18.42
+        ],
+        [
+          "loja.",
+          18.42,
+          18.82
+        ],
+        [
+          "Ele",
+          18.92,
+          19.06
+        ],
+        [
+          "ajuda",
+          19.06,
+          19.34
+        ],
+        [
+          "a",
+          19.34,
+          19.42
+        ],
+        [
+          "pessoa",
+          19.42,
+          19.7
+        ],
+        [
+          "a",
+          19.7,
+          19.98
+        ],
+        [
+          "decidir",
+          19.98,
+          20.22
+        ],
+        [
+          "se",
+          20.22,
+          20.28
+        ],
+        [
+          "vale",
+          20.28,
+          20.58
+        ],
+        [
+          "entrar",
+          20.58,
+          20.82
+        ],
+        [
+          "em",
+          20.82,
+          20.9
+        ],
+        [
+          "contato.",
+          20.82,
+          21.44
+        ]
+      ]
+    },
+    {
+      "id": 6,
+      "t": 22.3,
+      "end": 30,
+      "voiceStart": 22.55,
+      "d": 4.14,
+      "source": "voz_Dois-negocios-iguais-Qual-voce_013344.webm",
+      "text": "Comenta SITE que eu te mando um checklist do que mostrar na primeira tela.",
+      "words": [
+        [
+          "Comenta",
+          22.55,
+          23.37
+        ],
+        [
+          "SITE",
+          23.37,
+          23.81
+        ],
+        [
+          "que",
+          23.81,
+          23.95
+        ],
+        [
+          "eu",
+          23.95,
+          24.03
+        ],
+        [
+          "te",
+          24.03,
+          24.09
+        ],
+        [
+          "mando",
+          24.09,
+          24.27
+        ],
+        [
+          "um",
+          24.27,
+          24.37
+        ],
+        [
+          "checklist",
+          24.37,
+          24.87
+        ],
+        [
+          "do",
+          24.87,
+          25.01
+        ],
+        [
+          "que",
+          25.01,
+          25.13
+        ],
+        [
+          "mostrar",
+          25.13,
+          25.49
+        ],
+        [
+          "na",
+          25.49,
+          25.75
+        ],
+        [
+          "primeira",
+          25.75,
+          25.99
+        ],
+        [
+          "tela.",
+          25.99,
+          26.35
+        ]
+      ]
+    }
+  ]
+}

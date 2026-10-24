@@ -1,0 +1,104 @@
+{
+  "titulo": "A pergunta que reorganizou as páginas de um site",
+  "largura": 1080,
+  "altura": 1350,
+  "duracao": 8,
+  "controles": {
+    "accent": {
+      "tipo": "cor",
+      "valor": "#c3f52c",
+      "rotulo": "Verde ácido",
+      "trecho": "Todos os slides"
+    },
+    "titulo1": {
+      "tipo": "texto",
+      "valor": "Como organizar as<br>páginas de um site?",
+      "rotulo": "Título 1",
+      "trecho": "Slide 1"
+    },
+    "titulo2": {
+      "tipo": "texto",
+      "valor": "Eu começava com<br>uma lista de páginas.",
+      "rotulo": "Título 2",
+      "trecho": "Slide 2"
+    },
+    "titulo3": {
+      "tipo": "texto",
+      "valor": "O primeiro<br><span class=\"lime\">passo.</span>",
+      "rotulo": "Título 3",
+      "trecho": "Slide 3"
+    },
+    "titulo4": {
+      "tipo": "texto",
+      "valor": "Muda o ponto<br>de partida.",
+      "rotulo": "Título 4",
+      "trecho": "Slide 4"
+    },
+    "titulo5": {
+      "tipo": "texto",
+      "valor": "Cada página vira<br><span class=\"lime\">um passo.</span>",
+      "rotulo": "Título 5",
+      "trecho": "Slide 5"
+    },
+    "titulo6": {
+      "tipo": "texto",
+      "valor": "Não leva à ação?<br><span class=\"lime\">Corte ou una.</span>",
+      "rotulo": "Título 6",
+      "trecho": "Slide 6"
+    },
+    "titulo7": {
+      "tipo": "texto",
+      "valor": "A ação organiza.<br>Os assuntos se encaixam.",
+      "rotulo": "Título 7",
+      "trecho": "Slide 7"
+    },
+    "titulo8": {
+      "tipo": "texto",
+      "valor": "Por onde começar<br>o próximo site.",
+      "rotulo": "Título 8",
+      "trecho": "Slide 8"
+    },
+    "apoio1": {
+      "tipo": "texto",
+      "valor": "Antes de desenhar qualquer coisa,<br>faça esta pergunta ao seu cliente.",
+      "rotulo": "Apoio 1",
+      "trecho": "Slide 1"
+    },
+    "apoio2": {
+      "tipo": "texto",
+      "valor": "Home. Sobre. Serviços. Contato.<br>O rascunho era uma lista de assuntos.",
+      "rotulo": "Apoio 2",
+      "trecho": "Slide 2"
+    },
+    "apoio3": {
+      "tipo": "texto",
+      "valor": "Antes do desenho, uma pergunta no briefing.",
+      "rotulo": "Apoio 3",
+      "trecho": "Slide 3"
+    },
+    "apoio5": {
+      "tipo": "texto",
+      "valor": "Com a ação definida, o mapa ganha direção.",
+      "rotulo": "Apoio 5",
+      "trecho": "Slide 5"
+    },
+    "apoio6": {
+      "tipo": "texto",
+      "valor": "O que não ajuda a chegar lá<br>pode sair ou virar uma seção.",
+      "rotulo": "Apoio 6",
+      "trecho": "Slide 6"
+    },
+    "apoio7": {
+      "tipo": "texto",
+      "valor": "Foi assim que o rascunho virou um caminho.",
+      "rotulo": "Apoio 7",
+      "trecho": "Slide 7"
+    },
+    "apoio8": {
+      "tipo": "texto",
+      "valor": "Um resumo para levar ao briefing.",
+      "rotulo": "Apoio 8",
+      "trecho": "Slide 8"
+    }
+  }
+}

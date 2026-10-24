@@ -1,0 +1,143 @@
+{
+  "w": 1080,
+  "h": 1920,
+  "fps": 30,
+  "dur": 54.171,
+  "pagina": "index.html",
+  "audio": "out/mix.wav",
+  "seletor": "#film",
+  "controles": {
+    "legendas": {
+      "tipo": "booleano",
+      "rotulo": "Legendas na tela",
+      "valor": true,
+      "trecho": "0–54,2 s"
+    },
+    "tamanho_legenda": {
+      "tipo": "numero",
+      "rotulo": "Tamanho da legenda (px)",
+      "valor": 76,
+      "trecho": "filme todo"
+    },
+    "legenda_y": {
+      "tipo": "numero",
+      "rotulo": "Altura da legenda (px a partir do topo)",
+      "valor": 1450,
+      "trecho": "filme todo"
+    },
+    "destaques": {
+      "tipo": "texto",
+      "rotulo": "Palavras em destaque roxo (separadas por vírgula, sem acento)",
+      "valor": "duolingo,50,milhoes,churn,calculam,numero,voltar,amanha,reune,sinais,notificacao,widget,icone,licoes,errou,falhou,so,importa,agir,hora,certa,wifi,redes,dias,casa,antes,silencioso,normal,vibracao,desliga,ligue,importantes,amigo,ranking,sequencia,planejada,analise,comenta",
+      "trecho": "filme todo"
+    },
+    "cor_destaque": {
+      "tipo": "cor",
+      "rotulo": "Cor de destaque da legenda",
+      "valor": "#9D6BFF",
+      "trecho": "filme todo"
+    },
+    "cor_selecao": {
+      "tipo": "cor",
+      "rotulo": "Cor da seleção no código",
+      "valor": "#2F6BFF",
+      "trecho": "cenas de código"
+    },
+    "cor_comentario": {
+      "tipo": "cor",
+      "rotulo": "Cor dos comentários no código",
+      "valor": "#22C55E",
+      "trecho": "cenas de código"
+    },
+    "cor_fundo": {
+      "tipo": "cor",
+      "rotulo": "Cor de fundo",
+      "valor": "#0E0E10",
+      "trecho": "filme todo"
+    },
+    "escurecer_fundo": {
+      "tipo": "numero",
+      "rotulo": "Escurecer o quarto atrás do Pedro (0–1)",
+      "valor": 0.45,
+      "trecho": "cenas de rosto"
+    },
+    "zoom_1": {
+      "tipo": "numero",
+      "rotulo": "Zoom digital · 1º estágio",
+      "valor": 1.12,
+      "trecho": "cenas de rosto"
+    },
+    "zoom_2": {
+      "tipo": "numero",
+      "rotulo": "Zoom digital · 2º estágio",
+      "valor": 1.22,
+      "trecho": "cenas de rosto"
+    },
+    "contador": {
+      "tipo": "texto",
+      "rotulo": "Contador (UI world)",
+      "valor": "50.000.000",
+      "trecho": "2,0–3,8 s"
+    },
+    "contador_rotulo": {
+      "tipo": "texto",
+      "rotulo": "Rótulo do contador",
+      "valor": "// pessoas usando o app",
+      "trecho": "2,0–3,8 s"
+    },
+    "prob_valor": {
+      "tipo": "texto",
+      "rotulo": "Número calculado (chance de voltar)",
+      "valor": "0.73",
+      "trecho": "3,8–8,3 s"
+    },
+    "notif_titulo": {
+      "tipo": "texto",
+      "rotulo": "Lembrete no celular · título",
+      "valor": "Hora da lição!",
+      "trecho": "22,4–24,1 s"
+    },
+    "notif_texto": {
+      "tipo": "texto",
+      "rotulo": "Lembrete no celular · texto",
+      "valor": "Só 5 minutinhos mantêm a ofensiva.",
+      "trecho": "22,4–24,1 s"
+    },
+    "notif2_titulo": {
+      "tipo": "texto",
+      "rotulo": "Notificação no modo silencioso · título",
+      "valor": "Sua ofensiva está em risco!",
+      "trecho": "33,8–39,4 s"
+    },
+    "notif2_texto": {
+      "tipo": "texto",
+      "rotulo": "Notificação no modo silencioso · texto",
+      "valor": "Faça uma lição antes da meia-noite.",
+      "trecho": "33,8–39,4 s"
+    },
+    "painel_titulo": {
+      "tipo": "texto",
+      "rotulo": "Painel final · título",
+      "valor": "Duolingo · sinais de retorno",
+      "trecho": "49,4–54,2 s"
+    },
+    "painel_sinais": {
+      "tipo": "texto",
+      "rotulo": "Painel final · sinais (separados por |)",
+      "valor": "chance de voltar amanhã|origem da abertura|lições hoje|respostas erradas|falha do app|Wi-Fi de casa|modo do celular|tema do lembrete",
+      "trecho": "49,4–54,2 s"
+    },
+    "assinatura": {
+      "tipo": "texto",
+      "rotulo": "Painel final · assinatura",
+      "valor": "análise: @pedroborela.dev",
+      "trecho": "49,4–54,2 s"
+    },
+    "credito": {
+      "tipo": "texto",
+      "rotulo": "Painel final · crédito",
+      "valor": "trechos mostrados por @ayoships",
+      "trecho": "49,4–54,2 s"
+    }
+  }
+}

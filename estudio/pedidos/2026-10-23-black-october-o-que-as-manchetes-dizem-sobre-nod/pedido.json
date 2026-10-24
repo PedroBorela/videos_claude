@@ -1,0 +1,79 @@
+{
+  "titulo": "Black October: o que as manchetes dizem sobre Node.js, PHP e GitLab",
+  "ambiente": "pedroborela",
+  "tipo": "reel",
+  "formato": "9:16",
+  "duracao": 44,
+  "duracaoLivre": false,
+  "brief": "Gancho: Tela: \"ATAQUES À INFRAESTRUTURA DA INTERNET: [X] EM [Y]\" com mapa e contador começando em 1. Fala: \"Node.js, PHP, GitLab. Todos citados em manchetes de outubro. Vem ver o que cada uma diz.\"\n\nLegenda:\nNode.js, PHP e GitLab aparecem em manchetes de outubro. Separei o que cada print diz, com fonte e data.\n\nNo vídeo, cada caso entra no mapa com o mesmo formato:\nonde foi, o que aconteceu e a manchete real em print.\n\nO termo Black October aparece nas notícias citadas, e eu mostro quem usou. O que não está no print, eu não afirmo.\n\nSe você trabalha com essas stacks, o básico continua valendo: atualizar dependências, travar versões e ativar 2FA.\n\nManda pra quem mexe com Node ou PHP e ainda não viu essas manchetes.\n\n#supplychainsecurity #segurancaemdev #devbrasil #cibersegurança #nodejs\n\nCTA: Manda pra quem mexe com Node ou PHP e ainda não viu essas manchetes.\n\nRoteiro: estudio/roteiros/2026-10-23-um-video-sobre-os-principais-ataques-a-i/ROTEIRO.md",
+  "paleta": "",
+  "estilo": "",
+  "efeitos": [
+    "checklist",
+    "cover-story",
+    "vertigo",
+    "doodle-boil",
+    "hairline"
+  ],
+  "trilha": "sem",
+  "sons": [],
+  "voz": "vou-gravar",
+  "assets": [],
+  "web": [],
+  "roteiro": {
+    "fonte": "Criar roteiro · 2026-10-23-um-video-sobre-os-principais-ataques-a-i",
+    "titulo": "Black October: o que as manchetes dizem sobre Node.js, PHP e GitLab",
+    "texto": "Node.js, PHP, GitLab. Todos citados em manchetes de outubro. Vem ver o que cada uma diz.\n\nParte da imprensa juntou isso sob um nome: Black October. Quem usou o termo foi [veículo ou pessoa, conforme o print]. Vou mostrar só o que está escrito.\n\nPrimeiro, Node.js. Quem noticiou foi o [veículo], em [data]: [o que aconteceu, copiado da manchete].\n\nDepois, PHP. Conforme o [veículo], em [data]: [o que aconteceu, copiado da manchete].\n\nGitLab. Esse saiu no [veículo], em [data]: [o que aconteceu, copiado da manchete].\n\nE o maior da lista: [alvo da pesquisa]. [Número ou fato que está no print].\n\nPara quem desenvolve: atualize dependências, trave versões e ative autenticação em dois fatores. Manda pra quem mexe com Node ou PHP.",
+    "blocos": [
+      {
+        "tempo": "3 s",
+        "fala": "Node.js, PHP, GitLab. Todos citados em manchetes de outubro. Vem ver o que cada uma diz.",
+        "tela": "Mapa-múndi escuro fixo. Manchete no topo: \"ATAQUES À INFRAESTRUTURA DA INTERNET: [X] EM [Y]\". Contador no canto começa em 1 e sobe até o número real da pesquisa."
+      },
+      {
+        "tempo": "5 s",
+        "fala": "Parte da imprensa juntou isso sob um nome: Black October. Quem usou o termo foi [veículo ou pessoa, conforme o print]. Vou mostrar só o que está escrito.",
+        "tela": "Print estático da notícia que cita \"Black October\", termo destacado. Legenda com fonte e data: [veículo, data]. Fica no mesmo mapa, print entra em card sobre ele."
+      },
+      {
+        "tempo": "5 s",
+        "fala": "Primeiro, Node.js. Quem noticiou foi o [veículo], em [data]: [o que aconteceu, copiado da manchete].",
+        "tela": "Marcador acende no mapa, etiqueta \"Node.js\". Card com print da manchete real, fonte e data visíveis. Contador sobe para 2."
+      },
+      {
+        "tempo": "5 s",
+        "fala": "Depois, PHP. Conforme o [veículo], em [data]: [o que aconteceu, copiado da manchete].",
+        "tela": "Novo marcador no mapa, etiqueta \"PHP\". Mesmo formato de card: print, fonte, data. Contador sobe para 3."
+      },
+      {
+        "tempo": "5 s",
+        "fala": "GitLab. Esse saiu no [veículo], em [data]: [o que aconteceu, copiado da manchete].",
+        "tela": "Novo marcador, etiqueta \"GitLab\". Mesmo card com print, fonte e data. Contador sobe para 4."
+      },
+      {
+        "tempo": "4 s",
+        "fala": "E o maior da lista: [alvo da pesquisa]. [Número ou fato que está no print].",
+        "tela": "Último marcador, etiqueta com o nome. Print com o maior número citado, trecho destacado. Contador fecha no total real e o mapa fica cheio."
+      },
+      {
+        "tempo": "5 s",
+        "fala": "Para quem desenvolve: atualize dependências, trave versões e ative autenticação em dois fatores. Manda pra quem mexe com Node ou PHP.",
+        "tela": "Mapa completo ao fundo. Três itens curtos em sequência: \"Atualizar dependências\", \"Travar versões\", \"Ativar 2FA\". Último frame: \"@pedroborela.dev\" e \"Manda pra quem mexe com Node ou PHP\"."
+      }
+    ],
+    "palavras": 123,
+    "wpm": 150,
+    "durEstimada": 52
+  },
+  "wpm": 150,
+  "entrega": "video",
+  "slides": [],
+  "modeloIA": "gpt-5.6-sol",
+  "quadros": [],
+  "rascunhoId": "97qm22nbt",
+  "usoAssets": "",
+  "rascunho": "97qm22nbt",
+  "arquivosMeta": [],
+  "criadoEm": "2026-10-23T23:50:25.373Z",
+  "status": "novo"
+}

@@ -1,0 +1,625 @@
+﻿[
+    {
+        "w":  "A",
+        "x":  18,
+        "y":  24,
+        "width":  34,
+        "height":  36
+    },
+    {
+        "w":  "equipe",
+        "x":  63,
+        "y":  24,
+        "width":  145,
+        "height":  44
+    },
+    {
+        "w":  "da",
+        "x":  221,
+        "y":  24,
+        "width":  51,
+        "height":  36
+    },
+    {
+        "w":  "Califórnia",
+        "x":  286,
+        "y":  24,
+        "width":  200,
+        "height":  36
+    },
+    {
+        "w":  "\"não",
+        "x":  499,
+        "y":  24,
+        "width":  93,
+        "height":  36
+    },
+    {
+        "w":  "esperava",
+        "x":  605,
+        "y":  33,
+        "width":  192,
+        "height":  35
+    },
+    {
+        "w":  "encontrar",
+        "x":  810,
+        "y":  29,
+        "width":  209,
+        "height":  31
+    },
+    {
+        "w":  "nada",
+        "x":  1030,
+        "y":  24,
+        "width":  103,
+        "height":  36
+    },
+    {
+        "w":  "crítico\",",
+        "x":  1145,
+        "y":  24,
+        "width":  153,
+        "height":  42
+    },
+    {
+        "w":  "visto",
+        "x":  1308,
+        "y":  24,
+        "width":  103,
+        "height":  36
+    },
+    {
+        "w":  "que",
+        "x":  1423,
+        "y":  33,
+        "width":  80,
+        "height":  35
+    },
+    {
+        "w":  "o",
+        "x":  1516,
+        "y":  33,
+        "width":  26,
+        "height":  27
+    },
+    {
+        "w":  "PHP",
+        "x":  1555,
+        "y":  24,
+        "width":  90,
+        "height":  36
+    },
+    {
+        "w":  "tem",
+        "x":  18,
+        "y":  102,
+        "width":  81,
+        "height":  32
+    },
+    {
+        "w":  "sido",
+        "x":  113,
+        "y":  98,
+        "width":  89,
+        "height":  37
+    },
+    {
+        "w":  "alvo",
+        "x":  214,
+        "y":  99,
+        "width":  86,
+        "height":  35
+    },
+    {
+        "w":  "de",
+        "x":  312,
+        "y":  99,
+        "width":  53,
+        "height":  35
+    },
+    {
+        "w":  "intenso",
+        "x":  378,
+        "y":  98,
+        "width":  157,
+        "height":  36
+    },
+    {
+        "w":  "escrutínio",
+        "x":  547,
+        "y":  98,
+        "width":  212,
+        "height":  36
+    },
+    {
+        "w":  "pela",
+        "x":  772,
+        "y":  99,
+        "width":  87,
+        "height":  44
+    },
+    {
+        "w":  "comunidade",
+        "x":  872,
+        "y":  98,
+        "width":  266,
+        "height":  36
+    },
+    {
+        "w":  "de",
+        "x":  1150,
+        "y":  99,
+        "width":  54,
+        "height":  35
+    },
+    {
+        "w":  "segurança",
+        "x":  1216,
+        "y":  107,
+        "width":  222,
+        "height":  36
+    },
+    {
+        "w":  "cibernética",
+        "x":  19,
+        "y":  171,
+        "width":  240,
+        "height":  37
+    },
+    {
+        "w":  "há",
+        "x":  274,
+        "y":  171,
+        "width":  47,
+        "height":  37
+    },
+    {
+        "w":  "anos.",
+        "x":  335,
+        "y":  180,
+        "width":  111,
+        "height":  28
+    },
+    {
+        "w":  "De",
+        "x":  459,
+        "y":  172,
+        "width":  56,
+        "height":  36
+    },
+    {
+        "w":  "fato,",
+        "x":  527,
+        "y":  171,
+        "width":  92,
+        "height":  42
+    },
+    {
+        "w":  "o",
+        "x":  630,
+        "y":  180,
+        "width":  26,
+        "height":  28
+    },
+    {
+        "w":  "bug",
+        "x":  670,
+        "y":  172,
+        "width":  79,
+        "height":  45
+    },
+    {
+        "w":  "que",
+        "x":  763,
+        "y":  180,
+        "width":  80,
+        "height":  36
+    },
+    {
+        "w":  "eles",
+        "x":  855,
+        "y":  172,
+        "width":  86,
+        "height":  36
+    },
+    {
+        "w":  "finalmente",
+        "x":  952,
+        "y":  171,
+        "width":  226,
+        "height":  37
+    },
+    {
+        "w":  "encontraram",
+        "x":  1190,
+        "y":  177,
+        "width":  271,
+        "height":  31
+    },
+    {
+        "w":  "\"estava",
+        "x":  1473,
+        "y":  172,
+        "width":  152,
+        "height":  36
+    },
+    {
+        "w":  "presente",
+        "x":  21,
+        "y":  250,
+        "width":  188,
+        "height":  40
+    },
+    {
+        "w":  "no",
+        "x":  222,
+        "y":  255,
+        "width":  52,
+        "height":  26
+    },
+    {
+        "w":  "PHP",
+        "x":  288,
+        "y":  246,
+        "width":  90,
+        "height":  35
+    },
+    {
+        "w":  "há",
+        "x":  389,
+        "y":  246,
+        "width":  48,
+        "height":  35
+    },
+    {
+        "w":  "14",
+        "x":  450,
+        "y":  246,
+        "width":  43,
+        "height":  35
+    },
+    {
+        "w":  "anos\",",
+        "x":  505,
+        "y":  246,
+        "width":  120,
+        "height":  41
+    },
+    {
+        "w":  "como",
+        "x":  637,
+        "y":  255,
+        "width":  120,
+        "height":  26
+    },
+    {
+        "w":  "apontou",
+        "x":  769,
+        "y":  250,
+        "width":  176,
+        "height":  40
+    },
+    {
+        "w":  "Brockman,",
+        "x":  960,
+        "y":  246,
+        "width":  221,
+        "height":  41
+    },
+    {
+        "w":  "da",
+        "x":  1193,
+        "y":  246,
+        "width":  51,
+        "height":  35
+    },
+    {
+        "w":  "OpenAl,",
+        "x":  1258,
+        "y":  245,
+        "width":  170,
+        "height":  45
+    },
+    {
+        "w":  "em",
+        "x":  1440,
+        "y":  255,
+        "width":  64,
+        "height":  26
+    },
+    {
+        "w":  "sua",
+        "x":  1517,
+        "y":  255,
+        "width":  72,
+        "height":  26
+    },
+    {
+        "w":  "publicação.",
+        "x":  21,
+        "y":  319,
+        "width":  241,
+        "height":  45
+    },
+    {
+        "w":  "\"Uma",
+        "x":  273,
+        "y":  319,
+        "width":  111,
+        "height":  36
+    },
+    {
+        "w":  "versão",
+        "x":  394,
+        "y":  321,
+        "width":  143,
+        "height":  35
+    },
+    {
+        "w":  "limitada",
+        "x":  551,
+        "y":  319,
+        "width":  164,
+        "height":  37
+    },
+    {
+        "w":  "dele",
+        "x":  728,
+        "y":  319,
+        "width":  90,
+        "height":  36
+    },
+    {
+        "w":  "havia",
+        "x":  832,
+        "y":  319,
+        "width":  109,
+        "height":  37
+    },
+    {
+        "w":  "sido",
+        "x":  954,
+        "y":  319,
+        "width":  88,
+        "height":  37
+    },
+    {
+        "w":  "descoberta",
+        "x":  1054,
+        "y":  319,
+        "width":  246,
+        "height":  37
+    },
+    {
+        "w":  "em",
+        "x":  1313,
+        "y":  328,
+        "width":  64,
+        "height":  28
+    },
+    {
+        "w":  "2024",
+        "x":  1390,
+        "y":  319,
+        "width":  106,
+        "height":  37
+    },
+    {
+        "w":  "e",
+        "x":  1509,
+        "y":  328,
+        "width":  24,
+        "height":  28
+    },
+    {
+        "w":  "não",
+        "x":  1547,
+        "y":  321,
+        "width":  76,
+        "height":  35
+    },
+    {
+        "w":  "foi",
+        "x":  18,
+        "y":  392,
+        "width":  53,
+        "height":  37
+    },
+    {
+        "w":  "considerada",
+        "x":  84,
+        "y":  392,
+        "width":  263,
+        "height":  37
+    },
+    {
+        "w":  "significativa",
+        "x":  360,
+        "y":  392,
+        "width":  254,
+        "height":  46
+    },
+    {
+        "w":  "na",
+        "x":  629,
+        "y":  402,
+        "width":  48,
+        "height":  26
+    },
+    {
+        "w":  "época.\"",
+        "x":  690,
+        "y":  393,
+        "width":  154,
+        "height":  44
+    },
+    {
+        "w":  "Mas",
+        "x":  857,
+        "y":  393,
+        "width":  85,
+        "height":  36
+    },
+    {
+        "w":  "agora",
+        "x":  955,
+        "y":  402,
+        "width":  120,
+        "height":  36
+    },
+    {
+        "w":  "que",
+        "x":  1088,
+        "y":  402,
+        "width":  80,
+        "height":  35
+    },
+    {
+        "w":  "os",
+        "x":  1180,
+        "y":  402,
+        "width":  50,
+        "height":  27
+    },
+    {
+        "w":  "modelos",
+        "x":  1242,
+        "y":  393,
+        "width":  183,
+        "height":  36
+    },
+    {
+        "w":  "de",
+        "x":  1436,
+        "y":  393,
+        "width":  55,
+        "height":  36
+    },
+    {
+        "w":  "IA",
+        "x":  1504,
+        "y":  393,
+        "width":  43,
+        "height":  36
+    },
+    {
+        "w":  "podem",
+        "x":  21,
+        "y":  467,
+        "width":  147,
+        "height":  45
+    },
+    {
+        "w":  "executar",
+        "x":  181,
+        "y":  471,
+        "width":  186,
+        "height":  32
+    },
+    {
+        "w":  "sequências",
+        "x":  377,
+        "y":  466,
+        "width":  243,
+        "height":  45
+    },
+    {
+        "w":  "de",
+        "x":  632,
+        "y":  467,
+        "width":  54,
+        "height":  36
+    },
+    {
+        "w":  "ataque",
+        "x":  698,
+        "y":  471,
+        "width":  147,
+        "height":  40
+    },
+    {
+        "w":  "de",
+        "x":  858,
+        "y":  467,
+        "width":  53,
+        "height":  36
+    },
+    {
+        "w":  "forma",
+        "x":  922,
+        "y":  467,
+        "width":  124,
+        "height":  36
+    },
+    {
+        "w":  "autônoma,",
+        "x":  1059,
+        "y":  467,
+        "width":  222,
+        "height":  40
+    },
+    {
+        "w":  "quase",
+        "x":  1293,
+        "y":  475,
+        "width":  128,
+        "height":  36
+    },
+    {
+        "w":  "nenhuma",
+        "x":  1436,
+        "y":  467,
+        "width":  194,
+        "height":  36
+    },
+    {
+        "w":  "vulnerabilidade",
+        "x":  18,
+        "y":  540,
+        "width":  327,
+        "height":  36
+    },
+    {
+        "w":  "é",
+        "x":  356,
+        "y":  541,
+        "width":  25,
+        "height":  35
+    },
+    {
+        "w":  "difícil",
+        "x":  394,
+        "y":  540,
+        "width":  112,
+        "height":  36
+    },
+    {
+        "w":  "demais",
+        "x":  519,
+        "y":  540,
+        "width":  152,
+        "height":  37
+    },
+    {
+        "w":  "para",
+        "x":  685,
+        "y":  549,
+        "width":  91,
+        "height":  35
+    },
+    {
+        "w":  "ser",
+        "x":  790,
+        "y":  549,
+        "width":  65,
+        "height":  27
+    },
+    {
+        "w":  "explorada.",
+        "x":  865,
+        "y":  541,
+        "width":  219,
+        "height":  43
+    }
+]

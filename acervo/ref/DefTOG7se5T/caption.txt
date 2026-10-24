@@ -1,0 +1,6 @@
+DefTOG7se5T | dopaminedevs | 2026-10-14
+ManimGX: open-source animation engine (Rust + wgpu) that runs most Manim Community code. Built for AI agents:
+paste one prompt into Claude Code/Codex/Cursor and the agent handles setup, or `pip install manimgx` (Python 3.13+).
+Also runs in the browser. v0.1; speed claim (36 s of 3D math animation rendered in ~3 s) from one benchmark on an M4 Pro.
+Testing an existing Manim scene is mostly one import change.
+Source: github.com/academa-labs/manimgx (by Academa)

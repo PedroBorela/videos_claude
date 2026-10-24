@@ -1,0 +1,43 @@
+1
+00:00:00,840 --> 00:00:04,160
+Todo mundo fala em API, mas o que é isso?
+
+2
+00:00:04,160 --> 00:00:08,140
+API é o jeito combinado de um programa pedir alguma coisa para o outro.
+
+3
+00:00:08,140 --> 00:00:13,340
+Pense no cardápio: você não entra na cozinha, e escolhe o que tem no cardápio e recebe o prato.
+
+4
+00:00:13,340 --> 00:00:16,440
+O app do tempo no seu celular não mede a chuva.
+
+5
+00:00:16,440 --> 00:00:20,880
+Ele pergunta pra um serviço de meteorologia: qual a temperatura em Manhuaçu?
+
+6
+00:00:20,880 --> 00:00:22,800
+E recebe a resposta pronta.
+
+7
+00:00:22,800 --> 00:00:28,080
+Login com Google, o mapa no app de delivery, a mensagem automática de uma loja no WhatsApp:
+
+8
+00:00:28,080 --> 00:00:31,760
+é sempre um programa pedindo algo para o outro, por uma API.
+
+9
+00:00:31,760 --> 00:00:34,780
+API é o cardápio que o sistema oferece para os outros.
+
+10
+00:00:34,780 --> 00:00:36,740
+Qual o conceito você quer que eu explique agora?
+
+11
+00:00:36,740 --> 00:00:40,000
+Comente aí.

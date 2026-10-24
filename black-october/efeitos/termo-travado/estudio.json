@@ -1,0 +1,34 @@
+{
+  "controles": {
+    "tempo_por_print": {
+      "tipo": "numero",
+      "valor": 0.3,
+      "rotulo": "Tempo do 1º print (s); os seguintes aceleram com o som do flash",
+      "trecho": "efeito inteiro"
+    },
+    "cor_marcador": {
+      "tipo": "cor",
+      "valor": "#22C55E",
+      "rotulo": "Cor do marcador",
+      "trecho": "efeito inteiro"
+    },
+    "largura_termo": {
+      "tipo": "numero",
+      "valor": 400,
+      "rotulo": "Largura do termo travado (px)",
+      "trecho": "efeito inteiro"
+    },
+    "mostrar_fonte": {
+      "tipo": "booleano",
+      "valor": true,
+      "rotulo": "Mostrar veículo e data",
+      "trecho": "efeito inteiro"
+    },
+    "ordem": {
+      "tipo": "texto",
+      "valor": "forkast,404media,securitytoday,latentspace,thestateofai,worthview,sify,yahoo,exchange4media,stateofthefuture,securityboulevard,devto,cnbc,secucenter,judit,yourstory,forte",
+      "rotulo": "Ordem das manchetes (ids de faixas.json, separados por vírgula)",
+      "trecho": "efeito inteiro"
+    }
+  }
+}

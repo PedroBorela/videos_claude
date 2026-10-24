@@ -1,0 +1,764 @@
+{
+  "versao": 1,
+  "id": "DezCpPKDUpV",
+  "projeto": "pedroborela",
+  "fonte": {
+    "id": "DezCpPKDUpV",
+    "tipo": "referencia",
+    "audioUrl": "https://instagram.fmxp4-1.fna.fbcdn.net/o1/v/t2/f2/m78/AQN5ikg5hOgDLB9mRTZyWN--9SxhEP-L6Rn4hrEQ_WM2Wr-RKyG2C-rCUOV08RMaFnhp6JfeQY665ZsWnnBJTSiBf7fm3zKbTNcN4Po.mp4?_nc_cat=108&_nc_oc=AdovQpP_eGu2JAl-bu8hm6Fp3u1zHVNVWrgzCvaFAqyxqkQPI8TP-NNijdgAxu8Vu29Tdd5qkRNA2aV_52omQDuv&_nc_sid=9ca052&_nc_ht=instagram.fmxp4-1.fna.fbcdn.net&_nc_ohc=bXP5MwyRjKIQ7kNvwEeAOwl&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmMyLUMzLmRhc2hfbG5faGVhYWNfdmJyM19hdWRpbyIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoxODY0ODgyMTYyMzAzNDQyMiwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxMTEsImJpdHJhdGUiOjU1MjE1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=Y9A84mIkjevOGV0LXdyS6Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ss=7a20f&oh=00_AQMJhC6wyGflFwHnYX8FC-QMVF_76NbiPs30Y8LAt09mUw&oe=6ADC947D",
+    "url": "https://www.instagram.com/p/DezCpPKDUpV/",
+    "titulo": "INTERNET - Duas falhas críticas de segurança na linguagem de programação PHP levaram governos e empresas de vários países a retirar sites do ar preventivamente ",
+    "legenda": "INTERNET - Duas falhas críticas de segurança na linguagem de programação PHP levaram governos e empresas de vários países a retirar sites do ar preventivamente nesta quarta-feira (21). As vulnerabilidades, identificadas com auxílio de inteligência artificial, receberam nota 9,2 em uma escala de 10 e podem permitir a execução de códigos maliciosos em servidores sem necessidade de senha. Holanda, França, Finlândia e Alemanha desativaram serviços. \n\nNo Brasil, o sistema da Anatel ficou temporariamente indisponível, e o governo emitiu recomendações técnicas para órgãos públicos. A equipe do PHP lançou atualizações de segurança e recomendou a instalação imediata. O caso também mostra como a inteligência artificial pode ajudar a identificar falhas, mas também facilitar ataques cibernéticos.\n\n➡️ #GloboNewsRadar - de segunda a sexta, às 8h30, na #GloboNews. Assista na TV e no @globoplay\n\n#internet #PHP #segurança",
+    "data": "2026-10-22",
+    "views": 263670,
+    "curtidas": 10743,
+    "comentarios": 558,
+    "dono": "globonews",
+    "musica": "Original audio — globonews"
+  },
+  "video": "estudio/videoia/DezCpPKDUpV/video.mp4",
+  "dur": 111.57,
+  "cortes": [
+    4.16667,
+    13.2,
+    18.2667,
+    50,
+    76.4667,
+    111.433
+  ],
+  "transcricao": {
+    "idioma": "pt",
+    "certeza": 0.996,
+    "segmentos": [
+      {
+        "inicio": 0,
+        "fim": 4.58,
+        "texto": "As vulnerabilidades foram identificadas com a ajuda de inteligência artificial e podem"
+      },
+      {
+        "inicio": 4.58,
+        "fim": 11.36,
+        "texto": "permitir que hackers executem códigos maliciosos em servidores conectados à internet sem precisar"
+      },
+      {
+        "inicio": 11.36,
+        "fim": 13.92,
+        "texto": "de senha ou autenticação."
+      },
+      {
+        "inicio": 13.92,
+        "fim": 18.32,
+        "texto": "Na prática, isso pode abrir caminho para o controle indebido de sistemas, o roubo de"
+      },
+      {
+        "inicio": 18.32,
+        "fim": 22.64,
+        "texto": "informações e a instalação de programas maliciosos."
+      },
+      {
+        "inicio": 22.64,
+        "fim": 27.48,
+        "texto": "São duas falhas críticas de segurança em uma das linguagens de programação"
+      },
+      {
+        "inicio": 27.48,
+        "fim": 34.44,
+        "texto": "mais utilizadas da internet, a gente viu aí no telão agora pouco, o PHP, que é uma linguagem"
+      },
+      {
+        "inicio": 34.44,
+        "fim": 39.56,
+        "texto": "de programação utilizada para fazer sites e aplicativos funcionarem."
+      },
+      {
+        "inicio": 39.56,
+        "fim": 45.2,
+        "texto": "Para a gente ter uma ideia, o PHP está presente em uma parcela expressiva da internet e é"
+      },
+      {
+        "inicio": 45.2,
+        "fim": 50.96,
+        "texto": "utilizado por plataformas populares, por isso uma falha na base dessa tecnologia pode"
+      },
+      {
+        "inicio": 50.96,
+        "fim": 54.4,
+        "texto": "afetar milhares de serviços ao mesmo tempo."
+      },
+      {
+        "inicio": 54.4,
+        "fim": 62.24,
+        "texto": "As duas vulnerabilidades receberam classificação de gravidade crítica, 9,2 numa escala que vai"
+      },
+      {
+        "inicio": 62.24,
+        "fim": 68.8,
+        "texto": "até 10, olha só a gravidade, ontem a equipe responsável pelo PHP divulgou atualizações"
+      },
+      {
+        "inicio": 68.8,
+        "fim": 75.4,
+        "texto": "de segurança para corrigir as falhas e recomendou que os usuários atualizassem os sistemas"
+      },
+      {
+        "inicio": 75.4,
+        "fim": 76.64,
+        "texto": "imediatamente."
+      },
+      {
+        "inicio": 76.64,
+        "fim": 81,
+        "texto": "Esse alerta então se espalhou por vários países, na Holanda por exemplo, sites"
+      },
+      {
+        "inicio": 81,
+        "fim": 86.84,
+        "texto": "governamentais e serviços públicos foram desativados preventivamente, na França o Ministério"
+      },
+      {
+        "inicio": 86.84,
+        "fim": 94.2,
+        "texto": "do Interior tirou páginas de prefeituras enquanto as correções não eram aplicadas, sites"
+      },
+      {
+        "inicio": 94.2,
+        "fim": 95.64,
+        "texto": "de prefeituras do ar."
+      },
+      {
+        "inicio": 95.64,
+        "fim": 100.02,
+        "texto": "Na França e na Finlandia e na Alemanha, melhor dizendo, também houve interrupções de"
+      },
+      {
+        "inicio": 100.02,
+        "fim": 105.92,
+        "texto": "servidores digitais até a Wikipedia, famoso site de consulta de informação, informou"
+      },
+      {
+        "inicio": 105.92,
+        "fim": 111.44,
+        "texto": "que desativou temporariamente alguns sistemas de apoio para proteger a infraestrutura."
+      }
+    ]
+  },
+  "dinamica": {
+    "dur": 111.6,
+    "cortes": 5,
+    "cortesPorMin": 2.7,
+    "planoMedio": 18.6,
+    "planoMaisLongo": 35.1,
+    "primeiroCorte": 4.2,
+    "palavras": 249,
+    "palavrasPorMin": 134,
+    "primeiraFala": 0,
+    "fala": 100
+  },
+  "cenas": [
+    {
+      "n": 1,
+      "inicio": 0,
+      "fim": 4.17,
+      "corte": true,
+      "agrupa": 1,
+      "quadro": 2.09,
+      "arquivo": "estudio/videoia/DezCpPKDUpV/quadros/c01.jpg",
+      "titulo": "IA encontra vulnerabilidades",
+      "naTela": "Repórter em plano médio sobre uma cidade; terminal com código ocupa a metade inferior.",
+      "textoNaTela": "Manchete fixa sobre PHP, falha grave, IA e sites fora do ar; legenda parcial “com a ajuda de”.",
+      "funcao": "Abre com ameaça tecnológica e conecta IA, código e impacto real.",
+      "tecnica": "Tela dividida horizontal, talking head estável, B-roll técnico e manchete persistente.",
+      "fala": "As vulnerabilidades foram identificadas com a ajuda de inteligência artificial e podem"
+    },
+    {
+      "n": 2,
+      "inicio": 4.17,
+      "fim": 7.18,
+      "corte": true,
+      "agrupa": 1,
+      "quadro": 5.68,
+      "arquivo": "estudio/videoia/DezCpPKDUpV/quadros/c02.jpg",
+      "titulo": "Sites offline",
+      "naTela": "Repórter acima; abaixo, recorte ampliado de uma página em alemão informando indisponibilidade.",
+      "textoNaTela": "Manchete fixa; legenda “e podem permitir que hackers”.",
+      "funcao": "Começa a materializar a vulnerabilidade em serviço fora do ar.",
+      "tecnica": "Composição em duas camadas, recorte de tela e continuidade da fala.",
+      "fala": "As vulnerabilidades foram identificadas com a ajuda de inteligência artificial e podem permitir que hackers executem códigos maliciosos em servidores conectados à internet sem precisar"
+    },
+    {
+      "n": 3,
+      "inicio": 7.18,
+      "fim": 10.19,
+      "corte": false,
+      "agrupa": 1,
+      "quadro": 8.68,
+      "arquivo": "estudio/videoia/DezCpPKDUpV/quadros/c03.jpg",
+      "titulo": "Código malicioso",
+      "naTela": "Mesmo enquadramento com página indisponível e cursor visível na parte inferior.",
+      "textoNaTela": "Manchete fixa; legenda “executem códigos maliciosos”.",
+      "funcao": "Entrega a ação perigosa prometida na abertura.",
+      "tecnica": "Continuação do plano, legenda sincronizada e cursor como microelemento de movimento.",
+      "fala": "permitir que hackers executem códigos maliciosos em servidores conectados à internet sem precisar"
+    },
+    {
+      "n": 4,
+      "inicio": 10.19,
+      "fim": 15.74,
+      "corte": false,
+      "agrupa": 2,
+      "quadro": 12.97,
+      "arquivo": "estudio/videoia/DezCpPKDUpV/quadros/c04.jpg",
+      "titulo": "Sem autenticação",
+      "naTela": "Repórter acima; notebook aberto com resultados ou interface de busca abaixo, com uma mão no teclado.",
+      "textoNaTela": "Manchete fixa; legenda “ou autenticação.”",
+      "funcao": "Fecha a primeira afirmação com o agravante de não exigir credenciais.",
+      "tecnica": "Troca de B-roll dentro da tela dividida e ação manual no notebook.",
+      "fala": "permitir que hackers executem códigos maliciosos em servidores conectados à internet sem precisar de senha ou autenticação. Na prática, isso pode abrir caminho para o controle indebido de sistemas, o roubo de"
+    },
+    {
+      "n": 5,
+      "inicio": 15.74,
+      "fim": 18.27,
+      "corte": false,
+      "agrupa": 1,
+      "quadro": 17.01,
+      "arquivo": "estudio/videoia/DezCpPKDUpV/quadros/c05.jpg",
+      "titulo": "Erro de conexão",
+      "naTela": "Repórter e página de erro do navegador em alemão, com aviso de site inacessível.",
+      "textoNaTela": "Manchete fixa; legenda “Indevido de sistemas,”.",
+      "funcao": "Dá forma visual à possibilidade de perda de controle ou indisponibilidade.",
+      "tecnica": "Captura de tela ampliada, alto contraste entre o apresentador e a página branca.",
+      "fala": "Na prática, isso pode abrir caminho para o controle indebido de sistemas, o roubo de"
+    },
+    {
+      "n": 6,
+      "inicio": 18.27,
+      "fim": 21.15,
+      "corte": true,
+      "agrupa": 1,
+      "quadro": 19.71,
+      "arquivo": "estudio/videoia/DezCpPKDUpV/quadros/c06.jpg",
+      "titulo": "Digitação de ataque",
+      "naTela": "Close de dedo pressionando teclas de notebook sob o repórter.",
+      "textoNaTela": "Manchete fixa; legenda “e a instalação”.",
+      "funcao": "Representa visualmente a instalação de programas maliciosos.",
+      "tecnica": "Macro de teclado, profundidade rasa e movimento da mão.",
+      "fala": "Na prática, isso pode abrir caminho para o controle indebido de sistemas, o roubo de informações e a instalação de programas maliciosos."
+    },
+    {
+      "n": 7,
+      "inicio": 21.15,
+      "fim": 24.04,
+      "corte": false,
+      "agrupa": 1,
+      "quadro": 22.6,
+      "arquivo": "estudio/videoia/DezCpPKDUpV/quadros/c07.jpg",
+      "titulo": "Clique no mouse",
+      "naTela": "Close de uma mão clicando em mouse sobre mesa de madeira.",
+      "textoNaTela": "Manchete fixa; legenda “São duas falhas”.",
+      "funcao": "Marca a virada da consequência para a explicação do caso.",
+      "tecnica": "B-roll tátil em close e corte por ação.",
+      "fala": "informações e a instalação de programas maliciosos. São duas falhas críticas de segurança em uma das linguagens de programação"
+    },
+    {
+      "n": 8,
+      "inicio": 24.04,
+      "fim": 29.81,
+      "corte": false,
+      "agrupa": 2,
+      "quadro": 26.92,
+      "arquivo": "estudio/videoia/DezCpPKDUpV/quadros/c08.jpg",
+      "titulo": "Programação em notebook",
+      "naTela": "Pessoa vista por trás usando notebook com interface de desenvolvimento.",
+      "textoNaTela": "Manchete fixa; legenda “de programação”.",
+      "funcao": "Situa o PHP no universo de desenvolvimento de software.",
+      "tecnica": "Plano sobre o ombro, tela desfocada e composição em profundidade.",
+      "fala": "São duas falhas críticas de segurança em uma das linguagens de programação mais utilizadas da internet, a gente viu aí no telão agora pouco, o PHP, que é uma linguagem"
+    },
+    {
+      "n": 9,
+      "inicio": 29.81,
+      "fim": 32.69,
+      "corte": false,
+      "agrupa": 1,
+      "quadro": 31.25,
+      "arquivo": "estudio/videoia/DezCpPKDUpV/quadros/c09.jpg",
+      "titulo": "PHP no teclado",
+      "naTela": "Close de dedos digitando em teclado preto.",
+      "textoNaTela": "Manchete fixa; legenda “agora há pouco, o PHP,”.",
+      "funcao": "Acompanha a revelação do nome da tecnologia.",
+      "tecnica": "Macro com movimento rápido dos dedos e continuidade visual tecnológica.",
+      "fala": "mais utilizadas da internet, a gente viu aí no telão agora pouco, o PHP, que é uma linguagem"
+    },
+    {
+      "n": 10,
+      "inicio": 32.69,
+      "fim": 35.58,
+      "corte": false,
+      "agrupa": 1,
+      "quadro": 34.14,
+      "arquivo": "estudio/videoia/DezCpPKDUpV/quadros/c10.jpg",
+      "titulo": "Definição do PHP",
+      "naTela": "Dedo pressionando teclado de notebook em ângulo diagonal.",
+      "textoNaTela": "Manchete fixa; legenda “que é uma linguagem de programação”.",
+      "funcao": "Apoia a definição simples do PHP para público geral.",
+      "tecnica": "Close inclinado, foco seletivo e legenda em duas linhas.",
+      "fala": "mais utilizadas da internet, a gente viu aí no telão agora pouco, o PHP, que é uma linguagem de programação utilizada para fazer sites e aplicativos funcionarem."
+    },
+    {
+      "n": 11,
+      "inicio": 35.58,
+      "fim": 38.46,
+      "corte": false,
+      "agrupa": 1,
+      "quadro": 37.02,
+      "arquivo": "estudio/videoia/DezCpPKDUpV/quadros/c11.jpg",
+      "titulo": "Sites e aplicativos",
+      "naTela": "Mão clicando em mouse, mantendo o repórter na metade superior.",
+      "textoNaTela": "Manchete fixa; legenda “sites e aplicativos funcionarem.”",
+      "funcao": "Completa a explicação utilitária da linguagem.",
+      "tecnica": "Repetição visual do mouse para dar movimento sem mudar o formato.",
+      "fala": "de programação utilizada para fazer sites e aplicativos funcionarem."
+    },
+    {
+      "n": 12,
+      "inicio": 38.46,
+      "fim": 44.23,
+      "corte": false,
+      "agrupa": 2,
+      "quadro": 41.35,
+      "arquivo": "estudio/videoia/DezCpPKDUpV/quadros/c12.jpg",
+      "titulo": "Busca por plataforma",
+      "naTela": "Tela escura com sugestões de busca, incluindo “kvb” e resultados relacionados.",
+      "textoNaTela": "Manchete fixa; legenda “o PHP está presente”.",
+      "funcao": "Introduz um exemplo de serviço online dependente da tecnologia.",
+      "tecnica": "Filmagem aproximada de monitor, interface escura e texto grande.",
+      "fala": "de programação utilizada para fazer sites e aplicativos funcionarem. Para a gente ter uma ideia, o PHP está presente em uma parcela expressiva da internet e é"
+    },
+    {
+      "n": 13,
+      "inicio": 44.23,
+      "fim": 47.12,
+      "corte": false,
+      "agrupa": 1,
+      "quadro": 45.68,
+      "arquivo": "estudio/videoia/DezCpPKDUpV/quadros/c13.jpg",
+      "titulo": "Resultado de busca",
+      "naTela": "Página de resultados em alemão para KVB, com abas e endereço do site.",
+      "textoNaTela": "Manchete fixa; legenda “e é utilizado por”.",
+      "funcao": "Mostra uma plataforma real enquanto a narração fala de adoção.",
+      "tecnica": "Captura de tela ampliada com cursor e continuidade do plano.",
+      "fala": "Para a gente ter uma ideia, o PHP está presente em uma parcela expressiva da internet e é utilizado por plataformas populares, por isso uma falha na base dessa tecnologia pode"
+    },
+    {
+      "n": 14,
+      "inicio": 47.12,
+      "fim": 50,
+      "corte": false,
+      "agrupa": 1,
+      "quadro": 48.56,
+      "arquivo": "estudio/videoia/DezCpPKDUpV/quadros/c14.jpg",
+      "titulo": "Base tecnológica",
+      "naTela": "Mesmo resultado de busca, com cursor próximo ao link da KVB.",
+      "textoNaTela": "Manchete fixa; legenda “uma falha na base dessa tecnologia”.",
+      "funcao": "Liga uma plataforma concreta à dependência estrutural do PHP.",
+      "tecnica": "Plano contínuo, cursor como ponto focal e texto persistente.",
+      "fala": "utilizado por plataformas populares, por isso uma falha na base dessa tecnologia pode"
+    },
+    {
+      "n": 15,
+      "inicio": 50,
+      "fim": 55.88,
+      "corte": true,
+      "agrupa": 2,
+      "quadro": 52.94,
+      "arquivo": "estudio/videoia/DezCpPKDUpV/quadros/c15.jpg",
+      "titulo": "Indisponibilidade simultânea",
+      "naTela": "Monitor exibindo página branca de erro e site inacessível.",
+      "textoNaTela": "Manchete fixa; legenda “ao mesmo tempo.”",
+      "funcao": "Ilustra o efeito em massa sobre serviços online.",
+      "tecnica": "Filmagem frontal de monitor, página de erro centralizada.",
+      "fala": "utilizado por plataformas populares, por isso uma falha na base dessa tecnologia pode afetar milhares de serviços ao mesmo tempo. As duas vulnerabilidades receberam classificação de gravidade crítica, 9,2 numa escala que vai"
+    },
+    {
+      "n": 16,
+      "inicio": 55.88,
+      "fim": 58.82,
+      "corte": false,
+      "agrupa": 1,
+      "quadro": 57.35,
+      "arquivo": "estudio/videoia/DezCpPKDUpV/quadros/c16.jpg",
+      "titulo": "Gravidade crítica",
+      "naTela": "Página de erro ampliada em alemão, com ícone de arquivo triste e código de conexão.",
+      "textoNaTela": "Manchete fixa; legenda “classificação de gravidade crítica”.",
+      "funcao": "Prepara o número de severidade com uma evidência visual de falha.",
+      "tecnica": "Zoom ou enquadramento mais fechado na tela, preservando o repórter.",
+      "fala": "As duas vulnerabilidades receberam classificação de gravidade crítica, 9,2 numa escala que vai"
+    },
+    {
+      "n": 17,
+      "inicio": 58.82,
+      "fim": 61.76,
+      "corte": false,
+      "agrupa": 1,
+      "quadro": 60.29,
+      "arquivo": "estudio/videoia/DezCpPKDUpV/quadros/c17.jpg",
+      "titulo": "Nota 9,2",
+      "naTela": "Portal institucional em alemão informando que serviços online estão indisponíveis.",
+      "textoNaTela": "Manchete fixa; legenda “9,2 numa escala que vai até dez.”",
+      "funcao": "Entrega a principal prova quantitativa do risco.",
+      "tecnica": "B-roll documental de página oficial e legenda numérica destacável.",
+      "fala": "As duas vulnerabilidades receberam classificação de gravidade crítica, 9,2 numa escala que vai"
+    },
+    {
+      "n": 18,
+      "inicio": 61.76,
+      "fim": 64.71,
+      "corte": false,
+      "agrupa": 1,
+      "quadro": 63.24,
+      "arquivo": "estudio/videoia/DezCpPKDUpV/quadros/c18.jpg",
+      "titulo": "Olha a gravidade",
+      "naTela": "Close maior do título “Online-Dienste nicht erreichbar” em página governamental.",
+      "textoNaTela": "Manchete fixa; legenda “Olha só a gravidade.”",
+      "funcao": "Reforça emocionalmente o número com uma consequência oficial visível.",
+      "tecnica": "Ampliação do conteúdo institucional e fala enfática do repórter.",
+      "fala": "As duas vulnerabilidades receberam classificação de gravidade crítica, 9,2 numa escala que vai até 10, olha só a gravidade, ontem a equipe responsável pelo PHP divulgou atualizações"
+    },
+    {
+      "n": 19,
+      "inicio": 64.71,
+      "fim": 70.59,
+      "corte": false,
+      "agrupa": 2,
+      "quadro": 67.65,
+      "arquivo": "estudio/videoia/DezCpPKDUpV/quadros/c19.jpg",
+      "titulo": "Alerta de segurança",
+      "naTela": "Página do centro britânico de cibersegurança sobre problema crítico no PHP, com ilustração de alertas em dispositivos.",
+      "textoNaTela": "Manchete fixa; legenda “divulgou atualizações de segurança”.",
+      "funcao": "Introduz a resposta oficial e a existência de correções.",
+      "tecnica": "Captura de fonte institucional com ilustração simples de alerta.",
+      "fala": "até 10, olha só a gravidade, ontem a equipe responsável pelo PHP divulgou atualizações de segurança para corrigir as falhas e recomendou que os usuários atualizassem os sistemas"
+    },
+    {
+      "n": 20,
+      "inicio": 70.59,
+      "fim": 73.53,
+      "corte": false,
+      "agrupa": 1,
+      "quadro": 72.06,
+      "arquivo": "estudio/videoia/DezCpPKDUpV/quadros/c20.jpg",
+      "titulo": "Recomendação oficial",
+      "naTela": "Mesma página de alerta, agora mostrando mais texto e a ilustração central.",
+      "textoNaTela": "Manchete fixa; legenda “e recomendou”.",
+      "funcao": "Conduz da notícia da atualização para a ação recomendada.",
+      "tecnica": "Continuação do plano com leve mudança de enquadramento ou rolagem.",
+      "fala": "de segurança para corrigir as falhas e recomendou que os usuários atualizassem os sistemas"
+    },
+    {
+      "n": 21,
+      "inicio": 73.53,
+      "fim": 76.47,
+      "corte": false,
+      "agrupa": 1,
+      "quadro": 75,
+      "arquivo": "estudio/videoia/DezCpPKDUpV/quadros/c21.jpg",
+      "titulo": "Atualização imediata",
+      "naTela": "Página de segurança com lista de orientações, mantendo o repórter acima.",
+      "textoNaTela": "Manchete fixa; legenda “os sistemas imediatamente.”",
+      "funcao": "Entrega a orientação prática principal do vídeo.",
+      "tecnica": "Lista documental em tela e fechamento enfático do bloco.",
+      "fala": "de segurança para corrigir as falhas e recomendou que os usuários atualizassem os sistemas imediatamente."
+    },
+    {
+      "n": 22,
+      "inicio": 76.47,
+      "fim": 79.4,
+      "corte": true,
+      "agrupa": 1,
+      "quadro": 77.94,
+      "arquivo": "estudio/videoia/DezCpPKDUpV/quadros/c22.jpg",
+      "titulo": "Alerta internacional",
+      "naTela": "Corredor de data center com racks pretos e técnicos ao fundo.",
+      "textoNaTela": "Manchete fixa; legenda “por vários países.”",
+      "funcao": "Abre o bloco de repercussão internacional e amplia a escala.",
+      "tecnica": "B-roll de infraestrutura, linhas de fuga e movimento no corredor.",
+      "fala": "imediatamente. Esse alerta então se espalhou por vários países, na Holanda por exemplo, sites"
+    },
+    {
+      "n": 23,
+      "inicio": 79.4,
+      "fim": 85.25,
+      "corte": false,
+      "agrupa": 2,
+      "quadro": 82.33,
+      "arquivo": "estudio/videoia/DezCpPKDUpV/quadros/c23.jpg",
+      "titulo": "Serviços públicos",
+      "naTela": "Close frontal de servidores, ventoinhas e cabos coloridos.",
+      "textoNaTela": "Manchete fixa; legenda “e serviços públicos”.",
+      "funcao": "Associa a falha à infraestrutura que sustenta serviços governamentais.",
+      "tecnica": "Plano detalhado de hardware e textura visual intensa.",
+      "fala": "Esse alerta então se espalhou por vários países, na Holanda por exemplo, sites governamentais e serviços públicos foram desativados preventivamente, na França o Ministério"
+    },
+    {
+      "n": 24,
+      "inicio": 85.25,
+      "fim": 88.17,
+      "corte": false,
+      "agrupa": 1,
+      "quadro": 86.71,
+      "arquivo": "estudio/videoia/DezCpPKDUpV/quadros/c24.jpg",
+      "titulo": "Ministério do Interior",
+      "naTela": "Corredor claro entre racks de servidores, com porta verde ao fundo.",
+      "textoNaTela": "Manchete fixa; legenda “o Ministério do Interior”.",
+      "funcao": "Dá peso institucional ao exemplo francês.",
+      "tecnica": "Perspectiva central simétrica e B-roll de data center.",
+      "fala": "governamentais e serviços públicos foram desativados preventivamente, na França o Ministério do Interior tirou páginas de prefeituras enquanto as correções não eram aplicadas, sites"
+    },
+    {
+      "n": 25,
+      "inicio": 88.17,
+      "fim": 91.1,
+      "corte": false,
+      "agrupa": 1,
+      "quadro": 89.64,
+      "arquivo": "estudio/videoia/DezCpPKDUpV/quadros/c25.jpg",
+      "titulo": "Aguardando correções",
+      "naTela": "Continuação do corredor de servidores.",
+      "textoNaTela": "Manchete fixa; legenda “enquanto as correções não”.",
+      "funcao": "Explica que a retirada foi preventiva e temporária.",
+      "tecnica": "Plano contínuo para sustentar a explicação sem introduzir nova informação visual.",
+      "fala": "do Interior tirou páginas de prefeituras enquanto as correções não eram aplicadas, sites"
+    },
+    {
+      "n": 26,
+      "inicio": 91.1,
+      "fim": 94.02,
+      "corte": false,
+      "agrupa": 1,
+      "quadro": 92.56,
+      "arquivo": "estudio/videoia/DezCpPKDUpV/quadros/c26.jpg",
+      "titulo": "Servidores protegidos",
+      "naTela": "Close de rack metálico, módulos de servidor e cabos.",
+      "textoNaTela": "Manchete fixa; legenda “eram aplicadas.”",
+      "funcao": "Fecha o exemplo francês com foco no equipamento protegido.",
+      "tecnica": "Corte para detalhe técnico e enquadramento vertical do rack.",
+      "fala": "do Interior tirou páginas de prefeituras enquanto as correções não eram aplicadas, sites"
+    },
+    {
+      "n": 27,
+      "inicio": 94.02,
+      "fim": 99.87,
+      "corte": false,
+      "agrupa": 2,
+      "quadro": 96.95,
+      "arquivo": "estudio/videoia/DezCpPKDUpV/quadros/c27.jpg",
+      "titulo": "Mais países afetados",
+      "naTela": "Repórter acima; abaixo, página em alemão com trecho selecionado sobre PHP offline.",
+      "textoNaTela": "Manchete fixa; legenda “Na França e na Finlândia”.",
+      "funcao": "Retoma a evidência documental ao enumerar novos países.",
+      "tecnica": "Tela filmada em close, seleção azul e continuidade jornalística.",
+      "fala": "do Interior tirou páginas de prefeituras enquanto as correções não eram aplicadas, sites de prefeituras do ar. Na França e na Finlandia e na Alemanha, melhor dizendo, também houve interrupções de"
+    },
+    {
+      "n": 28,
+      "inicio": 99.87,
+      "fim": 102.8,
+      "corte": false,
+      "agrupa": 1,
+      "quadro": 101.34,
+      "arquivo": "estudio/videoia/DezCpPKDUpV/quadros/c28.jpg",
+      "titulo": "Interrupções digitais",
+      "naTela": "Mesmo documento com texto selecionado e cursor.",
+      "textoNaTela": "Manchete fixa; legenda “de servidores digitais.”",
+      "funcao": "Resume a consequência compartilhada pelos países citados.",
+      "tecnica": "Continuação do plano e destaque visual por seleção de texto.",
+      "fala": "Na França e na Finlandia e na Alemanha, melhor dizendo, também houve interrupções de servidores digitais até a Wikipedia, famoso site de consulta de informação, informou"
+    },
+    {
+      "n": 29,
+      "inicio": 102.8,
+      "fim": 105.72,
+      "corte": false,
+      "agrupa": 1,
+      "quadro": 104.26,
+      "arquivo": "estudio/videoia/DezCpPKDUpV/quadros/c29.jpg",
+      "titulo": "Wikipedia",
+      "naTela": "Close extremo de dedos digitando, parcialmente desfocados.",
+      "textoNaTela": "Manchete fixa; legenda “site de consulta de informação,”.",
+      "funcao": "Introduz uma marca amplamente reconhecida como prova final de alcance.",
+      "tecnica": "Macro com obstrução parcial da lente, gerando sensação de atividade.",
+      "fala": "servidores digitais até a Wikipedia, famoso site de consulta de informação, informou"
+    },
+    {
+      "n": 30,
+      "inicio": 105.72,
+      "fim": 111.57,
+      "corte": false,
+      "agrupa": 2,
+      "quadro": 108.65,
+      "arquivo": "estudio/videoia/DezCpPKDUpV/quadros/c30.jpg",
+      "titulo": "Proteção da infraestrutura",
+      "naTela": "Teclado visto rente às teclas, com mãos digitando ao fundo.",
+      "textoNaTela": "Manchete fixa; legenda “alguns sistemas de apoio”.",
+      "funcao": "Encerra mostrando a ação preventiva adotada para proteger a infraestrutura.",
+      "tecnica": "Ângulo baixo do teclado, profundidade rasa e movimento contínuo até o fim.",
+      "fala": "servidores digitais até a Wikipedia, famoso site de consulta de informação, informou que desativou temporariamente alguns sistemas de apoio para proteger a infraestrutura."
+    }
+  ],
+  "ia": {
+    "resumo": "A reportagem explica como duas falhas críticas no PHP podem permitir execução remota de código sem senha e afetar milhares de serviços. Segura pela combinação de risco concreto, nota de gravidade 9,2/10, exemplos internacionais e B-roll tecnológico ocupando metade da tela.",
+    "formato": "Talking head jornalístico em tela dividida vertical, com manchete fixa, legendas e B-roll de código, computadores, páginas fora do ar e servidores.",
+    "gancho": {
+      "ate": 4.6,
+      "fala": "As vulnerabilidades foram identificadas com a ajuda de inteligência artificial e podem...",
+      "naTela": "Repórter em plano médio na metade superior; abaixo, terminal com código. Manchete fixa: “O que é PHP e a falha grave de segurança detectada por IA que tirou sites do ar”.",
+      "formula": "ameaça + curiosidade tecnológica",
+      "porQueFunciona": "Abre imediatamente com “vulnerabilidades”, inteligência artificial e uma consequência ainda incompleta. A frase cortada em “podem” cria uma lacuna que só é fechada depois de 4,6 s, enquanto a manchete antecipa o impacto real: sites fora do ar."
+    },
+    "hooks": [
+      {
+        "inicio": 4.6,
+        "fim": 13.9,
+        "trecho": "Permitir que hackers executem códigos maliciosos em servidores conectados à internet sem precisar de senha ou autenticação.",
+        "porque": "É a consequência mais alarmante e compreensível do caso, sem exigir conhecimento prévio sobre PHP.",
+        "comoUsar": "“Hackers podem executar códigos em servidores sem senha. Duas falhas no PHP tornaram isso possível.”"
+      },
+      {
+        "inicio": 13.9,
+        "fim": 22.6,
+        "trecho": "Isso pode abrir caminho para o controle indevido de sistemas, o roubo de informações e a instalação de programas maliciosos.",
+        "porque": "Empilha três riscos concretos e transforma uma falha técnica em ameaça reconhecível.",
+        "comoUsar": "“Controle de sistemas, roubo de dados e instalação de malware: uma falha no PHP pode abrir caminho para tudo isso.”"
+      },
+      {
+        "inicio": 51,
+        "fim": 64.7,
+        "trecho": "Uma falha na base dessa tecnologia pode afetar milhares de serviços ao mesmo tempo. As duas vulnerabilidades receberam classificação de gravidade crítica, 9,2 numa escala que vai até 10.",
+        "porque": "Combina escala de impacto com um número específico, aumentando credibilidade e urgência.",
+        "comoUsar": "“Nota 9,2 de 10: duas falhas no PHP podem atingir milhares de serviços ao mesmo tempo.”"
+      },
+      {
+        "inicio": 76.6,
+        "fim": 94.2,
+        "trecho": "Na Holanda, sites governamentais e serviços públicos foram desativados preventivamente; na França, o Ministério do Interior tirou páginas de prefeituras do ar.",
+        "porque": "Começa pela prova visível e institucional de que o problema já produziu consequências.",
+        "comoUsar": "“Governos começaram a tirar sites do ar por causa de duas falhas críticas no PHP.”"
+      },
+      {
+        "inicio": 100,
+        "fim": 111.4,
+        "trecho": "Até a Wikipedia informou que desativou temporariamente alguns sistemas de apoio para proteger a infraestrutura.",
+        "porque": "O nome conhecido funciona como referência concreta e amplia a percepção de alcance.",
+        "comoUsar": "“Até a Wikipedia desativou sistemas para se proteger de duas falhas críticas no PHP.”"
+      }
+    ],
+    "estrutura": [
+      {
+        "parte": "Gancho de ameaça",
+        "de": 0,
+        "ate": 13.9,
+        "oQueFaz": "Apresenta a descoberta com IA e revela a consequência extrema: execução de código sem senha ou autenticação."
+      },
+      {
+        "parte": "Tradução do risco",
+        "de": 13.9,
+        "ate": 22.6,
+        "oQueFaz": "Converte a vulnerabilidade técnica em danos cotidianos: controle de sistemas, roubo de informações e malware."
+      },
+      {
+        "parte": "Contexto: o que é PHP",
+        "de": 22.6,
+        "ate": 39.6,
+        "oQueFaz": "Nomeia as duas falhas e explica de forma acessível que PHP é usado para fazer sites e aplicativos funcionarem."
+      },
+      {
+        "parte": "Escala do problema",
+        "de": 39.6,
+        "ate": 54.4,
+        "oQueFaz": "Mostra que a tecnologia está presente em parcela expressiva da internet e que a falha pode atingir milhares de serviços simultaneamente."
+      },
+      {
+        "parte": "Prova numérica e resposta",
+        "de": 54.4,
+        "ate": 76.6,
+        "oQueFaz": "Apresenta a nota crítica de 9,2/10, informa a publicação das correções e recomenda atualização imediata."
+      },
+      {
+        "parte": "Consequências internacionais",
+        "de": 76.6,
+        "ate": 100,
+        "oQueFaz": "Lista interrupções preventivas em governos e serviços da Holanda, França, Finlândia e Alemanha."
+      },
+      {
+        "parte": "Fechamento com referência conhecida",
+        "de": 100,
+        "ate": 111.6,
+        "oQueFaz": "Usa a Wikipedia como último exemplo e encerra reforçando a proteção da infraestrutura."
+      }
+    ],
+    "ritmo": {
+      "leitura": "A fala começa em 0 s e ocupa 100% dos 111,6 s, a 134 palavras por minuto: é uma cadência informativa, sem pausas vazias. O arquivo registra apenas 5 cortes, ou 2,7 por minuto, com plano médio de 18,6 s, plano mais longo de 35,1 s e primeiro corte em 4,2 s. A retenção não vem de montagem acelerada, mas da troca frequente do conteúdo na metade inferior, da manchete fixa e de uma progressão verbal que alterna ameaça, explicação, número, solução e exemplos.",
+      "observacoes": [
+        "O primeiro corte aos 4,2 s coincide com a abertura da consequência prometida, ajudando a renovar a atenção antes da frase mais alarmante.",
+        "Embora várias cenas sejam continuação do mesmo plano, o B-roll muda entre código, telas de erro, teclado, mouse, páginas oficiais e servidores; isso cria variedade percebida sem abandonar o repórter.",
+        "A manchete permanece visível e permite recuperar o assunto mesmo entrando no vídeo depois do início.",
+        "Os 249 termos falados mantêm densidade constante, mas o trecho explicativo entre 22,6 e 54,4 s é mais abstrato e depende bastante do B-roll para não perder energia.",
+        "O pico retórico está entre 54,4 e 76,6 s, com a nota 9,2/10 e a ordem de atualização imediata; poderia aparecer mais cedo para fortalecer a retenção."
+      ]
+    },
+    "audio": {
+      "voz": "Voz masculina jornalística, clara, séria e contínua; 249 palavras, 134 palavras por minuto e presença em 100% do vídeo.",
+      "musica": "Áudio original da GloboNews; não há evidência visual ou textual de uma trilha musical destacada.",
+      "efeitos": "Não há indicação de efeitos sonoros marcantes; a força sonora está na narração contínua e na ênfase verbal em “9,2”, “gravidade” e “imediatamente”."
+    },
+    "cta": "CTA implícito: atualizar imediatamente sistemas que utilizam PHP; não há pedido explícito de curtir, comentar, compartilhar ou seguir.",
+    "padroes": [
+      {
+        "padrao": "Começar pela consequência, não pela definição",
+        "comoAplicar": "Abra com o dano mais surpreendente em até 5 s e só depois explique a tecnologia, produto ou conceito envolvido."
+      },
+      {
+        "padrao": "Criar uma frase incompleta antes do primeiro corte",
+        "comoAplicar": "Termine o primeiro bloco com “isso pode...” e revele a consequência após a mudança visual."
+      },
+      {
+        "padrao": "Manchete fixa como âncora",
+        "comoAplicar": "Mantenha uma frase curta com assunto e impacto na tela durante todo o vídeo para orientar quem entra no meio."
+      },
+      {
+        "padrao": "Talking head com área visual de prova",
+        "comoAplicar": "Reserve metade do quadro para o apresentador e metade para interfaces, código, gráficos ou exemplos sincronizados à fala."
+      },
+      {
+        "padrao": "Traduzir o técnico em danos concretos",
+        "comoAplicar": "Após citar o conceito, liste duas ou três consequências que qualquer pessoa entenda, como perda de dados, interrupção ou custo."
+      },
+      {
+        "padrao": "Usar um número de severidade",
+        "comoAplicar": "Inclua cedo uma nota, percentual, prazo ou escala verificável que dimensione o problema."
+      },
+      {
+        "padrao": "Escada de credibilidade",
+        "comoAplicar": "Avance de explicação geral para fonte oficial, casos reais, países ou organizações conhecidas."
+      },
+      {
+        "padrao": "B-roll literal por palavra-chave",
+        "comoAplicar": "Ao mencionar código, login, site fora do ar ou servidor, troque imediatamente para uma imagem que represente esse termo."
+      },
+      {
+        "padrao": "Estrutura ameaça–contexto–prova–ação",
+        "comoAplicar": "Organize o roteiro em risco inicial, explicação acessível, evidência numérica ou institucional e orientação prática."
+      },
+      {
+        "padrao": "Fechar com exemplo reconhecível",
+        "comoAplicar": "Use no fim uma marca, situação ou personagem familiar ao público para tornar a escala memorável."
+      }
+    ]
+  },
+  "modelo": "gpt-5.6-sol",
+  "whisper": "small",
+  "segundosIA": 89,
+  "criadoEm": "2026-10-23T02:48:09.563Z",
+  "transposicoes": []
+}

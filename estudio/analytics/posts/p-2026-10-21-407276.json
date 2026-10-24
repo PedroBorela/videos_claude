@@ -1,0 +1,306 @@
+{
+  "id": "p-2026-10-21-407276",
+  "fonte": "api",
+  "data": "2026-10-21",
+  "formato": "reel",
+  "legenda": "Você joga Subway Surfers. Mas será que todo mundo joga com as mesmas regras?\n\nNo Engenharia Reversa #01, eu mostro como, segundo a análise que serviu de base para este vídeo, dados do perfil e testes A/B podem mudar preços, anúncios e melhorias para cada jogador.\n\nO exemplo do hoverboard mostra como essas diferenças chegam até a loja do jogo.\n\nVocê já percebeu algo assim enquanto jogava? Me conta qual jogo você quer ver no próximo episódio. 👇\n\nBaseado na análise de engenharia reversa citada no vídeo. Os trechos de código são reconstituições ilustrativas.\n\n#SubwaySurfers #EngenhariaReversa #GameDev #Programacao",
+  "duracaoSeg": null,
+  "url": "https://www.instagram.com/reel/DewQBMwv6EC/",
+  "metricas": {
+    "visualizacoes": 4219,
+    "alcance": 2511,
+    "curtidas": 117,
+    "comentarios": 21,
+    "salvamentos": 9,
+    "compartilhamentos": 9,
+    "seguidoresGanhos": null,
+    "visitasPerfil": null,
+    "tempoMedioSeg": 20,
+    "retencao3s": 0.512
+  },
+  "prints": [],
+  "peca": "engenharia-reversa-02",
+  "roteiro": null,
+  "mediaId": "18355079815216103",
+  "coletadoEm": "2026-10-24T02:33:21.811Z",
+  "extras": {
+    "interacoes": 161,
+    "tempoTotalSeg": 56739,
+    "skipRate": 48.8,
+    "reposts": 5
+  },
+  "historico": [
+    {
+      "em": "2026-10-21T12:10:34.783Z",
+      "visualizacoes": 685,
+      "alcance": 205,
+      "curtidas": 17,
+      "comentarios": 1,
+      "salvamentos": 0,
+      "compartilhamentos": 0
+    },
+    {
+      "em": "2026-10-21T12:17:43.216Z",
+      "visualizacoes": 745,
+      "alcance": 290,
+      "curtidas": 17,
+      "comentarios": 1,
+      "salvamentos": 0,
+      "compartilhamentos": 0
+    },
+    {
+      "em": "2026-10-21T12:48:09.373Z",
+      "visualizacoes": 992,
+      "alcance": 434,
+      "curtidas": 25,
+      "comentarios": 4,
+      "salvamentos": 0,
+      "compartilhamentos": 0
+    },
+    {
+      "em": "2026-10-21T13:06:33.416Z",
+      "visualizacoes": 1103,
+      "alcance": 484,
+      "curtidas": 26,
+      "comentarios": 4,
+      "salvamentos": 0,
+      "compartilhamentos": 0
+    },
+    {
+      "em": "2026-10-21T14:33:14.362Z",
+      "visualizacoes": 1540,
+      "alcance": 686,
+      "curtidas": 36,
+      "comentarios": 5,
+      "salvamentos": 1,
+      "compartilhamentos": 4
+    },
+    {
+      "em": "2026-10-21T15:53:00.882Z",
+      "visualizacoes": 1947,
+      "alcance": 921,
+      "curtidas": 50,
+      "comentarios": 7,
+      "salvamentos": 2,
+      "compartilhamentos": 4
+    },
+    {
+      "em": "2026-10-21T17:15:16.123Z",
+      "visualizacoes": 2394,
+      "alcance": 1225,
+      "curtidas": 70,
+      "comentarios": 8,
+      "salvamentos": 3,
+      "compartilhamentos": 4
+    },
+    {
+      "em": "2026-10-21T21:27:44.411Z",
+      "visualizacoes": 3421,
+      "alcance": 1995,
+      "curtidas": 108,
+      "comentarios": 9,
+      "salvamentos": 6,
+      "compartilhamentos": 4
+    },
+    {
+      "em": "2026-10-21T21:40:56.522Z",
+      "visualizacoes": 3450,
+      "alcance": 2003,
+      "curtidas": 108,
+      "comentarios": 9,
+      "salvamentos": 6,
+      "compartilhamentos": 4
+    },
+    {
+      "em": "2026-10-21T21:50:39.189Z",
+      "visualizacoes": 3474,
+      "alcance": 2025,
+      "curtidas": 109,
+      "comentarios": 9,
+      "salvamentos": 6,
+      "compartilhamentos": 4
+    },
+    {
+      "em": "2026-10-21T22:06:16.216Z",
+      "visualizacoes": 3495,
+      "alcance": 2038,
+      "curtidas": 109,
+      "comentarios": 9,
+      "salvamentos": 6,
+      "compartilhamentos": 5
+    },
+    {
+      "em": "2026-10-21T22:15:10.685Z",
+      "visualizacoes": 3502,
+      "alcance": 2052,
+      "curtidas": 110,
+      "comentarios": 9,
+      "salvamentos": 6,
+      "compartilhamentos": 5
+    },
+    {
+      "em": "2026-10-21T22:18:23.647Z",
+      "visualizacoes": 3505,
+      "alcance": 2052,
+      "curtidas": 110,
+      "comentarios": 9,
+      "salvamentos": 6,
+      "compartilhamentos": 5
+    },
+    {
+      "em": "2026-10-21T22:24:39.629Z",
+      "visualizacoes": 3514,
+      "alcance": 2052,
+      "curtidas": 110,
+      "comentarios": 9,
+      "salvamentos": 6,
+      "compartilhamentos": 5
+    },
+    {
+      "em": "2026-10-21T22:50:57.685Z",
+      "visualizacoes": 3549,
+      "alcance": 2085,
+      "curtidas": 110,
+      "comentarios": 9,
+      "salvamentos": 7,
+      "compartilhamentos": 5
+    },
+    {
+      "em": "2026-10-21T23:05:57.316Z",
+      "visualizacoes": 3572,
+      "alcance": 2090,
+      "curtidas": 110,
+      "comentarios": 9,
+      "salvamentos": 7,
+      "compartilhamentos": 5
+    },
+    {
+      "em": "2026-10-21T23:33:15.380Z",
+      "visualizacoes": 3604,
+      "alcance": 2110,
+      "curtidas": 110,
+      "comentarios": 9,
+      "salvamentos": 7,
+      "compartilhamentos": 5
+    },
+    {
+      "em": "2026-10-21T23:43:40.607Z",
+      "visualizacoes": 3620,
+      "alcance": 2118,
+      "curtidas": 110,
+      "comentarios": 9,
+      "salvamentos": 7,
+      "compartilhamentos": 5
+    },
+    {
+      "em": "2026-10-22T01:37:37.703Z",
+      "visualizacoes": 3738,
+      "alcance": 2202,
+      "curtidas": 110,
+      "comentarios": 9,
+      "salvamentos": 7,
+      "compartilhamentos": 5
+    },
+    {
+      "em": "2026-10-22T01:49:37.720Z",
+      "visualizacoes": 3744,
+      "alcance": 2210,
+      "curtidas": 110,
+      "comentarios": 9,
+      "salvamentos": 7,
+      "compartilhamentos": 5
+    },
+    {
+      "em": "2026-10-22T02:06:10.769Z",
+      "visualizacoes": 3752,
+      "alcance": 2219,
+      "curtidas": 110,
+      "comentarios": 9,
+      "salvamentos": 7,
+      "compartilhamentos": 5
+    },
+    {
+      "em": "2026-10-22T02:13:32.480Z",
+      "visualizacoes": 3759,
+      "alcance": 2219,
+      "curtidas": 110,
+      "comentarios": 9,
+      "salvamentos": 7,
+      "compartilhamentos": 5
+    },
+    {
+      "em": "2026-10-22T02:20:07.646Z",
+      "visualizacoes": 3770,
+      "alcance": 2222,
+      "curtidas": 110,
+      "comentarios": 9,
+      "salvamentos": 7,
+      "compartilhamentos": 5
+    },
+    {
+      "em": "2026-10-22T02:36:18.279Z",
+      "visualizacoes": 3786,
+      "alcance": 2228,
+      "curtidas": 110,
+      "comentarios": 9,
+      "salvamentos": 7,
+      "compartilhamentos": 5
+    },
+    {
+      "em": "2026-10-22T03:03:09.475Z",
+      "visualizacoes": 3802,
+      "alcance": 2231,
+      "curtidas": 110,
+      "comentarios": 9,
+      "salvamentos": 7,
+      "compartilhamentos": 5
+    },
+    {
+      "em": "2026-10-22T03:07:12.739Z",
+      "visualizacoes": 3805,
+      "alcance": 2231,
+      "curtidas": 110,
+      "comentarios": 9,
+      "salvamentos": 7,
+      "compartilhamentos": 5
+    },
+    {
+      "em": "2026-10-22T06:12:11.637Z",
+      "visualizacoes": 3830,
+      "alcance": 2240,
+      "curtidas": 111,
+      "comentarios": 9,
+      "salvamentos": 7,
+      "compartilhamentos": 5
+    },
+    {
+      "em": "2026-10-22T11:39:30.285Z",
+      "visualizacoes": 3905,
+      "alcance": 2270,
+      "curtidas": 112,
+      "comentarios": 9,
+      "salvamentos": 7,
+      "compartilhamentos": 5
+    },
+    {
+      "em": "2026-10-23T23:25:21.883Z",
+      "visualizacoes": 4192,
+      "alcance": 2491,
+      "curtidas": 117,
+      "comentarios": 21,
+      "salvamentos": 9,
+      "compartilhamentos": 7
+    },
+    {
+      "em": "2026-10-24T02:19:36.302Z",
+      "visualizacoes": 4219,
+      "alcance": 2511,
+      "curtidas": 117,
+      "comentarios": 21,
+      "salvamentos": 9,
+      "compartilhamentos": 9
+    }
+  ],
+  "app": null,
+  "comentarios": []
+}

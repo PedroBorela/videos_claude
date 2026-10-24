@@ -1,0 +1,192 @@
+[
+ {
+  "name": "lock",
+  "t": 0.5,
+  "grid": true
+ },
+ {
+  "name": "cinestrike",
+  "t": 1.5,
+  "grid": true
+ },
+ {
+  "name": "sweep",
+  "t": 7,
+  "grid": true
+ },
+ {
+  "name": "lock",
+  "t": 8.5,
+  "grid": true
+ },
+ {
+  "name": "lock",
+  "t": 10.0,
+  "grid": true
+ },
+ {
+  "name": "lock",
+  "t": 12.0,
+  "grid": true
+ },
+ {
+  "name": "confirm",
+  "t": 12.42,
+  "grid": false
+ },
+ {
+  "name": "cyber_shift",
+  "t": 13,
+  "grid": true
+ },
+ {
+  "name": "lock",
+  "t": 15.5,
+  "grid": true
+ },
+ {
+  "name": "lock",
+  "t": 16.5,
+  "grid": true
+ },
+ {
+  "name": "lock",
+  "t": 17.5,
+  "grid": true
+ },
+ {
+  "name": "confirm",
+  "t": 17.82,
+  "grid": false
+ },
+ {
+  "name": "ripple_textures",
+  "t": 19,
+  "grid": true
+ },
+ {
+  "name": "sweep",
+  "t": 20,
+  "grid": true
+ },
+ {
+  "name": "basscrack",
+  "t": 23.0,
+  "grid": true
+ },
+ {
+  "name": "cell",
+  "t": 23.78,
+  "grid": false
+ },
+ {
+  "name": "cell",
+  "t": 24.68,
+  "grid": false
+ },
+ {
+  "name": "cell",
+  "t": 25.78,
+  "grid": false
+ },
+ {
+  "name": "cell",
+  "t": 27.1,
+  "grid": false
+ },
+ {
+  "name": "confirm",
+  "t": 27.2,
+  "grid": false
+ },
+ {
+  "name": "sweep",
+  "t": 28.0,
+  "grid": true
+ },
+ {
+  "name": "alienated_warps",
+  "t": 29.5,
+  "grid": true
+ },
+ {
+  "name": "lock",
+  "t": 31.0,
+  "grid": true
+ },
+ {
+  "name": "confirm",
+  "t": 32.3,
+  "grid": false
+ },
+ {
+  "name": "distortion_glitch",
+  "t": 35,
+  "grid": true
+ },
+ {
+  "name": "sweep",
+  "t": 35.5,
+  "grid": true
+ },
+ {
+  "name": "ripple_textures_2",
+  "t": 39.5,
+  "grid": true
+ },
+ {
+  "name": "dot",
+  "t": 40.0,
+  "grid": true
+ },
+ {
+  "name": "dot",
+  "t": 40.5,
+  "grid": true
+ },
+ {
+  "name": "dot",
+  "t": 41.0,
+  "grid": true
+ },
+ {
+  "name": "dot",
+  "t": 41.5,
+  "grid": true
+ },
+ {
+  "name": "dot",
+  "t": 42.0,
+  "grid": true
+ },
+ {
+  "name": "dot",
+  "t": 42.5,
+  "grid": true
+ },
+ {
+  "name": "dot",
+  "t": 43.0,
+  "grid": true
+ },
+ {
+  "name": "dot",
+  "t": 43.5,
+  "grid": true
+ },
+ {
+  "name": "dot",
+  "t": 44.0,
+  "grid": true
+ },
+ {
+  "name": "dot",
+  "t": 44.5,
+  "grid": true
+ },
+ {
+  "name": "dot",
+  "t": 45.0,
+  "grid": true
+ }
+]

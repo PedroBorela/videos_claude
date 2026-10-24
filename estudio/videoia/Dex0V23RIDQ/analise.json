@@ -1,0 +1,1939 @@
+{
+  "versao": 1,
+  "id": "Dex0V23RIDQ",
+  "projeto": "pedroborela",
+  "fonte": {
+    "id": "Dex0V23RIDQ",
+    "tipo": "referencia",
+    "audioUrl": "https://scontent-cdg4-2.cdninstagram.com/o1/v/t2/f2/m78/AQPLpMqAYSt0dYchrsE7K1MVQKebWKFYg1aAhqWrMb2jHTHiEqGiyk0gzsbTHCfLHPo9RIA2NvlSDFZTzk0_BJnGR43rO3KdRcCCg5k.mp4?_nc_cat=100&_nc_sid=9ca052&_nc_ht=scontent-cdg4-2.cdninstagram.com&_nc_ohc=U4j5bNmV9LUQ7kNvwHSiWep&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmMyLUMzLmRhc2hfbG5faGVhYWNfdmJyM19hdWRpbyIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoxMDkyOTE1NTY3MDUzNjE1LCJhc3NldF9hZ2VfZGF5cyI6MSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjk4LCJiaXRyYXRlIjo1MzY1NywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=mDMJTa8vCgAM-in5ti4ZeA&_nc_ss=7a20f&_nc_zt=28&_nc_enc=UX350oHQNkNhMXrY-K61ohptMGf2MksgOuWkgo8ADBNHgpCUXdpclrCgQJQ28z_eNcksuRBCopmiutl_m8EQop1sm0yvsV1lv0oyJ50ua_olADx2hNwiLF2nrVg&oh=00_AQPJ3PjIMDvddPMWPjTZ4UwjaEVnNbWbgCzR3W_cDHrwjw&oe=6ADC9C45",
+    "url": "https://www.instagram.com/p/Dex0V23RIDQ/",
+    "titulo": "Railway, the cloud host over 2 million developers use, says an attacker got customers’ decrypted environment variables. Builds are still paused and people are a",
+    "legenda": "Railway, the cloud host over 2 million developers use, says an attacker got customers’ decrypted environment variables. Builds are still paused and people are already seeing their keys used. Would you still host on Railway?\n\nThe full timeline and what to do are on quickfinesse.dev.\n\n#ai #railway #cybersecurity #webdev #programming",
+    "data": "2026-10-22",
+    "views": 113305,
+    "curtidas": 3052,
+    "comentarios": 67,
+    "dono": "quickfinesse",
+    "musica": "Original audio — quickfinesse"
+  },
+  "video": "estudio/videoia/Dex0V23RIDQ/video.mp4",
+  "dur": 98.2,
+  "cortes": [
+    4.53333,
+    37.4667,
+    42.8,
+    50.8333,
+    77.2667
+  ],
+  "transcricao": {
+    "idioma": "en",
+    "certeza": 0.999,
+    "segmentos": [
+      {
+        "inicio": 0,
+        "fim": 3.62,
+        "texto": "Breaking News, Railway, a hosting service where over 2 million developers run their"
+      },
+      {
+        "inicio": 3.62,
+        "fim": 7.68,
+        "texto": "apps has just been hacked and they told absolutely nobody for hours."
+      },
+      {
+        "inicio": 7.68,
+        "fim": 12.1,
+        "texto": "This started a little after 3am Eastern with an incident on Railway's status page, and"
+      },
+      {
+        "inicio": 12.1,
+        "fim": 17.1,
+        "texto": "by 5.30 the dashboard, the API, and the CLI were all down, with builds paused in every"
+      },
+      {
+        "inicio": 17.1,
+        "fim": 18.1,
+        "texto": "region."
+      },
+      {
+        "inicio": 18.1,
+        "fim": 20.68,
+        "texto": "For the rest of the day, the updates just said they were still working on it, nothing"
+      },
+      {
+        "inicio": 20.68,
+        "fim": 21.68,
+        "texto": "about security."
+      },
+      {
+        "inicio": 21.68,
+        "fim": 25.14,
+        "texto": "Then a little after 5pm, the founder of Post-It's posted that he was shutting down"
+      },
+      {
+        "inicio": 25.14,
+        "fim": 28.9,
+        "texto": "his app for every customer, because Anthropic and Stripe had emailed him saying his keys"
+      },
+      {
+        "inicio": 28.9,
+        "fim": 29.9,
+        "texto": "were compromised."
+      },
+      {
+        "inicio": 29.9,
+        "fim": 33.5,
+        "texto": "About 40 minutes later, Railway confirmed it, someone had gotten into the store that holds"
+      },
+      {
+        "inicio": 33.5,
+        "fim": 37.58,
+        "texto": "customer environment variables and walked out with decrypted values for some accounts."
+      },
+      {
+        "inicio": 37.58,
+        "fim": 41.82,
+        "texto": "By then, developers were already saying keys that they'd ever only put in Railway were"
+      },
+      {
+        "inicio": 41.82,
+        "fim": 43.22,
+        "texto": "running up usage."
+      },
+      {
+        "inicio": 43.22,
+        "fim": 46.62,
+        "texto": "Encryption at rest doesn't help much here, since the platform has to decrypt everything"
+      },
+      {
+        "inicio": 46.62,
+        "fim": 48.58,
+        "texto": "to inject it into your containers at boot."
+      },
+      {
+        "inicio": 48.58,
+        "fim": 51.14,
+        "texto": "Even sealed variables get decrypted into every deploy."
+      },
+      {
+        "inicio": 51.14,
+        "fim": 54.22,
+        "texto": "Private registry credentials were in there too, which means anything in your private"
+      },
+      {
+        "inicio": 54.22,
+        "fim": 56.42,
+        "texto": "registry should be treated as readable."
+      },
+      {
+        "inicio": 56.42,
+        "fim": 60.34,
+        "texto": "So here's the issue, Railway is telling people to rotate all your environment variables."
+      },
+      {
+        "inicio": 60.34,
+        "fim": 63.98,
+        "texto": "Well that's great and makes a lot of sense, but the new keys need a redeploy, and the"
+      },
+      {
+        "inicio": 63.98,
+        "fim": 65.78,
+        "texto": "builds are currently still paused."
+      },
+      {
+        "inicio": 65.78,
+        "fim": 69.3,
+        "texto": "Railway also says this is part of a bigger campaign against platform companies, where"
+      },
+      {
+        "inicio": 69.3,
+        "fim": 71.78,
+        "texto": "the real target is AI inference providers."
+      },
+      {
+        "inicio": 71.78,
+        "fim": 75.26,
+        "texto": "Fireworks AI got hit on October 6th when someone used internal credentials to dump"
+      },
+      {
+        "inicio": 75.26,
+        "fim": 77.58,
+        "texto": "ENVs out of a customer evaluation job."
+      },
+      {
+        "inicio": 77.58,
+        "fim": 81.22,
+        "texto": "OpenCode was next on the 16th, where provider keys stored in its console leaked"
+      },
+      {
+        "inicio": 81.22,
+        "fim": 83.98,
+        "texto": "and one user reported $1,700 in charges."
+      },
+      {
+        "inicio": 83.98,
+        "fim": 87.9,
+        "texto": "If I were you and you're still on Railway, I would revoke all of your keys on the provider"
+      },
+      {
+        "inicio": 87.9,
+        "fim": 91.74,
+        "texto": "level, but also try to delete them out of Railway itself and put a hard spending"
+      },
+      {
+        "inicio": 91.74,
+        "fim": 94.18,
+        "texto": "limit on all of your third party services."
+      },
+      {
+        "inicio": 94.18,
+        "fim": 97.1,
+        "texto": "More information is on my website, quickfinesse.dev."
+      },
+      {
+        "inicio": 97.1,
+        "fim": 98.1,
+        "texto": "Follow for more tech news."
+      }
+    ]
+  },
+  "dinamica": {
+    "dur": 98.2,
+    "cortes": 5,
+    "cortesPorMin": 3.1,
+    "planoMedio": 16.4,
+    "planoMaisLongo": 32.9,
+    "primeiroCorte": 4.5,
+    "palavras": 369,
+    "palavrasPorMin": 226,
+    "primeiraFala": 0,
+    "fala": 100
+  },
+  "cenas": [
+    {
+      "n": 1,
+      "inicio": 0,
+      "fim": 2.27,
+      "corte": true,
+      "agrupa": 1,
+      "quadro": 1.14,
+      "arquivo": "estudio/videoia/Dex0V23RIDQ/quadros/c01.jpg",
+      "titulo": "Breaking Railway",
+      "naTela": "Apresentador ocupa a metade inferior; acima, tela da Railway escurecida, selo vermelho “BREAKING” e logo central.",
+      "textoNaTela": "BREAKING; Railway; “Breaking news, Railway, a…”",
+      "funcao": "Interromper o feed e identificar imediatamente empresa, tema e tom urgente.",
+      "tecnica": "Composição vertical em tela dividida, fundo dessaturado, logo grande e legenda branca com palavra-chave azul.",
+      "fala": "Breaking News, Railway, a hosting service where over 2 million developers run their"
+    },
+    {
+      "n": 2,
+      "inicio": 2.27,
+      "fim": 4.53,
+      "corte": false,
+      "agrupa": 1,
+      "quadro": 3.4,
+      "arquivo": "estudio/videoia/Dex0V23RIDQ/quadros/c02.jpg",
+      "titulo": "Escala da plataforma",
+      "naTela": "Mesmo talking head e mesma interface, agora com partes da arquitetura da Railway mais visíveis ao fundo.",
+      "textoNaTela": "“run their apps, has just…”",
+      "funcao": "Completar a escala do caso enquanto preserva continuidade com a abertura.",
+      "tecnica": "Continuação do plano, legenda cinética palavra a palavra e leve revelação do fundo.",
+      "fala": "Breaking News, Railway, a hosting service where over 2 million developers run their apps has just been hacked and they told absolutely nobody for hours."
+    },
+    {
+      "n": 3,
+      "inicio": 4.53,
+      "fim": 7.52,
+      "corte": true,
+      "agrupa": 1,
+      "quadro": 6.03,
+      "arquivo": "estudio/videoia/Dex0V23RIDQ/quadros/c03.jpg",
+      "titulo": "Silêncio por horas",
+      "naTela": "Apresentador abaixo; painel escuro compara “INCIDENT OPENED 3:24 AM” e “SECURITY NOTICE 5:51 PM”.",
+      "textoNaTela": "INCIDENT OPENED 3:24 AM; SECURITY NOTICE 5:51 PM; “told absolutely nobody”",
+      "funcao": "Materializar a acusação do gancho com uma discrepância temporal verificável.",
+      "tecnica": "Corte para infográfico de alto contraste, números grandes e destaque azul.",
+      "fala": "apps has just been hacked and they told absolutely nobody for hours."
+    },
+    {
+      "n": 4,
+      "inicio": 7.52,
+      "fim": 10.52,
+      "corte": false,
+      "agrupa": 1,
+      "quadro": 9.02,
+      "arquivo": "estudio/videoia/Dex0V23RIDQ/quadros/c04.jpg",
+      "titulo": "Incidente aberto",
+      "naTela": "Card da página de status da Railway com todos os serviços inicialmente em verde e marcador “OCT 21 · 3:24 AM”.",
+      "textoNaTela": "Railway Platform Outage; OCT 21 · 3:24 AM; “after 3 AM Eastern…”",
+      "funcao": "Iniciar a reconstrução cronológica com uma fonte visual.",
+      "tecnica": "Card flutuante com sombra, fundo desfocado e pílula de horário.",
+      "fala": "apps has just been hacked and they told absolutely nobody for hours. This started a little after 3am Eastern with an incident on Railway's status page, and"
+    },
+    {
+      "n": 5,
+      "inicio": 10.52,
+      "fim": 13.51,
+      "corte": false,
+      "agrupa": 1,
+      "quadro": 12.02,
+      "arquivo": "estudio/videoia/Dex0V23RIDQ/quadros/c05.jpg",
+      "titulo": "Investigação",
+      "naTela": "O mesmo card ganha o aviso “INVESTIGATING · 3:24 AM” enquanto os serviços ainda aparecem verdes.",
+      "textoNaTela": "We are currently investigating this issue; “status page, and by 5:30…”",
+      "funcao": "Criar progressão dentro da mesma interface antes da queda dos serviços.",
+      "tecnica": "Atualização animada do conteúdo do card e legenda com termo-chave azul.",
+      "fala": "This started a little after 3am Eastern with an incident on Railway's status page, and by 5.30 the dashboard, the API, and the CLI were all down, with builds paused in every"
+    },
+    {
+      "n": 6,
+      "inicio": 13.51,
+      "fim": 16.51,
+      "corte": false,
+      "agrupa": 1,
+      "quadro": 15.01,
+      "arquivo": "estudio/videoia/Dex0V23RIDQ/quadros/c06.jpg",
+      "titulo": "Serviços caem",
+      "naTela": "Horário muda para 5:28 AM; Dashboard, API e CLI passam de OK para DOWN em vermelho.",
+      "textoNaTela": "OCT 21 · 5:28 AM; DOWN; “and the CLI were all…”",
+      "funcao": "Mostrar visualmente a escalada do incidente e quais ferramentas foram afetadas.",
+      "tecnica": "Mudança de estados por cor, continuidade do card e animação orientada por dados.",
+      "fala": "by 5.30 the dashboard, the API, and the CLI were all down, with builds paused in every"
+    },
+    {
+      "n": 7,
+      "inicio": 16.51,
+      "fim": 19.5,
+      "corte": false,
+      "agrupa": 1,
+      "quadro": 18.01,
+      "arquivo": "estudio/videoia/Dex0V23RIDQ/quadros/c07.jpg",
+      "titulo": "Dia sem respostas",
+      "naTela": "Card com atualizações “IDENTIFIED” às 7:33, 9:40, 1:45, 2:15 e 2:45, repetindo que não havia novidade.",
+      "textoNaTela": "Builds remain paused; There is no change; We do not have new information; “For the rest of the…”",
+      "funcao": "Comprimir várias horas de silêncio e repetição em uma única evidência visual.",
+      "tecnica": "Lista temporal empilhada, marcador “OCT 21 · 9:40 AM” e destaque por repetição.",
+      "fala": "by 5.30 the dashboard, the API, and the CLI were all down, with builds paused in every region. For the rest of the day, the updates just said they were still working on it, nothing"
+    },
+    {
+      "n": 8,
+      "inicio": 19.5,
+      "fim": 25.49,
+      "corte": false,
+      "agrupa": 2,
+      "quadro": 22.49,
+      "arquivo": "estudio/videoia/Dex0V23RIDQ/quadros/c08.jpg",
+      "titulo": "Chegada das 17h",
+      "naTela": "Fundo desfocado quase vazio com pílula “OCT 21 · 5:11 PM”.",
+      "textoNaTela": "OCT 21 · 5:11 PM; “Then a little after 5 PM,”",
+      "funcao": "Criar pausa e expectativa antes da revelação externa.",
+      "tecnica": "Respiro visual, muito espaço negativo e continuidade pela linha do tempo.",
+      "fala": "For the rest of the day, the updates just said they were still working on it, nothing about security. Then a little after 5pm, the founder of Post-It's posted that he was shutting down his app for every customer, because Anthropic and Stripe had emailed him saying his keys"
+    },
+    {
+      "n": 9,
+      "inicio": 25.49,
+      "fim": 28.49,
+      "corte": false,
+      "agrupa": 1,
+      "quadro": 26.99,
+      "arquivo": "estudio/videoia/Dex0V23RIDQ/quadros/c09.jpg",
+      "titulo": "Alerta da Postiz",
+      "naTela": "Post de Nevo David dizendo que desligaria a Postiz e que Railway poderia estar comprometida; ícone da Anthropic abaixo.",
+      "textoNaTela": "Shutting down Postiz for all customers; emails from Anthropic and Stripe; “Anthropic and Stripe had…”",
+      "funcao": "Introduzir testemunho externo, marcas reconhecidas e uma consequência operacional real.",
+      "tecnica": "Card social, trechos sublinhados em azul e entrada de ícone de marca.",
+      "fala": "his app for every customer, because Anthropic and Stripe had emailed him saying his keys"
+    },
+    {
+      "n": 10,
+      "inicio": 28.49,
+      "fim": 31.48,
+      "corte": false,
+      "agrupa": 1,
+      "quadro": 29.99,
+      "arquivo": "estudio/videoia/Dex0V23RIDQ/quadros/c10.jpg",
+      "titulo": "Aviso oficial",
+      "naTela": "Post da Railway com link “Security Disclosure: Wednesday October 21st” e marcador “OCT 21 · 5:51 PM”.",
+      "textoNaTela": "An urgent notice from the Railway team; “About 40 minutes later,”",
+      "funcao": "Marcar o momento em que a empresa finalmente reconhece a questão de segurança.",
+      "tecnica": "Mudança para fundo preto, card central e timestamp persistente.",
+      "fala": "his app for every customer, because Anthropic and Stripe had emailed him saying his keys were compromised. About 40 minutes later, Railway confirmed it, someone had gotten into the store that holds"
+    },
+    {
+      "n": 11,
+      "inicio": 31.48,
+      "fim": 34.48,
+      "corte": false,
+      "agrupa": 1,
+      "quadro": 32.98,
+      "arquivo": "estudio/videoia/Dex0V23RIDQ/quadros/c11.jpg",
+      "titulo": "Variáveis acessadas",
+      "naTela": "Recorte do comunicado da Railway com destaque sobre sistemas que armazenam variáveis de ambiente de clientes.",
+      "textoNaTela": "systems that store customer environment variables; “the store that holds…”",
+      "funcao": "Apresentar a fonte primária e localizar o alvo técnico do ataque.",
+      "tecnica": "Zoom editorial em documento, marca-texto azul e fundo escuro.",
+      "fala": "About 40 minutes later, Railway confirmed it, someone had gotten into the store that holds customer environment variables and walked out with decrypted values for some accounts."
+    },
+    {
+      "n": 12,
+      "inicio": 34.48,
+      "fim": 37.47,
+      "corte": false,
+      "agrupa": 1,
+      "quadro": 35.97,
+      "arquivo": "estudio/videoia/Dex0V23RIDQ/quadros/c12.jpg",
+      "titulo": "Valores descriptografados",
+      "naTela": "Mesmo comunicado, agora com destaque adicional em “obtained the decrypted contents”.",
+      "textoNaTela": "obtained the decrypted contents; “with decrypted values for…”",
+      "funcao": "Entregar a informação mais grave da confirmação oficial.",
+      "tecnica": "Continuação do zoom com novo realce sincronizado à fala.",
+      "fala": "customer environment variables and walked out with decrypted values for some accounts."
+    },
+    {
+      "n": 13,
+      "inicio": 37.47,
+      "fim": 40.14,
+      "corte": true,
+      "agrupa": 1,
+      "quadro": 38.81,
+      "arquivo": "estudio/videoia/Dex0V23RIDQ/quadros/c13.jpg",
+      "titulo": "Relatos da comunidade",
+      "naTela": "Card do Hacker News com comentários sobre segredos usados por terceiros.",
+      "textoNaTela": "Railway Security(Compromise) Disclosure; “already saying keys that…”",
+      "funcao": "Passar da confirmação institucional para evidência observada por usuários.",
+      "tecnica": "Card inspirado no Hacker News, comentários empilhados e legenda central.",
+      "fala": "customer environment variables and walked out with decrypted values for some accounts. By then, developers were already saying keys that they'd ever only put in Railway were"
+    },
+    {
+      "n": 14,
+      "inicio": 40.14,
+      "fim": 42.8,
+      "corte": false,
+      "agrupa": 1,
+      "quadro": 41.47,
+      "arquivo": "estudio/videoia/Dex0V23RIDQ/quadros/c14.jpg",
+      "titulo": "Uso indevido",
+      "naTela": "O segundo comentário é realçado: chaves criadas apenas para Railway estavam acumulando uso.",
+      "textoNaTela": "keys created just for railway were running up usage; “Railway were running up…”",
+      "funcao": "Fechar a cadeia causal entre vazamento e abuso das chaves.",
+      "tecnica": "Destaque azul progressivo sobre a frase decisiva.",
+      "fala": "By then, developers were already saying keys that they'd ever only put in Railway were running up usage."
+    },
+    {
+      "n": 15,
+      "inicio": 42.8,
+      "fim": 48.15,
+      "corte": true,
+      "agrupa": 2,
+      "quadro": 45.47,
+      "arquivo": "estudio/videoia/Dex0V23RIDQ/quadros/c15.jpg",
+      "titulo": "Como os segredos circulam",
+      "naTela": "Diagrama com “ENV STORE” bloqueado contendo OpenAI, Stripe e Database; ao lado, “CONTAINER · BOOT” vazio.",
+      "textoNaTela": "ENV STORE; CONTAINER · BOOT; “since the platform has to…”",
+      "funcao": "Preparar uma explicação simples de por que criptografia em repouso não basta.",
+      "tecnica": "Diagrama minimalista, ícones reconhecíveis, caixas com contorno azul e animação por estados.",
+      "fala": "running up usage. Encryption at rest doesn't help much here, since the platform has to decrypt everything to inject it into your containers at boot."
+    },
+    {
+      "n": 16,
+      "inicio": 48.15,
+      "fim": 50.83,
+      "corte": false,
+      "agrupa": 1,
+      "quadro": 49.49,
+      "arquivo": "estudio/videoia/Dex0V23RIDQ/quadros/c16.jpg",
+      "titulo": "Decrypt no boot",
+      "naTela": "Cadeado do ENV STORE abre; segredos passam pelo bloco “DECRYPT” para o container, com área de deploy abaixo.",
+      "textoNaTela": "DECRYPT; DEPLOY; SEALED",
+      "funcao": "Demonstrar visualmente que a plataforma precisa descriptografar os valores para executar a aplicação.",
+      "tecnica": "Animação de fluxo esquerda-direita, morph de cadeado e transferência de chips.",
+      "fala": "to inject it into your containers at boot. Even sealed variables get decrypted into every deploy."
+    },
+    {
+      "n": 17,
+      "inicio": 50.83,
+      "fim": 53.77,
+      "corte": true,
+      "agrupa": 1,
+      "quadro": 52.3,
+      "arquivo": "estudio/videoia/Dex0V23RIDQ/quadros/c17.jpg",
+      "titulo": "Registry privado",
+      "naTela": "Painel “PRIVATE REGISTRY” com três imagens bloqueadas: api:latest, web:latest e worker:latest.",
+      "textoNaTela": "PRIVATE REGISTRY; Images; “credentials were in there”",
+      "funcao": "Ampliar o impacto para credenciais e imagens privadas.",
+      "tecnica": "Metáfora de cofre digital, cards internos e cadeados cinza.",
+      "fala": "Even sealed variables get decrypted into every deploy. Private registry credentials were in there too, which means anything in your private"
+    },
+    {
+      "n": 18,
+      "inicio": 53.77,
+      "fim": 56.71,
+      "corte": false,
+      "agrupa": 1,
+      "quadro": 55.24,
+      "arquivo": "estudio/videoia/Dex0V23RIDQ/quadros/c18.jpg",
+      "titulo": "Tudo deve ser tratado como legível",
+      "naTela": "Os três cadeados das imagens aparecem abertos e azuis.",
+      "textoNaTela": "“should be treated as…”",
+      "funcao": "Converter a explicação técnica em uma conclusão prática e memorável.",
+      "tecnica": "Mudança simultânea de estado bloqueado para desbloqueado, com azul como sinal de exposição.",
+      "fala": "Private registry credentials were in there too, which means anything in your private registry should be treated as readable. So here's the issue, Railway is telling people to rotate all your environment variables."
+    },
+    {
+      "n": 19,
+      "inicio": 56.71,
+      "fim": 59.64,
+      "corte": false,
+      "agrupa": 1,
+      "quadro": 58.18,
+      "arquivo": "estudio/videoia/Dex0V23RIDQ/quadros/c19.jpg",
+      "titulo": "Chaves antigas",
+      "naTela": "Três chips “OLD KEY” para OpenAI, Stripe e banco de dados sobre fundo preto.",
+      "textoNaTela": "OLD KEY; “Railway is telling people…”",
+      "funcao": "Introduzir a recomendação oficial de rotação de credenciais.",
+      "tecnica": "Ícones de provedores em lista vertical e composição com espaço para a próxima transformação.",
+      "fala": "So here's the issue, Railway is telling people to rotate all your environment variables."
+    },
+    {
+      "n": 20,
+      "inicio": 59.64,
+      "fim": 62.58,
+      "corte": false,
+      "agrupa": 1,
+      "quadro": 61.11,
+      "arquivo": "estudio/videoia/Dex0V23RIDQ/quadros/c20.jpg",
+      "titulo": "Rotação de chaves",
+      "naTela": "Seta azul liga a coluna de “OLD KEY” a uma coluna de “NEW KEY”.",
+      "textoNaTela": "OLD KEY → NEW KEY",
+      "funcao": "Representar a correção recomendada de forma instantaneamente legível.",
+      "tecnica": "Diagrama antes/depois, seta direcional e contornos azuis nas novas chaves.",
+      "fala": "So here's the issue, Railway is telling people to rotate all your environment variables. Well that's great and makes a lot of sense, but the new keys need a redeploy, and the"
+    },
+    {
+      "n": 21,
+      "inicio": 62.58,
+      "fim": 65.52,
+      "corte": false,
+      "agrupa": 1,
+      "quadro": 64.05,
+      "arquivo": "estudio/videoia/Dex0V23RIDQ/quadros/c21.jpg",
+      "titulo": "Correção bloqueada",
+      "naTela": "A rotação permanece acima; botão “Deploy” desabilitado e alerta vermelho informa que os builds continuam pausados.",
+      "textoNaTela": "Deploy; Builds remain paused; “builds are currently…”",
+      "funcao": "Revelar a contradição: a solução depende de um deploy que a própria plataforma não permite.",
+      "tecnica": "Estado disabled, caixa de erro vermelha e empilhamento causal vertical.",
+      "fala": "Well that's great and makes a lot of sense, but the new keys need a redeploy, and the builds are currently still paused."
+    },
+    {
+      "n": 22,
+      "inicio": 65.52,
+      "fim": 68.46,
+      "corte": false,
+      "agrupa": 1,
+      "quadro": 66.99,
+      "arquivo": "estudio/videoia/Dex0V23RIDQ/quadros/c22.jpg",
+      "titulo": "Campanha maior",
+      "naTela": "Logo da Railway isolado no canto superior direito sobre fundo muito escuro.",
+      "textoNaTela": "“part of a bigger campaign”",
+      "funcao": "Abrir o escopo narrativo do incidente isolado para uma campanha contra plataformas.",
+      "tecnica": "Transição de esvaziamento, logo pequeno e forte uso de espaço negativo.",
+      "fala": "builds are currently still paused. Railway also says this is part of a bigger campaign against platform companies, where"
+    },
+    {
+      "n": 23,
+      "inicio": 68.46,
+      "fim": 74.33,
+      "corte": false,
+      "agrupa": 2,
+      "quadro": 71.4,
+      "arquivo": "estudio/videoia/Dex0V23RIDQ/quadros/c23.jpg",
+      "titulo": "Alvos de IA",
+      "naTela": "Fundo escuro e desfocado, sem card legível no quadro intermediário.",
+      "textoNaTela": "",
+      "funcao": "Servir como passagem visual entre a Railway e os casos relacionados de provedores de IA.",
+      "tecnica": "Plano de transição com blur, baixa luminosidade e continuidade da narração.",
+      "fala": "Railway also says this is part of a bigger campaign against platform companies, where the real target is AI inference providers. Fireworks AI got hit on October 6th when someone used internal credentials to dump"
+    },
+    {
+      "n": 24,
+      "inicio": 74.33,
+      "fim": 77.27,
+      "corte": false,
+      "agrupa": 1,
+      "quadro": 75.8,
+      "arquivo": "estudio/videoia/Dex0V23RIDQ/quadros/c24.jpg",
+      "titulo": "Caso Fireworks",
+      "naTela": "Boletim “Fireworks October 2026 security incident” com destaques em 6 de outubro, credenciais internas e variáveis de ambiente/API keys.",
+      "textoNaTela": "Fireworks October 2026 security incident; internal Fireworks credentials; Environment variables, including API keys and tokens; “to dump envs out of…”",
+      "funcao": "Fornecer precedente que sustenta a tese de campanha coordenada.",
+      "tecnica": "Card documental, múltiplos marca-textos azuis e zoom nos trechos probatórios.",
+      "fala": "Fireworks AI got hit on October 6th when someone used internal credentials to dump ENVs out of a customer evaluation job."
+    },
+    {
+      "n": 25,
+      "inicio": 77.27,
+      "fim": 80.26,
+      "corte": true,
+      "agrupa": 1,
+      "quadro": 78.77,
+      "arquivo": "estudio/videoia/Dex0V23RIDQ/quadros/c25.jpg",
+      "titulo": "Caso OpenCode",
+      "naTela": "Card da TechCrunch com a manchete sobre hackers e cobranças em contas de IA.",
+      "textoNaTela": "Hackers hit AI coding tool OpenCode, running up charges on users’ AI accounts; Oct 19, 2026; “16th where provider keys…”",
+      "funcao": "Adicionar um segundo precedente próximo no tempo.",
+      "tecnica": "Card de notícia limpo, marca editorial reconhecível e legenda abaixo.",
+      "fala": "ENVs out of a customer evaluation job. OpenCode was next on the 16th, where provider keys stored in its console leaked"
+    },
+    {
+      "n": 26,
+      "inicio": 80.26,
+      "fim": 83.25,
+      "corte": false,
+      "agrupa": 1,
+      "quadro": 81.76,
+      "arquivo": "estudio/videoia/Dex0V23RIDQ/quadros/c26.jpg",
+      "titulo": "Prejuízo concreto",
+      "naTela": "A mesma manchete ganha destaque em “running up charges on users’ AI accounts”.",
+      "textoNaTela": "running up charges on users’ AI accounts; “reported $1,700 in…”",
+      "funcao": "Traduzir o vazamento técnico em impacto financeiro mensurável.",
+      "tecnica": "Realce azul sincronizado com a cifra narrada.",
+      "fala": "OpenCode was next on the 16th, where provider keys stored in its console leaked and one user reported $1,700 in charges."
+    },
+    {
+      "n": 27,
+      "inicio": 83.25,
+      "fim": 86.24,
+      "corte": false,
+      "agrupa": 1,
+      "quadro": 84.75,
+      "arquivo": "estudio/videoia/Dex0V23RIDQ/quadros/c27.jpg",
+      "titulo": "Se você ainda usa Railway",
+      "naTela": "Logo da Railway centralizado sobre fundo preto.",
+      "textoNaTela": "“you’re still on Railway,”",
+      "funcao": "Mudar do relato jornalístico para orientação direta ao espectador afetado.",
+      "tecnica": "Tela minimalista de transição e endereçamento em segunda pessoa.",
+      "fala": "and one user reported $1,700 in charges. If I were you and you're still on Railway, I would revoke all of your keys on the provider"
+    },
+    {
+      "n": 28,
+      "inicio": 86.24,
+      "fim": 89.23,
+      "corte": false,
+      "agrupa": 1,
+      "quadro": 87.74,
+      "arquivo": "estudio/videoia/Dex0V23RIDQ/quadros/c28.jpg",
+      "titulo": "Revogue no provedor",
+      "naTela": "Card com ícones de OpenAI, Anthropic e Stripe e instrução “Revoke at the provider”.",
+      "textoNaTela": "Revoke at the provider; “level, but also try to…”",
+      "funcao": "Entregar a primeira ação defensiva, independente da Railway.",
+      "tecnica": "Checklist visual, contorno azul e alinhamento claro entre provedores e ação.",
+      "fala": "If I were you and you're still on Railway, I would revoke all of your keys on the provider level, but also try to delete them out of Railway itself and put a hard spending"
+    },
+    {
+      "n": 29,
+      "inicio": 89.23,
+      "fim": 92.22,
+      "corte": false,
+      "agrupa": 1,
+      "quadro": 90.73,
+      "arquivo": "estudio/videoia/Dex0V23RIDQ/quadros/c29.jpg",
+      "titulo": "Remova da Railway",
+      "naTela": "Segundo card surge abaixo: logo da Railway e instrução “Delete from Railway”, mantendo o card de revogação acima.",
+      "textoNaTela": "Revoke at the provider; Delete from Railway; “Railway itself and put a…”",
+      "funcao": "Acumular a segunda ação e transformar o conselho em sequência executável.",
+      "tecnica": "Cards empilhados com entrada progressiva e hierarquia de checklist.",
+      "fala": "level, but also try to delete them out of Railway itself and put a hard spending limit on all of your third party services."
+    },
+    {
+      "n": 30,
+      "inicio": 92.22,
+      "fim": 98.2,
+      "corte": false,
+      "agrupa": 2,
+      "quadro": 95.21,
+      "arquivo": "estudio/videoia/Dex0V23RIDQ/quadros/c30.jpg",
+      "titulo": "Site e encerramento",
+      "naTela": "Preview mobile de quickfinesse.dev com artigo “What to do about the Railway breach” e botões “Watch on TikTok” e “Copy for AI”.",
+      "textoNaTela": "quickfinesse.dev; What to do about the Railway breach; “website, quickfinesse”",
+      "funcao": "Oferecer aprofundamento, capturar tráfego e encerrar com pedido de follow.",
+      "tecnica": "Mockup de página flutuante, zoom suave e CTA verbal direto.",
+      "fala": "limit on all of your third party services. More information is on my website, quickfinesse.dev. Follow for more tech news."
+    }
+  ],
+  "ia": {
+    "resumo": "Notícia explicada sobre a invasão à Railway, a demora na comunicação e o vazamento de variáveis de ambiente descriptografadas, incluindo chaves de Anthropic e Stripe. O vídeo segura pela progressão cronológica com horários concretos, provas visuais, aumento contínuo das consequências e, no fim, ações práticas para reduzir o dano.",
+    "formato": "News explainer vertical: talking head no início, seguido por motion design em código com linha do tempo, cards de fontes, diagramas técnicos e legendas cinéticas.",
+    "gancho": {
+      "ate": 7.5,
+      "fala": "“Breaking News: Railway, a hosting service where over 2 million developers run their apps, has just been hacked — and they told absolutely nobody for hours.”",
+      "naTela": "Apresentador em close na metade inferior; acima, interface da Railway escurecida, selo vermelho “BREAKING” e logo grande. Depois, comparação visual “INCIDENT OPENED 3:24 AM” versus “SECURITY NOTICE 5:51 PM”. Legendas destacam “Railway” e “absolutely nobody” em azul.",
+      "formula": "Breaking news + autoridade por número concreto + acusação/contradição",
+      "porQueFunciona": "Em 7,5 s entrega empresa conhecida, escala de “mais de 2 milhões”, evento grave e uma lacuna de comunicação comprovada por horários. A acusação “told absolutely nobody for hours” abre uma pergunta imediata: o que aconteceu nesse intervalo?"
+    },
+    "hooks": [
+      {
+        "inicio": 21.7,
+        "fim": 29.9,
+        "trecho": "O fundador da Postiz desligou o app para todos os clientes após Anthropic e Stripe avisarem que suas chaves estavam comprometidas.",
+        "porque": "Começa pela consequência humana e operacional mais dramática, envolvendo marcas reconhecidas e uma decisão extrema.",
+        "comoUsar": "“Anthropic e Stripe avisaram um fundador de que suas chaves haviam vazado — e ele desligou o app de todos os clientes na hora.”"
+      },
+      {
+        "inicio": 29.9,
+        "fim": 37.6,
+        "trecho": "A Railway confirmou que alguém acessou o armazenamento de variáveis de ambiente e obteve valores descriptografados de algumas contas.",
+        "porque": "Expõe diretamente o mecanismo e o ativo mais sensível do incidente, sem depender do contexto anterior.",
+        "comoUsar": "“Seus segredos na Railway podiam estar criptografados — mas o invasor saiu com os valores já descriptografados.”"
+      },
+      {
+        "inicio": 56.4,
+        "fim": 65.8,
+        "trecho": "A Railway recomenda girar todas as variáveis, mas as novas chaves exigem redeploy e os builds continuavam pausados.",
+        "porque": "É um paradoxo operacional simples: a correção recomendada depende justamente do recurso indisponível.",
+        "comoUsar": "“A Railway mandou trocar todas as chaves. O problema: para usar as novas, você precisava fazer deploy — e os builds estavam pausados.”"
+      },
+      {
+        "inicio": 77.6,
+        "fim": 84,
+        "trecho": "Chaves de provedores vazaram no OpenCode e um usuário relatou US$ 1.700 em cobranças.",
+        "porque": "O valor financeiro concreto transforma um risco técnico abstrato em perda imediatamente compreensível.",
+        "comoUsar": "“Uma chave vazada virou US$ 1.700 em cobranças para um usuário — e a Railway pode fazer parte da mesma campanha.”"
+      },
+      {
+        "inicio": 84,
+        "fim": 94.2,
+        "trecho": "Recomendação de revogar chaves no provedor, removê-las da Railway e definir limites rígidos de gastos.",
+        "porque": "Entrega utilidade urgente e fala diretamente com quem pode estar exposto.",
+        "comoUsar": "“Se você ainda usa Railway, faça estas três coisas agora: revogue as chaves, remova-as da plataforma e limite os gastos.”"
+      }
+    ],
+    "estrutura": [
+      {
+        "parte": "Gancho e acusação central",
+        "de": 0,
+        "ate": 7.5,
+        "oQueFaz": "Apresenta a invasão, dimensiona a Railway com mais de 2 milhões de desenvolvedores e cria indignação pela demora em comunicar."
+      },
+      {
+        "parte": "Linha do tempo da indisponibilidade",
+        "de": 7.5,
+        "ate": 21.7,
+        "oQueFaz": "Mostra o incidente às 3:24, a queda de dashboard/API/CLI, builds pausados e atualizações que não mencionavam segurança."
+      },
+      {
+        "parte": "Virada: terceiros revelam o comprometimento",
+        "de": 21.7,
+        "ate": 29.9,
+        "oQueFaz": "Traz o relato do fundador da Postiz e os alertas de Anthropic e Stripe como primeira evidência pública do vazamento."
+      },
+      {
+        "parte": "Confirmação e prova do vazamento",
+        "de": 29.9,
+        "ate": 43.2,
+        "oQueFaz": "Apresenta a confirmação da Railway, o acesso a variáveis descriptografadas e relatos de chaves já gerando uso."
+      },
+      {
+        "parte": "Explicação técnica visual",
+        "de": 43.2,
+        "ate": 56.7,
+        "oQueFaz": "Explica por que criptografia em repouso e variáveis seladas não impedem exposição no boot/deploy, incluindo credenciais de registries privados."
+      },
+      {
+        "parte": "Contradição operacional",
+        "de": 56.7,
+        "ate": 65.8,
+        "oQueFaz": "Mostra que rotacionar chaves exige redeploy enquanto os builds permanecem pausados."
+      },
+      {
+        "parte": "Ampliação para uma campanha maior",
+        "de": 65.8,
+        "ate": 84,
+        "oQueFaz": "Liga o caso a ataques contra provedores de IA, usando Fireworks AI, OpenCode e US$ 1.700 em cobranças como precedentes."
+      },
+      {
+        "parte": "Payoff prático",
+        "de": 84,
+        "ate": 94.2,
+        "oQueFaz": "Dá três ações defensivas: revogar no provedor, remover da Railway e impor limites de gastos."
+      },
+      {
+        "parte": "CTA",
+        "de": 94.2,
+        "ate": 98.2,
+        "oQueFaz": "Direciona para quickfinesse.dev e pede follow para mais notícias de tecnologia."
+      }
+    ],
+    "ritmo": {
+      "leitura": "A fala é muito rápida: 369 palavras em 98,2 s, ou 226 palavras por minuto, começando em 0 s e ocupando 100% do vídeo. Embora o arquivo registre apenas 5 cortes, equivalentes a 3,1 por minuto, com plano médio de 16,4 s, primeiro corte em 4,5 s e plano mais longo de 32,9 s, a sensação é mais dinâmica porque o conteúdo dentro dos planos muda constantemente: horários, cards, destaques, estados de serviço, diagramas e legendas animadas. Assim, a retenção vem menos da montagem por cortes e mais da atualização visual contínua sincronizada a uma narração sem pausas.",
+      "observacoes": [
+        "O primeiro corte aos 4,5 s coincide com a prova da acusação do gancho: a comparação entre 3:24 AM e 5:51 PM.",
+        "As 30 cenas editoriais são majoritariamente estados sucessivos dentro de apenas 5 planos/cortes medidos; isso explica a diferença entre baixa frequência de cortes e alta variedade visual.",
+        "Os blocos de aproximadamente 3 s apresentam uma ideia ou transformação por vez, enquanto trechos mais longos preservam o mesmo sistema visual para facilitar compreensão.",
+        "A progressão alterna prova documental, diagrama explicativo e consequência prática, evitando uma sequência longa de screenshots semelhantes.",
+        "A fala em 100% do tempo elimina respiros narrativos; o espaço negativo das cenas 8, 22, 23 e 27 funciona como descanso visual sem interromper a informação."
+      ]
+    },
+    "audio": {
+      "voz": "Narração masculina direta, urgente e muito acelerada, em inglês, com dicção de boletim tecnológico e fala contínua durante 100% dos 98,2 s.",
+      "musica": "Áudio original; se há cama musical, ela é subordinada à voz e não constitui o motor perceptível do vídeo.",
+      "efeitos": "Ênfase vem principalmente da sincronização entre fala e mudanças gráficas; efeitos pontuais podem acompanhar entradas de cards, troca de estados, abertura de cadeados e movimento de setas."
+    },
+    "cta": "Em 84–94,2 s, orienta usuários da Railway a revogar chaves diretamente nos provedores, removê-las da plataforma e impor limites rígidos de gastos; em 94,2–98,2 s, direciona para quickfinesse.dev e pede follow para mais notícias de tecnologia.",
+    "padroes": [
+      {
+        "padrao": "Abrir com escala + crise + acusação",
+        "comoAplicar": "Use “A empresa usada por X pessoas acabou de sofrer Y — e fez Z” para estabelecer relevância, conflito e curiosidade em uma frase."
+      },
+      {
+        "padrao": "Provar o gancho imediatamente",
+        "comoAplicar": "Após a afirmação forte, mostre em até 5–8 s uma comparação, timestamp, documento ou dado que sustente a promessa."
+      },
+      {
+        "padrao": "Transformar o roteiro em linha do tempo",
+        "comoAplicar": "Organize fatos complexos por horários ou etapas e mantenha um marcador temporal persistente para o espectador nunca se perder."
+      },
+      {
+        "padrao": "Um estado visual por ideia",
+        "comoAplicar": "Em vez de trocar todo o layout, anime o mesmo card ou diagrama: OK vira DOWN, cadeado fecha/abre, chave antiga vira nova."
+      },
+      {
+        "padrao": "Destacar somente a frase probatória",
+        "comoAplicar": "Recorte documentos e aplique marca-texto apenas na expressão narrada, evitando exigir que o público leia a fonte inteira."
+      },
+      {
+        "padrao": "Alternar evidência e explicação",
+        "comoAplicar": "Depois de cada screenshot ou citação, use um diagrama simples para explicar mecanismo e consequência."
+      },
+      {
+        "padrao": "Criar uma contradição operacional",
+        "comoAplicar": "Procure o ponto em que a solução recomendada depende do sistema que falhou; essa tensão gera um excelente meio de vídeo ou gancho."
+      },
+      {
+        "padrao": "Escalar do abstrato ao financeiro",
+        "comoAplicar": "Converta risco técnico em uma cifra, tempo perdido, número de usuários ou outra consequência concreta."
+      },
+      {
+        "padrao": "Usar marcas conhecidas como âncoras",
+        "comoAplicar": "Quando pertinente, mostre logos de serviços envolvidos para acelerar reconhecimento, sem deixar que substituam a explicação."
+      },
+      {
+        "padrao": "Encerrar com checklist acionável",
+        "comoAplicar": "Converta a análise em duas ou três ações visuais empilhadas, na ordem exata em que o espectador deve executá-las."
+      },
+      {
+        "padrao": "CTA como continuação da utilidade",
+        "comoAplicar": "Ofereça uma página, guia ou recurso diretamente ligado ao problema antes do pedido de follow, fazendo o CTA parecer parte da solução."
+      }
+    ]
+  },
+  "modelo": "gpt-5.6-sol",
+  "whisper": "small",
+  "segundosIA": 117,
+  "criadoEm": "2026-10-23T03:02:23.894Z",
+  "transposicoes": [],
+  "recriacoes": [
+    {
+      "id": "mvkenxfe",
+      "titulo": "Railway foi invadida. O que fazer agora?",
+      "resumo": "A Railway confirmou que um invasor acessou variáveis de ambiente descriptografadas, depois de horas tratando o caso apenas como indisponibilidade. O vídeo reconstrói a cronologia, explica por que segredos criptografados ainda ficam expostos durante o deploy e termina com três medidas para reduzir o dano. CTA: salve o vídeo para consultar o checklist.",
+      "idiomaOriginal": "en",
+      "traduzido": true,
+      "cenas": [
+        {
+          "n": 1,
+          "inicio": 0,
+          "fim": 2.27,
+          "quadro": "estudio/videoia/Dex0V23RIDQ/quadros/c01.jpg",
+          "original": {
+            "titulo": "Breaking Railway",
+            "fala": "Breaking News, Railway, a hosting service where over 2 million developers run their",
+            "textoNaTela": "BREAKING; Railway; “Breaking news, Railway, a…”",
+            "naTela": "Apresentador ocupa a metade inferior; acima, tela da Railway escurecida, selo vermelho “BREAKING” e logo central.",
+            "tecnica": "Composição vertical em tela dividida, fundo dessaturado, logo grande e legenda branca com palavra-chave azul."
+          },
+          "titulo": "Plantão Railway",
+          "fala": "Notícia urgente: a Railway, hospedagem usada por mais de 2 milhões de desenvolvedores,",
+          "textoNaTela": "URGENTE\nRailway\nMais de 2 milhões de devs",
+          "naTela": "Pedro em close na metade inferior. Acima, interface fictícia de infraestrutura dessaturada, selo vermelho entrando com impacto e wordmark tipográfico Railway centralizado. Legenda cinética branca com palavras-chave azuis.",
+          "codigo": [
+            {
+              "tecnica": "Tela dividida vertical com talking head, fundo dessaturado, marca central e legenda cinética",
+              "tipo": "familia",
+              "id": "gsap",
+              "comoFazer": "Compor as duas metades em HTML e controlar selo, logo e legendas com uma timeline GSAP determinística."
+            },
+            {
+              "tecnica": "Sincronização palavra por palavra",
+              "tipo": "efeito",
+              "id": "legendas-voz",
+              "comoFazer": "Alinhar cada token à gravação e manter a frase visível após sua entrada."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Pedro falando em plano fechado, enquadramento vertical",
+              "acao": "gravar"
+            },
+            {
+              "descricao": "Interface genérica de arquitetura em nuvem",
+              "acao": "criar"
+            },
+            {
+              "descricao": "Wordmark tipográfico Railway e selo URGENTE",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Corte por continuidade; a interface superior ganha mais contraste."
+        },
+        {
+          "n": 2,
+          "inicio": 2.27,
+          "fim": 4.53,
+          "quadro": "estudio/videoia/Dex0V23RIDQ/quadros/c02.jpg",
+          "original": {
+            "titulo": "Escala da plataforma",
+            "fala": "apps has just been hacked and they told absolutely nobody for hours.",
+            "textoNaTela": "“run their apps, has just…”",
+            "naTela": "Mesmo talking head e mesma interface, agora com partes da arquitetura da Railway mais visíveis ao fundo.",
+            "tecnica": "Continuação do plano, legenda cinética palavra a palavra e leve revelação do fundo."
+          },
+          "titulo": "A invasão",
+          "fala": "foi invadida e passou horas sem contar isso a ninguém.",
+          "textoNaTela": "Foi invadida\nHoras sem aviso",
+          "naTela": "O plano de Pedro continua. Blocos da arquitetura aparecem no fundo enquanto a legenda monta a acusação em duas etapas.",
+          "codigo": [
+            {
+              "tecnica": "Revelação gradual do fundo e legenda palavra a palavra",
+              "tipo": "lib",
+              "id": "gsap",
+              "comoFazer": "Animar opacidade dos módulos e aplicar stagger curto nas palavras, com destaque azul em “horas”."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Continuação da gravação de Pedro",
+              "acao": "gravar"
+            },
+            {
+              "descricao": "Módulos fictícios de frontend, backend e banco",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Fundo escurece e os módulos convergem para uma comparação de horários."
+        },
+        {
+          "n": 3,
+          "inicio": 4.53,
+          "fim": 7.52,
+          "quadro": "estudio/videoia/Dex0V23RIDQ/quadros/c03.jpg",
+          "original": {
+            "titulo": "Silêncio por horas",
+            "fala": "",
+            "textoNaTela": "INCIDENT OPENED 3:24 AM; SECURITY NOTICE 5:51 PM; “told absolutely nobody”",
+            "naTela": "Apresentador abaixo; painel escuro compara “INCIDENT OPENED 3:24 AM” e “SECURITY NOTICE 5:51 PM”.",
+            "tecnica": "Corte para infográfico de alto contraste, números grandes e destaque azul."
+          },
+          "titulo": "Quase 15 horas",
+          "fala": "",
+          "textoNaTela": "INCIDENTE ABERTO\n3:24\nAVISO DE SEGURANÇA\n17:51",
+          "naTela": "Pedro permanece abaixo. Acima, dois horários grandes separados por uma linha, com o segundo em azul e uma barra temporal crescendo entre eles.",
+          "codigo": [
+            {
+              "tecnica": "Infográfico temporal de alto contraste",
+              "tipo": "estilo",
+              "id": "dark-keynote",
+              "comoFazer": "Usar tipografia monoespaçada, números grandes e azul elétrico sobre painel grafite."
+            },
+            {
+              "tecnica": "Contadores e barra temporal animada",
+              "tipo": "familia",
+              "id": "gsap",
+              "comoFazer": "Interpolar a barra e revelar os horários em sequência sincronizada à fala anterior."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Continuação da gravação de Pedro",
+              "acao": "gravar"
+            },
+            {
+              "descricao": "Comparativo cronológico 3:24 versus 17:51",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Push-in no horário 3:24, que vira a pílula da próxima cena."
+        },
+        {
+          "n": 4,
+          "inicio": 7.52,
+          "fim": 10.52,
+          "quadro": "estudio/videoia/Dex0V23RIDQ/quadros/c04.jpg",
+          "original": {
+            "titulo": "Incidente aberto",
+            "fala": "This started a little after 3am Eastern with an incident on Railway's status page, and",
+            "textoNaTela": "Railway Platform Outage; OCT 21 · 3:24 AM; “after 3 AM Eastern…”",
+            "naTela": "Card da página de status da Railway com todos os serviços inicialmente em verde e marcador “OCT 21 · 3:24 AM”.",
+            "tecnica": "Card flutuante com sombra, fundo desfocado e pílula de horário."
+          },
+          "titulo": "O incidente começa",
+          "fala": "Tudo começou pouco depois das três da manhã, no horário do leste dos EUA, com um incidente na página de status.",
+          "textoNaTela": "21 OUT · 3:24\nIndisponibilidade da plataforma",
+          "naTela": "Card fictício de status flutua no centro, inicialmente com todos os serviços verdes. Pílula de horário fica ancorada acima.",
+          "codigo": [
+            {
+              "tecnica": "Card flutuante com sombra, fundo desfocado e pílula de horário",
+              "tipo": "estilo",
+              "id": "living-screencast",
+              "comoFazer": "Construir o card como DOM estilizado e animar escala, blur e sombra com GSAP."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Página de status reconstruída, sem captura literal",
+              "acao": "criar"
+            },
+            {
+              "descricao": "Lista de serviços e estados OK",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "O card permanece; um aviso de investigação expande dentro dele."
+        },
+        {
+          "n": 5,
+          "inicio": 10.52,
+          "fim": 13.51,
+          "quadro": "estudio/videoia/Dex0V23RIDQ/quadros/c05.jpg",
+          "original": {
+            "titulo": "Investigação",
+            "fala": "by 5.30 the dashboard, the API, and the CLI were all down, with builds paused in every",
+            "textoNaTela": "We are currently investigating this issue; “status page, and by 5:30…”",
+            "naTela": "O mesmo card ganha o aviso “INVESTIGATING · 3:24 AM” enquanto os serviços ainda aparecem verdes.",
+            "tecnica": "Atualização animada do conteúdo do card e legenda com termo-chave azul."
+          },
+          "titulo": "Investigação",
+          "fala": "Por volta das cinco e meia, painel, API e linha de comando já estavam fora do ar,",
+          "textoNaTela": "INVESTIGANDO · 3:24\nAnalisando o problema",
+          "naTela": "Faixa de investigação abre no topo do card. Os estados ainda aparecem verdes por um instante, criando antecipação.",
+          "codigo": [
+            {
+              "tecnica": "Atualização animada dentro do mesmo card",
+              "tipo": "lib",
+              "id": "animejs",
+              "comoFazer": "Animar altura, opacidade e deslocamento dos elementos preservando continuidade visual."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Card de status reconstruído",
+              "acao": "criar"
+            },
+            {
+              "descricao": "Aviso de investigação",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Relógio salta para 5:28 e os estados verdes trocam para vermelho."
+        },
+        {
+          "n": 6,
+          "inicio": 13.51,
+          "fim": 16.51,
+          "quadro": "estudio/videoia/Dex0V23RIDQ/quadros/c06.jpg",
+          "original": {
+            "titulo": "Serviços caem",
+            "fala": "",
+            "textoNaTela": "OCT 21 · 5:28 AM; DOWN; “and the CLI were all…”",
+            "naTela": "Horário muda para 5:28 AM; Dashboard, API e CLI passam de OK para DOWN em vermelho.",
+            "tecnica": "Mudança de estados por cor, continuidade do card e animação orientada por dados."
+          },
+          "titulo": "Serviços caem",
+          "fala": "com builds pausados em todas as regiões.",
+          "textoNaTela": "21 OUT · 5:28\nPAINEL: FORA\nAPI: FORA\nCLI: FORA",
+          "naTela": "Dashboard, API e CLI mudam de OK para FORA em vermelho, linha por linha. Os builds permanecem verdes por poucos quadros antes de receberem o aviso de pausa.",
+          "codigo": [
+            {
+              "tecnica": "Mudança de estados orientada por dados",
+              "tipo": "familia",
+              "id": "gsap",
+              "comoFazer": "Trocar texto, cor e indicador de cada linha por uma timeline com stagger."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Estados de serviço reconstruídos em código",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "O card sobe e se transforma numa pilha de atualizações."
+        },
+        {
+          "n": 7,
+          "inicio": 16.51,
+          "fim": 19.5,
+          "quadro": "estudio/videoia/Dex0V23RIDQ/quadros/c07.jpg",
+          "original": {
+            "titulo": "Dia sem respostas",
+            "fala": "region. For the rest of the day, the updates just said they were still working on it, nothing",
+            "textoNaTela": "Builds remain paused; There is no change; We do not have new information; “For the rest of the…”",
+            "naTela": "Card com atualizações “IDENTIFIED” às 7:33, 9:40, 1:45, 2:15 e 2:45, repetindo que não havia novidade.",
+            "tecnica": "Lista temporal empilhada, marcador “OCT 21 · 9:40 AM” e destaque por repetição."
+          },
+          "titulo": "Atualizações sem resposta",
+          "fala": "No resto do dia, as atualizações só diziam que a equipe continuava trabalhando. Nada sobre segurança.",
+          "textoNaTela": "7:33 · Builds pausados\n9:40 · Sem mudança\n13:45 · Sem novidade\n14:15 · Sem informação\n14:45 · Sem informação",
+          "naTela": "Atualizações entram de cima para baixo. As frases repetidas perdem saturação, reforçando a ausência de informação.",
+          "codigo": [
+            {
+              "tecnica": "Lista temporal empilhada com repetição visual",
+              "tipo": "estilo",
+              "id": "dataviz",
+              "comoFazer": "Montar linhas cronológicas com timestamps monoespaçados e stagger vertical."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Histórico de atualizações reconstruído e resumido",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "A lista dissolve, deixando apenas uma nova pílula de horário."
+        },
+        {
+          "n": 8,
+          "inicio": 19.5,
+          "fim": 25.49,
+          "quadro": "estudio/videoia/Dex0V23RIDQ/quadros/c08.jpg",
+          "original": {
+            "titulo": "Chegada das 17h",
+            "fala": "about security. Then a little after 5pm, the founder of Post-It's posted that he was shutting down his app for every customer, because Anthropic and Stripe had emailed him saying his keys",
+            "textoNaTela": "OCT 21 · 5:11 PM; “Then a little after 5 PM,”",
+            "naTela": "Fundo desfocado quase vazio com pílula “OCT 21 · 5:11 PM”.",
+            "tecnica": "Respiro visual, muito espaço negativo e continuidade pela linha do tempo."
+          },
+          "titulo": "A virada às 17h",
+          "fala": "Pouco depois das cinco, o fundador da Postiz disse que desligaria o aplicativo para todos os clientes.",
+          "textoNaTela": "21 OUT · 17:11\nUm terceiro dá o alerta",
+          "naTela": "Muito espaço negativo e fundo desfocado. A pílula 17:11 pulsa discretamente antes de um card social começar a surgir.",
+          "codigo": [
+            {
+              "tecnica": "Respiro visual com continuidade cronológica",
+              "tipo": "estilo",
+              "id": "dark-keynote",
+              "comoFazer": "Manter o timestamp fixo e animar apenas brilho, grão leve e aproximação lenta do fundo."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Pílula temporal e fundo abstrato escuro",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Card social sobe a partir da base."
+        },
+        {
+          "n": 9,
+          "inicio": 25.49,
+          "fim": 28.49,
+          "quadro": "estudio/videoia/Dex0V23RIDQ/quadros/c09.jpg",
+          "original": {
+            "titulo": "Alerta da Postiz",
+            "fala": "",
+            "textoNaTela": "Shutting down Postiz for all customers; emails from Anthropic and Stripe; “Anthropic and Stripe had…”",
+            "naTela": "Post de Nevo David dizendo que desligaria a Postiz e que Railway poderia estar comprometida; ícone da Anthropic abaixo.",
+            "tecnica": "Card social, trechos sublinhados em azul e entrada de ícone de marca."
+          },
+          "titulo": "Alerta da Postiz",
+          "fala": "Anthropic e Stripe tinham avisado que as chaves dele estavam comprometidas.",
+          "textoNaTela": "“Vamos desligar a Postiz para todos”\nAlertas de Anthropic e Stripe",
+          "naTela": "Post social reconstruído cita a decisão e os alertas. Trechos essenciais recebem sublinhado azul; chips tipográficos representam Anthropic e Stripe.",
+          "codigo": [
+            {
+              "tecnica": "Card social com sublinhado progressivo",
+              "tipo": "lib",
+              "id": "gsap",
+              "comoFazer": "Desenhar sublinhados SVG e revelar os chips das empresas no momento em que são citadas."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Post social parafraseado, sem avatar ou print literal",
+              "acao": "criar"
+            },
+            {
+              "descricao": "Chips tipográficos Anthropic e Stripe",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "O post diminui; o relógio avança para 17:51 sobre fundo preto."
+        },
+        {
+          "n": 10,
+          "inicio": 28.49,
+          "fim": 31.48,
+          "quadro": "estudio/videoia/Dex0V23RIDQ/quadros/c10.jpg",
+          "original": {
+            "titulo": "Aviso oficial",
+            "fala": "were compromised. About 40 minutes later, Railway confirmed it, someone had gotten into the store that holds",
+            "textoNaTela": "An urgent notice from the Railway team; “About 40 minutes later,”",
+            "naTela": "Post da Railway com link “Security Disclosure: Wednesday October 21st” e marcador “OCT 21 · 5:51 PM”.",
+            "tecnica": "Mudança para fundo preto, card central e timestamp persistente."
+          },
+          "titulo": "Confirmação oficial",
+          "fala": "Cerca de 40 minutos depois, a Railway confirmou: alguém entrou no sistema que guardava",
+          "textoNaTela": "21 OUT · 17:51\nAviso urgente da Railway",
+          "naTela": "Card de comunicado oficial reconstruído aparece no alto, com link para divulgação de segurança e timestamp persistente.",
+          "codigo": [
+            {
+              "tecnica": "Card central em fundo preto com timestamp persistente",
+              "tipo": "estilo",
+              "id": "living-screencast",
+              "comoFazer": "Animar o card com scale-in curto e preservar o relógio como elemento fixo entre cenas."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Comunicado da Railway reconstruído em código",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Zoom para dentro do comunicado."
+        },
+        {
+          "n": 11,
+          "inicio": 31.48,
+          "fim": 34.48,
+          "quadro": "estudio/videoia/Dex0V23RIDQ/quadros/c11.jpg",
+          "original": {
+            "titulo": "Variáveis acessadas",
+            "fala": "customer environment variables and walked out with decrypted values for some accounts.",
+            "textoNaTela": "systems that store customer environment variables; “the store that holds…”",
+            "naTela": "Recorte do comunicado da Railway com destaque sobre sistemas que armazenam variáveis de ambiente de clientes.",
+            "tecnica": "Zoom editorial em documento, marca-texto azul e fundo escuro."
+          },
+          "titulo": "Variáveis acessadas",
+          "fala": "as variáveis de ambiente dos clientes e levou valores descriptografados de algumas contas.",
+          "textoNaTela": "Sistemas que armazenam\nvariáveis de ambiente",
+          "naTela": "Recorte editorial de documento com marca-texto azul passando sobre “variáveis de ambiente dos clientes”.",
+          "codigo": [
+            {
+              "tecnica": "Zoom editorial e marca-texto sincronizado",
+              "tipo": "familia",
+              "id": "motion",
+              "comoFazer": "Criar documento tipográfico e animar retângulo azul semitransparente atrás do trecho."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Trecho parafraseado do comunicado de segurança",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "O enquadramento desce até a frase seguinte."
+        },
+        {
+          "n": 12,
+          "inicio": 34.48,
+          "fim": 37.47,
+          "quadro": "estudio/videoia/Dex0V23RIDQ/quadros/c12.jpg",
+          "original": {
+            "titulo": "Valores descriptografados",
+            "fala": "",
+            "textoNaTela": "obtained the decrypted contents; “with decrypted values for…”",
+            "naTela": "Mesmo comunicado, agora com destaque adicional em “obtained the decrypted contents”.",
+            "tecnica": "Continuação do zoom com novo realce sincronizado à fala."
+          },
+          "titulo": "Conteúdo descriptografado",
+          "fala": "",
+          "textoNaTela": "Conteúdo descriptografado",
+          "naTela": "Um segundo realce azul percorre a expressão decisiva; o restante do documento fica levemente desfocado.",
+          "codigo": [
+            {
+              "tecnica": "Novo realce sincronizado no mesmo documento",
+              "tipo": "lib",
+              "id": "gsap",
+              "comoFazer": "Animar largura do destaque e reduzir foco dos parágrafos secundários."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Continuação do documento reconstruído",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Documento recua e dá lugar a um fórum estilizado."
+        },
+        {
+          "n": 13,
+          "inicio": 37.47,
+          "fim": 40.14,
+          "quadro": "estudio/videoia/Dex0V23RIDQ/quadros/c13.jpg",
+          "original": {
+            "titulo": "Relatos da comunidade",
+            "fala": "By then, developers were already saying keys that they'd ever only put in Railway were",
+            "textoNaTela": "Railway Security(Compromise) Disclosure; “already saying keys that…”",
+            "naTela": "Card do Hacker News com comentários sobre segredos usados por terceiros.",
+            "tecnica": "Card inspirado no Hacker News, comentários empilhados e legenda central."
+          },
+          "titulo": "Relatos da comunidade",
+          "fala": "Nesse ponto, desenvolvedores já diziam que chaves usadas apenas na Railway",
+          "textoNaTela": "Relatos da comunidade\n“Segredos usados por terceiros”",
+          "naTela": "Card de fórum inspirado em agregadores de tecnologia, com dois relatos parafraseados e cabeçalho laranja genérico.",
+          "codigo": [
+            {
+              "tecnica": "Comentários empilhados em card editorial",
+              "tipo": "estilo",
+              "id": "living-screencast",
+              "comoFazer": "Construir card próprio, sem copiar identidade visual completa do Hacker News, e revelar comentários por stagger."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Fórum e comentários parafraseados",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "A câmera aproxima o segundo comentário."
+        },
+        {
+          "n": 14,
+          "inicio": 40.14,
+          "fim": 42.8,
+          "quadro": "estudio/videoia/Dex0V23RIDQ/quadros/c14.jpg",
+          "original": {
+            "titulo": "Uso indevido",
+            "fala": "running up usage.",
+            "textoNaTela": "keys created just for railway were running up usage; “Railway were running up…”",
+            "naTela": "O segundo comentário é realçado: chaves criadas apenas para Railway estavam acumulando uso.",
+            "tecnica": "Destaque azul progressivo sobre a frase decisiva."
+          },
+          "titulo": "Uso indevido",
+          "fala": "já estavam acumulando uso indevido.",
+          "textoNaTela": "Chaves exclusivas da Railway\njá geravam uso",
+          "naTela": "A frase decisiva recebe destaque azul progressivo; um contador abstrato de consumo sobe ao lado.",
+          "codigo": [
+            {
+              "tecnica": "Realce textual progressivo",
+              "tipo": "lib",
+              "id": "gsap",
+              "comoFazer": "Revelar marca-texto da esquerda para a direita e interpolar um contador de uso sem valor inventado."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Comentário parafraseado e indicador de consumo",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "O destaque se alonga e vira o contorno azul do próximo diagrama."
+        },
+        {
+          "n": 15,
+          "inicio": 42.8,
+          "fim": 48.15,
+          "quadro": "estudio/videoia/Dex0V23RIDQ/quadros/c15.jpg",
+          "original": {
+            "titulo": "Como os segredos circulam",
+            "fala": "Encryption at rest doesn't help much here, since the platform has to decrypt everything to inject it into your containers at boot.",
+            "textoNaTela": "ENV STORE; CONTAINER · BOOT; “since the platform has to…”",
+            "naTela": "Diagrama com “ENV STORE” bloqueado contendo OpenAI, Stripe e Database; ao lado, “CONTAINER · BOOT” vazio.",
+            "tecnica": "Diagrama minimalista, ícones reconhecíveis, caixas com contorno azul e animação por estados."
+          },
+          "titulo": "Por que a criptografia não basta",
+          "fala": "Criptografia em repouso não resolve isso, porque a plataforma precisa descriptografar os segredos para colocá-los nos containers durante a inicialização.",
+          "textoNaTela": "COFRE DE VARIÁVEIS\nCONTAINER · INICIALIZAÇÃO",
+          "naTela": "Cofre bloqueado contém chips genéricos de API, pagamentos e banco. Um container vazio aparece à direita, ligado por uma trilha pontilhada.",
+          "codigo": [
+            {
+              "tecnica": "Diagrama técnico minimalista por estados",
+              "tipo": "familia",
+              "id": "explicadores",
+              "comoFazer": "Representar o fluxo como caixas, chips e conectores simples, sem código na tela."
+            },
+            {
+              "tecnica": "Visual de keynote técnico",
+              "tipo": "estilo",
+              "id": "dark-keynote",
+              "comoFazer": "Usar preto, grafite e azul elétrico com rótulos monoespaçados."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Cofre de variáveis, chips genéricos e container",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "O cadeado se abre e ativa o fluxo da esquerda para a direita."
+        },
+        {
+          "n": 16,
+          "inicio": 48.15,
+          "fim": 50.83,
+          "quadro": "estudio/videoia/Dex0V23RIDQ/quadros/c16.jpg",
+          "original": {
+            "titulo": "Decrypt no boot",
+            "fala": "Even sealed variables get decrypted into every deploy.",
+            "textoNaTela": "DECRYPT; DEPLOY; SEALED",
+            "naTela": "Cadeado do ENV STORE abre; segredos passam pelo bloco “DECRYPT” para o container, com área de deploy abaixo.",
+            "tecnica": "Animação de fluxo esquerda-direita, morph de cadeado e transferência de chips."
+          },
+          "titulo": "Descriptografado no deploy",
+          "fala": "Até variáveis seladas são descriptografadas em cada deploy.",
+          "textoNaTela": "DESCRIPTOGRAFAR\nDEPLOY\nSELADO ≠ ILEGÍVEL",
+          "naTela": "Cadeado abre, chips atravessam o bloco DESCRIPTOGRAFAR e entram no container. O rótulo SELADO fica para trás.",
+          "codigo": [
+            {
+              "tecnica": "Fluxo esquerda-direita, morph de cadeado e transferência de chips",
+              "tipo": "lib",
+              "id": "gsap",
+              "comoFazer": "Animar paths SVG, rotação do arco do cadeado e deslocamento dos chips por uma timeline seek-safe."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Cadeado vetorial, bloco de descriptografia e chips",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Os chips formam três imagens dentro de um registry privado."
+        },
+        {
+          "n": 17,
+          "inicio": 50.83,
+          "fim": 53.77,
+          "quadro": "estudio/videoia/Dex0V23RIDQ/quadros/c17.jpg",
+          "original": {
+            "titulo": "Registry privado",
+            "fala": "Private registry credentials were in there too, which means anything in your private",
+            "textoNaTela": "PRIVATE REGISTRY; Images; “credentials were in there”",
+            "naTela": "Painel “PRIVATE REGISTRY” com três imagens bloqueadas: api:latest, web:latest e worker:latest.",
+            "tecnica": "Metáfora de cofre digital, cards internos e cadeados cinza."
+          },
+          "titulo": "Credenciais de registry",
+          "fala": "Credenciais de registries privados também estavam lá. Isso significa que qualquer item no seu registry privado",
+          "textoNaTela": "REGISTRY PRIVADO\napi:latest\nweb:latest\nworker:latest",
+          "naTela": "Painel de registry com três imagens de container bloqueadas e credencial de login parcialmente visível abaixo.",
+          "codigo": [
+            {
+              "tecnica": "Metáfora de cofre digital com cards internos",
+              "tipo": "estilo",
+              "id": "hologram-hud",
+              "comoFazer": "Usar molduras técnicas, labels compactos e brilho azul moderado."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Registry privado genérico com três imagens",
+              "acao": "criar"
+            },
+            {
+              "descricao": "Cadeados e credencial abstrata",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Os três cadeados mudam de estado simultaneamente."
+        },
+        {
+          "n": 18,
+          "inicio": 53.77,
+          "fim": 56.71,
+          "quadro": "estudio/videoia/Dex0V23RIDQ/quadros/c18.jpg",
+          "original": {
+            "titulo": "Tudo deve ser tratado como legível",
+            "fala": "registry should be treated as readable. So here's the issue, Railway is telling people to rotate all your environment variables.",
+            "textoNaTela": "“should be treated as…”",
+            "naTela": "Os três cadeados das imagens aparecem abertos e azuis.",
+            "tecnica": "Mudança simultânea de estado bloqueado para desbloqueado, com azul como sinal de exposição."
+          },
+          "titulo": "Trate como legível",
+          "fala": "deve ser tratado como legível. E aí aparece o problema: a Railway orienta todo mundo a rotacionar as variáveis de ambiente.",
+          "textoNaTela": "TRATE COMO LEGÍVEL",
+          "naTela": "Os cadeados abrem e ficam azuis. A frase central entra por escala enquanto o registry perde contraste.",
+          "codigo": [
+            {
+              "tecnica": "Mudança simultânea de bloqueado para exposto",
+              "tipo": "lib",
+              "id": "animejs",
+              "comoFazer": "Aplicar morph simples nos cadeados e stagger de 80 ms entre os três cards."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Registry e cadeados abertos",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Os três cards viram chips marcados como CHAVE ANTIGA."
+        },
+        {
+          "n": 19,
+          "inicio": 56.71,
+          "fim": 59.64,
+          "quadro": "estudio/videoia/Dex0V23RIDQ/quadros/c19.jpg",
+          "original": {
+            "titulo": "Chaves antigas",
+            "fala": "",
+            "textoNaTela": "OLD KEY; “Railway is telling people…”",
+            "naTela": "Três chips “OLD KEY” para OpenAI, Stripe e banco de dados sobre fundo preto.",
+            "tecnica": "Ícones de provedores em lista vertical e composição com espaço para a próxima transformação."
+          },
+          "titulo": "Chaves antigas",
+          "fala": "",
+          "textoNaTela": "CHAVE ANTIGA\nAPI\nPAGAMENTOS\nBANCO",
+          "naTela": "Três chips antigos entram em coluna sobre fundo preto, deixando espaço vazio à direita.",
+          "codigo": [
+            {
+              "tecnica": "Lista vertical de credenciais por provedor",
+              "tipo": "estilo",
+              "id": "pictogram-motion",
+              "comoFazer": "Usar ícones genéricos, rótulos curtos e entrada sequencial com snap."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Chips genéricos de API, pagamentos e banco",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Uma seta cresce em direção à coluna vazia."
+        },
+        {
+          "n": 20,
+          "inicio": 59.64,
+          "fim": 62.58,
+          "quadro": "estudio/videoia/Dex0V23RIDQ/quadros/c20.jpg",
+          "original": {
+            "titulo": "Rotação de chaves",
+            "fala": "Well that's great and makes a lot of sense, but the new keys need a redeploy, and the",
+            "textoNaTela": "OLD KEY → NEW KEY",
+            "naTela": "Seta azul liga a coluna de “OLD KEY” a uma coluna de “NEW KEY”.",
+            "tecnica": "Diagrama antes/depois, seta direcional e contornos azuis nas novas chaves."
+          },
+          "titulo": "Rotação de chaves",
+          "fala": "A recomendação faz sentido, mas as chaves novas precisam de um novo deploy,",
+          "textoNaTela": "CHAVE ANTIGA → CHAVE NOVA",
+          "naTela": "Seta azul conecta chaves antigas a novas. A coluna nova recebe contorno azul e confirmação visual.",
+          "codigo": [
+            {
+              "tecnica": "Diagrama antes e depois com seta direcional",
+              "tipo": "familia",
+              "id": "motion",
+              "comoFazer": "Desenhar a seta por SVG e revelar os novos chips com stagger e leve overshoot."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Duas colunas de chaves e seta de rotação",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "A câmera desce até um botão de deploy."
+        },
+        {
+          "n": 21,
+          "inicio": 62.58,
+          "fim": 65.52,
+          "quadro": "estudio/videoia/Dex0V23RIDQ/quadros/c21.jpg",
+          "original": {
+            "titulo": "Correção bloqueada",
+            "fala": "builds are currently still paused.",
+            "textoNaTela": "Deploy; Builds remain paused; “builds are currently…”",
+            "naTela": "A rotação permanece acima; botão “Deploy” desabilitado e alerta vermelho informa que os builds continuam pausados.",
+            "tecnica": "Estado disabled, caixa de erro vermelha e empilhamento causal vertical."
+          },
+          "titulo": "Correção bloqueada",
+          "fala": "enquanto os builds continuam pausados.",
+          "textoNaTela": "DEPLOY INDISPONÍVEL\nBuilds continuam pausados",
+          "naTela": "Botão Deploy aparece desabilitado. Abaixo, alerta vermelho explica que builds permanecem pausados; a rotação continua visível no topo.",
+          "codigo": [
+            {
+              "tecnica": "Estado desabilitado e alerta causal",
+              "tipo": "efeito",
+              "id": "checklist",
+              "comoFazer": "Adaptar o painel para mostrar etapas concluídas e a etapa Deploy bloqueada."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Botão de deploy desabilitado e alerta vermelho",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Interface apaga, preservando apenas um pequeno símbolo da Railway."
+        },
+        {
+          "n": 22,
+          "inicio": 65.52,
+          "fim": 68.46,
+          "quadro": "estudio/videoia/Dex0V23RIDQ/quadros/c22.jpg",
+          "original": {
+            "titulo": "Campanha maior",
+            "fala": "Railway also says this is part of a bigger campaign against platform companies, where",
+            "textoNaTela": "“part of a bigger campaign”",
+            "naTela": "Logo da Railway isolado no canto superior direito sobre fundo muito escuro.",
+            "tecnica": "Transição de esvaziamento, logo pequeno e forte uso de espaço negativo."
+          },
+          "titulo": "Campanha maior",
+          "fala": "A Railway afirma que isso faz parte de uma campanha maior contra empresas de plataforma,",
+          "textoNaTela": "UMA CAMPANHA MAIOR",
+          "naTela": "Símbolo tipográfico da Railway fica pequeno no canto superior, cercado por amplo espaço negativo e ruído sutil.",
+          "codigo": [
+            {
+              "tecnica": "Esvaziamento visual para mudança de escala narrativa",
+              "tipo": "estilo",
+              "id": "dark-keynote",
+              "comoFazer": "Reduzir elementos anteriores a zero e manter apenas símbolo e título com movimento lento."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Símbolo tipográfico Railway recriado",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "O fundo ganha manchas desfocadas que sugerem novos alvos."
+        },
+        {
+          "n": 23,
+          "inicio": 68.46,
+          "fim": 74.33,
+          "quadro": "estudio/videoia/Dex0V23RIDQ/quadros/c23.jpg",
+          "original": {
+            "titulo": "Alvos de IA",
+            "fala": "the real target is AI inference providers. Fireworks AI got hit on October 6th when someone used internal credentials to dump",
+            "textoNaTela": "",
+            "naTela": "Fundo escuro e desfocado, sem card legível no quadro intermediário.",
+            "tecnica": "Plano de transição com blur, baixa luminosidade e continuidade da narração."
+          },
+          "titulo": "Provedores como alvo",
+          "fala": "em que o alvo real seriam provedores de inferência de IA. A Fireworks AI sofreu um incidente em 6 de outubro, quando credenciais internas foram usadas para extrair",
+          "textoNaTela": "Alvo: provedores de inferência\n6 OUT · Fireworks AI",
+          "naTela": "Fundo abstrato desfocado; nomes e data entram como etiquetas discretas enquanto um card documental se aproxima fora de foco.",
+          "codigo": [
+            {
+              "tecnica": "Plano de transição escuro com blur e tipografia flutuante",
+              "tipo": "familia",
+              "id": "motion",
+              "comoFazer": "Animar blur, escala e profundidade em camadas DOM sem usar imagens externas."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Fundo abstrato e etiquetas cronológicas",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "O card documental entra em foco."
+        },
+        {
+          "n": 24,
+          "inicio": 74.33,
+          "fim": 77.27,
+          "quadro": "estudio/videoia/Dex0V23RIDQ/quadros/c24.jpg",
+          "original": {
+            "titulo": "Caso Fireworks",
+            "fala": "ENVs out of a customer evaluation job.",
+            "textoNaTela": "Fireworks October 2026 security incident; internal Fireworks credentials; Environment variables, including API keys and tokens; “to dump envs out of…”",
+            "naTela": "Boletim “Fireworks October 2026 security incident” com destaques em 6 de outubro, credenciais internas e variáveis de ambiente/API keys.",
+            "tecnica": "Card documental, múltiplos marca-textos azuis e zoom nos trechos probatórios."
+          },
+          "titulo": "Caso Fireworks",
+          "fala": "variáveis de ambiente de uma tarefa de avaliação de cliente.",
+          "textoNaTela": "Incidente de segurança\nFireworks · outubro de 2026\nCredenciais internas\nVariáveis, chaves e tokens",
+          "naTela": "Boletim reconstruído mostra data, credenciais internas e variáveis de ambiente com três marca-textos azuis.",
+          "codigo": [
+            {
+              "tecnica": "Card documental com múltiplos destaques",
+              "tipo": "estilo",
+              "id": "living-screencast",
+              "comoFazer": "Criar uma síntese visual parafraseada e animar cada destaque no instante correspondente."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Boletim de segurança da Fireworks AI reconstruído e parafraseado",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Card desliza para cima e revela uma manchete abaixo."
+        },
+        {
+          "n": 25,
+          "inicio": 77.27,
+          "fim": 80.26,
+          "quadro": "estudio/videoia/Dex0V23RIDQ/quadros/c25.jpg",
+          "original": {
+            "titulo": "Caso OpenCode",
+            "fala": "OpenCode was next on the 16th, where provider keys stored in its console leaked",
+            "textoNaTela": "Hackers hit AI coding tool OpenCode, running up charges on users’ AI accounts; Oct 19, 2026; “16th where provider keys…”",
+            "naTela": "Card da TechCrunch com a manchete sobre hackers e cobranças em contas de IA.",
+            "tecnica": "Card de notícia limpo, marca editorial reconhecível e legenda abaixo."
+          },
+          "titulo": "Caso OpenCode",
+          "fala": "Depois veio o OpenCode, no dia 16: chaves de provedores armazenadas no console vazaram,",
+          "textoNaTela": "OpenCode\nChaves vazaram do console",
+          "naTela": "Card editorial genérico apresenta a manchete resumida e a data. Uma faixa azul começa a se posicionar sob “chaves vazaram”.",
+          "codigo": [
+            {
+              "tecnica": "Card de notícia limpo com hierarquia editorial",
+              "tipo": "estilo",
+              "id": "swiss-motion",
+              "comoFazer": "Usar grid rígido, tipografia forte e uma única cor de destaque, sem copiar o layout da TechCrunch."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Manchete parafraseada sobre o OpenCode",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Zoom na consequência financeira da manchete."
+        },
+        {
+          "n": 26,
+          "inicio": 80.26,
+          "fim": 83.25,
+          "quadro": "estudio/videoia/Dex0V23RIDQ/quadros/c26.jpg",
+          "original": {
+            "titulo": "Prejuízo concreto",
+            "fala": "and one user reported $1,700 in charges.",
+            "textoNaTela": "running up charges on users’ AI accounts; “reported $1,700 in…”",
+            "naTela": "A mesma manchete ganha destaque em “running up charges on users’ AI accounts”.",
+            "tecnica": "Realce azul sincronizado com a cifra narrada."
+          },
+          "titulo": "US$ 1.700 em cobranças",
+          "fala": "e um usuário relatou US$ 1.700 em cobranças.",
+          "textoNaTela": "US$ 1.700\nem cobranças",
+          "naTela": "A cifra cresce no centro. O trecho sobre cobranças recebe marca-texto azul e um pequeno indicador de gasto sobe rapidamente.",
+          "codigo": [
+            {
+              "tecnica": "Ênfase numérica sincronizada",
+              "tipo": "efeito",
+              "id": "swiss-grid",
+              "comoFazer": "Aplicar escala curta na cifra e organizar manchete e valor em grid tipográfico."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Cifra e indicador abstrato de gastos",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "A cifra encolhe até virar um ponto atrás do símbolo da Railway."
+        },
+        {
+          "n": 27,
+          "inicio": 83.25,
+          "fim": 86.24,
+          "quadro": "estudio/videoia/Dex0V23RIDQ/quadros/c27.jpg",
+          "original": {
+            "titulo": "Se você ainda usa Railway",
+            "fala": "If I were you and you're still on Railway, I would revoke all of your keys on the provider",
+            "textoNaTela": "“you’re still on Railway,”",
+            "naTela": "Logo da Railway centralizado sobre fundo preto.",
+            "tecnica": "Tela minimalista de transição e endereçamento em segunda pessoa."
+          },
+          "titulo": "Se você ainda usa Railway",
+          "fala": "Se eu ainda estivesse na Railway, revogaria todas as chaves diretamente em cada provedor.",
+          "textoNaTela": "AINDA USA RAILWAY?",
+          "naTela": "Símbolo da Railway centralizado sobre preto. A pergunta entra abaixo e dá lugar ao primeiro item do checklist.",
+          "codigo": [
+            {
+              "tecnica": "Tela minimalista de endereçamento direto",
+              "tipo": "estilo",
+              "id": "dark-keynote",
+              "comoFazer": "Usar scale-in suave no símbolo e revelar a pergunta por máscara vertical."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Símbolo tipográfico Railway e pergunta",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "O símbolo sobe e abre espaço para o checklist."
+        },
+        {
+          "n": 28,
+          "inicio": 86.24,
+          "fim": 89.23,
+          "quadro": "estudio/videoia/Dex0V23RIDQ/quadros/c28.jpg",
+          "original": {
+            "titulo": "Revogue no provedor",
+            "fala": "level, but also try to delete them out of Railway itself and put a hard spending",
+            "textoNaTela": "Revoke at the provider; “level, but also try to…”",
+            "naTela": "Card com ícones de OpenAI, Anthropic e Stripe e instrução “Revoke at the provider”.",
+            "tecnica": "Checklist visual, contorno azul e alinhamento claro entre provedores e ação."
+          },
+          "titulo": "Revogue no provedor",
+          "fala": "Também tentaria remover essas chaves da própria Railway e definir um limite rígido de gastos",
+          "textoNaTela": "1. REVOGUE NO PROVEDOR",
+          "naTela": "Primeiro card do checklist mostra chips genéricos de API, IA e pagamentos à esquerda e a instrução à direita. Um check aparece ao final.",
+          "codigo": [
+            {
+              "tecnica": "Checklist visual com ação e provedores",
+              "tipo": "efeito",
+              "id": "checklist",
+              "comoFazer": "Adaptar o painel pronto para três ações, marcando apenas a primeira nesta cena."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Checklist e chips genéricos de serviços externos",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Segundo card desliza de baixo e encaixa sob o primeiro."
+        },
+        {
+          "n": 29,
+          "inicio": 89.23,
+          "fim": 92.22,
+          "quadro": "estudio/videoia/Dex0V23RIDQ/quadros/c29.jpg",
+          "original": {
+            "titulo": "Remova da Railway",
+            "fala": "limit on all of your third party services.",
+            "textoNaTela": "Revoke at the provider; Delete from Railway; “Railway itself and put a…”",
+            "naTela": "Segundo card surge abaixo: logo da Railway e instrução “Delete from Railway”, mantendo o card de revogação acima.",
+            "tecnica": "Cards empilhados com entrada progressiva e hierarquia de checklist."
+          },
+          "titulo": "Remova e limite",
+          "fala": "em todos os serviços de terceiros.",
+          "textoNaTela": "1. REVOGUE NO PROVEDOR\n2. REMOVA DA RAILWAY\n3. LIMITE OS GASTOS",
+          "naTela": "Segundo e terceiro cards aparecem em sequência. A hierarquia mantém todas as ações visíveis, com checks azuis e sem prometer eliminação total do risco.",
+          "codigo": [
+            {
+              "tecnica": "Cards empilhados com progressão de checklist",
+              "tipo": "efeito",
+              "id": "checklist",
+              "comoFazer": "Animar entrada vertical dos itens dois e três e marcar cada um com som e brilho discretos."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Checklist completo de mitigação",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Os três cards se agrupam e viram uma tela de resumo final."
+        },
+        {
+          "n": 30,
+          "inicio": 92.22,
+          "fim": 98.2,
+          "quadro": "estudio/videoia/Dex0V23RIDQ/quadros/c30.jpg",
+          "original": {
+            "titulo": "Site e encerramento",
+            "fala": "More information is on my website, quickfinesse.dev. Follow for more tech news.",
+            "textoNaTela": "quickfinesse.dev; What to do about the Railway breach; “website, quickfinesse”",
+            "naTela": "Preview mobile de quickfinesse.dev com artigo “What to do about the Railway breach” e botões “Watch on TikTok” e “Copy for AI”.",
+            "tecnica": "Mockup de página flutuante, zoom suave e CTA verbal direto."
+          },
+          "titulo": "Fechamento",
+          "fala": "Se isso pode evitar uma cobrança inesperada depois, salva este vídeo para consultar o checklist.",
+          "textoNaTela": "Se você usa Railway:\nRevogue no provedor\nRemova da plataforma\nDefina limites\nSALVE PARA CONSULTAR",
+          "naTela": "Mockup de página própria do @pedroborela.dev resume as três medidas. A câmera aproxima lentamente o checklist; handle aparece uma única vez no rodapé.",
+          "codigo": [
+            {
+              "tecnica": "Mockup de página flutuante com zoom suave",
+              "tipo": "efeito",
+              "id": "phone-mockup",
+              "comoFazer": "Recriar o tratamento do mockup do zero em HTML, pois o item do catálogo é apenas referência; animar com GSAP."
+            },
+            {
+              "tecnica": "Encerramento tipográfico editorial",
+              "tipo": "estilo",
+              "id": "swiss-motion",
+              "comoFazer": "Organizar checklist, CTA e handle em grid legível, com entrada progressiva."
+            }
+          ],
+          "assets": [
+            {
+              "descricao": "Página-resumo própria com checklist de segurança",
+              "acao": "criar"
+            },
+            {
+              "descricao": "Handle @pedroborela.dev",
+              "acao": "criar"
+            }
+          ],
+          "transicao": "Fade curto para preto com sting de encerramento."
+        }
+      ],
+      "legenda": "A Railway confirmou que um invasor acessou variáveis de ambiente descriptografadas de algumas contas.\n\nO ponto mais importante é prático: se uma credencial passou pela plataforma, trate como potencialmente exposta. Revogue no provedor, remova a versão antiga da Railway e defina limites de gastos onde isso for possível.\n\nsalva para consultar esse checklist se você usa a plataforma.\n\n#Railway #Cibersegurança #WebDev #Programação #Cloud",
+      "cta": "Salve este vídeo para consultar o checklist se você usa a Railway.",
+      "precisa": [
+        {
+          "item": "Gravar Pedro apresentando as cenas 1 a 3",
+          "quem": "voce",
+          "tipo": "gravar",
+          "detalhe": "Plano vertical fechado, fala acelerada e direta, com espaço livre na metade superior."
+        },
+        {
+          "item": "Gravar a narração completa de 98,2 segundos",
+          "quem": "voce",
+          "tipo": "gravar",
+          "detalhe": "Manter dicção de boletim tecnológico e validar se o texto cabe nos tempos fixos."
+        },
+        {
+          "item": "Construir cards, linha do tempo e diagramas em HTML/SVG",
+          "quem": "claude",
+          "tipo": "criar",
+          "detalhe": "Usar reconstruções próprias e textos parafraseados, sem copiar literalmente os layouts editoriais."
+        },
+        {
+          "item": "Alinhar legendas à voz palavra por palavra",
+          "quem": "claude",
+          "tipo": "criar",
+          "detalhe": "Usar faster-whisper e o efeito legendas-voz após receber a gravação final."
+        },
+        {
+          "item": "Verificar datas, horários, escopo e valores citados",
+          "quem": "claude",
+          "tipo": "verificar",
+          "detalhe": "Confirmar tudo em comunicados oficiais e fontes primárias antes da publicação."
+        },
+        {
+          "item": "Decidir se os nomes Postiz, Fireworks AI e OpenCode permanecem",
+          "quem": "voce",
+          "tipo": "decidir",
+          "detalhe": "Eles sustentam a cronologia, mas ampliam a dependência de marcas e alegações de terceiros."
+        },
+        {
+          "item": "Criar trilha eletrônica ambiente original e mixar abaixo da voz",
+          "quem": "claude",
+          "tipo": "criar",
+          "detalhe": "Cama discreta, sem competir com a narração, com pulsos nas mudanças cronológicas."
+        }
+      ],
+      "riscos": [
+        "Railway, Anthropic, Stripe, Postiz, Fireworks AI e OpenCode são marcas de terceiros; usar os nomes apenas de forma editorial e evitar reproduzir logotipos oficiais quando um chip tipográfico resolver.",
+        "Alegações sobre invasão, acesso a dados, horários, builds pausados, campanha coordenada e cobranças de US$ 1.700 precisam ser verificadas em fontes primárias atuais antes da publicação.",
+        "Posts, matérias, comentários e comunicados são conteúdo de terceiros. Os cards devem ser reconstruídos e parafraseados, com trechos mínimos apenas quando indispensáveis à documentação.",
+        "A data “21 de outubro” e o ano de 2026 presentes na referência podem conter inconsistências ou tratar de evento muito recente; não publicar sem checagem factual.",
+        "A gravação de Pedro exige autorização de imagem do próprio apresentador e cuidado para não sugerir vínculo comercial com as empresas citadas.",
+        "A orientação é mitigação geral, não garantia de segurança. Revogar chaves, remover segredos e limitar gastos não elimina todos os efeitos de um possível comprometimento."
+      ],
+      "perguntas": [],
+      "estilo": "dark-keynote",
+      "trilha": "ambiente",
+      "sfx": [
+        "basscrack",
+        "ui_pop",
+        "digital_click",
+        "data_loading",
+        "negative_glitch_1",
+        "switch",
+        "open_ui",
+        "confirm",
+        "sub_drop",
+        "logo_sting"
+      ],
+      "observacao": "",
+      "projeto": "pedroborela",
+      "modelo": "gpt-5.6-sol",
+      "segundos": 127,
+      "criadoEm": "2026-10-23T03:23:37.084Z"
+    }
+  ]
+}

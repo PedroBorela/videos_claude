@@ -1,0 +1,188 @@
+{
+  "titulo": "O trabalho por trás do movimento",
+  "ambiente": "pedroborela",
+  "tipo": "carrossel",
+  "formato": "4:5",
+  "duracao": 30,
+  "duracaoLivre": true,
+  "brief": "Gancho: Vídeo curto mostra o movimento. Minha nova página mostra o trabalho por trás dele.\n\nLegenda:\nVídeo curto mostra o movimento. Minha nova página mostra o trabalho por trás dele.\n\nPor aqui, uma peça passa em segundos. Na página, reuni projetos e um pouco do caminho entre a primeira ideia e o movimento final.\n\nComenta PÁGINA que eu te mando o link.\n\n#motionemcodigo #designcomcodigo #motiondesignbrasil #desenvolvimentoweb\n\nCTA: mensagem falando pra seguir\n\nRoteiro: estudio/roteiros/2026-10-21-quero-fazer-um-carrossel-introdutorio-a/ROTEIRO.md",
+  "paleta": "",
+  "estilo": "",
+  "efeitos": [],
+  "trilha": "minha",
+  "sons": [],
+  "voz": "sem",
+  "assets": [
+    "dois-negocios-iguais/out/assets-sheet.jpg"
+  ],
+  "web": [],
+  "roteiro": {
+    "fonte": "Criar roteiro · 2026-10-21-quero-fazer-um-carrossel-introdutorio-a",
+    "titulo": "O trabalho por trás do movimento",
+    "texto": "Vídeo curto mostra o movimento. Minha nova página mostra o trabalho por trás dele.\n\nAqui no Instagram, você vê a peça pronta passando em alguns segundos.\n\nCada movimento começa bem antes: com uma ideia, algumas tentativas e ajustes.\n\nFoi para reunir esse caminho e os projetos que criei que montei minha nova página.\n\nQuer conhecer? Comenta PÁGINA que eu te mando o link.",
+    "blocos": [
+      {
+        "tempo": "6 s",
+        "fala": "Vídeo curto mostra o movimento. Minha nova página mostra o trabalho por trás dele.",
+        "tela": "Uma animação ocupa a tela. Ela encolhe e dá lugar à página, com o título: \"Por trás do movimento\"."
+      },
+      {
+        "tempo": "5 s",
+        "fala": "Aqui no Instagram, você vê a peça pronta passando em alguns segundos.",
+        "tela": "A animação roda em um quadro de celular. O quadro para no último frame."
+      },
+      {
+        "tempo": "7 s",
+        "fala": "Cada movimento começa bem antes: com uma ideia, algumas tentativas e ajustes.",
+        "tela": "O frame se desdobra em três etapas visuais: rascunho, teste de movimento e peça final."
+      },
+      {
+        "tempo": "6 s",
+        "fala": "Foi para reunir esse caminho e os projetos que criei que montei minha nova página.",
+        "tela": "A página aparece em rolagem lenta, revelando trechos de projetos e do processo."
+      },
+      {
+        "tempo": "6 s",
+        "fala": "Quer conhecer? Comenta PÁGINA que eu te mando o link.",
+        "tela": "A rolagem para. Surge \"Comenta PÁGINA\" ao lado de @pedroborela.dev."
+      }
+    ],
+    "palavras": 63,
+    "wpm": 150,
+    "durEstimada": 27
+  },
+  "wpm": 150,
+  "rascunhoId": "gfz278xon",
+  "quadros": [
+    {
+      "cena": 0,
+      "tempo": "6 s",
+      "escolha": "quadro",
+      "copia": "quadros/cena01.png",
+      "extra": ""
+    },
+    {
+      "cena": 1,
+      "tempo": "5 s",
+      "escolha": "quadro",
+      "copia": "quadros/cena02.png",
+      "extra": ""
+    },
+    {
+      "cena": 2,
+      "tempo": "7 s",
+      "escolha": "quadro",
+      "copia": "quadros/cena03.png",
+      "extra": ""
+    },
+    {
+      "cena": 3,
+      "tempo": "6 s",
+      "escolha": "quadro",
+      "copia": "quadros/cena04.png",
+      "extra": ""
+    },
+    {
+      "cena": 4,
+      "tempo": "6 s",
+      "escolha": "quadro",
+      "copia": "quadros/cena05.png",
+      "extra": ""
+    }
+  ],
+  "rascunho": "gfz278xon",
+  "arquivosMeta": [
+    {
+      "arquivo": "estudio/rascunhos/gfz278xon/assets/7df5bcbd7d8252d938c2085ee35f6f84.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/gfz278xon/assets/602cd54386c3c02acb631d5595624991.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/gfz278xon/assets/1d89554e1ffa07410614f10720d5b2fd.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/gfz278xon/assets/105abc658594072653a71cb04b90f335.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/gfz278xon/assets/06c99a767f840e91819bdbce3b07b8a0.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/gfz278xon/assets/cd5bef37c07c68c93b88d0cd6bb5f511.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/gfz278xon/assets/9ebaa181216d81e4416354e54db48a4e.jpg",
+      "tipo": "assets",
+      "nota": ""
+    },
+    {
+      "arquivo": "estudio/rascunhos/gfz278xon/assets/bb157e8bf0760fff7dd97bd1dc2a0585.jpg",
+      "tipo": "assets",
+      "nota": ""
+    }
+  ],
+  "criadoEm": "2026-10-21T16:11:48.062Z",
+  "status": "novo",
+  "anexos": [
+    {
+      "nome": "7df5bcbd7d8252d938c2085ee35f6f84.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 105508
+    },
+    {
+      "nome": "602cd54386c3c02acb631d5595624991.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 145872
+    },
+    {
+      "nome": "1d89554e1ffa07410614f10720d5b2fd.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 180936
+    },
+    {
+      "nome": "105abc658594072653a71cb04b90f335.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 96484
+    },
+    {
+      "nome": "06c99a767f840e91819bdbce3b07b8a0.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 15180
+    },
+    {
+      "nome": "cd5bef37c07c68c93b88d0cd6bb5f511.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 24862
+    },
+    {
+      "nome": "9ebaa181216d81e4416354e54db48a4e.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 63677
+    },
+    {
+      "nome": "bb157e8bf0760fff7dd97bd1dc2a0585.jpg",
+      "tipo": "assets",
+      "nota": "",
+      "tamanho": 14527
+    }
+  ]
+}

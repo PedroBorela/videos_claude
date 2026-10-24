@@ -1,0 +1,116 @@
+{
+  "_doc": "Fonte única da sfx_lib. Cada pack = um reel em ref/<id>/reel_audio.wav. cut = [início, fim] em segundos no reel. cat: ui | whoosh | impact | riser | glitch | texture | foley | sting. 'uso' = onde usar. Rodar: python -I sfx_lib/split_all.py",
+  "packs": [
+    {
+      "id": "Ddt_04FMAb8", "creator": "@ediitsan", "title": "SFX pack part 39",
+      "url": "https://www.instagram.com/reel/Ddt_04FMAb8/",
+      "note": "Originais em alta por DM com a palavra پارت ۳۹. Pedro liberou estes 7 para a própria marca (2026-10-14).",
+      "sounds": [
+        {"name": "cyber_shift", "label": "Cyber shift", "cat": "glitch", "cut": [0.000, 1.385], "uso": "Troca de cena tech/HUD, entrada de interface, corte para tela de código."},
+        {"name": "basscrack", "label": "Basscrack", "cat": "impact", "cut": [1.400, 2.190], "uso": "Corte seco no beat, texto pesado batendo na tela, divisão de tela."},
+        {"name": "cinestrike", "label": "CineStrike", "cat": "impact", "cut": [2.190, 3.575], "uso": "Hook dos 2 primeiros segundos, revelação de título ou logo (impacto cai em 0,5 s)."},
+        {"name": "ripple_textures", "label": "Ripple textures", "cat": "texture", "cut": [3.575, 4.465], "uso": "Transição suave/ondulada entre cenas, morph, entrada de bloco grande."},
+        {"name": "distortion_glitch", "label": "Distortion Glitch", "cat": "glitch", "cut": [4.465, 5.940], "uso": "Whip pan agressivo, tela 'quebrando', erro. Muito alto: passa-alta 300 Hz e -6 dB."},
+        {"name": "ripple_textures_2", "label": "Ripple textures2", "cat": "texture", "cut": [5.940, 7.105], "uso": "Fecho/colapso de elementos, saída de cena, encerramento antes do CTA."},
+        {"name": "alienated_warps", "label": "Alienated warps", "cat": "whoosh", "cut": [7.105, 8.715], "uso": "Distorção/warp de tela, entrada de cena surreal, zoom-through (impacto em 0,46 s)."}
+      ]
+    },
+    {
+      "id": "DXuKAU3Ddty", "creator": "@usmandesignsz", "title": "Viral trending sound effects",
+      "url": "https://www.instagram.com/reel/DXuKAU3Ddty/",
+      "note": "Reel não mostra nomes; nomes dados pela análise espectral. Criador diz 'royalty-free', pack completo por DM (comentar SFX).",
+      "sounds": [
+        {"name": "riser_whistle_sweep", "label": "Riser (assobio subindo)", "cat": "riser", "cut": [0.025, 2.425], "uso": "Build de tensão de ~2 s antes de uma revelação; termine o riser exatamente no corte."},
+        {"name": "sub_drop", "label": "Sub drop", "cat": "impact", "cut": [2.745, 3.875], "uso": "Grave puro depois de um silêncio: drop, entrada de logo, reforço de kick no corte principal."},
+        {"name": "cinematic_boom", "label": "Cinematic boom", "cat": "impact", "cut": [4.275, 6.080], "uso": "Abertura, troca de ato, número grande na tela (impacto em 0,23 s)."},
+        {"name": "stutter_riser", "hit": "peak", "label": "Stutter riser", "cat": "riser", "cut": [6.525, 8.810], "uso": "Pulsos que aceleram: contagem regressiva, lista sendo montada, build antes do drop."},
+        {"name": "impact_ring", "label": "Impact + ring", "cat": "impact", "cut": [9.400, 11.645], "uso": "Momento chocante/estatística surpreendente: hit com zumbido agudo de 1,8 kHz que sustenta."},
+        {"name": "ui_triple_beep", "label": "Triple beep", "cat": "ui", "cut": [12.000, 12.320], "uso": "Alerta, notificação, contador, três itens aparecendo em sequência."},
+        {"name": "reverse_suck_hit", "hit": "peak", "label": "Reverse suck + hit", "cat": "whoosh", "cut": [12.590, 14.445], "uso": "Swell reverso até o hit: zoom-in num texto, entrada de título grande."},
+        {"name": "impact_stutter_tail", "label": "Impact com cauda tremida", "cat": "impact", "cut": [14.725, 16.990], "uso": "Freeze frame, glitch-hit, punch-in com tremor."},
+        {"name": "snap_click", "label": "Snap click", "cat": "ui", "cut": [17.190, 17.400], "uso": "Pop de elemento pequeno, corte rápido, ícone surgindo."},
+        {"name": "static_power_off", "label": "Estática + desligar", "cat": "glitch", "cut": [17.620, 19.365], "uso": "Desligar TV/CRT, ir para tela preta, fim de seção."}
+      ]
+    },
+    {
+      "id": "DcMOQJpgxak", "creator": "@zenixmotion.co", "title": "Trending SFX for creators",
+      "url": "https://www.instagram.com/reel/DcMOQJpgxak/",
+      "note": "Criador diz 'royalty-free', pack por DM (comentar SFX).",
+      "sounds": [
+        {"name": "button_1", "label": "Button 1", "cat": "ui", "cut": [0.890, 1.085], "uso": "Toque em botão/tela, seleção de item, cursor clicando."},
+        {"name": "button_2", "label": "Button 2", "cat": "ui", "cut": [2.585, 2.805], "uso": "Toque em botão (mais brilhante que o 1), toggle."},
+        {"name": "button_3", "label": "Button 3", "cat": "ui", "cut": [4.090, 4.285], "uso": "Toque em botão (mais macio/médio), confirmação leve."},
+        {"name": "combo", "label": "Combo", "cat": "impact", "cut": [5.355, 6.460], "uso": "Clique + grave: ênfase em número, estatística ou palavra-chave."},
+        {"name": "sparkle", "label": "Sparkle", "cat": "texture", "cut": [6.725, 7.940], "uso": "Brilho: aparição de estrela/ícone, 'novo', destaque mágico."},
+        {"name": "deep_whoosh", "hit": "peak", "label": "Deep Whoosh", "cat": "whoosh", "cut": [8.565, 9.420], "uso": "Whoosh grave: slide de painel grande, transição pesada, câmera passando."},
+        {"name": "typing_short", "label": "Typing", "cat": "foley", "cut": [10.290, 10.400], "uso": "Rajada curta de teclado: uma palavra sendo digitada (repita para frases)."}
+      ]
+    },
+    {
+      "id": "DcwZp1xM7Gi", "creator": "@piero.cesti", "title": "Premium SFX Part 1",
+      "url": "https://www.instagram.com/reel/DcwZp1xM7Gi/",
+      "note": "Sem informação de licença no post.",
+      "sounds": [
+        {"name": "switch", "label": "Switch", "cat": "ui", "cut": [0.585, 1.375], "uso": "Interruptor: ligar/desligar modo, dark/light, antes/depois."},
+        {"name": "zap", "label": "Zap", "cat": "glitch", "cut": [1.580, 1.960], "uso": "Choque elétrico curto (2 pulsos): flash, energia, faísca num ícone."},
+        {"name": "data_loading", "label": "Data Loading", "cat": "ui", "cut": [2.195, 3.635], "uso": "Barra de progresso, terminal rodando, dados carregando (pulsos a ~12 Hz)."},
+        {"name": "reverb_hit", "label": "Reverb Hit", "cat": "impact", "cut": [3.740, 5.080], "uso": "Revelação dramática com cauda longa: título, resultado final."},
+        {"name": "glitch_transition", "label": "Glitch Transition", "cat": "glitch", "cut": [5.080, 6.890], "uso": "Transição glitch entre cenas, troca de tela com RGB split."},
+        {"name": "gears", "label": "Gears", "cat": "foley", "cut": [6.940, 8.635], "uso": "Engrenagens/mecanismo: 'como funciona', processo, peças se encaixando."},
+        {"name": "open_ui", "label": "Open UI", "cat": "ui", "cut": [8.845, 9.410], "uso": "Janela/modal/painel abrindo, menu expandindo."},
+        {"name": "success_ui", "label": "Success UI", "cat": "ui", "cut": [9.830, 10.755], "uso": "Check verde, tarefa concluída, teste passou, deploy ok."},
+        {"name": "negative_glitch_1", "label": "Negative Glitch 1", "cat": "glitch", "cut": [10.890, 11.620], "uso": "Erro/negação: X vermelho, 'não faça isso', bug."},
+        {"name": "negative_glitch_2", "label": "Negative Glitch 2", "cat": "glitch", "cut": [11.750, 12.435], "uso": "Erro/negação (variação), mito sendo derrubado."},
+        {"name": "negative_glitch_3", "label": "Negative Glitch 3", "cat": "glitch", "cut": [12.540, 13.670], "uso": "Erro/negação (variação mais longa), tela travando."},
+        {"name": "macbook_keyboard", "label": "Macbook Keyboard", "cat": "foley", "cut": [13.670, 16.660], "uso": "Digitação real de notebook: cena de código, prompt sendo digitado no Claude Code."}
+      ]
+    },
+    {
+      "id": "DeUkYUbgTB3", "creator": "@byeyadsheta", "title": "50+ SFX premium",
+      "url": "https://www.instagram.com/reel/DeUkYUbgTB3/",
+      "note": "Pack por DM (comentar SFX). Sem informação de licença no post.",
+      "sounds": [
+        {"name": "crack_flash", "label": "Crack Flash", "cat": "impact", "cut": [0.470, 0.975], "uso": "Estalo + flash branco: corte em foto, flash de câmera, aparição súbita."},
+        {"name": "digital_click", "label": "Digital Click", "cat": "ui", "cut": [2.060, 2.540], "uso": "Clique digital agudo: cursor, seleção, highlight de palavra."},
+        {"name": "pro_golf_hit", "label": "Pro Golf Hits", "cat": "impact", "cut": [3.850, 4.860], "uso": "Tacada seca com brilho: número/preço aparecendo, 'acerto'."},
+        {"name": "scitech", "label": "SciTech", "cat": "ui", "cut": [5.580, 5.995], "uso": "HUD sci-fi, scanner, dado técnico aparecendo."},
+        {"name": "synth_sparkle", "label": "Synth Sparkle", "cat": "texture", "cut": [7.040, 7.710], "uso": "Brilho sintetizado: destaque mágico, partícula, 'feito por IA'."},
+        {"name": "lighter_ignite", "hit": "peak", "label": "lighter + ignite", "cat": "foley", "cut": [8.780, 10.900], "uso": "Isqueiro acendendo: 'acender a ideia', fogo, começo de algo."},
+        {"name": "riser_click", "hit": "peak", "label": "riser click", "cat": "riser", "cut": [11.445, 12.535], "uso": "Riser curto que termina em clique: antes de mostrar print/resultado."},
+        {"name": "camera_click_ring", "label": "camera click and ring", "cat": "foley", "cut": [13.560, 15.160], "uso": "Captura de tela/foto com ring tonal: screenshot, 'salve isso'."},
+        {"name": "gleam", "label": "Gleam", "cat": "texture", "cut": [16.100, 17.685], "uso": "Shine sweep passando por logo ou texto, reflexo em vidro."},
+        {"name": "conjure_charge", "hit": "peak", "label": "Conjure Charge", "cat": "riser", "cut": [18.095, 20.045], "uso": "Carga mágica antes de um reveal, poder acumulando."},
+        {"name": "modern_shutter", "label": "Modern Shutter", "cat": "foley", "cut": [21.095, 21.900], "uso": "Obturador moderno: troca de foto, carrossel de imagens, snapshot."},
+        {"name": "logo_sting", "label": "Logo sting (outro do reel)", "cat": "sting", "cut": [21.900, 25.110], "uso": "Assinatura de 3 s para logo/encerramento (é a vinheta do criador: usar só como referência)."}
+      ]
+    },
+    {
+      "id": "Dbsd60Ai7wm", "creator": "@abdallah_ramadan88", "title": "50+ UI SFX",
+      "url": "https://www.instagram.com/reel/Dbsd60Ai7wm/",
+      "note": "Post diz 'free' por DM (comentar SFX).",
+      "sounds": [
+        {"name": "chime", "label": "Chime", "cat": "ui", "cut": [0.020, 0.655], "uso": "Sino brilhante: ideia/insight, dica, aparição suave de card."},
+        {"name": "click", "label": "Click", "cat": "ui", "cut": [1.450, 2.300], "uso": "Clique com corpo: botão principal, play, seleção."},
+        {"name": "confirm", "label": "Confirm", "cat": "ui", "cut": [2.745, 4.185], "uso": "Confirmação tonal: aprovado, pagamento ok, formulário enviado."},
+        {"name": "crispy_click", "label": "Crispy click", "cat": "ui", "cut": [4.330, 4.590], "uso": "Clique crocante curtíssimo: checkbox, tecla, tick de lista."},
+        {"name": "glass", "label": "Glass", "cat": "ui", "cut": [5.350, 6.935], "uso": "Vidro: card glassmorphism aparecendo, tilt de vidro, 'glass type'."},
+        {"name": "notification", "label": "Notification", "cat": "ui", "cut": [7.280, 9.140], "uso": "Push/mensagem chegando, DM, comentário aparecendo."},
+        {"name": "select", "label": "Select", "cat": "ui", "cut": [9.645, 9.965], "uso": "Selecionar opção, troca de aba, hover."},
+        {"name": "ui_pop", "label": "UI Pop", "cat": "ui", "cut": [10.910, 11.045], "uso": "Pop de escala 0→1: emoji, badge, bolha de chat surgindo."}
+      ]
+    },
+    {
+      "id": "Dd_EPp5RzRN", "creator": "@aaun.ceo", "title": "Real Estate Sound Effects part 1",
+      "url": "https://www.instagram.com/reel/Dd_EPp5RzRN/",
+      "note": "Pack por DM 'para praticar e editar vídeos de imóveis'.",
+      "sounds": [
+        {"name": "typing_soft", "label": "Typing", "cat": "foley", "cut": [0.710, 1.900], "uso": "Digitação suave e baixa: legenda sendo escrita, busca, chat."},
+        {"name": "ui_animations", "label": "UI Animations", "cat": "ui", "cut": [3.200, 4.910], "uso": "Sequência de 5 micro-sons: cards/ícones entrando em stagger."},
+        {"name": "riser_long", "hit": "peak", "label": "Riser", "cat": "riser", "cut": [5.160, 8.265], "uso": "Riser de 3 s: build antes do drop/reveal principal."},
+        {"name": "finger_snap", "label": "Finger Snap", "cat": "foley", "cut": [9.120, 10.990], "uso": "Estalo de dedo com cauda: troca instantânea de cena, 'num estalo'."},
+        {"name": "ui_riser", "label": "UI Riser", "cat": "riser", "cut": [11.830, 13.920], "uso": "Riser tonal limpo: interface carregando até o reveal, gráfico subindo."},
+        {"name": "woosh", "hit": "peak", "label": "Woosh", "cat": "whoosh", "cut": [14.740, 15.870], "uso": "Woosh grave e curto: whip pan, slide de foto, transição rápida."}
+      ]
+    }
+  ]
+}

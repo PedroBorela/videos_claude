@@ -1,0 +1,21 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>ENGENHARIA REVERSA 01</title>
+<style>
+  @font-face { font-family: 'VT323'; src: url(/fonts/VT323.woff2) format('woff2'); font-display: block; }
+  html, body { margin: 0; background: #000; overflow: hidden; }
+  #c { display: block; width: auto; height: 100vh; }
+  .p5Canvas, main canvas:not(#c) { display: none !important; }
+</style>
+<script>const PROJECT = { duration: 120, bpm: 100, offset: 0 };</script>
+<script src="/node_modules/p5/lib/p5.min.js"></script>
+<script src="/node_modules/p5.brush/dist/p5.brush.js"></script>
+</head><body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<!-- the painted room: claude_animation_base engine (MIT) + our narrator Bit -->
+<script src="/src/kit/core.js"></script>
+<script src="/src/kit/emotes.js"></script>
+<script src="/src/bit.js"></script>
+<script src="/src/room.js"></script>
+<!-- the terminal, the CRT and the timeline -->
+<script type="module" src="/src/main.js"></script>
+</body></html>

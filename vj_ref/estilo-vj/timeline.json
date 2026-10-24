@@ -1,0 +1,185 @@
+{
+  "$comment": "Timeline do estilo 'VJ glitch couple'. Frames em índice 0-based no fps de saída. Cada look = 1 batida. Cores em hex sRGB. Todo random usa seed + índice do frame (determinístico).",
+  "meta": {
+    "name": "vj-glitch-couple",
+    "source": { "width": 720, "height": 1280, "fps": "24000/1001", "frames": 161, "duration_s": 6.715 },
+    "output": { "width": 720, "height": 1280, "fps": "24000/1001", "codec": "libx264", "crf": 16, "pix_fmt": "yuv420p" },
+    "internalRender": { "width": 360, "height": 640, "upscale": "nearest+0.6px blur", "$why": "o original é visivelmente renderizado em baixa resolução e ampliado (pixels ~2-6 px)" },
+    "seed": 7,
+    "cutMode": "fixed",
+    "$cutMode": "'fixed' usa os frames abaixo; 'beats' recalcula os cortes a partir das batidas do áudio (tools/beats.py) mantendo a ordem dos looks",
+    "beatGrid": { "framesPerLook": [11, 10, 11, 11, 11, 11, 10, 11, 11, 11, 11, 10, 11, 11, 10], "approxBpm": 134 }
+  },
+
+  "post": {
+    "$order": "aplicado nesta ordem sobre TODOS os looks, depois do composite",
+    "saturation": 1.2,
+    "bloom": { "threshold": 0.72, "strength": 0.65, "radius": 0.5 },
+    "chromaticAberration": { "px": 1.5, "direction": "horizontal" },
+    "crtApertureGrille": { "pitchPx": 3, "strength": 0.28, "$desc": "listras verticais R|G|B de 1px cada, multiplicativas" },
+    "scanlines": { "periodPx": 2, "strength": 0.08 },
+    "filmNoise": { "amount": 0.04, "reseed": "everyFrame" },
+    "vignette": { "strength": 0.25 },
+    "cut": "hard — nenhuma transição entre looks"
+  },
+
+  "subjects": {
+    "$desc": "Casais se beijando em pé, recortados com alpha. Cada look usa uma pose. Coloque PNGs RGBA em assets/subjects/. Sem arquivo => tools/fallback_silhouettes gera silhueta vetorial genérica da pose.",
+    "placement": { "anchor": "bottom-center", "heightPct": 78, "bottomMarginPct": 8 },
+    "poses": {
+      "A": "abraço frontal; ela de blusa branca e saia preta, ele de preto",
+      "B": "ela na ponta dos pés, uma perna levantada para trás, beijo",
+      "C": "frente a frente, corpos retos, de perfil",
+      "D": "ele inclinado sobre ela (beijo 'dip'), diagonal",
+      "E": "abraço apertado, cabeças juntas",
+      "F": "ele levantando ela levemente, braços em volta do pescoço",
+      "G": "ela inclinada para trás, ele por cima",
+      "H": "beijo em pé, uniforme escolar (saia, meias longas, sobretudo)",
+      "I": "abraço de dança, um passo à frente",
+      "J": "abraço lateral, mãos no rosto",
+      "K": "abraço com cabelo longo dela caindo, perfil"
+    }
+  },
+
+  "looks": [
+    {
+      "id": "L01", "name": "red-glitter", "frames": [0, 10], "pose": "A",
+      "background": { "type": "solid", "color": "#F0102E", "radialGlow": { "center": "subject", "color": "#FF5A5A", "strength": 0.25 } },
+      "subject": { "treatment": "posterize", "levels": 2, "palette": ["#101010", "#F0F0F0"],
+        "glitterFill": { "region": "darkPixels", "dotColor": "#FFFFFF", "density": 0.35, "dotPx": 1, "reseed": "everyFrame" },
+        "outerGlow": { "color": "#FFFFFF", "px": 6, "opacity": 0.6 } },
+      "animation": "sujeito estático; só o glitter cintila"
+    },
+    {
+      "id": "L02", "name": "testcard-static", "frames": [11, 20], "pose": "A",
+      "background": { "type": "tvStatic", "base": "#505050", "range": ["#303030", "#F0F0F0"], "grainPx": 2 },
+      "overlay": { "type": "testCardCircle", "diameterPct": 125, "centerY": 0.5,
+        "rows": [
+          { "y": [0.08, 0.20], "kind": "blocks", "colors": ["#F0F0F0", "#202020"], "cols": 6 },
+          { "y": [0.20, 0.33], "kind": "greyBlocks", "colors": ["#B0B0B0", "#F0F0F0", "#202020"] },
+          { "y": [0.33, 0.47], "kind": "colorBars", "colors": ["#18E018", "#2030F0", "#101010", "#F04020", "#E0F020", "#F020E0"] },
+          { "y": [0.47, 0.52], "kind": "tickRuler", "colors": ["#F0F0F0", "#202020"] },
+          { "y": [0.52, 0.80], "kind": "gratings", "colors": ["#F0F0F0", "#101010"], "frequenciesPx": [2, 3, 4, 6, 8] },
+          { "y": [0.80, 0.92], "kind": "colorBand", "colors": ["#20D020", "#F0E020", "#20C0F0"] }
+        ] },
+      "subject": { "treatment": "grayscalePosterize", "levels": 4, "blend": "multiply", "opacity": 0.9, "rgbSplitPx": 3, "pixelatePx": 6 },
+      "animation": "círculo trepida 1px/frame; estática re-sorteada a cada frame"
+    },
+    {
+      "id": "L03", "name": "cyan-lightning", "frames": [21, 31], "pose": "B",
+      "background": { "type": "solid", "color": "#2EC0F0" },
+      "overlay": { "type": "lightning", "bolts": 5, "color": "#FFFFFF", "corePx": 3, "glowPx": 14, "glowColor": "#B8F0FF", "method": "ridged fbm ao longo de caminhos aleatórios", "reseedEveryFrames": 2 },
+      "subject": { "treatment": "silhouetteWithDetail", "fill": "#101828", "detailLevels": 3, "detailColors": ["#101828", "#303A58", "#8890A8"], "pixelatePx": 4 },
+      "animation": "raios piscam e mudam de forma a cada 2 frames"
+    },
+    {
+      "id": "L04", "name": "marble-rgb-ghosts", "frames": [32, 42], "pose": "C",
+      "background": { "type": "marble", "method": "domain-warped fbm (2 níveis de warp)", "palette": ["#301050", "#2040F0", "#F01050", "#20C040", "#B010F0"], "flowSpeed": 0.6 },
+      "subject": { "treatment": "ghostCopies",
+        "copies": [
+          { "dx": -0.17, "dy": 0, "fill": "#E020F0", "opacity": 0.95 },
+          { "dx": 0.0, "dy": 0, "fill": "#F01050", "opacity": 1.0 },
+          { "dx": 0.05, "dy": 0, "outline": "#30E040", "outlinePx": 3 }
+        ] },
+      "overlay": { "type": "glitchBlocks", "count": [6, 10], "heightPx": [6, 22], "shiftPx": [-60, 60], "colors": ["#20F0C0", "#30E040", "#F0F0F0"], "reseed": "everyFrame" },
+      "animation": "fluxo do mármore + blocos de glitch por frame"
+    },
+    {
+      "id": "L05", "name": "rgb-noise-longshadow", "frames": [43, 53], "pose": "D",
+      "background": { "type": "rgbNoise", "mean": "#B07090", "jitter": 0.35, "accentSpeckles": { "color": "#40E080", "density": 0.08 }, "reseed": "everyFrame" },
+      "subject": { "treatment": "silhouette", "fill": "#101010",
+        "longShadow": { "angleDeg": 60, "lengthPct": 70, "color": "#101010", "softEnd": true } },
+      "animation": "só o ruído muda"
+    },
+    {
+      "id": "L06", "name": "static-thermal-gray", "frames": [54, 64], "pose": "E",
+      "background": { "type": "tvStatic", "base": "#505050", "range": ["#303030", "#E0E0E0"], "grainPx": 2 },
+      "subject": { "treatment": "grayscalePosterize", "levels": 5, "blurPx": 6, "verticalSmearPx": 10, "pixelatePx": 8, "highlightBoost": 1.4 },
+      "animation": "sujeito com leve deslocamento vertical de 2px a cada 3 frames"
+    },
+    {
+      "id": "L07", "name": "blue-desktop-stairs", "frames": [65, 74], "pose": "F",
+      "background": { "type": "solid", "color": "#1010F0" },
+      "overlay": { "type": "retroWindowStairs", "region": { "yFrom": 0.68, "yTo": 1.0 },
+        "steps": 9, "direction": "diagonal sobe para a direita", "window": { "body": "#D0D0B0", "titleBar": "#1830C0", "border": "#303030", "minWidthPx": 90, "maxWidthPx": 220 } },
+      "subject": { "treatment": "dither", "matrix": "bayer4", "palette": ["#101010", "#F02020", "#F0F0F0"],
+        "dataDrips": { "color": ["#F02020", "#FFFFFF"], "count": 24, "lengthPx": [10, 60], "direction": "up" } },
+      "animation": "drips crescem para cima ~6px/frame"
+    },
+    {
+      "id": "L08", "name": "neon-bubbles", "frames": [75, 85], "pose": "G",
+      "background": { "type": "solid", "color": "#101030" },
+      "overlay": { "type": "bokehBubbles", "count": 55, "radiusPx": [5, 42], "fill": "#3030F0", "rim": "#C020F0", "rimGlowPx": 6, "driftPxPerFrame": [0, -4], "pulse": 0.08 },
+      "subject": { "treatment": "halftoneGlow", "dotColor": "#4050FF", "highlight": "#E0E8FF", "cellPx": 3, "glowPx": 8 },
+      "animation": "bolhas sobem e pulsam (o único look com muito movimento contínuo junto com L13)"
+    },
+    {
+      "id": "L09", "name": "shatter-matrix", "frames": [86, 96], "pose": "A",
+      "background": { "type": "solid", "color": "#0A0A0A" },
+      "layers": [
+        { "type": "matrixRain", "color": "#20D040", "glyphPx": 18, "columns": [0.05, 0.12, 0.70, 0.80, 0.90], "speedGlyphsPerFrame": 1, "headColor": "#C0FFC0" },
+        { "type": "blob", "color": "#F01818", "center": [0.5, 0.36], "radiusPct": 38, "irregularity": 0.25 },
+        { "type": "subject" },
+        { "type": "shatteredGlass", "origin": [0.5, 0.35], "cells": 14, "lineColor": "#FFFFFF", "linePx": 3, "glowPx": 6 }
+      ],
+      "subject": { "treatment": "posterize", "levels": 2, "palette": ["#0A0A0A", "#F0F0F0"] },
+      "animation": "matrix cai; rachaduras estáticas"
+    },
+    {
+      "id": "L10", "name": "synthwave-oval-plasma", "frames": [97, 107], "pose": "B",
+      "background": { "type": "neonGrid", "base": "#5010F0", "line": "#F020C0", "cellPx": 64, "linePx": 3, "cornerTiles": "#20C0E0" },
+      "overlay": { "type": "ovalMask", "widthPct": 78, "heightPct": 88, "fill": { "type": "plasma", "palette": ["#F03020", "#F05030", "#F0A040", "#F0D060"], "speed": 0.8 }, "edge": "#F020C0" },
+      "subject": { "treatment": "duotone", "shadow": "#3010F0", "highlight": "#A070FF", "accent": { "color": "#40E0F0", "on": "figura da esquerda (torso)" } },
+      "animation": "plasma flui"
+    },
+    {
+      "id": "L11", "name": "warm-noise-clean", "frames": [108, 118], "pose": "H",
+      "background": { "type": "rgbNoise", "palette": ["#F07050", "#F09070", "#F0B070", "#F07070", "#F0D090"], "grainPx": 2, "reseed": "everyFrame" },
+      "subject": { "treatment": "original", "desaturate": 0.3, "contrast": 1.15 },
+      "animation": "respiro: o único look 'limpo', sem efeito no sujeito"
+    },
+    {
+      "id": "L12", "name": "op-art-panel", "frames": [119, 128], "pose": "I",
+      "background": { "type": "solid", "color": "#0A0A0A", "vignette": 0.6 },
+      "overlay": { "type": "opArtRings", "panel": { "xPct": [8, 92], "yPct": [12, 86] }, "ringCenter": [-0.1, 0.5], "stripePx": 14, "colors": ["#F0F0F0", "#101010"], "warp": 0.04, "dotScreen": 2 },
+      "subject": { "treatment": "silhouetteWithDetail", "fill": "#2A2A2A", "detailColors": ["#1A1A1A", "#3A3A3A", "#707070"] },
+      "animation": "anéis giram 2°/frame em volta do centro"
+    },
+    {
+      "id": "L13", "name": "rainbow-speed-streaks", "frames": [129, 139], "pose": "J",
+      "background": { "type": "speedStreaks", "orientation": "horizontal", "palette": ["#10F0F0", "#5010F0", "#F020E0", "#F0F040", "#30F060", "#3030F0"], "bandHeightPx": [4, 40], "scrollPxPerFrame": 40, "strobe": true },
+      "overlay": { "type": "particles", "count": 30, "color": "#60F0FF", "radiusPx": [3, 8] },
+      "subject": { "treatment": "silhouetteWithDetail", "fill": "#2010C0", "edgeHighlight": { "color": "#40F040", "px": 3 } },
+      "animation": "faixas mudam a cada frame (strobo) + zoom pulsante 1.00↔1.03"
+    },
+    {
+      "id": "L14", "name": "orange-diagonal-rain", "frames": [140, 150], "pose": "K",
+      "background": { "type": "diagonalStreaks", "angleDeg": 60, "palette": ["#F07030", "#F09050", "#F0B070", "#F06060"], "lengthPx": [20, 120], "speedPxPerFrame": 18 },
+      "subject": { "treatment": "silhouette", "fill": "#3A1A14", "glitterFill": { "region": "all", "dotColor": "#FFFFFF", "density": 0.2, "dotPx": 1, "reseed": "everyFrame" } },
+      "animation": "chuva desce em diagonal"
+    },
+    {
+      "id": "L15", "name": "palette-cycle-oval", "frames": [151, 160], "pose": "C",
+      "background": { "type": "neonGrid", "cellPx": 50, "linePx": 3, "colorsFromPalette": true },
+      "overlay": { "type": "ovalMask", "widthPct": 76, "heightPct": 90,
+        "fill": { "type": "snow", "base": "#101010", "dot": "#F0F0F0", "density": 0.25, "band": { "y": 0.42, "heightPct": 12, "color": "#FFFFFF", "blurPx": 12 } } },
+      "subject": { "treatment": "flatPosterize", "levels": 3 },
+      "paletteCycle": { "framesPerStep": 2, "palettes": [
+        { "body": "#F020E0", "legs": "#F08030", "grid": "#C030F0", "gridLine": "#F0B030" },
+        { "body": "#F02010", "legs": "#80F020", "grid": "#F02010", "gridLine": "#F0E020" },
+        { "body": "#C0F020", "legs": "#20E0F0", "grid": "#C0F020", "gridLine": "#20E0F0" },
+        { "body": "#40E0D0", "legs": "#F030C0", "grid": "#40E0D0", "gridLine": "#F030C0" },
+        { "body": "#3040F0", "legs": "#F02010", "grid": "#3040F0", "gridLine": "#F020C0" }
+      ] },
+      "animation": "troca de paleta a cada 2 frames = final em strobo, sem frame de respiro no fim"
+    }
+  ],
+
+  "audio": {
+    "$desc": "faixa original é uma edição abafada (low-pass forte, nada acima de ~1.5 kHz), grave dominante 808/sub, sensação 'underwater/slowed'",
+    "input": "assets/audio/track.(mp3|wav) — fornecido pelo usuário",
+    "processing": "ffmpeg -af \"lowpass=f=1300,lowpass=f=1300,bass=g=6:f=80,aecho=0.8:0.6:60:0.25,loudnorm=I=-14\"",
+    "trim": { "start_s": "auto: primeiro downbeat detectado", "duration_s": 6.715 },
+    "fallback": "tools/make_audio.py: sub 808 sustentado (notas F1/C2), kick a cada look, pad abafado; tudo passado no mesmo low-pass"
+  }
+}

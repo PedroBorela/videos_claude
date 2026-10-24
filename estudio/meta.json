@@ -1,0 +1,1734 @@
+{
+  "$comment": "Catálogo curado do Estúdio. O scan.mjs lê as pastas e completa datas, arquivos, deps e skills; aqui fica o que o disco não sabe (título, tipo, status, o que cada peça usa). O painel grava status/agendado/publicado/link/notas de volta neste arquivo.",
+  "pecas": {
+    "aniversario": {
+      "titulo": "Parabéns, Pedro Borela",
+      "tipo": "video",
+      "marca": "Pessoal",
+      "status": "publicado",
+      "formato": "vídeo",
+      "principal": "aniversario/parabens_pedro_borela.mp4",
+      "descricao": "Vídeo de aniversário feito em código (puppeteer + trilha sintetizada).",
+      "usa": {
+        "libs": [
+          "puppeteer-core",
+          "ffmpeg-static"
+        ],
+        "efeitos": [
+          "trilha-numpy"
+        ]
+      },
+      "ambiente": "pessoal",
+      "publicado": "2026-10-19"
+    },
+    "showreel": {
+      "titulo": "Showreel",
+      "tipo": "reel",
+      "marca": "@borelacoding",
+      "status": "pronto",
+      "formato": "9:16",
+      "principal": "showreel/out/showreel.mp4",
+      "capa": "showreel/out/contact.png",
+      "descricao": "Primeiro showreel do estúdio: cortes no beat medido, trilha sintetizada.",
+      "usa": {
+        "libs": [
+          "puppeteer-core",
+          "ffmpeg-static"
+        ],
+        "efeitos": [
+          "trilha-numpy",
+          "folha-contato"
+        ]
+      },
+      "ambiente": "pedroborela"
+    },
+    "ak_proposta": {
+      "titulo": "Sistema AK — proposta",
+      "tipo": "proposta",
+      "marca": "AK (cliente)",
+      "status": "publicado",
+      "formato": "9:16 · 1:1 · 16:9",
+      "principal": "ak_proposta/out/ak_proposta_9x16.mp4",
+      "capa": "ak_proposta/overview_telas.jpg",
+      "descricao": "Vídeo de proposta do sistema AK em três formatos. O design system Pedro Borela (multi-marca) mora em assets/prototipo/_ds.",
+      "usa": {
+        "libs": [
+          "puppeteer-core",
+          "ffmpeg-static"
+        ],
+        "efeitos": [
+          "trilha-numpy"
+        ]
+      },
+      "ambiente": "ak",
+      "publicado": "2026-10-19"
+    },
+    "natureza_flores": {
+      "titulo": "Muito Além das Flores",
+      "tipo": "reel",
+      "marca": "Natureza em Flores",
+      "serie": "Teste A/B/C — variante C (amplitude/descoberta)",
+      "status": "publicado",
+      "formato": "9:16",
+      "principal": "natureza_flores/out/natureza_em_flores.mp4",
+      "capa": "natureza_flores/out/contact.png",
+      "descricao": "Reel da floricultura em Manhuaçu: símbolos da marca, fotos de produto e ilustrações do Canva. prep.py recorta os assets.",
+      "usa": {
+        "libs": [
+          "puppeteer-core",
+          "ffmpeg-static",
+          "numpy",
+          "Pillow"
+        ],
+        "efeitos": [
+          "trilha-numpy",
+          "folha-contato"
+        ]
+      },
+      "ambiente": "naturezaflores",
+      "publicado": "2026-10-19"
+    },
+    "edicao_3051": {
+      "titulo": "Natureza em Flores — história",
+      "tipo": "reel",
+      "marca": "Natureza em Flores",
+      "status": "publicado",
+      "formato": "9:16",
+      "principal": "edicao_3051/out/natureza_historia.mp4",
+      "capa": "edicao_3051/out/contact.png",
+      "descricao": "Edição sobre um vídeo gravado (src.mp4) com trilha e grafismos por cima. Tem cópia leve para WhatsApp.",
+      "usa": {
+        "libs": [
+          "puppeteer-core",
+          "ffmpeg-static"
+        ],
+        "efeitos": [
+          "trilha-numpy",
+          "folha-contato"
+        ]
+      },
+      "ambiente": "naturezaflores",
+      "publicado": "2026-10-19"
+    },
+    "borela_promo": {
+      "titulo": "Promo pedroborela.dev",
+      "tipo": "reel",
+      "marca": "@pedroborela.dev",
+      "status": "agendado",
+      "formato": "9:16",
+      "principal": "borela_promo/out/borela_promo.mp4",
+      "capa": "borela_promo/out/hook.png",
+      "descricao": "Promo da marca pessoal: motor thinking-orbs, p5.brush standalone e timeline do anime.js com seek.",
+      "usa": {
+        "libs": [
+          "thinking-orbs",
+          "p5.brush",
+          "p5",
+          "animejs",
+          "opentype.js",
+          "puppeteer-core",
+          "ffmpeg-static"
+        ],
+        "efeitos": [
+          "thinking-orbs",
+          "trilha-numpy"
+        ]
+      },
+      "ambiente": "pedroborela",
+      "notas": "2026-10-19: handle trocado de @borelacoding para @pedroborela.dev no código e re-renderizado. Aprovado pelo Pedro em 2026-10-19. Mudou: card final (24 s); saiu a linha pedroborela.dev, \"agenda aberta\" subiu; digitação 20→28 car/s.",
+      "agendado": "2026-10-23"
+    },
+    "skill_reel": {
+      "titulo": "Ensinei a IA a animar como um motion designer",
+      "tipo": "reel",
+      "marca": "@pedroborela.dev",
+      "serie": "Construí com IA",
+      "status": "agendado",
+      "formato": "9:16",
+      "principal": "skill_reel/out/promo.mp4",
+      "capa": "skill_reel/out/hook.png",
+      "descricao": "Colagem de papel (Oswald/Anton/Russo One, vermelho #E3273B, marcador azul, luz de persiana), boom-bap 90 BPM. Cita os repos de skills greensock/gsap-skills e CloudAI-X/threejs-skills.",
+      "usa": {
+        "skills": [
+          "gsap-core",
+          "gsap-timeline",
+          "motion-design"
+        ],
+        "libs": [
+          "gsap",
+          "puppeteer-core",
+          "ffmpeg-static",
+          "numpy"
+        ],
+        "efeitos": [
+          "colagem-papel",
+          "trilha-numpy"
+        ]
+      },
+      "ambiente": "pedroborela",
+      "notas": "2026-10-19: handle trocado de @borelacoding para @pedroborela.dev no código e re-renderizado. Aprovado pelo Pedro em 2026-10-19. Mudou: selo da marca (42,7 s); fonte 84→68 px, marcador acompanha a largura.",
+      "agendado": "2026-10-26"
+    },
+    "vj_reel": {
+      "titulo": "Reel motivacional VJ / VHS",
+      "tipo": "reel",
+      "marca": "@pedroborela.dev",
+      "status": "pronto",
+      "formato": "9:16",
+      "principal": "vj_reel/out/vj_reel_instagram.mp4",
+      "capa": "vj_reel/out/contact.png",
+      "descricao": "\"Follow me\" no estilo VJ/VHS: 15 looks de shader + pós CRT, silhuetas desenhadas em código. Versão CRF 20 para upload.",
+      "usa": {
+        "skills": [
+          "threejs-fundamentals",
+          "threejs-shaders",
+          "threejs-postprocessing",
+          "motion-design"
+        ],
+        "libs": [
+          "three",
+          "puppeteer-core",
+          "ffmpeg-static"
+        ],
+        "efeitos": [
+          "vj-15-looks",
+          "crt-vhs"
+        ]
+      },
+      "ambiente": "pedroborela",
+      "notas": "2026-10-19: handle trocado de @borelacoding para @pedroborela.dev no código e re-renderizado. Aprovado pelo Pedro em 2026-10-19. Mudou: beats 49–60; linhas de destaque podem ir a 324 px; cópia _instagram refeita."
+    },
+    "gsap_carrossel": {
+      "titulo": "3 animações GSAP que deixam qualquer site caro",
+      "tipo": "carrossel",
+      "marca": "@pedroborela.dev",
+      "status": "agendado",
+      "formato": "8 slides · 1080×1350 · PNG estático + MP4 animado em loop (7,5 s / 15 s)",
+      "principal": "gsap_carrossel/out/anim/slide-1.mp4",
+      "capa": "gsap_carrossel/out/slide-1.png",
+      "descricao": "Carrossel em papel analógico: Jost + JetBrains Mono, vermelho #CC1D11, sprites em pixel, perfil térmico em SVG. Versão animada (anim.html + film.js): cada slide monta o layout e demonstra o efeito ao vivo — linhas subindo da máscara (com câmera lenta), foto abrindo no scroll, botão magnético na mola —, trilha sintetizada a 128 BPM + SFX da sfx_lib; cada MP4 fecha o loop.",
+      "usa": {
+        "skills": [
+          "gsap-core",
+          "gsap-scrolltrigger"
+        ],
+        "libs": [
+          "@lucasmarkes/hairline",
+          "puppeteer-core",
+          "ffmpeg-static"
+        ],
+        "efeitos": [
+          "kit-papel-analogico"
+        ]
+      },
+      "ambiente": "pedroborela",
+      "notas": "2026-10-19: handle trocado de @borelacoding para @pedroborela.dev no código e re-renderizado. Aprovado pelo Pedro em 2026-10-19. Mudou: slide 8. 2026-10-22: nota da edição do slide-1 (\"faça os slides animados\") aplicada — 8 MP4s animados em out/anim/; PNGs estáticos mantidos idênticos.",
+      "animado": {
+        "slides": [
+          "gsap_carrossel/out/anim/slide-1.mp4",
+          "gsap_carrossel/out/anim/slide-2.mp4",
+          "gsap_carrossel/out/anim/slide-3.mp4",
+          "gsap_carrossel/out/anim/slide-4.mp4",
+          "gsap_carrossel/out/anim/slide-5.mp4",
+          "gsap_carrossel/out/anim/slide-6.mp4",
+          "gsap_carrossel/out/anim/slide-7.mp4",
+          "gsap_carrossel/out/anim/slide-8.mp4"
+        ],
+        "completo": "gsap_carrossel/out/anim/carrossel-animado.mp4",
+        "render": "node render.mjs --anim",
+        "ensaio": "anim.html"
+      }
+    },
+    "conceito_api": {
+      "titulo": "O que é uma API (roteiro)",
+      "tipo": "roteiro",
+      "marca": "@borelacoding",
+      "serie": "Conceitos",
+      "status": "produzido",
+      "descricao": "Roteiro da analogia do cardápio. Virou o reel api-cardapio.",
+      "relacionados": [
+        "api-cardapio"
+      ],
+      "ambiente": "pedroborela"
+    },
+    "api-cardapio": {
+      "titulo": "API — o cardápio",
+      "tipo": "reel",
+      "marca": "@pedroborela.dev",
+      "serie": "Conceitos",
+      "status": "pronto",
+      "formato": "9:16 · 40 s",
+      "principal": "api-cardapio/api-cardapio.mp4",
+      "capa": "api-cardapio/poster.jpg",
+      "descricao": "v2 em Isometric Infographic (cidade iso de laptops, racks, restaurante, data center em corte). A v1 Swiss Motion (pasta v1) foi julgada básica, mas as transições dela ficaram como gramática.",
+      "usa": {
+        "skills": [
+          "lemo-opuscar"
+        ],
+        "libs": [
+          "lemo-opuscar",
+          "puppeteer-core",
+          "faster-whisper",
+          "numpy"
+        ],
+        "efeitos": [
+          "iso-engine",
+          "transicoes-v1",
+          "legendas-voz",
+          "trilha-numpy"
+        ],
+        "estilos": [
+          "iso-infographic",
+          "swiss-motion"
+        ]
+      },
+      "relacionados": [
+        "conceito_api"
+      ],
+      "ambiente": "pedroborela",
+      "notas": "2026-10-19: handle trocado de @borelacoding para @pedroborela.dev no código e re-renderizado. Aprovado pelo Pedro em 2026-10-19. Mudou: legenda final (37–40 s); handle em 48 px p/ caber no cartão."
+    },
+    "neue_musik_reel": {
+      "titulo": "O dedo não para no seu post",
+      "tipo": "reel",
+      "marca": "@pedroborela.dev",
+      "serie": "Pra marcas",
+      "status": "pronto",
+      "formato": "9:16 · 36 s",
+      "principal": "neue_musik_reel/out/reel_upload.mp4",
+      "capa": "neue_musik_reel/out/check/still_15.60.jpg",
+      "descricao": "Venda de serviço (palavra MARCA): grid de feed igual vs. um quadrado que se mexe. Swiss/Neue Musik + Clawd + Hairline + glitch/VHS + HUD, electronica 124 BPM com drop no compasso 8.",
+      "usa": {
+        "skills": [
+          "lemo-opuscar"
+        ],
+        "libs": [
+          "claude-animation-base",
+          "p5",
+          "p5.brush",
+          "@lucasmarkes/hairline",
+          "faster-whisper",
+          "puppeteer-core",
+          "ffmpeg-static"
+        ],
+        "efeitos": [
+          "swiss-grid",
+          "clawd-aquarela",
+          "hairline",
+          "crt-vhs",
+          "hud-holograma",
+          "trilha-numpy",
+          "legendas-voz"
+        ],
+        "estilos": [
+          "swiss-motion"
+        ]
+      },
+      "ambiente": "pedroborela",
+      "notas": "2026-10-19: handle trocado de @borelacoding para @pedroborela.dev no código e re-renderizado. Aprovado pelo Pedro em 2026-10-19. Mudou: end card (36,9 s); saiu a linha pedroborela.dev (ficava duplicada)."
+    },
+    "apresentacao_marca": {
+      "titulo": "Apresentação da marca",
+      "tipo": "reel",
+      "marca": "@borelacoding",
+      "status": "publicado",
+      "formato": "9:16 · 46 s",
+      "principal": "apresentacao_marca/out/reel_upload.mp4",
+      "capa": "apresentacao_marca/out/check/hook.jpg",
+      "descricao": "pedroborela.dev + 4 sites em destaque (Natureza em Cura, André Português, FloriEntregas, GSAP Motion Lab) num painel de vidro three.js, capturados ao vivo. 29 testes (npm test).",
+      "usa": {
+        "skills": [
+          "lemo-opuscar",
+          "google-flow-instagram",
+          "threejs-fundamentals",
+          "threejs-materials",
+          "brainstorming",
+          "writing-plans"
+        ],
+        "libs": [
+          "three",
+          "puppeteer-core",
+          "ffmpeg-static",
+          "@fontsource/jetbrains-mono"
+        ],
+        "efeitos": [
+          "glass-blob",
+          "light-sweep",
+          "hud-holograma",
+          "captura-sites"
+        ],
+        "estilos": [
+          "dark-keynote",
+          "hologram-hud"
+        ],
+        "sons": [
+          "cyber_shift",
+          "basscrack",
+          "cinestrike"
+        ]
+      },
+      "ambiente": "pedroborela",
+      "publicado": "2026-10-19"
+    },
+    "jogo-que-te-avalia": {
+      "titulo": "Engenharia Reversa #01 — Block Blast",
+      "tipo": "reel",
+      "marca": "@pedroborela.dev",
+      "serie": "Engenharia Reversa",
+      "status": "pronto",
+      "formato": "9:16 · 58 s",
+      "principal": "jogo-que-te-avalia/engenharia-reversa-01_upload.mp4",
+      "capa": "jogo-que-te-avalia/poster.jpg",
+      "descricao": "Terminal ASCII/CRT âmbar com o narrador Bit pintado em p5.brush. Fonte: investigação do @ayoships (sempre creditado). Pipeline: sh build.sh <take>.",
+      "usa": {
+        "skills": [
+          "lemo-opuscar"
+        ],
+        "libs": [
+          "lemo-opuscar",
+          "claude-animation-base",
+          "p5",
+          "p5.brush",
+          "world-atlas",
+          "topojson-client",
+          "@fontsource/vt323",
+          "faster-whisper"
+        ],
+        "efeitos": [
+          "ascii-terminal",
+          "bit-personagem",
+          "crt-vhs",
+          "legendas-voz"
+        ],
+        "estilos": [
+          "ascii-crt"
+        ]
+      },
+      "ambiente": "pedroborela",
+      "notas": "2026-10-19: handle trocado de @borelacoding para @pedroborela.dev no código e re-renderizado. Aprovado pelo Pedro em 2026-10-19. Mudou: CTA no terminal (64,2 s), corpo 64→56; CREDITS/ROTEIRO; cópia _upload refeita."
+    },
+    "destaques": {
+      "titulo": "Destaques do Instagram",
+      "tipo": "destaque",
+      "marca": "@pedroborela.dev",
+      "status": "publicado",
+      "formato": "5 capas + stories",
+      "principal": "destaques/out/contact.png",
+      "capa": "destaques/out/perfil.png",
+      "descricao": "Comece aqui, Showreel, Conceitos, Bastidores, Pra marcas. Capas com motivos do showreel (#141413 / #F0EEE6 / laranja #D97757, Bahnschrift + Consolas).",
+      "usa": {
+        "libs": [
+          "puppeteer-core",
+          "Pillow"
+        ]
+      },
+      "ambiente": "pedroborela",
+      "publicado": "2026-10-19"
+    },
+    "logo": {
+      "titulo": "Marca Natureza Digital",
+      "tipo": "marca",
+      "marca": "Natureza Digital",
+      "status": "revisao",
+      "formato": "SVG · PNG · PDF",
+      "principal": "logo/out/naturezadigital/marca-final/prancha.png",
+      "capa": "logo/out/naturezadigital/marca-final/floresta_empilhada_dois-tons.png",
+      "descricao": "Rebrand para @naturezadigital.dev: folha com \"e\" e anzol, lettering de folhas \"natureza\" + \"digital\" em JetBrains Mono. Kit final em marca-final/ (node marca.mjs), prompts em ref_dev/PROMPTS.md.",
+      "usa": {
+        "libs": [
+          "fontkit",
+          "pdf-lib",
+          "@fontsource/fraunces",
+          "@fontsource/baloo-2",
+          "@fontsource/outfit",
+          "@fontsource/bricolage-grotesque",
+          "puppeteer-core"
+        ]
+      },
+      "ambiente": "naturezadigital"
+    },
+    "comece_aqui": {
+      "titulo": "Comece aqui (volta do perfil)",
+      "tipo": "roteiro",
+      "marca": "@borelacoding",
+      "status": "aguardando-vo",
+      "formato": "9:16 · ~32 s",
+      "descricao": "Reel fixado no topo + destaque \"Comece aqui\". Falta: VO do Pedro e gravações de tela do pedroborela.dev. CTA \"3D\".",
+      "ambiente": "pedroborela"
+    },
+    "flor_codigo": {
+      "titulo": "Essa flor não existe",
+      "tipo": "roteiro",
+      "marca": "@borelacoding",
+      "status": "roteiro",
+      "formato": "9:16 · ~32 s",
+      "descricao": "Visual LILIUM (editorial brutalista vermelho/preto/off-white, grids, crop boxes, ASCII). Revisar o tom antes de gravar: fala muito de IA.",
+      "ambiente": "pedroborela"
+    },
+    "hero_tecnico": {
+      "titulo": "Como funciona a bolha do meu portfólio",
+      "tipo": "roteiro",
+      "marca": "@borelacoding",
+      "status": "em-espera",
+      "formato": "9:16 · ~60 s",
+      "descricao": "Explicação do GlassBlob.jsx em quatro partes. Julgado longo/técnico demais; fica guardado.",
+      "relacionados": [
+        "comece_aqui"
+      ],
+      "ambiente": "pedroborela"
+    },
+    "claude_animation_base": {
+      "tipo": "kit",
+      "titulo": "Claude Animation Base",
+      "ambiente": "kit"
+    },
+    "sfx_lib": {
+      "tipo": "kit",
+      "titulo": "sfx_lib",
+      "ambiente": "kit"
+    },
+    "vj_ref": {
+      "tipo": "kit",
+      "titulo": "Referência estilo VJ",
+      "ambiente": "kit"
+    },
+    "acervo": {
+      "ambiente": "kit",
+      "titulo": "Acervo de referências",
+      "tipo": "kit"
+    },
+    "engenharia-reversa-02": {
+      "titulo": "Engenharia Reversa #02 — Subway Surfers",
+      "tipo": "reel",
+      "marca": "@pedroborela.dev",
+      "serie": "Engenharia Reversa",
+      "status": "publicado",
+      "formato": "9:16 · 91 s",
+      "principal": "engenharia-reversa-02/engenharia-reversa-02_upload.mp4",
+      "capa": "engenharia-reversa-02/poster.jpg",
+      "descricao": "Dossiê de recriação: como o jogo muda conforme a monetização de cada jogador (regras JSON, 158 informações, 112 variantes, hoverboard 300→1000). Close do Pedro no gancho e no CTA, gameplay e arte enviados pelo Pedro (© SYBO), código reconstituído/ilustrativo em editor escuro com caixa de foco, VHS/CRT em WebGL, trilha 112 BPM sintetizada + SFX da sfx_lib. Pedido: estudio/pedidos/2026-10-19-dossie-de-recriacao-audiovisual-subway-surfers. Pipeline: sh build.sh.",
+      "usa": {
+        "skills": [],
+        "libs": [
+          "puppeteer-core",
+          "ffmpeg-static",
+          "faster-whisper",
+          "numpy",
+          "scipy"
+        ],
+        "efeitos": [
+          "crt-vhs",
+          "legendas-voz",
+          "digital-zoom",
+          "hud-holograma",
+          "ascii-terminal",
+          "transicoes-v1",
+          "swiss-grid",
+          "light-sweep"
+        ],
+        "sons": [
+          "woosh",
+          "cinematic_boom",
+          "typing_soft",
+          "click",
+          "select",
+          "deep_whoosh",
+          "data_loading",
+          "ui_pop",
+          "notification",
+          "impact_ring",
+          "logo_sting",
+          "scitech"
+        ]
+      },
+      "ambiente": "pedroborela",
+      "agendado": "2026-10-21",
+      "publicado": "2026-10-21"
+    },
+    "animacaozinha": {
+      "titulo": "Designer: “só uma animaçãozinha”. O dev, 3 semanas depois",
+      "tipo": "reel",
+      "marca": "@pedroborela.dev",
+      "status": "em revisão",
+      "formato": "9:16 · 20 s",
+      "principal": "animacaozinha/out/animacaozinha.mp4",
+      "capa": "animacaozinha/out/poster.jpg",
+      "descricao": "Showreel-meme de 20 s: artboard tipo Figma com o pedido do designer → a bolinha linear vira estrela cromada 3D → globo wireframe desenhando (câmera seguindo o cometa) → urso DJ cai com câmera seguindo + dolly zoom → fogo riso em cartões com profundidade + FULL/STACK em camadas → cubo de tipografia → tambor de telas (assets + painéis webhook/banco/painel) → nuvem de pontos personagem→urso → composição do moodboard → partículas montam pedroborela.dev; piada final “amei! só muda a cor?” troca verde→rosa. Three.js + bloom + passe final (CA, whip blur, troca de cor, grão). Trilha acid techno 132 BPM sintetizada. Assets do pedido estudio/pedidos/2026-10-19-designer-so-uma-animacaozinha-o-dev-3-semanas-de. node render.mjs.",
+      "usa": {
+        "skills": [],
+        "libs": [
+          "three",
+          "puppeteer-core",
+          "ffmpeg-static"
+        ],
+        "efeitos": [],
+        "sons": []
+      },
+      "ambiente": "pedroborela"
+    },
+    "centralizar_div": {
+      "titulo": "Há 3 anos eu não sabia centralizar uma div.",
+      "tipo": "reel",
+      "marca": "@pedroborela.dev",
+      "status": "em revisão",
+      "formato": "9:16 · 21,8 s",
+      "principal": "centralizar_div/out/centralizar_div.mp4",
+      "capa": "centralizar_div/out/poster.jpg",
+      "descricao": "Trend “Há 3 anos eu não sabia centralizar uma div.” contada como git log (21,8 s; música do vídeo do Pedro estendida no compasso por estender_trilha.py, 141 BPM). Gancho com a div que não centraliza e CSS riscado → commits #1 “centraliza a div”, #2 “agora vai”, #3 “agora foi” (flex centraliza, guias 410/410) → #47 “descobri o grid” (a div se clona em grade bento e reflui em rtl) → #212 “o botão agora tem mola” (botão Enviar numa mola de verdade, clique, esticão, lançamento) → #580 “o site inteiro respira” (céu, cidade, mão com celular, site com blob respirando) → #1024 “tudo no lugar” (tela estoura, pilha bagunçada, ‘tidy up’ com espaçamentos 50) → pedroborela.dev centralizado + $ git push --o-próximo-ano + CTA “Me segue pra ver o commit #1025.”. Colagem em papel, Canvas 2D + motion blur, SFX da sfx_lib. node render.mjs.",
+      "usa": {
+        "skills": [],
+        "libs": [
+          "puppeteer-core",
+          "ffmpeg-static"
+        ],
+        "efeitos": [],
+        "sons": [
+          "basscrack",
+          "button_2",
+          "chime",
+          "cinematic_boom",
+          "click",
+          "confirm",
+          "crispy_click",
+          "cyber_shift",
+          "data_loading",
+          "deep_whoosh",
+          "gears",
+          "glass",
+          "gleam",
+          "glitch_transition",
+          "lighter_ignite",
+          "macbook_keyboard",
+          "negative_glitch_1",
+          "negative_glitch_2",
+          "negative_glitch_3",
+          "open_ui",
+          "pro_golf_hit",
+          "reverse_suck_hit",
+          "ripple_textures_2",
+          "snap_click",
+          "sparkle",
+          "success_ui",
+          "typing_short",
+          "ui_animations",
+          "ui_pop",
+          "woosh",
+          "zap"
+        ]
+      },
+      "ambiente": "pedroborela",
+      "pedido": "estudio/pedidos/2026-10-20-ha-1-ano-eu-nao-sabia-centralizar-uma-div"
+    },
+    "dois-negocios-iguais": {
+      "titulo": "Dois negócios iguais. Qual você chamaria?",
+      "tipo": "reel",
+      "marca": "@pedroborela.dev",
+      "ambiente": "pedroborela",
+      "status": "producao",
+      "formato": "9:16 · 27 s",
+      "principal": "dois-negocios-iguais/out/dois-negocios-iguais.mp4",
+      "capa": "dois-negocios-iguais/out/poster.png",
+      "descricao": "v2 refeita do zero (a v1 foi reprovada): colagem de papel rasgado, fundos animados em shader a partir das imagens do pedido, modelos 3D detalhados (caixa de som em tecido, fachadas, notebook com site bagunçado e limpo), três b-rolls, voz sem silêncios, take 6 novo e fechamento apresentando a marca (sem CTA de comentário).",
+      "pedido": "estudio/pedidos/2026-10-21-dois-negocios-iguais-qual-voce-chamaria/PEDIDO.md",
+      "usa": {
+        "libs": [
+          "three",
+          "thinking-orbs",
+          "puppeteer-core",
+          "ffmpeg-static",
+          "faster-whisper",
+          "numpy",
+          "scipy",
+          "pillow"
+        ],
+        "efeitos": [
+          "thinking-orbs",
+          "legendas-voz",
+          "pull-back-reveal",
+          "folha-contato",
+          "corte-de-silencio",
+          "fundo-shader-imagem",
+          "b-roll",
+          "sombras-reais"
+        ],
+        "estilos": [
+          "glass-product"
+        ],
+        "sons": [
+          "basscrack",
+          "woosh",
+          "deep_whoosh",
+          "snap_click",
+          "select",
+          "ui_pop",
+          "button_3",
+          "synth_sparkle",
+          "glass",
+          "ripple_textures",
+          "pro_golf_hit",
+          "crispy_click",
+          "glitch_transition",
+          "open_ui",
+          "negative_glitch_1",
+          "notification",
+          "scitech",
+          "modern_shutter",
+          "data_loading",
+          "negative_glitch_2",
+          "negative_glitch_3",
+          "switch",
+          "chime",
+          "reverse_suck_hit",
+          "button_2",
+          "button_1",
+          "success_ui",
+          "ui_animations",
+          "camera_click_ring",
+          "gleam",
+          "click",
+          "confirm",
+          "combo",
+          "crack_flash",
+          "macbook_keyboard",
+          "sparkle",
+          "ripple_textures_2"
+        ]
+      },
+      "notas": "Sem trilha (campo Som do pedido). SFX da sfx_lib nos eventos da voz + sub sintetizado nos cortes. Voz: voz.py corta silêncios por energia (27,7 s → 23,9 s). Take 6 = adendo 021040 (os outros dois foram para a lixeira pelo Pedro). v1 guardada em dois-negocios-iguais/v1/."
+    },
+    "pergunta_site": {
+      "titulo": "A pergunta que reorganizou as páginas de um site",
+      "tipo": "carrossel",
+      "marca": "@pedroborela.dev",
+      "status": "agendado",
+      "formato": "8 slides em imagens - 4:5",
+      "principal": "pergunta_site/v2-imagens/slide-01.png",
+      "capa": "pergunta_site/v2-imagens/contact.png",
+      "descricao": "Carrossel gerado em imagens usando os quadros originais como referencia: colagem de papel rasgado, textura analogica e verde acido.",
+      "ambiente": "pedroborela",
+      "usa": {
+        "ferramentas": [
+          "image_gen"
+        ],
+        "assets": [
+          "quadros/cena01.png",
+          "quadros/cena02.png",
+          "quadros/cena03.png",
+          "quadros/cena05.png",
+          "quadros/cena06.png",
+          "quadros/cena07.png"
+        ]
+      },
+      "notas": "V2 refeita por solicitacao do Pedro, com geracao de imagens. Arquivos e prompts em pergunta_site/v2-imagens/.",
+      "agendado": "2026-10-27"
+    },
+    "trabalho_movimento": {
+      "titulo": "O trabalho por trás do movimento",
+      "tipo": "carrossel",
+      "marca": "@pedroborela.dev",
+      "status": "agendado",
+      "formato": "5 slides · 4:5",
+      "principal": "trabalho_movimento/out/slide-01.png",
+      "capa": "trabalho_movimento/out/contact.png",
+      "descricao": "Carrossel em imagens: colagem editorial azul, papel amassado e retículas. Apresenta o processo dos projetos e convida a seguir o perfil.",
+      "ambiente": "pedroborela",
+      "usa": {
+        "skills": [
+          "imagegen"
+        ],
+        "ferramentas": [
+          "image_gen"
+        ],
+        "assets": [
+          "estudio/pedidos/2026-10-21-o-trabalho-por-tras-do-movimento/quadros/",
+          "estudio/pedidos/2026-10-21-o-trabalho-por-tras-do-movimento/arquivos/assets/",
+          "dois-negocios-iguais/out/assets-sheet.jpg"
+        ]
+      },
+      "notas": "CTA final revisado: Siga para acompanhar meus projetos. Removidos pedido de comentario e promessa de envio de link do slide e legenda. ZIP e contato atualizados.",
+      "agendado": "2026-10-22"
+    },
+    "buque_pistas": {
+      "titulo": "Um buquê a partir de 3 pistas",
+      "tipo": "carrossel",
+      "marca": "Natureza em Flores",
+      "status": "agendado",
+      "formato": "6 slides · 4:5 (1080×1350)",
+      "principal": "buque_pistas/out/slides/01.png",
+      "capa": "buque_pistas/out/contact.png",
+      "descricao": "Carrossel em código sobre fotos dos quadros aprovados (refeitas sem texto pelo ChatGPT): papel creme com grão, Fraunces + Outfit, verde da marca como tinta e laranja de destaque, ornamentos e logo da Natureza em Flores, ícones das 3 pistas.",
+      "ambiente": "naturezaflores",
+      "usa": {
+        "ferramentas": [
+          "puppeteer-core",
+          "codex image_gen"
+        ],
+        "assets": [
+          "estudio/pedidos/2026-10-21-um-buque-a-partir-de-3-pistas/quadros/",
+          "natureza_flores/assets/logo.png",
+          "natureza_flores/assets/sym_gr.png",
+          "natureza_flores/assets/sym_or.png",
+          "natureza_flores/assets/fonts/"
+        ]
+      },
+      "notas": "Textos e cores editáveis em buque_pistas/estudio.json. Re-render: cd buque_pistas && node render.mjs (--only=N para um slide) && python contato.py. Fotos limpas: node placas.mjs [n].",
+      "agendado": "2026-10-22"
+    },
+    "buque_3_pistas": {
+      "titulo": "Um buquê a partir de 3 pistas",
+      "tipo": "carrossel",
+      "marca": "Natureza em Flores",
+      "ambiente": "naturezaflores",
+      "status": "pronto",
+      "formato": "6 slides · 1080×1350",
+      "principal": "buque_3_pistas/out/slides/01.png",
+      "capa": "buque_3_pistas/out/contact.png",
+      "descricao": "Como escolher flores a partir de cores, espaço e gosto por plantas. Fotografias geradas seguindo os quadros; textos, logo e ícones montados em código.",
+      "usa": {
+        "skills": [
+          "imagegen"
+        ],
+        "libs": [
+          "puppeteer-core"
+        ],
+        "assets": [
+          "estudio/pedidos/2026-10-21-um-buque-a-partir-de-3-pistas/quadros/",
+          "estudio/pedidos/2026-10-21-um-buque-a-partir-de-3-pistas/arquivos/assets/lll.png",
+          "estudio/pedidos/2026-10-21-um-buque-a-partir-de-3-pistas/arquivos/assets/pod.png",
+          "estudio/pedidos/2026-10-21-um-buque-a-partir-de-3-pistas/arquivos/assets/oo.jpeg"
+        ]
+      },
+      "notas": "Seis PNGs em out/slides, legenda e ZIP. Fontes e composição editáveis. Fotografias ilustrativas geradas com image_gen."
+    },
+    "duolingo-observa": {
+      "titulo": "O que o Duolingo observa para tentar trazer você de volta",
+      "tipo": "reel",
+      "marca": "@pedroborela.dev",
+      "serie": "Engenharia Reversa",
+      "ambiente": "pedroborela",
+      "status": "producao",
+      "formato": "9:16 · 57 s",
+      "principal": "duolingo-observa/out/duolingo-observa.mp4",
+      "capa": "duolingo-observa/out/poster.png",
+      "descricao": "Recriação em PT-BR do vídeo de @ayoships (DeUlQTQxv5O): 19 cenas nos cortes da referência, cronometradas pela fala do Pedro (silêncios cortados + 1,10×). Rosto com fundo desfocado (máscara MediaPipe) e zoom digital, UI world com o Duo, trechos de código recriados com seleção azul sobre fundos animados em shader (imagem enviada, cor por cena), strings.xml traduzido, a gravação de tela do Pedro num celular sobre as nuvens, frame break (cabeça sai da moldura), zoom-through e pull-back para um painel dos sinais.",
+      "pedido": "estudio/pedidos/2026-10-21-o-que-o-duolingo-observa-para-tentar-trazer-voce/PEDIDO.md",
+      "usa": {
+        "libs": [
+          "puppeteer-core",
+          "ffmpeg-static",
+          "faster-whisper",
+          "mediapipe",
+          "numpy",
+          "pillow"
+        ],
+        "efeitos": [
+          "legendas-voz",
+          "digital-zoom",
+          "frame-break",
+          "ui-world",
+          "zoom-through-cut",
+          "pull-back-reveal",
+          "corte-de-silencio",
+          "folha-contato",
+          "fundo-shader-imagem"
+        ],
+        "sons": [
+          "digital_click",
+          "typing_short",
+          "woosh",
+          "switch",
+          "basscrack",
+          "ui_pop",
+          "crispy_click",
+          "deep_whoosh",
+          "data_loading",
+          "confirm",
+          "macbook_keyboard",
+          "scitech",
+          "button_3",
+          "reverse_suck_hit",
+          "open_ui",
+          "negative_glitch_1",
+          "negative_glitch_2",
+          "button_2",
+          "glass",
+          "gleam",
+          "ui_animations",
+          "success_ui",
+          "chime",
+          "snap_click",
+          "finger_snap",
+          "pro_golf_hit",
+          "typing_soft",
+          "riser_click",
+          "alienated_warps",
+          "cinestrike",
+          "combo",
+          "impact_ring",
+          "ui_triple_beep",
+          "glitch_transition",
+          "crack_flash",
+          "zap",
+          "gears",
+          "cyber_shift",
+          "static_power_off",
+          "cinematic_boom",
+          "riser_long",
+          "sparkle",
+          "logo_sting"
+        ]
+      },
+      "notas": "Sem trilha (pedido). prep.py → timing.mjs → audio.mjs → render.mjs. Controles no estudio.json. Código na tela recriado a partir do vídeo de @ayoships (crédito no painel final); trechos não verificados pelo Pedro."
+    },
+    "buque_30s": {
+      "titulo": "Como escolher um buquê em 30 segundos",
+      "tipo": "reel",
+      "marca": "Natureza em Flores",
+      "ambiente": "naturezaflores",
+      "status": "producao",
+      "formato": "9:16 · 40 s",
+      "principal": "buque_30s/out/buque_30s.mp4",
+      "capa": "buque_30s/out/poster.png",
+      "descricao": "Guia de 3 detalhes narrado pela atendente nos próprios takes (HDR do iPhone → SDR, pausas cortadas pelas palavras do whisper, 1,05×). Capa de revista com o título atrás da cabeça, checklist de vidro creme que marca com a fala, tela dividida encontro × celebração, doodle boil em volta dela, slider discreta × marcante com vertigo (fundo inpaint), cor favorita isolada em WebGL que se espalha pelas flores, rasgos de papel com o símbolo da marca, adesivos recortados das imagens enviadas e cartão final com o logo.",
+      "pedido": "estudio/pedidos/2026-10-22-como-escolher-um-buque-em-30-segundos/PEDIDO.md",
+      "usa": {
+        "libs": [
+          "puppeteer-core",
+          "ffmpeg-static",
+          "faster-whisper",
+          "mediapipe",
+          "opencv",
+          "numpy",
+          "scipy",
+          "pillow",
+          "webgl"
+        ],
+        "efeitos": [
+          "checklist",
+          "cover-story",
+          "vertigo",
+          "doodle-boil",
+          "legendas-voz",
+          "corte-de-silencio",
+          "folha-contato"
+        ],
+        "assets": [
+          "estudio/pedidos/2026-10-22-como-escolher-um-buque-em-30-segundos/arquivos/assets/",
+          "buque_pistas/assets/logo.png",
+          "buque_pistas/assets/sym_gr.png",
+          "buque_pistas/assets/sym_or.png"
+        ],
+        "sons": [
+          "cinestrike",
+          "deep_whoosh",
+          "ui_pop",
+          "button_3",
+          "gleam",
+          "sparkle",
+          "typing_short",
+          "woosh",
+          "pro_golf_hit",
+          "impact_ring",
+          "open_ui",
+          "select",
+          "switch",
+          "button_1",
+          "glass",
+          "button_2",
+          "ripple_textures",
+          "riser_whistle_sweep",
+          "reverse_suck_hit",
+          "alienated_warps",
+          "sub_drop",
+          "cinematic_boom",
+          "crack_flash",
+          "static_power_off",
+          "chime",
+          "riser_long",
+          "confirm",
+          "success_ui",
+          "combo",
+          "modern_shutter",
+          "logo_sting",
+          "snap_click",
+          "digital_click",
+          "finger_snap",
+          "macbook_keyboard",
+          "crispy_click"
+        ]
+      },
+      "notas": "python -I tools/words_raw.py → python -I prep.py → node timing.mjs → python -I tools/controles.py → node audio.mjs → node render.mjs (--sheet, --stills=). 41 controles no estudio.json. Trilha leve sintetizada (violão Karplus-Strong + pad, 96 BPM, abaixa sob a voz; controle 'trilha'). Rasgo de papel e risco de lápis sintetizados."
+    },
+    "ia-salvou-internet": {
+      "titulo": "A IA salvou a internet 😳🚨",
+      "tipo": "reel",
+      "marca": "@pedroborela.dev",
+      "ambiente": "pedroborela",
+      "status": "producao",
+      "formato": "9:16 · 88 s",
+      "principal": "ia-salvou-internet/out/ia-salvou-internet.mp4",
+      "capa": "ia-salvou-internet/out/poster.png",
+      "descricao": "Notícia das falhas críticas no PHP (21/10/2026) narrada pelo Pedro (11 tomadas, silêncios cortados + 1,10×). Usa os prints reais das matérias (CNN, Forbes, BBC, Reuters, Guardian, Al Jazeera, Fortune, Wiz) com marcador animado sobre as palavras exatas (caixas via OCR do Windows) e cursor pixel; versões e CVEs conferidas no php.net; bandeiras dos países; fundos em shader feitos das imagens enviadas; capa “A IA salvou a internet 😳🚨”.",
+      "pedido": "estudio/pedidos/2026-10-23-a-ia-salvou-a-internet/PEDIDO.md",
+      "usa": {
+        "libs": [
+          "puppeteer-core",
+          "ffmpeg-static",
+          "faster-whisper",
+          "mediapipe",
+          "numpy",
+          "pillow",
+          "scipy"
+        ],
+        "efeitos": [
+          "legendas-voz",
+          "light-sweep",
+          "checklist",
+          "folha-contato",
+          "corte-de-silencio",
+          "fundo-shader-imagem"
+        ],
+        "sons": [
+          "macbook_keyboard",
+          "crispy_click",
+          "woosh",
+          "glitch_transition",
+          "distortion_glitch",
+          "crack_flash",
+          "deep_whoosh",
+          "reverse_suck_hit",
+          "basscrack",
+          "ui_triple_beep",
+          "cinestrike",
+          "negative_glitch_1",
+          "negative_glitch_2",
+          "negative_glitch_3",
+          "data_loading",
+          "static_power_off",
+          "digital_click",
+          "impact_ring",
+          "ui_pop",
+          "cinematic_boom",
+          "gleam",
+          "confirm",
+          "combo",
+          "snap_click",
+          "pro_golf_hit",
+          "typing_short",
+          "button_1",
+          "button_2",
+          "button_3",
+          "switch",
+          "modern_shutter",
+          "open_ui",
+          "success_ui",
+          "riser_click",
+          "gears",
+          "ui_animations",
+          "sparkle",
+          "riser_long",
+          "logo_sting"
+        ]
+      },
+      "notas": "Sem trilha (pedido). prep.py → prep_assets.py → tools/destaques.py (OCR dos prints em estudio/videoia/Dezqp2BhUou/prints_materias, fontes em FONTES_E_PRINTS.md) → timing.mjs → audio.mjs → render.mjs. Controles no estudio.json. A gravação de terminal PHP2Shell do pedido NÃO é usada (mostra um ataque real). v2: prints estáticos (só o marcador anda), cartão final cabendo na tela."
+    }
+  },
+  "skills": {
+    "google-flow-instagram": "Gera imagem/vídeo para Instagram no Google Flow. Clipes abstratos de luz/vidro foram rejeitados: fazer em código.",
+    "anatomy": "Figuras isométricas interativas (SVG/WebGL/3D) que explicam uma ideia como máquina. Instalada em ~/.claude/skills/anatomy (via acervo).",
+    "manimgx": "Animação matemática/3D com API do Manim em Rust+wgpu. Instalada em ~/.claude/skills/manimgx; pacote: pip install manimgx (Python 3.13+)."
+  },
+  "mods": {
+    "estudio": "Painel do estúdio dentro do Claude Code: miniatura da folha de contato, saídas recentes e notas 1–10 do loop (/estudio).",
+    "progresso": "Painel de progresso com etapas do pedido atual (ferramenta atualizar_progresso)."
+  },
+  "libs": {
+    "puppeteer-core": {
+      "cat": "render",
+      "desc": "Abre o index.html no Chrome headless e chama window.seek(t) frame a frame.",
+      "faz": "Transforma qualquer página HTML em vídeo, quadro a quadro, e captura sites reais."
+    },
+    "ffmpeg-static": {
+      "cat": "render",
+      "desc": "ffmpeg empacotado (não há ffmpeg no PATH). Encode H.264 yuv420p CRF 16.",
+      "faz": "Junta os quadros em MP4, corta, mistura áudio, gera cópias leves para upload."
+    },
+    "three": {
+      "cat": "gráfico",
+      "desc": "WebGL: bolha de vidro, painéis, shaders VJ e pós CRT.",
+      "faz": "Cenas 3D: vidro, luz, partículas, shaders e pós-processamento."
+    },
+    "p5": {
+      "cat": "gráfico",
+      "desc": "Base do p5.brush e do Clawd. Modo global reserva nomes como rect/line/arc.",
+      "faz": "Desenho 2D programável; base do pincel e dos personagens."
+    },
+    "p5.brush": {
+      "cat": "gráfico",
+      "desc": "Pincel, aquarela e hachura. Lavagens translúcidas ficam brancas sobre canvas transparente.",
+      "faz": "Traço de pincel, aquarela e hachura com cara de feito à mão."
+    },
+    "animejs": {
+      "cat": "animação",
+      "desc": "Timeline com seek determinístico (borela_promo).",
+      "faz": "Animar elementos com timeline que pode ser posicionada em qualquer instante."
+    },
+    "gsap": {
+      "cat": "animação",
+      "desc": "Timeline mestre pausada, seek por frame.",
+      "faz": "A timeline de animação mais completa: easing, stagger, sequências."
+    },
+    "thinking-orbs": {
+      "cat": "gráfico",
+      "desc": "Motor de orbs do promo pedroborela.dev (vendorizado em borela_promo/lib).",
+      "faz": "Esferas de pontos e formações abstratas."
+    },
+    "opentype.js": {
+      "cat": "tipografia",
+      "desc": "Contornos de fonte em path.",
+      "faz": "Ler fontes e transformar letras em formas animáveis."
+    },
+    "fontkit": {
+      "cat": "tipografia",
+      "desc": "Converte o wordmark em contorno (logo).",
+      "faz": "Converter texto em contorno vetorial (logos, wordmarks)."
+    },
+    "pdf-lib": {
+      "cat": "documento",
+      "desc": "PDF com 16 pranchetas da marca (abre no Illustrator).",
+      "faz": "Gerar PDFs com várias pranchetas (manual de marca)."
+    },
+    "@lucasmarkes/hairline": {
+      "cat": "gráfico",
+      "desc": "Cenas em linha fina (terreno, celular, antena) dentro de iframe com relógio virtual.",
+      "faz": "Ilustrações em linha fina animadas."
+    },
+    "world-atlas": {
+      "cat": "dados",
+      "desc": "Mapa-múndi (países no Engenharia Reversa #01).",
+      "faz": "Contornos dos países para mapas."
+    },
+    "topojson-client": {
+      "cat": "dados",
+      "desc": "Lê o world-atlas.",
+      "faz": "Ler os mapas do world-atlas."
+    },
+    "claude-animation-base": {
+      "cat": "kit local",
+      "desc": "Rig do Clawd em p5.brush + guia de animação.",
+      "pasta": "claude_animation_base",
+      "faz": "Personagem Clawd pintado, com emoções e guia de animação."
+    },
+    "lemo-opuscar": {
+      "cat": "kit local",
+      "desc": "Biblioteca de 43 estilos de filme (C:/Users/pbore/lemo-opuscar). Precisa dos shims do Windows.",
+      "faz": "43 estilos de filme prontos para escolher e produzir."
+    },
+    "sfx_lib": {
+      "cat": "kit local",
+      "desc": "62 SFX de 7 packs com categoria, onde usar e hit + loader sfx.py (CATALOGO.md).",
+      "pasta": "sfx_lib",
+      "faz": "Sons de transição prontos para encaixar no beat."
+    },
+    "numpy": {
+      "cat": "python",
+      "desc": "Trilhas e mixagem sintetizadas em código.",
+      "faz": "Sintetizar trilhas e mixar áudio em código."
+    },
+    "Pillow": {
+      "cat": "python",
+      "desc": "Recortes, chroma e prep de imagens.",
+      "faz": "Recortar, redimensionar e preparar imagens."
+    },
+    "faster-whisper": {
+      "cat": "python",
+      "desc": "Transcreve a VO para alinhar falas e legendas (passe um array numpy).",
+      "faz": "Transcrever a sua voz com o tempo de cada palavra."
+    },
+    "whisperX": {
+      "cat": "referência",
+      "desc": "Transcrição com timestamp por palavra + diarização (m-bain/whisperX). Não instalado: faster-whisper cobre o rough cut."
+    },
+    "yt-dlp": {
+      "cat": "referência",
+      "desc": "Downloader de áudio/vídeo (yt-dlp/yt-dlp). Não instalado: reels baixados com acervo/tools."
+    },
+    "playwright": {
+      "cat": "referência",
+      "desc": "Automação de navegador (microsoft/playwright). Não instalado: puppeteer-core faz o mesmo papel."
+    }
+  },
+  "efeitos": {
+    "crt-vhs": {
+      "nome": "CRT / VHS",
+      "cat": "pós-processamento",
+      "desc": "Scanlines, desalinhamento de cor, ruído e rasgos de fita. Shader único com hash(pixel, frame).",
+      "arquivo": "vj_reel/src/shaders.js",
+      "preview": "vj_reel/out/check/still_3.90.jpg",
+      "clip": {
+        "path": "vj_reel/out/vj_reel_instagram.mp4",
+        "t": 7.5,
+        "d": 3.5
+      },
+      "faz": "Envelhece qualquer cena como TV de tubo ou fita: bom para ganchos, viradas e clima nostálgico."
+    },
+    "vj-15-looks": {
+      "nome": "15 looks VJ",
+      "cat": "shader",
+      "desc": "Glitter, test card, plasma, synthwave, op-art… um look por batida. timeline.json é a fonte da verdade.",
+      "arquivo": "vj_ref/estilo-vj/timeline.json",
+      "preview": "vj_ref/estilo-vj/reference-board.jpg",
+      "clip": {
+        "path": "vj_reel/out/vj_reel_instagram.mp4",
+        "t": 0,
+        "d": 7
+      },
+      "faz": "Troca o visual inteiro a cada batida. Funciona para reels de energia alta e cortes no beat."
+    },
+    "glass-blob": {
+      "nome": "Bolha de vidro",
+      "cat": "3D",
+      "desc": "Esfera deformada por soma de senos com material de transmissão, como no hero do pedroborela.dev.",
+      "arquivo": "apresentacao_marca/src/stage.js",
+      "preview": "apresentacao_marca/out/check/blob.jpg",
+      "clip": {
+        "path": "apresentacao_marca/out/reel_upload.mp4",
+        "t": 0,
+        "d": 3
+      },
+      "faz": "Objeto 3D vivo para abrir ou fechar vídeo da marca; reflete e distorce o que está atrás."
+    },
+    "light-sweep": {
+      "nome": "Varredura de luz",
+      "cat": "3D",
+      "desc": "Faixa de luz atravessando o vidro, feita em código (substituiu os clipes do Flow).",
+      "arquivo": "apresentacao_marca/src/light.js",
+      "preview": "apresentacao_marca/out/check/light.jpg",
+      "clip": {
+        "path": "apresentacao_marca/out/reel_upload.mp4",
+        "t": 18.3,
+        "d": 2.6
+      },
+      "faz": "Transição elegante: uma faixa de luz passa e revela a próxima cena."
+    },
+    "hud-holograma": {
+      "nome": "HUD holograma",
+      "cat": "interface",
+      "desc": "Marcadores, réguas e rótulos técnicos em canvas 2D sobre a cena.",
+      "arquivo": "apresentacao_marca/src/hud.js",
+      "preview": "apresentacao_marca/out/check/keys.jpg",
+      "clip": {
+        "path": "apresentacao_marca/out/reel_upload.mp4",
+        "t": 3,
+        "d": 4
+      },
+      "faz": "Moldura técnica com rótulos e réguas para apresentar dados ou projetos."
+    },
+    "captura-sites": {
+      "nome": "Captura de site ao vivo",
+      "cat": "captura",
+      "desc": "Puppeteer com relógio virtual injetado (perf.now/Date.now/rAF/timers avançam 1/30 s por frame).",
+      "arquivo": "apresentacao_marca/capture/capture.mjs",
+      "preview": "apresentacao_marca/out/check/flori_pedido.jpg",
+      "clip": {
+        "path": "apresentacao_marca/out/reel_upload.mp4",
+        "t": 7,
+        "d": 6
+      },
+      "faz": "Grava qualquer site rodando, com rolagem e animações, para mostrar portfólio sem gravar a tela."
+    },
+    "clawd-aquarela": {
+      "nome": "Clawd em aquarela",
+      "cat": "personagem",
+      "desc": "Personagem com emoções em p5.brush, sempre sobre papel pintado.",
+      "arquivo": "claude_animation_base/src/clawd.js",
+      "preview": "claude_animation_base/docs/emotions.jpg",
+      "clip": {
+        "path": "neue_musik_reel/out/reel_upload.mp4",
+        "t": 27,
+        "d": 3.5
+      },
+      "faz": "Personagem pintado à mão que reage ao texto; dá calor e humor ao vídeo."
+    },
+    "bit-personagem": {
+      "nome": "Bit, o narrador",
+      "cat": "personagem",
+      "desc": "Personagem-bloco original, sentado diante do CRT.",
+      "arquivo": "jogo-que-te-avalia/src/bit.js",
+      "preview": "jogo-que-te-avalia/out/check/still_5.00.jpg",
+      "clip": {
+        "path": "jogo-que-te-avalia/engenharia-reversa-01_upload.mp4",
+        "t": 6.5,
+        "d": 4
+      },
+      "faz": "Narrador original que comenta a cena; dá identidade a uma série."
+    },
+    "ascii-terminal": {
+      "nome": "Terminal ASCII âmbar",
+      "cat": "tipografia",
+      "desc": "Texto digitado em fósforo âmbar, tela CRT curva.",
+      "arquivo": "jogo-que-te-avalia/src/term.js",
+      "preview": "jogo-que-te-avalia/out/check/still_2.60.jpg",
+      "clip": {
+        "path": "jogo-que-te-avalia/engenharia-reversa-01_upload.mp4",
+        "t": 1.5,
+        "d": 4.5
+      },
+      "faz": "Texto digitando em terminal antigo: bom para \"por dentro do código\" e revelações."
+    },
+    "iso-engine": {
+      "nome": "Motor isométrico",
+      "cat": "ilustração",
+      "desc": "Dioramas em isometria verdadeira, faces em três tons, cortes que abrem as máquinas. Use text3Now dentro de decal.",
+      "arquivo": "api-cardapio/engine.js",
+      "preview": "api-cardapio/poster.jpg",
+      "clip": {
+        "path": "api-cardapio/api-cardapio.mp4",
+        "t": 16.5,
+        "d": 4.5
+      },
+      "faz": "Explica sistemas com dioramas isométricos (computadores, prédios, cozinhas) que abrem por dentro."
+    },
+    "swiss-grid": {
+      "nome": "Grid suíço",
+      "cat": "tipografia",
+      "desc": "Grid rígido com uma única exceção colorida (Neue Musik).",
+      "arquivo": "neue_musik_reel/src/engine.js",
+      "preview": "neue_musik_reel/out/check/still_2.00.jpg",
+      "clip": {
+        "path": "neue_musik_reel/out/reel_upload.mp4",
+        "t": 6.5,
+        "d": 5
+      },
+      "faz": "Layout tipográfico rígido com uma cor de destaque: limpo, editorial, ótimo para frases curtas."
+    },
+    "hairline": {
+      "nome": "Hairline",
+      "cat": "ilustração",
+      "desc": "Cenas em linha fina re-simuladas a cada seek.",
+      "arquivo": "neue_musik_reel/hair.html",
+      "preview": "neue_musik_reel/out/check/still_21.00.jpg",
+      "clip": {
+        "path": "neue_musik_reel/out/reel_upload.mp4",
+        "t": 12,
+        "d": 3
+      },
+      "faz": "Ilustrações em linha fina (terreno, celular, antena) que se desenham em tempo real."
+    },
+    "colagem-papel": {
+      "nome": "Colagem de papel",
+      "cat": "ilustração",
+      "desc": "Recortes, fita, marcador azul e luz de persiana.",
+      "arquivo": "skill_reel/src/components.js",
+      "preview": "skill_reel/out/hook.png",
+      "clip": {
+        "path": "skill_reel/out/promo.mp4",
+        "t": 3,
+        "d": 5
+      },
+      "faz": "Visual de recorte e fita, com marcador: didático e com cara de feito à mão."
+    },
+    "thinking-orbs": {
+      "nome": "Thinking orbs",
+      "cat": "3D",
+      "desc": "Orbs orgânicos do promo da marca.",
+      "arquivo": "borela_promo/lib/engine.es.js",
+      "preview": "borela_promo/out/hook.png",
+      "clip": {
+        "path": "borela_promo/out/borela_promo.mp4",
+        "t": 4,
+        "d": 4
+      },
+      "faz": "Pontos que formam esferas e figuras: abstrato e tecnológico."
+    },
+    "kit-papel-analogico": {
+      "nome": "Papel analógico + pixel",
+      "cat": "ilustração",
+      "desc": "Sprites em pixel, perfil térmico SVG, laços de caneta.",
+      "arquivo": "gsap_carrossel/lib.js",
+      "preview": "gsap_carrossel/out/slide-3.png",
+      "faz": "Carrosséis em papel com sprites em pixel: posts estáticos que parecem impressos."
+    },
+    "transicoes-v1": {
+      "nome": "Transições do API v1",
+      "cat": "transição",
+      "desc": "Passada de página, push-in no celular, split em 3 células, pull-out, zoom numa peça, corte de faca. O Pedro adorou: reutilizar.",
+      "arquivo": "api-cardapio/v1/film.js",
+      "preview": "api-cardapio/v1/poster-v1.jpg",
+      "clip": {
+        "path": "api-cardapio/v1/api-cardapio-v1.mp4",
+        "t": 26.5,
+        "d": 5
+      },
+      "faz": "Seis transições prontas para ligar cenas sem corte seco: página, push-in, split, pull-out, zoom e faca."
+    },
+    "legendas-voz": {
+      "nome": "Alinhamento à voz",
+      "cat": "som",
+      "desc": "faster-whisper → palavras com tempo → falas, eventos e SRT. Cada texto fica ≥1,2 s parado.",
+      "arquivo": "jogo-que-te-avalia/timing.mjs",
+      "clip": {
+        "path": "jogo-que-te-avalia/engenharia-reversa-01_upload.mp4",
+        "t": 9,
+        "d": 4
+      },
+      "faz": "Sincroniza legendas e cenas com a sua voz gravada, palavra por palavra."
+    },
+    "trilha-numpy": {
+      "nome": "Trilha sintetizada",
+      "cat": "som",
+      "desc": "Score e SFX em numpy no beat grid medido (beats.json), -14 LUFS.",
+      "arquivo": "showreel/score.mjs",
+      "clip": {
+        "path": "showreel/out/showreel.mp4",
+        "t": 0,
+        "d": 6
+      },
+      "faz": "Trilha original feita em código, encaixada no beat, sem direitos de terceiros."
+    },
+    "folha-contato": {
+      "nome": "Folha de contato",
+      "cat": "processo",
+      "desc": "Um frame por beat para pontuar gancho, leitura, movimento, variedade, marca e som antes do render final.",
+      "arquivo": "showreel/out/contact.png",
+      "preview": "showreel/out/contact.png",
+      "faz": "Um quadro por batida numa imagem só, para revisar o vídeo inteiro de uma vez."
+    },
+    "orbit": {
+      "nome": "Orbit",
+      "cat": "composição",
+      "desc": "Cards de prints orbitando o sujeito em 3D, os de trás passam atrás dele. Hook e portfólio. Referência @tenfoldmarc, ainda não feito aqui.",
+      "arquivo": "acervo/efeitos/EFEITOS_VIDEO.md",
+      "preview": "acervo/efeitos/previews/orbit.jpg",
+      "status": "referência"
+    },
+    "couch-wall": {
+      "nome": "Couch wall",
+      "cat": "composição",
+      "desc": "Parede atrás do sujeito coberta de prints e cards colados. Prova social. Referência @tenfoldmarc, ainda não feito aqui.",
+      "arquivo": "acervo/efeitos/EFEITOS_VIDEO.md",
+      "preview": "acervo/efeitos/previews/couch-wall.jpg",
+      "status": "referência"
+    },
+    "ui-world": {
+      "nome": "UI world",
+      "cat": "interface",
+      "desc": "Metade da tela vira a interface (chat do Claude) e os clipes caem nela. Tutorial de ferramenta. Referência @tenfoldmarc, ainda não feito aqui.",
+      "arquivo": "acervo/efeitos/EFEITOS_VIDEO.md",
+      "preview": "acervo/efeitos/previews/ui-world.jpg",
+      "status": "referência"
+    },
+    "frame-break": {
+      "nome": "Frame break",
+      "cat": "composição",
+      "desc": "O vídeo vira tela de celular e o sujeito sai da moldura. Quebra da quarta parede. Referência @tenfoldmarc, ainda não feito aqui.",
+      "arquivo": "acervo/efeitos/EFEITOS_VIDEO.md",
+      "preview": "acervo/efeitos/previews/frame-break.jpg",
+      "status": "referência"
+    },
+    "digital-zoom": {
+      "nome": "Digital zoom",
+      "cat": "câmera",
+      "desc": "Punch-in em 2 estágios sincronizado com as palavras, palavra-chave no acento. Referência @tenfoldmarc, ainda não feito aqui.",
+      "arquivo": "acervo/efeitos/EFEITOS_VIDEO.md",
+      "preview": "acervo/efeitos/previews/digital-zoom.jpg",
+      "status": "referência"
+    },
+    "phone-mockup": {
+      "nome": "Phone mockup",
+      "cat": "interface",
+      "desc": "Celular flutuando ao lado do sujeito com o app animando. Referência @tenfoldmarc, ainda não feito aqui.",
+      "arquivo": "acervo/efeitos/EFEITOS_VIDEO.md",
+      "preview": "acervo/efeitos/previews/phone-mockup.jpg",
+      "status": "referência"
+    },
+    "checklist": {
+      "nome": "Checklist",
+      "cat": "interface",
+      "desc": "Painel de vidro com itens marcando conforme a fala (0 de 3, 1 de 3). Referência @tenfoldmarc.",
+      "arquivo": "acervo/efeitos/EFEITOS_VIDEO.md",
+      "preview": "acervo/efeitos/previews/checklist.jpg",
+      "status": "feito",
+      "exemplo": "buque_30s/film.js (cenas 2 e 7)"
+    },
+    "headline-wall": {
+      "nome": "Headline wall",
+      "cat": "composição",
+      "desc": "Manchetes e posts de papel surgindo na parede atrás do sujeito. Referência @tenfoldmarc, ainda não feito aqui.",
+      "arquivo": "acervo/efeitos/EFEITOS_VIDEO.md",
+      "preview": "acervo/efeitos/previews/headline-wall.jpg",
+      "status": "referência"
+    },
+    "zoom-through-cut": {
+      "nome": "Zoom-through cut",
+      "cat": "transição",
+      "desc": "A câmera mergulha num ponto escuro e sai na próxima cena. Referência @tenfoldmarc, ainda não feito aqui.",
+      "arquivo": "acervo/efeitos/EFEITOS_VIDEO.md",
+      "preview": "acervo/efeitos/previews/zoom-through-cut.jpg",
+      "status": "referência"
+    },
+    "chart-grow": {
+      "nome": "Chart grow",
+      "cat": "dados",
+      "desc": "Gráfico crescendo atrás do sujeito com etiqueta SCALE seguindo a ponta. Referência @tenfoldmarc, ainda não feito aqui.",
+      "arquivo": "acervo/efeitos/EFEITOS_VIDEO.md",
+      "preview": "acervo/efeitos/previews/chart-grow.jpg",
+      "status": "referência"
+    },
+    "pull-back-reveal": {
+      "nome": "Pull-back reveal",
+      "cat": "transição",
+      "desc": "Afasta do vídeo em tela cheia até revelar que está dentro de um app. Referência @tenfoldmarc, ainda não feito aqui.",
+      "arquivo": "acervo/efeitos/EFEITOS_VIDEO.md",
+      "preview": "acervo/efeitos/previews/pull-back-reveal.jpg",
+      "status": "referência"
+    },
+    "green-screen": {
+      "nome": "Green screen UI",
+      "cat": "composição",
+      "desc": "Sujeito recortado na frente de uma UI gigante. Referência @tenfoldmarc, ainda não feito aqui.",
+      "arquivo": "acervo/efeitos/EFEITOS_VIDEO.md",
+      "preview": "acervo/efeitos/previews/green-screen.jpg",
+      "status": "referência"
+    },
+    "paper-cut": {
+      "nome": "Paper cut",
+      "cat": "colagem",
+      "desc": "Sujeito com borda de papel, rabiscos e letras de recorte (100%). Referência @tenfoldmarc, ainda não feito aqui.",
+      "arquivo": "acervo/efeitos/EFEITOS_VIDEO.md",
+      "preview": "acervo/efeitos/previews/paper-cut.jpg",
+      "status": "referência"
+    },
+    "doodle-boil": {
+      "nome": "Doodle boil",
+      "cat": "ilustração",
+      "desc": "Doodles à mão com linha fervendo (contorno do sujeito, ícones). Referência @tenfoldmarc.",
+      "arquivo": "acervo/efeitos/EFEITOS_VIDEO.md",
+      "preview": "acervo/efeitos/previews/doodle-boil.jpg",
+      "status": "feito",
+      "exemplo": "buque_30s/film.js (cena 4)"
+    },
+    "vertigo": {
+      "nome": "Vertigo",
+      "cat": "câmera",
+      "desc": "Dolly zoom: o fundo estica e o sujeito fica do mesmo tamanho. Referência @tenfoldmarc.",
+      "arquivo": "acervo/efeitos/EFEITOS_VIDEO.md",
+      "preview": "acervo/efeitos/previews/vertigo.jpg",
+      "status": "feito",
+      "exemplo": "buque_30s/film.js (cena 5)"
+    },
+    "cover-story": {
+      "nome": "Cover story",
+      "cat": "tipografia",
+      "desc": "Título serifado de revista atrás da cabeça do sujeito. Referência @tenfoldmarc.",
+      "arquivo": "acervo/efeitos/EFEITOS_VIDEO.md",
+      "preview": "acervo/efeitos/previews/cover-story.jpg",
+      "status": "feito",
+      "exemplo": "buque_30s/film.js (cena 1)"
+    },
+    "glass-type": {
+      "nome": "Glass type",
+      "cat": "tipografia",
+      "desc": "Texto 3D de vidro atrás do sujeito, refratando o fundo. Referência @tenfoldmarc, ainda não feito aqui.",
+      "arquivo": "acervo/efeitos/EFEITOS_VIDEO.md",
+      "preview": "acervo/efeitos/previews/glass-type.jpg",
+      "status": "referência"
+    },
+    "termo-travado": {
+      "nome": "Termo travado",
+      "cat": "tipografia",
+      "desc": "Termo fixo no centro sob um marcador enquanto prints reais que o citam trocam um pelo outro, cada vez mais rápido; fecha com a contagem de veículos.",
+      "arquivo": "acervo/efeitos/EFEITOS_VIDEO.md",
+      "preview": "acervo/efeitos/previews/termo-travado.jpg",
+      "status": "feito",
+      "exemplo": "black-october/efeitos/termo-travado/index.html"
+    }
+  },
+  "ambientes": {
+    "pedroborela": {
+      "nome": "pedroborela.dev",
+      "sub": "@borelacoding · marca pessoal, reels e conteúdo",
+      "cor": "#8fc27a",
+      "foco": true,
+      "ordem": 1
+    },
+    "naturezadigital": {
+      "nome": "Natureza Digital",
+      "sub": "@naturezadigital.dev · rebrand e identidade",
+      "cor": "#4e8a3c",
+      "ordem": 2
+    },
+    "naturezaflores": {
+      "nome": "Natureza em Flores",
+      "sub": "cliente · floricultura em Manhuaçu",
+      "cor": "#f08d1c",
+      "ordem": 3
+    },
+    "ak": {
+      "nome": "AK",
+      "sub": "cliente · sistema AK",
+      "cor": "#6fa3d8",
+      "ordem": 4
+    },
+    "pessoal": {
+      "nome": "Pessoal",
+      "sub": "vídeos pessoais",
+      "cor": "#c08ad6",
+      "ordem": 5
+    },
+    "kit": {
+      "nome": "Kit compartilhado",
+      "sub": "bibliotecas, referências e sons usados por todos",
+      "cor": "#929c97",
+      "ordem": 9
+    }
+  },
+  "estilosClip": {
+    "swiss-motion": {
+      "path": "api-cardapio/v1/api-cardapio-v1.mp4",
+      "t": 0,
+      "d": 4
+    },
+    "iso-infographic": {
+      "path": "api-cardapio/api-cardapio.mp4",
+      "t": 0,
+      "d": 4
+    },
+    "dark-keynote": {
+      "path": "apresentacao_marca/out/reel_upload.mp4",
+      "t": 2.5,
+      "d": 4
+    },
+    "hologram-hud": {
+      "path": "apresentacao_marca/out/reel_upload.mp4",
+      "t": 30,
+      "d": 4
+    },
+    "ascii-crt": {
+      "path": "jogo-que-te-avalia/engenharia-reversa-01_upload.mp4",
+      "t": 1,
+      "d": 4
+    }
+  },
+  "familias": [
+    {
+      "id": "gsap",
+      "nome": "GSAP",
+      "match": [
+        "gsap-*"
+      ],
+      "oque": "Guia oficial da biblioteca de animação GSAP: timelines, easing, stagger, ScrollTrigger, plugins de SVG e texto, React.",
+      "faz": "Animar tipografia e layouts de reel com timeline pausada (seek por frame) e animações de site por rolagem."
+    },
+    {
+      "id": "threejs",
+      "nome": "Three.js",
+      "match": [
+        "threejs-*"
+      ],
+      "oque": "Como montar cenas 3D no navegador: câmera, geometria, materiais, luz, texturas, shaders e pós-processamento.",
+      "faz": "Bolha de vidro, painéis 3D com sites, shaders estilo VJ, bloom e CRT."
+    },
+    {
+      "id": "opuscar",
+      "nome": "Lemo-Opuscar",
+      "plugin": "lemo-opuscar",
+      "match": [
+        "lemo-opuscar"
+      ],
+      "oque": "Biblioteca de 43 estilos de curta-metragem feitos em código (pintura, isométrico, suíço, CRT, ukiyo-e…), cada um com motor, trilha e roteiro de exemplo.",
+      "faz": "Escolher um estilo da aba Estilos e produzir o vídeo inteiro nele."
+    },
+    {
+      "id": "hyperframes",
+      "nome": "HyperFrames",
+      "match": [
+        "hyperframes*",
+        "media-use"
+      ],
+      "oque": "Framework de vídeo em HTML da HeyGen, com registry de ~400 blocos prontos (glitch, CRT, gráficos, mapas), mixagem de áudio, keyframes e CLI de render.",
+      "faz": "Montar vídeos a partir de blocos prontos; legendas, voz sintética e remoção de fundo. Instalado em 13/10, ainda sem peça."
+    },
+    {
+      "id": "motion",
+      "nome": "Direção de motion e arte",
+      "match": [
+        "motion-design",
+        "algorithmic-art",
+        "canvas-design",
+        "design-dna",
+        "genjutsu",
+        "gbro-collage-broll"
+      ],
+      "oque": "Princípios de motion (timing, easing, coreografia), arte generativa, pôsteres e colagem.",
+      "faz": "Dar ritmo e personalidade às animações; gerar fundos e texturas; b-roll de colagem a partir de uma frase."
+    },
+    {
+      "id": "explicadores",
+      "nome": "Explicadores técnicos",
+      "match": [
+        "anatomy",
+        "manimgx"
+      ],
+      "oque": "anatomy: figuras isométricas interativas que explicam uma ideia como uma máquina de verdade (SVG, WebGL, 3D, pôster A4). manimgx: animação matemática e 3D no estilo 3Blue1Brown, com a API do Manim e render rápido.",
+      "faz": "B-roll de 'como funciona' e hero de post com uma máquina que é o conceito; fórmulas, gráficos de função e geometria 3D animados que entram como clipe no reel. Instaladas em 18/10 pelo acervo."
+    },
+    {
+      "id": "instagram",
+      "nome": "Texto para Instagram",
+      "plugin": "instagram-skills",
+      "match": [
+        "ig-*"
+      ],
+      "oque": "instagram-skills (sergebulaev, via acervo): legenda com gancho nos 125 primeiros caracteres, carrossel slide a slide, extrator de gancho de reel viral, hashtags dimensionadas, humanizer anti-IA, plano semanal, repurposer, perfil e insights de nicho (Apify).",
+      "faz": "Fechar o post depois do render: legenda, hashtags e gancho do reel; estudar o gancho das referências do acervo. Ainda não instalado: /plugin install instagram-skills@instagram-skills."
+    },
+    {
+      "id": "processo",
+      "nome": "Processo (Superpowers)",
+      "plugin": "superpowers",
+      "match": [],
+      "oque": "Método de trabalho: brainstorming, spec, plano, TDD, revisão e subagentes.",
+      "faz": "Transformar uma ideia em spec e plano antes de construir, como na Apresentação da marca."
+    },
+    {
+      "id": "navegador",
+      "nome": "Navegador e computador",
+      "match": [
+        "built-in-browser",
+        "chrome-browser",
+        "computer-use",
+        "google-flow-instagram"
+      ],
+      "plugin": "chrome-devtools-mcp",
+      "oque": "Controlar o navegador e o computador.",
+      "faz": "Capturar sites, inspecionar reels do Instagram, gerar no Google Flow."
+    },
+    {
+      "id": "docs",
+      "nome": "Documentos",
+      "match": [
+        "docx",
+        "pdf",
+        "pptx",
+        "xlsx",
+        "docs",
+        "doc-coauthoring"
+      ],
+      "oque": "Criar e editar Word, PDF, PowerPoint, planilhas e Claude Docs.",
+      "faz": "Propostas, roteiros formatados, manuais de marca, apresentações."
+    },
+    {
+      "id": "meta",
+      "nome": "Skills e configuração",
+      "match": [
+        "skill-creator",
+        "find-skills",
+        "graphify"
+      ],
+      "plugin": "skill-creator",
+      "oque": "Criar, achar e organizar skills; indexar código.",
+      "faz": "Transformar um processo que deu certo numa skill reutilizável."
+    }
+  ]
+}

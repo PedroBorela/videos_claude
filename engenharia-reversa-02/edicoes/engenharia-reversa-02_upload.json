@@ -1,0 +1,17 @@
+{
+  "entrada": 0,
+  "saida": 90.933333,
+  "volume": 1,
+  "itens": [
+    {
+      "id": "icvt3lr",
+      "tipo": "nota",
+      "ini": 0,
+      "fim": 1.5,
+      "texto": "quero a legenda e as hashtags pro video\n",
+      "_lane": 0
+    }
+  ],
+  "video": "engenharia-reversa-02/engenharia-reversa-02_upload.mp4",
+  "salvoEm": "2026-10-21T05:27:54.182Z"
+}

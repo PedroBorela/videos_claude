@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Estúdio</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%230d0f0e'/%3E%3Crect x='4' y='4' width='8' height='8' fill='%238fc27a'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="modulos.css">
+</head>
+<body>
+  <aside class="rail" id="rail"></aside>
+  <div class="work">
+    <header class="top">
+      <div class="top-title" id="topTitle"></div>
+      <label class="search">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5 14 14"/></svg>
+        <input id="busca" type="search" placeholder="Buscar  ( / )" autocomplete="off">
+      </label>
+      <button class="btn ghost" data-act="recarregar" title="Reler as pastas">Reler pastas</button>
+    </header>
+    <main class="main" id="main"></main>
+  </div>
+  <aside class="insp" id="insp" hidden></aside>
+  <div class="viewer" id="viewer" hidden></div>
+  <div class="modal" id="modal" hidden></div>
+  <div class="toast" id="toast" hidden></div>
+  <script src="app.js"></script>
+  <script src="assistente.js"></script>
+  <script src="viewer.js"></script>
+  <script src="editor.js"></script>
+  <script src="imagem.js"></script>
+  <script src="criar.js"></script>
+  <script src="busca.js"></script>
+  <script src="pedidos.js"></script>
+  <script src="ensaio.js"></script>
+  <script src="roteiros.js"></script>
+  <script src="graficos.js"></script>
+  <script src="analytics.js"></script>
+  <script src="referencias.js"></script>
+  <script src="cenas.js"></script>
+  <script src="videoia.js"></script>
+  <script src="docs.js"></script>
+</body>
+</html>

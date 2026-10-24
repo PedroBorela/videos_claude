@@ -1,0 +1,435 @@
+{
+  "versao": 1,
+  "formato": "carrossel",
+  "id": "Depp2GRFJaH",
+  "projeto": "pedroborela",
+  "fonte": {
+    "id": "Depp2GRFJaH",
+    "tipo": "referencia",
+    "formato": "carrossel",
+    "url": "https://www.instagram.com/p/Depp2GRFJaH/",
+    "titulo": "Kallaway is a friend who eats, lives, and breathes the intersection of business and content. Every time we talk, he unlocks new ways for me to look at things. I",
+    "legenda": "Kallaway is a friend who eats, lives, and breathes the intersection of business and content. Every time we talk, he unlocks new ways for me to look at things. I always leave fired up & ready to run through a wall 🤣\nFor the first time ever, he does a live screen share breaking down exactly how he creates content efficiently at scale.\nHe also:\n-Audits my channel (and shits on me 🤣)\n-Audits his own channel\n-Builds a content strategy from scratch for a random business\nIf you touch content in any capacity- whether you’re a business owner, marketer, or creator- this is one of those episodes where you can immediately take what you learn, put it into practice, and level up.\nPart 2 w @kallaway drops tomorrow. 🧠",
+    "data": "2026-10-18",
+    "curtidas": 2122,
+    "comentarios": 48,
+    "vezesMediana": 5.2,
+    "dono": "markbrazil",
+    "hashtags": []
+  },
+  "slides": [
+    {
+      "n": 1,
+      "tipo": "imagem",
+      "alt": "Photo by Mark Mastrandrea on October 18, 2026. May be an image of poster and text.",
+      "arquivo": "estudio/videoia/Depp2GRFJaH/slides/s01.jpg",
+      "papel": "gancho",
+      "titulo": "Capa do episódio",
+      "texto": "OR–\nEp. 043 with\nKallaway\nNext Up\nFeaturing →",
+      "layout": "Plano geral escuro do estúdio ocupa todo o slide; textos pequenos são distribuídos horizontalmente no terço central, com a marca vermelha à esquerda e indicação de continuidade no canto inferior direito.",
+      "visual": "Dois participantes sentados diante de uma mesa em um estúdio minimalista e cinematográfico; muito espaço negativo e brilho vermelho na marca.",
+      "funcao": "Apresenta o episódio como uma estreia premium e usa “Next Up” e a seta “Featuring →” para provocar o primeiro arraste.",
+      "palavras": 8,
+      "densidade": "baixa"
+    },
+    {
+      "n": 2,
+      "tipo": "imagem",
+      "alt": "Photo by Mark Mastrandrea on October 18, 2026. May be an image of poster, magazine and text.",
+      "arquivo": "estudio/videoia/Depp2GRFJaH/slides/s02.jpg",
+      "papel": "contexto",
+      "titulo": "Agenda do episódio",
+      "texto": "In This Episode...\n01  The Only 2 Content Formats That Survive\n02  4 Ways Left To Stay Competitive In Content\n03  Live Screen Share Of His AI Content Engine\n04  The AI Twist He Didn't See Coming\n05  47 Questions with Kallaway",
+      "layout": "Título grande no alto; abaixo, lista numerada de cinco tópicos separada por linhas horizontais. A entrevista permanece visível no terço inferior.",
+      "visual": "A cena fica mais clara e frontal; entra uma camada editorial extensa com números vermelhos e texto branco.",
+      "funcao": "Abre vários loops simultâneos e oferece um índice concreto do valor que será demonstrado nos próximos slides.",
+      "palavras": 43,
+      "densidade": "alta"
+    },
+    {
+      "n": 3,
+      "tipo": "imagem",
+      "alt": "Photo by Mark Mastrandrea on October 18, 2026. May be an image of one or more people, beard, microphone, poster and text.",
+      "arquivo": "estudio/videoia/Depp2GRFJaH/slides/s03.jpg",
+      "papel": "prova",
+      "titulo": "Autoridade por associação",
+      "texto": "ACQUISITION.COM\nALEX HORMOZI\nSERIAL ENTREPRENEUR",
+      "layout": "Retrato monocromático gigante centralizado ao fundo; identificação à direita, alinhada a uma barra vertical vermelha; entrevistados permanecem pequenos na base.",
+      "visual": "A lista desaparece e dá lugar ao rosto de Alex Hormozi em escala monumental, criando a primeira prova social.",
+      "funcao": "Materializa a ideia de autoridade e prepara o conceito de construção de confiança apresentado no slide seguinte.",
+      "palavras": 6,
+      "densidade": "baixa"
+    },
+    {
+      "n": 4,
+      "tipo": "imagem",
+      "alt": "Photo by Mark Mastrandrea on October 18, 2026. May be an image of poster, magazine and text.",
+      "arquivo": "estudio/videoia/Depp2GRFJaH/slides/s04.jpg",
+      "papel": "desenvolvimento",
+      "titulo": "The Trust Ladder",
+      "texto": "The Trust Ladder\nMORE TRUST\n01  Warm Endorsement\nFrom someone they already trust\n02  Proof of Result\nYou did it for someone just like them\n03  Demonstration of Ability\nNon-obvious insight, video after video",
+      "layout": "Título no topo esquerdo; diagrama tabular de três níveis atravessa a largura do slide, com seta vertical de confiança à esquerda. A entrevista ocupa a base.",
+      "visual": "O retrato some e entra um framework linear, limpo e esquemático; “Trust” recebe destaque vermelho.",
+      "funcao": "Entrega o primeiro modelo mental aplicável e explica como conteúdo acumula confiança.",
+      "palavras": 35,
+      "densidade": "media"
+    },
+    {
+      "n": 5,
+      "tipo": "imagem",
+      "alt": "Photo by Mark Mastrandrea on October 18, 2026. May be an illustration of magazine, poster and text.",
+      "arquivo": "estudio/videoia/Depp2GRFJaH/slides/s05.jpg",
+      "papel": "prova",
+      "titulo": "Exemplo de aplicação",
+      "texto": "COMING SOON\nROURKE HEATH FOR OPEN RESIDENCY",
+      "layout": "Cabeçalho curto com barra vermelha no alto esquerdo; duas fotografias monocromáticas grandes aparecem lado a lado sobre a cena do estúdio.",
+      "visual": "Troca o diagrama abstrato por um mockup editorial de campanha, preservando o fundo e a barra vermelha.",
+      "funcao": "Converte o framework anterior em referência visual concreta e renova o ritmo antes do próximo modelo.",
+      "palavras": 7,
+      "densidade": "baixa"
+    },
+    {
+      "n": 6,
+      "tipo": "imagem",
+      "alt": "Photo by Mark Mastrandrea on October 18, 2026. May be a graphic of magazine, poster and text.",
+      "arquivo": "estudio/videoia/Depp2GRFJaH/slides/s06.jpg",
+      "papel": "desenvolvimento",
+      "titulo": "The Format Pyramid",
+      "texto": "The Format Pyramid\n04  Stories\n03  Application\n02  Explanation\n01  Facts",
+      "layout": "Título superior com palavra-chave vermelha; pirâmide delineada à esquerda e quatro níveis alinhados em linhas horizontais à direita.",
+      "visual": "Retorna ao modo infográfico, agora com uma pirâmide simples sobre o plano aberto da entrevista.",
+      "funcao": "Apresenta uma hierarquia de formatos, sugerindo que histórias são uma camada mais sofisticada do que fatos isolados.",
+      "palavras": 11,
+      "densidade": "baixa"
+    },
+    {
+      "n": 7,
+      "tipo": "imagem",
+      "alt": "Photo by Mark Mastrandrea on October 18, 2026. May be pop art of cigarette, poster, magazine, newspaper and text.",
+      "arquivo": "estudio/videoia/Depp2GRFJaH/slides/s07.jpg",
+      "papel": "prova",
+      "titulo": "Referência de formato",
+      "texto": "The Psychology of\n“Cute”\nby\nOREN JOHN\n@ORENMEETSWORLD",
+      "layout": "Vídeo vertical centralizado dentro de uma moldura neon vermelha; crédito do criador à direita com barra vertical vermelha; entrevistados enquadram a peça na base.",
+      "visual": "O framework dá lugar a um exemplo colorido e carregado de cultura pop, quebrando a sobriedade monocromática.",
+      "funcao": "Demonstra visualmente o nível de storytelling citado no slide 6 e introduz exemplos externos como evidência.",
+      "palavras": 8,
+      "densidade": "baixa"
+    },
+    {
+      "n": 8,
+      "tipo": "imagem",
+      "alt": "Photo by Mark Mastrandrea on October 18, 2026. May be a graphic of poster and text.",
+      "arquivo": "estudio/videoia/Depp2GRFJaH/slides/s08.jpg",
+      "papel": "prova",
+      "titulo": "Demonstração da ferramenta",
+      "texto": "Plastic Surge...\nBullseye · HTML\nDownload and open\nwork”\nN3  How to Vet a Surgeon\n3\nConsumer-protection authority; unclaimed lane; high trust\n“Board-certified cosmetic surgeon” vs “plastic surgeon” — one can be a weekend course. “Ask who’s actually holding the scalpel”\nN4  The Consult Room — what she asked me...\n2\nReenacts Elizabeth’s real fears in her language\n“Will I look like myself?” is the only\nThe Elizabeth Bullseye · Dr. Kallaway · face-only, Beverly Hills\nRing 1 is the one person you speak to in every video. You aim your videos at Rings 2–4, where the audiences are real but still recognize themselves. The algorithm watches who engages, learns who your channel is for, and expands your reach outward for you. Define. Hit. Expand.\n5 · All beauty & skincare\nWomen 35+ aging-face curious\n3 · Women considering facial surgery\n2 · Filler-fatigued women 35–65\n1 · Elizabeth\nRing 4 · Women 35+ aging-face curious\nWomen 35+ who care how their face is aging and want a doctor, not an influencer, to explain it\nCONSTRAINT RELAXED VS. THE RING INSIDE\nSurgical intent\nRELATIVE AUDIENCE SIZE\nCONVERSION PROXIMITY (HOW CLOSE TO A $500 CONSULT)\nCOMPETITION DENSITY\nVery crowded — Ourian, Karam, Barrett, every derm\nWrite a message...\nFable 5 High",
+      "layout": "Captura de tela ampla de um ambiente de trabalho ocupa os dois terços superiores; ao centro há um alvo de círculos concêntricos e, à direita, um cartão analítico com barras coloridas. A dupla permanece na base com laptops abertos.",
+      "visual": "Primeira demonstração direta de software; o fundo editorial é substituído por uma interface densa e colorida.",
+      "funcao": "Paga a promessa de “Live Screen Share” do slide 2 e prova que existe um sistema operacional concreto por trás da estratégia.",
+      "palavras": 208,
+      "densidade": "alta"
+    },
+    {
+      "n": 9,
+      "tipo": "imagem",
+      "alt": "Photo by Mark Mastrandrea on October 18, 2026. May be an image of microphone and text.",
+      "arquivo": "estudio/videoia/Depp2GRFJaH/slides/s09.jpg",
+      "papel": "outro",
+      "titulo": "Respiro cinematográfico",
+      "texto": "",
+      "layout": "Retrato vertical do convidado à direita, cercado por grande área vazia; mesa e microfone criam linhas horizontais no terço inferior.",
+      "visual": "Toda a sobreposição informativa desaparece; surge um close escuro com um vazamento circular de luz vermelha.",
+      "funcao": "Reduz a carga cognitiva depois do slide mais denso e funciona como pausa antes da próxima lista estratégica.",
+      "palavras": 0,
+      "densidade": "baixa"
+    },
+    {
+      "n": 10,
+      "tipo": "imagem",
+      "alt": "Photo by Mark Mastrandrea on October 18, 2026. May be an image of magazine, poster and text.",
+      "arquivo": "estudio/videoia/Depp2GRFJaH/slides/s10.jpg",
+      "papel": "desenvolvimento",
+      "titulo": "Quatro caminhos competitivos",
+      "texto": "4 Ways To Stay Competitive\n01\nBetter\nIdeas\n02\nMore\nAdvanced\n03\nBetter\nProof\n04\nBetter\nStorytelling",
+      "layout": "Título grande no topo; quatro colunas numeradas ocupam a largura, cada uma com uma resposta curta. Entrevistados permanecem na base.",
+      "visual": "Volta ao plano aberto e à tipografia branca, com “4 Ways” em vermelho; a composição é mais modular que os frameworks anteriores.",
+      "funcao": "Entrega diretamente uma das principais promessas do índice e cria quatro critérios fáceis de memorizar.",
+      "palavras": 17,
+      "densidade": "media"
+    },
+    {
+      "n": 11,
+      "tipo": "imagem",
+      "alt": "Photo by Mark Mastrandrea on October 18, 2026. May be an illustration of phone, screen, poster and text.",
+      "arquivo": "estudio/videoia/Depp2GRFJaH/slides/s11.jpg",
+      "papel": "prova",
+      "titulo": "Exemplo de vulnerabilidade",
+      "texto": "My Biggest Business Mistake Yet\n$160,000 Loss🥺\nbiggest business\nBRIAR COCHRAN\n@BRIARCOCHRAN",
+      "layout": "Vídeo vertical centralizado em moldura neon; título do próprio vídeo aparece no alto e a identificação do criador fica à direita com barra vermelha.",
+      "visual": "Substitui a lista por um exemplo colorido de vídeo curto sobre uma perda financeira concreta.",
+      "funcao": "Ilustra “Better Proof” e “Better Storytelling” com especificidade, risco e vulnerabilidade pessoal.",
+      "palavras": 13,
+      "densidade": "media"
+    },
+    {
+      "n": 12,
+      "tipo": "imagem",
+      "alt": "Photo by Mark Mastrandrea on October 18, 2026. May be an image of microphone and text.",
+      "arquivo": "estudio/videoia/Depp2GRFJaH/slides/s12.jpg",
+      "papel": "outro",
+      "titulo": "Pausa no apresentador",
+      "texto": "essentia",
+      "layout": "Plano vertical com o apresentador pequeno no canto inferior esquerdo e grande espaço negativo acima; mesa, laptop, microfone e garrafa ocupam a base.",
+      "visual": "As interfaces e textos somem novamente; a câmera alterna do convidado para o apresentador em uma composição assimétrica.",
+      "funcao": "Cria cadência cinematográfica e sinaliza uma transição entre blocos temáticos.",
+      "palavras": 1,
+      "densidade": "baixa"
+    },
+    {
+      "n": 13,
+      "tipo": "imagem",
+      "alt": "Photo by Mark Mastrandrea on October 18, 2026. May be a black-and-white image of one or more people, people standing and text.",
+      "arquivo": "estudio/videoia/Depp2GRFJaH/slides/s13.jpg",
+      "papel": "virada",
+      "titulo": "Interlúdio humano",
+      "texto": "",
+      "layout": "Fotografia monocromática de bastidores; o apresentador aparece em foco ao centro, enquanto o convidado ocupa o primeiro plano desfocado à direita.",
+      "visual": "Sai o estúdio formal e entra um momento de bastidor com desfoque, grão e contraste mais agressivo.",
+      "funcao": "Quebra o padrão dos infográficos e prepara a afirmação mais provocativa do carrossel.",
+      "palavras": 0,
+      "densidade": "baixa"
+    },
+    {
+      "n": 14,
+      "tipo": "imagem",
+      "alt": "Photo by Mark Mastrandrea on October 18, 2026. May be a graphic of magazine, poster, newspaper and text.",
+      "arquivo": "estudio/videoia/Depp2GRFJaH/slides/s14.jpg",
+      "papel": "problema",
+      "titulo": "Previsão sobre IA",
+      "texto": "02 / 05\nAI Content Is Indistinguishable\nIn 2 To 5 Years",
+      "layout": "Marcador de capítulo no alto esquerdo; afirmação em tipografia muito grande ocupa a metade superior. O intervalo temporal recebe destaque vermelho.",
+      "visual": "Retorna ao plano geral claro, mas com a maior manchete da sequência e forte contraste tipográfico.",
+      "funcao": "Reabre a tensão central: se o conteúdo de IA ficará indistinguível, criadores precisam encontrar novas fontes de vantagem.",
+      "palavras": 11,
+      "densidade": "baixa"
+    },
+    {
+      "n": 15,
+      "tipo": "imagem",
+      "alt": "Photo by Mark Mastrandrea on October 18, 2026. May be a graphic of saxophone, microphone, poster and text.",
+      "arquivo": "estudio/videoia/Depp2GRFJaH/slides/s15.jpg",
+      "papel": "prova",
+      "titulo": "Exemplo de criador",
+      "texto": "Winslow\nBuilt to last.\nTHREE THINGS\nALEX GARCIA\n@HOUSE.OF.AG",
+      "layout": "Vídeo vertical central com moldura neon vermelha; nome e perfil do criador aparecem à direita junto à barra vermelha.",
+      "visual": "A previsão abstrata é seguida por outro exemplo real, agora dominado por tons quentes e roupa vermelha.",
+      "funcao": "Mostra um formato e uma presença humana reconhecíveis, sugerindo diferenciação além da simples geração de conteúdo.",
+      "palavras": 11,
+      "densidade": "baixa"
+    },
+    {
+      "n": 16,
+      "tipo": "imagem",
+      "alt": "Photo by Mark Mastrandrea on October 18, 2026. May be an illustration of mouse pad, magazine, poster, office and text.",
+      "arquivo": "estudio/videoia/Depp2GRFJaH/slides/s16.jpg",
+      "papel": "payoff",
+      "titulo": "The DCT Framework",
+      "texto": "The DCT Framework\n01\nData\nPicks the topic\n02\nCreativity\nFinds the angle\n03\nTranspositioning\nBorrows a format from\noutside the niche",
+      "layout": "Título no topo; três colunas numeradas apresentam termo e definição curta. As iniciais D, C e T são destacadas em vermelho.",
+      "visual": "Volta ao infográfico minimalista e transforma os exemplos anteriores em um processo de três partes.",
+      "funcao": "Oferece a síntese operacional do episódio: dados escolhem o assunto, criatividade define o ângulo e transposição fornece o formato.",
+      "palavras": 22,
+      "densidade": "media"
+    },
+    {
+      "n": 17,
+      "tipo": "imagem",
+      "alt": "Photo by Mark Mastrandrea on October 18, 2026. May be an image of one or more people, poster and text.",
+      "arquivo": "estudio/videoia/Depp2GRFJaH/slides/s17.jpg",
+      "papel": "prova",
+      "titulo": "Referência de criador",
+      "texto": "SAM GAUDET\n@SAM.GAUDET",
+      "layout": "Retrato monocromático gigante centralizado; crédito à direita com barra vermelha; entrevistados permanecem pequenos na base.",
+      "visual": "Repete a linguagem de apresentação do slide 3, agora com outro criador como referência prática.",
+      "funcao": "Reforça a autoridade do framework por associação com pessoas e formatos observáveis.",
+      "palavras": 4,
+      "densidade": "baixa"
+    },
+    {
+      "n": 18,
+      "tipo": "imagem",
+      "alt": "Photo by Mark Mastrandrea on October 18, 2026. May be an image of one or more people and text.",
+      "arquivo": "estudio/videoia/Depp2GRFJaH/slides/s18.jpg",
+      "papel": "outro",
+      "titulo": "Respiro final",
+      "texto": "",
+      "layout": "Plano geral muito aberto, com os dois participantes e a mesa concentrados no terço inferior e enorme área negativa escura acima.",
+      "visual": "Todas as camadas editoriais desaparecem; o enquadramento se afasta mais do que nos demais slides.",
+      "funcao": "Cria uma pausa dramática e expectativa de encerramento, mas não entrega uma conclusão textual.",
+      "palavras": 0,
+      "densidade": "baixa"
+    },
+    {
+      "n": 19,
+      "tipo": "imagem",
+      "alt": "Photo by Mark Mastrandrea on October 18, 2026. May be a cartoon of poster and text.",
+      "arquivo": "estudio/videoia/Depp2GRFJaH/slides/s19.jpg",
+      "papel": "prova",
+      "titulo": "Último exemplo",
+      "texto": "Let me explain.\nROBERTO NICKSON\n@RPN",
+      "layout": "Vídeo vertical central com moldura neon vermelha; identificação à direita e entrevistados na base, repetindo o módulo visual dos estudos de caso.",
+      "visual": "O plano vazio é substituído por mais um exemplo colorido de criador, ambientado ao ar livre.",
+      "funcao": "Encerra com uma última referência de formato transponível, mantendo a sensação de amostra do episódio em vez de conclusão definitiva.",
+      "palavras": 6,
+      "densidade": "baixa"
+    }
+  ],
+  "metricas": {
+    "slides": 19,
+    "videos": 0,
+    "palavras": 411,
+    "palavrasPorSlide": 22,
+    "slideMaisDenso": 8,
+    "semTexto": 3,
+    "legendaPalavras": 127,
+    "hashtags": 0
+  },
+  "ia": {
+    "resumo": "Carrossel-trailer de um episódio com Kallaway sobre estratégia de conteúdo, diferenciação diante da IA e criação eficiente em escala. A sequência sustenta o arraste alternando frameworks aplicáveis, demonstrações de tela e exemplos reais, embora termine sem uma conclusão ou CTA visual explícito.",
+    "formato": "trailer editorial de podcast com frameworks, provas visuais e estudos de caso",
+    "arco": [
+      {
+        "parte": "Capa e promessa editorial",
+        "de": 1,
+        "ate": 2,
+        "oQueFaz": "Apresenta o episódio e abre cinco promessas específicas para justificar o arraste."
+      },
+      {
+        "parte": "Confiança, formatos e aplicação",
+        "de": 3,
+        "ate": 8,
+        "oQueFaz": "Alterna autoridade, frameworks e provas até pagar a promessa da demonstração ao vivo."
+      },
+      {
+        "parte": "Diferenciação competitiva",
+        "de": 9,
+        "ate": 13,
+        "oQueFaz": "Usa respiros cinematográficos, uma lista prática e exemplos de storytelling para mudar o ritmo."
+      },
+      {
+        "parte": "A ameaça da IA e a resposta estratégica",
+        "de": 14,
+        "ate": 17,
+        "oQueFaz": "Formula o problema da commoditização por IA e oferece o framework DCT como resposta."
+      },
+      {
+        "parte": "Encerramento aberto",
+        "de": 18,
+        "ate": 19,
+        "oQueFaz": "Faz uma pausa visual e termina com outra referência, deixando o aprofundamento para o episódio e para a parte 2."
+      }
+    ],
+    "progressao": {
+      "leitura": "A base visual é sempre o mesmo estúdio escuro, tratado como palco sobre o qual entram capítulos, diagramas, retratos, telas e vídeos verticais. A progressão alterna sistematicamente abstração e evidência: framework nos slides 4, 6, 10 e 16; exemplo ou prova nos slides 3, 5, 7, 8, 11, 15, 17 e 19; respiro fotográfico nos slides 9, 12, 13 e 18.",
+      "observacoes": [
+        "A mesa e os dois participantes formam uma âncora espacial recorrente na maioria dos slides.",
+        "Vermelho é usado para palavras-chave, numeração, barras de identificação e molduras neon.",
+        "Slides 7, 11, 15 e 19 repetem exatamente o módulo “vídeo vertical central + crédito lateral”, criando série e reconhecimento.",
+        "Slides 9, 12, 13 e 18 removem quase todo o texto para quebrar a cadência e devolver escala cinematográfica.",
+        "O slide 8 é a principal quebra de padrão: troca os gráficos limpos por uma captura de tela densa e funcional.",
+        "O carrossel não progride como tutorial linear; funciona como montagem de melhores momentos e conceitos do episódio."
+      ]
+    },
+    "densidade": {
+      "leitura": "A densidade oscila de forma deliberada. Slides 1, 3, 5, 7, 11, 15, 17 e 19 têm poucas palavras; slides 4, 6, 10, 14 e 16 concentram frameworks de leitura média; o slide 2 é um índice relativamente denso e o slide 8 é o pico de densidade. Slides 9, 13 e 18 não trazem texto, funcionando como pausas.",
+      "observacoes": [
+        "O slide 2 antecipa muito conteúdo de uma vez, mas organiza a leitura com números e divisórias.",
+        "Os frameworks usam rótulos curtos e paralelos, favorecendo escaneabilidade.",
+        "Os estudos de caso limitam a leitura ao nome do criador e a poucas palavras do vídeo.",
+        "O slide 8 exige zoom e leitura demorada; sua função principal é transmitir profundidade e prova de produto, não consumo integral imediato.",
+        "As pausas sem texto aparecem logo após blocos mais informativos, especialmente nos slides 9 e 18."
+      ]
+    },
+    "design": {
+      "paleta": "Carvão, preto, cinza frio e branco, com vermelho vivo como único acento recorrente; exemplos verticais introduzem cores locais sem romper a identidade.",
+      "tipografia": "Sans-serif neo-grotesca em títulos e frameworks, com pesos fortes e grandes; fonte monoespaçada em números, nomes e identificações técnicas. Hierarquia baseada em escala, peso e destaques vermelhos.",
+      "consistencia": "O estúdio, a mesa, o espaço negativo, as linhas finas, a numeração com zero à esquerda, as barras vermelhas e a alternância entre branco e vermelho conectam os 19 slides como uma única peça editorial."
+    },
+    "gancho": {
+      "slide": 2,
+      "texto": "In This Episode...\n01  The Only 2 Content Formats That Survive\n02  4 Ways Left To Stay Competitive In Content\n03  Live Screen Share Of His AI Content Engine\n04  The AI Twist He Didn't See Coming\n05  47 Questions with Kallaway",
+      "formula": "índice de promessas específicas",
+      "porQueFunciona": "Empilha cinco motivos concretos para continuar, combina ameaça, utilidade, bastidor e demonstração e usa números como “2”, “4” e “47” para aumentar a especificidade."
+    },
+    "loop": {
+      "abertura": "Quais formatos sobreviverão, como continuar competitivo e como funciona, na prática, o motor de conteúdo com IA de Kallaway?",
+      "fechaEm": 16,
+      "comoSegura": "A resposta é distribuída em parcelas: confiança no slide 4, hierarquia de formatos no slide 6, demonstração no slide 8, quatro vantagens no slide 10, ameaça da IA no slide 14 e síntese operacional DCT no slide 16. O item “47 Questions” não recebe payoff claro dentro do carrossel."
+    },
+    "cta": {
+      "texto": "Featuring → / Part 2 w @kallaway drops tomorrow. 🧠",
+      "slide": 1,
+      "tipo": "arrastar e acompanhar a continuação",
+      "efeito": "A seta do slide 1 incentiva o primeiro avanço; a legenda transfere o fechamento para a parte 2, estimulando retorno ao perfil. Não há CTA explícito no último slide."
+    },
+    "legenda": {
+      "papel": "Complementa os slides com contexto pessoal, descreve o conteúdo prático do episódio, amplia a promessa da demonstração ao vivo e anuncia uma segunda parte.",
+      "gancho": "Kallaway is a friend who eats, lives, and breathes the intersection of business and content.",
+      "cta": "Part 2 w @kallaway drops tomorrow. 🧠"
+    },
+    "padroes": [
+      {
+        "padrao": "Capa cinematográfica com microcopy direcional",
+        "comoAplicar": "Use uma imagem forte, pouco texto e uma seta discreta no slide 1 para iniciar o gesto sem explicar tudo."
+      },
+      {
+        "padrao": "Índice de loops no segundo slide",
+        "comoAplicar": "Liste de três a cinco promessas numeradas no slide 2 e pague cada uma ao longo da sequência."
+      },
+      {
+        "padrao": "Alternância entre conceito e prova",
+        "comoAplicar": "Depois de cada framework, mostre uma interface, caso, retrato ou exemplo que torne a ideia visível."
+      },
+      {
+        "padrao": "Cenário fixo como palco para camadas variáveis",
+        "comoAplicar": "Mantenha um fundo recorrente e troque somente diagramas, telas e retratos; isso cria consistência e reduz o custo de motion design."
+      },
+      {
+        "padrao": "Palavra-chave em cor de acento",
+        "comoAplicar": "Destaque apenas o termo que conduz a leitura, como “Trust”, “Format”, “4 Ways” ou “2 To 5 Years”."
+      },
+      {
+        "padrao": "Módulo repetível de estudo de caso",
+        "comoAplicar": "Crie um componente com mídia vertical, moldura luminosa, barra lateral, nome e perfil; reutilize-o para vários exemplos."
+      },
+      {
+        "padrao": "Frameworks nomeados",
+        "comoAplicar": "Transforme ideias em estruturas memoráveis com nome próprio, três ou quatro componentes e definições de uma linha."
+      },
+      {
+        "padrao": "Respiros sem texto",
+        "comoAplicar": "Intercale slides fotográficos depois de telas densas para controlar o esforço de leitura e preservar impacto visual."
+      },
+      {
+        "padrao": "Escala como quebra de padrão",
+        "comoAplicar": "Alterne plano geral, retrato monumental, interface ampla e vídeo vertical para renovar a atenção sem trocar a identidade."
+      },
+      {
+        "padrao": "Tipografia e linhas como sistema de motion",
+        "comoAplicar": "Anime números, divisórias, barras e palavras em vermelho de forma modular e sincronizada, mantendo a fotografia como base estável."
+      },
+      {
+        "padrao": "Ameaça seguida de método",
+        "comoAplicar": "Apresente uma mudança inevitável ou risco concreto e, dois slides depois, ofereça um framework operacional como resposta."
+      },
+      {
+        "padrao": "Conteúdo como trailer, não resumo completo",
+        "comoAplicar": "Entregue modelos úteis, mas preserve exemplos e perguntas sem resposta para levar a audiência ao conteúdo longo ou à continuação."
+      }
+    ]
+  },
+  "modelo": "gpt-5.6-sol",
+  "segundosIA": 136,
+  "criadoEm": "2026-10-22T16:03:16.928Z"
+}

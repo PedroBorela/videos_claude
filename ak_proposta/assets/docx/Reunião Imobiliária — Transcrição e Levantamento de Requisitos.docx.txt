@@ -1,0 +1,507 @@
+Reunião Imobiliária — Transcrição e Levantamento de Requisitos
+Oct 3, 2026 · @Borela
+Visão geral
+Reunião de levantamento de requisitos (02–03/10/2026, cerca de 57 min em 9 áudios) para um sistema de gestão sob medida para uma imobiliária que administra locações, condomínios e serviços de limpeza/portaria. O cliente quer substituir o sistema atual (R$ 883/mês), o Trello, planilhas e controles manuais por um sistema único, comprado e sem mensalidade.
+Participante
+Papel
+Cliente
+Dono/gestor da imobiliária; apresentou as necessidades lendo um documento de requisitos próprio
+Pedro
+Desenvolvedor; fez perguntas técnicas, demonstrou um ERP próprio e propôs abordagens
+Participante 3
+Do lado do desenvolvedor; aparece na parte 9 propondo prazo, entregas e forma de pagamento
+Convenções da transcrição:
+Os tempos são corridos desde o início do primeiro áudio.
+[?] marca palavras incertas e [trecho incerto] marca trechos inaudíveis.
+Erros óbvios do reconhecimento de voz foram corrigidos (ex.: &quot;R&amp;B&quot; → ERP, &quot;listoria&quot; → vistoria).
+Interjeições curtas (&quot;Certo&quot;, &quot;Entendi&quot;) foram atribuídas pelo contexto e são as atribuições menos seguras.
+Nomes citados pelo cliente nos exemplos: Allan (inquilino hipotético, irmão do Pedro), Carlos (proprietário/corretor), Mikael (vistoriador) e Mari [?] (setor de locação).
+Decisões e próximos passos
+A fase 1 é a IA de atendimento no WhatsApp, seguida dos cadastros até o fim do ano. O sistema completo foi estimado em 3 a 6 meses e será vendido sem mensalidade.
+Tema
+O que ficou combinado
+Prioridade 1
+IA de atendimento no WhatsApp. Pode começar integrada ao Trello para consultar a disponibilidade de chaves e migrar depois para o sistema
+Até o fim de 2026
+Módulo de cadastros (imóveis, clientes, proprietários). O cliente fará um mutirão de cadastro e começará a usar o sistema em 2027
+Financeiro mínimo
+Se o pagamento via banco não ficar pronto logo, ao menos o lançamento de despesas para conferência com o extrato
+Prazo do sistema completo
+Entre 3 e 6 meses, com entregas por módulo (blocos de cerca de 15 dias)
+Modelo comercial
+Compra do sistema, sem mensalidade. Suporte futuro pago por demanda. O desenvolvedor pode reaproveitar o sistema com outros clientes
+Custos de terceiros
+Tokens de IA, API oficial da Meta, hospedagem e armazenamento ficam à parte. O cliente quer uma estimativa mensal desses custos
+Pagamento
+Duas opções a apresentar: valor à vista ou pagamento em blocos por entrega
+Contrato de locação
+Gerado por template programático, sem IA, com revisão humana
+Cadastro do inquilino
+A IA conduz a conversa e envia formulário ou link; os documentos caem direto no sistema
+Referências de mercado citadas pelo cliente: o sistema atual custa R$ 883/mês e tem implantação de R$ 1.400. Outra empresa ofereceu desenvolvimento com mensalidade de R$ 900 ou manutenção de R$ 600, e ele recusou.
+Próximos passos:
+☐ Pedro: estruturar o levantamento por módulo e definir as entregas da fase 1
+☐ Pedro: estimar os custos mensais de terceiros (IA, WhatsApp/Meta, hospedagem, APIs bancárias, assinatura eletrônica)
+☐ Pedro: montar o orçamento com opção à vista e em blocos
+☐ Nova reunião na segunda-feira seguinte para apresentar o feedback e o orçamento (o cliente pediu urgência, pois outros fornecedores aguardam resposta)
+☐ Cliente: compartilhar o documento de requisitos que leu durante a reunião
+Levantamento de requisitos por módulo
+O sistema tem 20 módulos. A coluna &quot;Prioritário&quot; segue a lista que o cliente leu em 46:35–47:42. A fase é uma sugestão de sequência a validar com ele: só as fases 1 e 2 foram combinadas explicitamente.
+#
+Módulo
+Prioritário para o cliente
+Fase sugerida
+1
+Atendimento por IA (WhatsApp)
+Sim
+1 — urgente
+2
+Controle de chaves
+Sim
+1 (via Trello) e 2 (no sistema)
+3
+Cadastros e contratos
+Sim
+2 — até o fim de 2026
+4
+Financeiro do escritório
+—
+2 (lançamentos) e 3 (pagamentos via banco)
+5
+Financeiro da locação e repasses
+Sim
+3
+6
+Manutenções
+Sim
+3
+7
+Checklists operacionais e pós-venda
+Sim
+3
+8
+Vistoria pelo celular
+Sim
+3
+9
+Portal do proprietário e do inquilino
+Sim
+3
+10
+Agenda e gestor de tarefas
+Sim
+3
+11
+Histórico e auditoria
+Sim
+3
+12
+Usuários, permissões e dashboards
+—
+2 (perfis) e 3 (dashboards)
+13
+Documentos e arquivos
+—
+2
+14
+Fiscal (NFS-e da comissão)
+—
+3
+15
+Limpeza predial e portaria
+—
+3
+16
+Condomínio simplificado
+—
+3; versão completa no futuro
+17
+Vendas e CRM
+—
+Futuro
+18
+Comunicação automática
+—
+3
+19
+Integração com o site
+Sim, se viável
+Depende do parceiro do site
+20
+Consulta de crédito e antecedentes
+—
+Opcional
+1. Atendimento por IA (WhatsApp)
+Motivo da urgência: um post orgânico no Instagram gerou cerca de 160 mensagens em poucas horas, e a equipe não consegue responder.
+Responder por valor (lista os imóveis daquela faixa) ou pelo código do imóvel.
+Enviar fotos e informações do cadastro do imóvel.
+Explicar como alugar, as opções de garantia [?], a vistoria e os critérios de locação.
+Consultar o controle de chaves: disponível, emprestada ou agendada para outra pessoa.
+Manter uma fila de interessados e avisar automaticamente quando a chave voltar.
+Avisar quando o imóvel estiver &quot;em fase de locação&quot; (outro cliente apresentando documentos) e deixar a pessoa decidir se visita mesmo assim.
+Pedir a documentação, conferir o que falta e cobrar os itens faltantes.
+Encaminhar a um humano para concluir a locação ou negociar acordos.
+Fazer pré-cadastro (nome, telefone) com um resumo da conversa, para retomar o contato depois.
+Enviar formulário ou link de cadastro; documentos enviados caem direto no sistema.
+Aceitar áudios, fotos e documentos.
+Qualificar leads antes do encaminhamento.
+Cobrar inadimplentes automaticamente após o vencimento e encaminhar ao atendente quando houver pedido de acordo.
+Restrição: a IA não gera contratos. Extrair dados por IA deve ser ponderado pelo custo de tokens.
+2. Controle de chaves
+Substituir o quadro do Trello (colunas disponível/emprestada).
+Status da chave: liberada, emprestada, indisponível, em reparo [?].
+Registrar quem pegou, telefone e data, e a devolução.
+Pesquisar por status.
+Cobrir chaves de imóveis para locação, para venda e de entrada dos prédios administrados.
+Servir de base para a IA informar a disponibilidade de visitas.
+3. Cadastros e contratos
+Cadastro centralizado de locador, proprietário, locatário, fiador [?] e demais partes.
+Contratos gerados por modelos com campos parametrizados, preenchidos com os dados já cadastrados.
+Ao concluir o cadastro do contrato, gerar automaticamente os lançamentos previstos (aluguel, IPTU, taxas e encargos).
+Tudo do contrato num só lugar: boletos, cláusulas, contrato e vistoria assinados, histórico.
+Opção, por contrato, de emitir NFS-e da comissão (ver módulo 14).
+Controle de reajustes, hoje feito em planilha.
+Data de aniversário do cliente registrada no cadastro.
+4. Financeiro do escritório
+Lançamento de despesas para conferência com o banco (mínimo da fase 2).
+Pagamento de contas pelo sistema: Pix já cadastrado do prestador ou código de barras, com senha.
+Aluguel do escritório, salários, retirada dos sócios, visão de lucro e projeções.
+5. Financeiro da locação e repasses
+Comparar o saldo bancário com o sistema e alertar inconsistências no dashboard (ex.: baixa manual de um aluguel que não entrou na conta).
+Receitas, despesas, contas a pagar e a receber.
+Baixa e conciliação bancária integradas.
+Emissão de boletos pela API do banco (hoje Sicoob), sem arquivos de remessa e retorno.
+Envio do boleto ao cliente pelo próprio sistema ou pelo WhatsApp, sem baixar o arquivo.
+Repasse ao proprietário: identificar os aluguéis recebidos por imóvel, descontar a comissão e as despesas e gerar o relatório pronto na data de acerto.
+Despesas de manutenção vinculadas ao imóvel, marcadas como &quot;cobrar do proprietário&quot; e descontadas no próximo repasse.
+Pagamento de prestadores de serviço pelo sistema.
+6. Manutenções
+O inquilino solicita pelo portal (ex.: troca de torneira).
+A solicitação é marcada como urgente ou não urgente e aparece no dashboard do responsável.
+Fica vinculada a contrato, imóvel e histórico.
+Fotos, status, prestador responsável e pagamento do serviço.
+Agendamento integrado à agenda (módulo 10).
+7. Checklists operacionais e pós-venda
+Checklist por contrato, com responsável e data de cada item: gerar contrato, conferir assinatura e firma, conferir vistoria assinada, avisar o inquilino sobre transferência de energia e água, enviar o boleto.
+Pós-venda: lembretes de contato com o inquilino (ex.: 10 dias e 3 meses após a entrada).
+Prazos de notificação de reajuste.
+8. Vistoria pelo celular
+O setor de locação solicita a vistoria no sistema.
+O vistoriador (hoje o Mikael) recebe aviso no WhatsApp e no sistema.
+A vistoria é feita pelo celular, com fotos e todas as informações.
+A conclusão notifica o setor de locação automaticamente.
+A vistoria fica atrelada ao contrato.
+9. Portal do proprietário e do inquilino
+Proprietário: acertos de aluguel, relatórios e provisão de recebíveis com base nos contratos.
+Inquilino: segunda via de boleto, cópia da vistoria e do contrato, pedidos de manutenção, reclamações e sugestões.
+Acesso pelo site da imobiliária, no computador ou no celular.
+Assinatura eletrônica de documentos pelo portal, com validade jurídica (ver integrações).
+10. Agenda e gestor de tarefas
+Agenda no estilo Google Agenda, integrada a contratos e manutenções.
+Tarefas por funcionário e por equipe.
+O gestor vê tudo; cada funcionário vê só o que é da sua função.
+11. Histórico e auditoria
+Registro de cada movimentação: quem fez, quando e o tipo de alteração.
+Relatórios completos de todos os módulos.
+Segurança, logs e backup.
+12. Usuários, permissões e dashboards
+Perfis por setor e nível: o financeiro vê tudo; o operacional e o agente de vendas não veem a parte financeira.
+Dashboard configurável por perfil.
+Indicadores citados: contratos perto do vencimento, reajustes do mês, manutenções pendentes (imóveis alugados e desocupados), imóveis que precisam de pintura, sem placa de &quot;aluga-se&quot; ou sem divulgação, pendências de checklist, alertas de repasse e inconsistências financeiras.
+Análises de mercado: bairro, cidade e número de quartos que mais alugam; imóveis com mais manutenção; desempenho do serviço.
+13. Documentos e arquivos
+Armazenar contratos, vistorias, cadastros, fotos dos imóveis e das manutenções e demais documentos.
+14. Fiscal (NFS-e da comissão)
+Opção sim/não por contrato para emitir automaticamente a NFS-e da comissão (cerca de 150 imóveis alugados, ou seja, até 150 notas por mês).
+Usar o layout da prefeitura.
+Relatório para a contadora; o cálculo dos impostos continua com ela.
+15. Limpeza predial e portaria
+Cadastro e estoque de produtos de limpeza: entrada por compra e saída por prédio.
+Consumo por prédio e por mês, para identificar desperdício ou desvio.
+Cadastro de funcionárias e escala visual por prédio e dia da semana (hoje no Google Drive).
+Checklist periódico da fiscal pelo celular, no mesmo modelo da vistoria.
+16. Condomínio simplificado
+Para prédios administrados junto com a locação (ex.: prédio de 12 apartamentos de um único proprietário).
+Contas e despesas do prédio (energia, água, condomínio etc.) e particularidades de cada empreendimento.
+Rateio entre as unidades por fração [?], percentual ou valor fixo.
+Registro das contas pagas pela imobiliária e cobrança dos moradores.
+Relatórios.
+Futuro: versão completa com aplicativo, para substituir o sistema de condomínio pago.
+17. Vendas e CRM
+Leads, imóveis à venda, status de atendimento, negociações e corretores responsáveis.
+Cadastro de interesses de investidores (&quot;clube&quot;) para avisar sobre lançamentos por lista de transmissão.
+18. Comunicação automática
+Mensagens de aniversário para clientes e funcionários.
+Avisos, novidades e campanhas promocionais (opcional).
+Avaliação do serviço por link enviado ao cliente.
+19. Integração com o site
+Imóveis marcados como disponíveis no sistema aparecem automaticamente no novo site, feito por um parceiro e com previsão de ficar pronto na semana seguinte à reunião.
+Depende de API, webhook ou endpoint do lado do site; o cliente aceita que não seja possível.
+20. Consulta de crédito e antecedentes
+Botão de &quot;pesquisa aprofundada&quot; no cadastro do cliente: antecedentes criminais e negativação.
+Hoje feita manualmente em vários sites. Cada consulta tem custo, então deve ser feita só para quem vai alugar.
+Integrações externas e custos de terceiros
+Oito integrações dependem de serviços de terceiros, em geral pagos. O cliente aceita esses custos, mas quer saber o valor mensal estimado antes de decidir.
+Integração
+Uso no sistema
+Ponto a verificar
+Custo para o cliente
+WhatsApp
+Atendimento por IA, envio de boletos, cobrança, avisos
+API gratuita (não oficial, risco baixo de bloqueio do número com volume alto) ou API oficial da Meta
+Meta cobra por conversa na API oficial
+IA / LLM
+Atendimento, qualificação de leads, resumo de conversas
+Arquitetura e base de dados dos imóveis; limitar o uso para controlar tokens
+Tokens por uso
+Banco (Sicoob)
+Boletos, recebimentos, conciliação, pagamentos via Pix e código de barras
+Quais APIs o banco oferece e se cobra por elas; Open Finance como alternativa
+A confirmar com o banco
+Assinatura eletrônica
+Contratos e vistorias assinados pelo portal
+Plataforma com API adequada (Autentique [?] ou similar); cobrança por assinatura, por contrato ou por pacote
+Por assinatura ou pacote
+Consulta de crédito
+Antecedentes e negativação
+Bureau de crédito (Serasa/SPC ou similar [?])
+Por consulta
+Site da imobiliária
+Publicação automática dos imóveis disponíveis
+API, webhook ou endpoint do parceiro que faz o novo site
+Depende do parceiro
+Prefeitura (NFS-e)
+Emissão das notas da comissão
+Layout ou API da prefeitura
+A confirmar
+Hospedagem
+Sistema, banco de dados, arquivos e fotos
+Volume de armazenamento (fotos de vistorias e manutenções)
+Mensal
+Pontos em aberto
+☐ Prazo da IA: o cliente perguntou se ela fica pronta ainda em outubro; não houve resposta fechada.
+☐ Escopo exato da fase 1: só atendimento ou também cobrança de inadimplentes e pré-cadastro?
+☐ WhatsApp: API gratuita ou oficial da Meta, considerando o volume de cerca de 160 mensagens por post.
+☐ Banco: o Sicoob oferece API de boletos, conciliação e pagamentos? Quais custos?
+☐ Assinatura eletrônica: qual plataforma e qual modelo de cobrança.
+☐ Site: o parceiro consegue expor API ou webhook? Em que tecnologia o novo site é feito?
+☐ Consulta de crédito: qual bureau e qual custo por consulta.
+☐ Prefeitura: há API para NFS-e ou só o layout de importação?
+☐ Migração dos dados atuais (sistema de condomínio, planilha de contratos, Trello, Google Drive).
+☐ Termos comerciais: propriedade do código, garantia e valor do suporte por demanda.
+☐ Confirmar com o cliente a ordem das fases 3 em diante.
+☐ Termos incertos na transcrição: &quot;ACA&quot; (nome da imobiliária ou administradora?) e &quot;Autentique&quot; (plataforma citada?).
+Transcrição completa
+Parte 1 — 00:00 a 07:23
+[00:00] Pedro: …acessar mais ou menos cada um desses serviços para poder…
+[00:03] Cliente: É, o que eu preciso basicamente, por exemplo: eu preciso que o sistema faça uma comparação das contas, das movimentações, para encontrar inconsistências, e que ele me avise no dashboard, algum ponto de alerta ali, quando tiver inconsistências, informações incorretas, entendeu? Por exemplo, se eu der baixa em um aluguel manual dentro desse sistema, ele vai entender que o dinheiro entrou, certo? Quando eu der baixa, ele entende que eu recebi [?]. Só que se o dinheiro não tiver caído na conta, vai dar uma inconsistência. O saldo da conta vai estar em 10 mil e no sistema vai estar 10 mil e 100. Aí eu preciso que ele verifique essa inconsistência e me avise. Você entendeu? Porque as informações precisam bater. Esse é o ponto.
+E aqui, na verdade, esse campo é mais uma questão de controle interno mesmo: controle de receita, despesa, contas a pagar, movimentações, tudo. Controle de entrada dos aluguéis, cobrança de inadimplência, baixa e conciliação bancária [?] também integrada. Hoje em dia alguns lugares ainda usam aquele sistema de remessa bancária, só que se tiver como utilizar a API do banco, pra mim é excepcional, porque a remessa dá um trabalho, né, cara? Você fica gerando remessa, mandando pro banco, esperando confirmação pra imprimir um boleto, depois puxa o arquivo de retorno… gera um trabalho. Quando você usa a API do banco, você gera o boleto em dois segundos e ele já está disponível pra pagar.
+[01:27] Pedro: Essa parte de consumir API eu consigo bem. Eu já ouvi falar dessa integração com a parte financeira. Não cheguei a aplicar na prática, mas conheço o Open Finance, que faz essa integração entre diversos bancos, e você consegue meio que centralizar essa conexão com esses serviços.
+[01:52] Cliente: Entendi. A parte financeira dos aluguéis: repasse ao proprietário, valores recebidos vinculados automaticamente ao repasse, com programação de data, cálculo, relatório. O que significa? Quando a gente vai fazer um acerto com o proprietário, a gente pega todos os aluguéis dele que entraram no mês, e tem uma data de acerto específica com ele, certo? Aí a gente pega as informações, põe os valores, confere se pagou, gera um relatório com valor total, a nossa comissão e o valor final pra pagar ele. Faz o pagamento e envia o relatório. Eu preciso que o sistema, de forma sincronizada e automática, já entenda o que entrou no banco daquele proprietário, daquele imóvel, dos imóveis dele, e já disponibilize o relatório na data certa pra pagar. Eu só vou tirar o relatório pronto e fazer o pagamento. Então vai ser um sincronismo, uma integração dentro do sistema com os módulos integrados, entendeu? O módulo de contrato [?] integrado com o de imóveis, com o de proprietário, com o de contas a pagar e a receber.
+[02:55] Pedro: Compreendo. Uma pergunta que eu queria fazer a vocês: esse sistema que vocês têm em mente [trecho incerto] seria mais focado pra vocês aqui de dentro, ou as pessoas com quem vocês fazem locação teriam acesso também, um perfil de usuário pra elas?
+[03:15] Cliente: São três áreas que esse sistema vai abranger. Justamente, ele vai servir como um ERP pra controlar [?] as nossas demandas, o nosso trabalho. E eu preciso de um portal do cliente integrado ao sistema. Por exemplo: eu aluguei o imóvel pro seu irmão. O seu irmão é o inquilino, certo? O imóvel é do proprietário, o Carlos.
+[03:40] Pedro: O proprietário é o Carlos.
+[03:42] Cliente: O Carlos tem que ter uma área do proprietário onde ele vai poder acessar e verificar os acertos de aluguel dele, tirar relatório. Por exemplo, o Carlos vai comprar um imóvel e assumir um compromisso com o dinheiro do aluguel: dentro da área do proprietário ele consegue tirar uma provisão de recebíveis, do que está para entrar, baseado no contrato que ele tem com a gente, entendeu?
+[04:06] Pedro: Compreendido.
+[04:06] Cliente: E o seu irmão, que é inquilino, vai conseguir tirar a segunda via do boleto na área dele, a cópia da vistoria, a cópia do contrato, e também solicitar manutenções, fazer reclamações, sugestões. Essa área vai estar implantada no nosso site [trecho incerto]. Se ele estiver em atraso [?], vai ter os valores [?]…
+[04:28] Pedro: Essa parte de gestão de [usuários?] dá pra fazer sim: separar os níveis de acesso. A pessoa que vai locar, a pessoa que está locando, o agenciador por cima do sistema… Por exemplo, se vocês tiverem mais de uma pessoa na equipe, vincular alguém a um cliente seu, ou a um cliente dele… tentando entender mais ou menos. Por exemplo, o vendedor. Dá pra ter esse controle dos dados, e quanto mais a gente faz essa integração, melhor consegue analisar esses dados também.
+[05:08] Cliente: Essa parte a gente vai justamente separar por perfil de usuário do sistema. Vai ter um perfil da parte financeira, com acesso a tudo, e um perfil de agente de vendas [?], que vai ter acesso a toda a movimentação, exceto a parte financeira, entendeu?
+[05:32] Pedro: [curto, incerto] …o sistema.
+[05:34] Cliente: A ideia dessa parte financeira é ter um local pra lançar a manutenção dos imóveis, outros descontos vinculados ao imóvel, desconto automático no próximo repasse. Por exemplo: teve uma manutenção no apartamento, trocou uma torneira, quem paga é o proprietário. Vou lançar essa despesa no sistema, pagar o prestador de serviço dentro do sistema, online, e já vincular ao imóvel do contrato [?]. Vou marcar lá: cobrar de quem? Do proprietário. Já cai no relatório do proprietário; no dia de pagar o relatório já vai estar pronto, com a manutenção lançada, sem retrabalho.
+[06:12] Pedro: Certo.
+[06:14] Cliente: No dashboard, por exemplo: alerta de repasses.
+[06:17] Pedro: Aqui tem um exemplo do que a gente tem no dashboard [trecho incerto]: controles como pedidos com data de entrega vencendo, produtos com estoque faltante, pedidos com pagamento pendente [?]. Você pode fazer a cobrança via WhatsApp, direto no número cadastrado, registrar o pagamento dentro do sistema e lançar a data em que foi pago. Aqui a gente tem informações de pedidos, o catálogo, o estoque. Tem uma parte financeira [?] pra controle de contas: contas pendentes, [trecho incerto], contas recorrentes conforme os cadastros, coisas que dá pra integrar também. E a parte de analíticas…
+Parte 2 — 07:23 a 15:43
+[07:23] Pedro: …de maneira dinâmica cada uma dessas partes que a gente controla dentro do sistema, porque quanto mais dado você tem, mais claro fica [?] e mais capacidade você tem de analisar. Então aqui a gente tem uma visão geral de métricas, por exemplo: volume de pedidos, faturamento histórico. Dá pra fazer, por exemplo, uma análise específica por locador [?]: esse locador teve todo esse histórico de manutenções durante um mês.
+[07:55] Cliente: E a gente consegue, por exemplo, colocar uma métrica pra pegar os imóveis que dão mais manutenção, puxando o histórico ao máximo, pra ver o que está dando mais trabalho. A gente consegue medir o desempenho do nosso serviço.
+[08:09] Pedro: Aqui, por exemplo, quando a gente finaliza um pedido, já manda mensagem automaticamente no número do cliente, com um link onde ele pode avaliar o serviço. E também análise dessas métricas: qual produto você vende mais, qual tem maior saída. Curva ABC também é uma coisa que dá pra analisar. Então, mudando o foco mais pro seu caso, a gente poderia fazer todo um controle mais ou menos de…
+[08:50] Cliente: Não, isso eu preciso também. Tipo, o bairro que aluga mais, a cidade que aluga mais. Isso é interessante pra gente entender o cenário, como está o nosso mercado. Três quartos aluga mais? Dois quartos?
+Aqui, vou falar mais um pouquinho pra vocês. Emissão de boletos e outras cobranças pelo sistema, que é justamente essa parte de integração com o banco. Hoje a gente utiliza o Sicoob. O que eu preciso? Quando a gente faz o contrato do cliente dentro do sistema, por exemplo o do Allan, automaticamente o sistema já tem que entender que vai gerar um contas a receber dele. Aí, no contas a receber, o financeiro só dá um ok pra gerar os boletos, e o sistema já se comunica com o banco e emite os aluguéis dele e o IPTU direto. Assim a gente não tem que abrir o aplicativo do banco pra fazer esse boleto, faz tudo pelo sistema.
+E um diferencial, que eu tenho no sistema de condomínio que eu utilizo: a gente paga as contas dos condomínios pelo sistema, não usa o aplicativo do banco. Eu quero isso pra nós também. Por exemplo, a gente tem a demanda de pagar as contas do escritório. Como é que a gente faz nesse sistema? Eu abro ele, o Pix já está cadastrado no prestador, eu só seleciono o prestador, puxo o Pix do cara e pago por ali com a minha senha. Ou então digito o código de barras do boleto e faço o pagamento. Então também pagamento de contas pelo sistema interno do escritório, sem usar o aplicativo do banco. Eu preciso que isso funcione também.
+E nos contratos, mais ou menos o que eu falei: cadastro centralizado completo, com dados de locador, proprietário, locatário, fiador [?] e demais partes. Criação dos contratos por modelos e campos parametrizados. Ao concluir o cadastro, gerar automaticamente os lançamentos previstos, que é o que eu comentei agora: aluguel, taxas e demais encargos [?]. Fluxo integrado entre locação e financeiro, com conferência, emissão e envio de boleto pelo próprio sistema. Então, gerou o boleto, já manda por ali pro cliente, igual você falou que consegue enviar mensagem, sem ter que abrir e baixar o documento…
+[11:01] Pedro: …sem ter que entrar na mensagem.
+[11:02] Cliente: Isso, sem essa barreira. Isso aí.
+Outra coisa muito interessante: vistoria. Como funcionam nossas vistorias? A menina [?] do setor de locação abre o sistema de vistoria e solicita uma nova vistoria do imóvel que o Allan vai alugar agora com a gente. Aí cai pro Mikael, que é o vistoriador. Ele recebe a mensagem no WhatsApp e no sistema, avisando que tem uma vistoria nova pra ele fazer. Ele só vem de tarde. Quando chega, abre o sistema, vê a vistoria nova, abre ela, vai no prédio, no apartamento, e faz a vistoria pelo celular dentro do sistema, entendeu? Com as fotos, todas as informações, tudo certinho. Quando ele conclui, já cai pra Mari [?] que a vistoria foi concluída. Ela não precisa sair daqui pra nada, só ele vai e faz.
+Eu preciso dessa vistoria funcionando desse jeito dentro do nosso sistema. Automaticamente ela vai estar atrelada ao contrato do Allan, entendeu? Tudo no mesmo menu dele: os boletos, as cláusulas do contrato, contrato assinado, vistoria assinada, todas as informações.
+[12:18] Pedro: Hoje em dia esse é um sistema que vocês terceirizam? No caso, vocês fazem toda essa parte em outro sistema…
+[12:25] Cliente: Eu tenho meu sistema de boletos, que é o Sicoob. Tenho o sistema de controle de chaves, que é o mesmo que eu uso como gestor de tarefas, o Trello [?], que você vai conhecer. E tenho o sistema de locação e vistoria, que é o [Pleno?]. Na locação eu não uso esse sistema pra controle de contratos e reajustes, a gente faz manual. Tenho uma planilha bem atualizada, mas é manual. Então eu uso ferramentas diferentes e quero pôr tudo em uma só.
+[12:54] Pedro: Compreendo.
+[12:55] Cliente: Checklist de conclusão. Aluguei o imóvel pro seu irmão: eu tenho uma série de checklists internos pra fazer. Tem que gerar o contrato e conferir se foi assinado, com firma reconhecida. Tem que conferir se a vistoria foi registrada e assinada. Tem que informar o Allan que ele precisa religar a energia no nome dele e mudar a água pro nome dele, entendeu?
+São vários checklists operacionais. Eu preciso que, a cada contrato, apareça um checklist pra gente ir dando ok. Hoje a gente faz isso manualmente: tem uma ficha com o nome de cada responsável, a pessoa faz a tarefa e assina com a data. Aí tem que enviar o boleto pro Allan; quando a menina do financeiro envia, ela assina e põe a data em que enviou.
+[13:20] Pedro: Tirando esse peso que vocês fazem hoje na mão e colocando dentro de um sistema, dá pra analisar isso de uma forma que…
+[13:27] Cliente: Fica muito mais rápido, fica tudo no mesmo lugar, entendeu? Você não precisa ficar procurando o contrato do Allan, você abre ali e pronto. Eu quero alugar o mais rápido possível, beleza, mas pra alugar tem esse aqui, tem o checklist. E pra realmente concluir, dizer &quot;deu certo a negociação, deu certo todo o nosso procedimento&quot;, vai estar tudo ali. Não dá furo, né? Porque o problema é o furo. Controle de contrato manual, mano… sempre dá problema.
+[14:04] Pedro: É, de notificação. Porque fica [trecho incerto] sem atualizar, e tem um prazo pra avisar o cara, porque ele tem que aceitar ou não, e se não aceita, ele muda… mas tem o prazo pra notificar a pessoa. E sempre dá um aperto [?].
+[14:20] Cliente: Por exemplo, uma coisa interessante pro checklist, que eu já coloquei [?] no Trello, no quadro: o pós-venda. O que é o pós-venda da locação? O Allan entrou no imóvel. Daqui a 10 dias eu ligo pra ele: &quot;Allan, tudo bem, cara? Como é que está aí, está gostando do imóvel, tem algum problema?&quot;
+[14:36] Pedro: Você tem que lembrar pelo que marcou no Trello de fazer essa ligação depois, senão de uma hora pra outra já passou tanto tempo…
+[14:44] Cliente: Entrar em contato com o Allan é um dos itens do checklist. Aí deu três meses, ligo pro Allan de novo: &quot;E aí, cara, como estão esses três meses no apartamento, está tudo certinho?&quot; Porque isso é um diferencial, e eu preciso trabalhar [?] com isso.
+[14:59] Pedro: Mesmo que seja só uma mensagem, só do cara receber a mensagem…
+[15:03] Cliente: [trecho incerto] …a gestão de…
+[15:06] Pedro: É, é um parêntese.
+[15:08] Cliente: &quot;A gente está muito feliz, à disposição.&quot;
+[15:12] Pedro: Fica integrado ao histórico dele, de interação dele com o que você precisa… [trecho incerto]
+[15:19] Cliente: E aí, diferenciais desejados: assinatura eletrônica…
+Parte 3 — 15:43 a 21:19
+[15:43] Pedro: É uma assinatura digital? Você fala de documento, essa parte aqui?
+[15:48] Cliente: É isso. Acho que tem empresa, a Autentique [?], que faz, tem aquele [trecho incerto]. Funciona assim: o Allan vai assinar o contrato, mas às vezes ele não tem disponibilidade de vir aqui pegar o contrato e reconhecer firma no cartório, ou não está conseguindo acessar o gov.br dele pra assinar digitalmente…
+[16:04] Pedro: O gov.br, com a autenticação em duas etapas [?], que dá pra fazer a assinatura por dentro…
+[16:09] Cliente: Isso aí. O gov é a dor dele, ele não está conseguindo. Todos os nossos clientes vão ter a área deles ali, e o cliente consegue entrar pelo computador de casa ou pelo celular e fazer a assinatura com validade jurídica, entendeu? Eu sei que isso gera um custo pela parceria com a empresa que faz essa…
+[16:29] Pedro: Sim, às vezes eles cobram pelo serviço mesmo, pra fazer a integração.
+[16:33] Cliente: Aí tem que ver, cara, se cobra por assinatura, se cobra por contrato, se cobra por um pacote de até 100 assinaturas…
+[16:41] Pedro: Dá pra verificar tudo isso também, sabe? Conforme o sistema vai crescendo, a gente pode elaborar, como se você construísse um projeto do qual já tem a ideia de escopo. A gente elabora, melhora e amplia esse escopo pra abordar tudo certinho e estruturar em módulos, por exemplo, o que você tem prioridade de entregar primeiro, pra gente poder casar com o cronograma [?], entendeu?
+E vamos supor que a gente comece a desenvolver o sistema e o seu foco primeiro seja esse checklist que você falou, pra fazer o pós-venda, com a integração com o WhatsApp pra conversar com o cliente. Tudo depende do nível de escala que você procura. Por exemplo, se você tem bastante cliente: existe uma API gratuita pra mandar mensagem no WhatsApp e existe a API oficial da Meta. A oficial tem um custo maior que a gratuita, mas, dependendo do volume de mensagens, às vezes a gratuita atende. Se o volume for mais alto, aumenta o risco de você perder o número do WhatsApp, mas é um risco muito baixo. Depende de como essa automação vai servir pra você.
+O mesmo vale pra integração com a API do banco: a gente tem que verificar se eles cobram por isso. A plataforma de assinatura também pode ter um custo. Então tem todos esses serviços que a gente tem que verificar se vão ser contratados.
+[18:18] Cliente: Aqui, algumas coisas. Esse é o setor de condomínio, que já é outra área. É um módulo que eu quero ter dentro do sistema, um módulo bem simples. Hoje a gente tem o sistema de condomínio, que é muito completo e me atende super bem, tem até aplicativo para o cliente. Eu pago mensalidade, mas é muito bom. Eu quero colocar um resuminho desse sistema dentro do meu sistema interno.
+Primeiro porque tem alguns imóveis que a gente administra aqui no escritório. Vou te dar um exemplo: o Carlos é proprietário de um prédio nosso. Ele é dono do prédio inteiro, tem 12 apartamentos. Como ele é o único proprietário, não tem condomínio, só que ele aluga tudo. Nesse prédio dele, eu cobro dos moradores mais barato pela gestão do condomínio, porque já recebo comissão do aluguel. Cobro mais barato pra facilitar a locação e facilitar meu trabalho. Então não se justifica ter esse prédio no meu sistema pago, porque eu pago por ele no sistema…
+[19:20] Pedro: Pela quantidade de imóveis cadastrados?
+[19:22] Cliente: É por unidade. Eu tenho um limite, já passei dele faz tempo e vou pagando. Então eu preciso fazer a administração desse condomínio do Carlos no sistema daqui, pra não ter mais esse custo, já que estou desenvolvendo um negócio próprio [?].
+E eu preciso de poucas coisas nele. É voltado aos prédios que a ACA [?] administra simultaneamente à locação, com despesas operacionais. Os condomínios maiores, administrados diretamente pela ACA [?], atualmente usam outros sistemas. O que eu preciso nele? Controle de contas e despesas do prédio: energia, água, [trecho incerto], condomínio. Cadastro das particularidades de cada empreendimento. Rateio de energia e de consumo compartilhado entre as unidades. Registro da conta paga pela ACA [?] e posterior cobrança, rateio e responsável.
+Então é mais ou menos o que a gente vai fazer na parte da locação: colocar ali e ratear as despesas pro meu cliente. Eu escolho o jeito de ratear, se vai ser por fração [?], percentual ou valor fixo. Vou gerar aquele rateio pros moradores, fazer o pagamento das contas naquele sistema e ter os relatórios que eu preciso. É um módulo mais básico, mas é um módulo que eu quero pôr também.
+Se der certo, cara, eu começo a usar e futuramente quero ampliar esse módulo pra parar de usar o sistema pago. Eu quero chegar em você e falar assim: &quot;Pedro…&quot; [risos, trecho incerto] &quot;Pedro, agora eu quero passar todos os condomínios pro meu sistema, cara. Vamos desenvolver um aplicativo também, integrado.&quot; É isso que eu quero. Mas não vou tirar do que está funcionando e pago pra correr o risco do negócio que vou fazer. Ele está aqui, em início de desenvolvimento, por isso de início eu não vou fazer isso.
+Outro módulo que eu quero colocar também, eu falo módulos pra você entender o que está na minha cabeça…
+Parte 4 — 21:19 a 29:12
+[21:19] Cliente: [trecho incerto]… Limpeza predial e portaria. Nós fazemos um serviço terceirizado aqui, que é a limpeza de condomínios, prédios e portaria. Não é nosso foco, mas a gente entrega isso pro cliente porque é necessário. Eu preciso de um módulo extremamente simples, onde eu possa só controlar o meu serviço. Onde eu consiga fazer cadastro e controle de produtos, estoque de limpeza.
+Eu compro, por exemplo, lá na Soquim [?]: 15 caixas de [?], 10 de cloro e 10 de detergente. Aí eu preciso lançar isso ali. Quando os produtos forem enviados pro prédio, eu preciso dar saída e destino neles, pra saber o que eu tenho de estoque, pra onde está indo e quanto cada prédio está gastando no mês. Pra ver se não tem desperdício, se não está tendo roubo. Às vezes o fulano está pegando [trecho incerto], isso acontece, isso é real. E o pouco que sai, cara, quando você vê, já somou…
+[22:11] Pedro: Exato. E reflete a longo prazo, sabe?
+[22:15] Cliente: É. Registro [?] dos produtos, cadastro dos funcionários e organização das escalas. As meninas têm uma escala de serviço. Eu preciso cadastrar a funcionária, pôr em quais prédios ela atende [?] a cada dia da semana e ver isso visualmente, entendeu? Hoje a gente faz isso no Google Drive, que todos os computadores acessam, de forma manual. Eu quero isso no sistema também.
+E o checklist periódico do serviço. A gente tem uma colaboradora que é a fiscal: em datas específicas ela vai nos prédios verificar se o serviço está sendo feito adequadamente, a limpeza das meninas. Então eu preciso que o checklist da fiscal seja feito dentro do sistema, igual eu quero que funcione a vistoria.
+[22:57] Pedro: É. Por exemplo, ela faz essa vistoria no próprio celular, e mesmo que você esteja daqui [?], já chega pra você quando ela está lá.
+[23:05] Cliente: É, aí eu consigo conferir aqui se a minha funcionária está fazendo as vistorias que eu preciso e se as meninas estão limpando direito. Fica mais rápido, tudo sem nem sair daqui. Da praia, né? [risos]
+[23:19] Pedro: Dá essa liberdade pra você também, cara.
+[23:21] Cliente: Parte fiscal e contábil. Aqui está escrito &quot;módulo opcional&quot;, mas não tem como ser opcional, porque eu não sou contador. Eu preciso que tenha uma opção nos contratos de locação, não em todos, pra eu escolher sim ou não. No sim, o sistema emite automaticamente a nota fiscal daquele imóvel, da comissão daquele imóvel. Eu escolho se quero emitir ou não na hora de cadastrar o contrato.
+Por quê? A gente tem hoje mais ou menos 150 imóveis alugados. Se for emitir uma nota fiscal de cada imóvel, são 150 notas todo mês. O sistema já faz isso automático. Isso eu sei que funciona, então eu preciso que funcione também. Eu quero uma opção pra marcar: esse eu quero que emita, esse eu não quero.
+[24:05] Pedro: De forma automática, aí ele vai emitir. Um sistema de mercado diz &quot;você tem que emitir todas essas aqui&quot;, e aqui você tem a liberdade de escolher entre uma e outra. É isso que dá desenvolver um sistema mais palpável, mais personalizado: te dá essa liberdade de escolher o que você quer. Se você comprar algo do mercado, nunca vai conseguir isso. Eles falam que têm suporte, mas é aquele suporte meia-boca: você tenta contato e ninguém atende, tenta no canal de chamados e ninguém responde, e quando respondem não é da forma que você precisa.
+[24:37] Cliente: Aí eu preciso disso, e que o sistema tire um relatório pra contadora pegar e calcular o imposto. O cálculo do imposto, que é o mais complexo, a contadora vai continuar fazendo. Do sistema eu quero só a emissão da nota, que é pegar o layout da prefeitura e [trecho incerto].
+Financeiro do escritório: a parte financeira vai ter as áreas lá, pagamento das contas do escritório. Uma parte do escritório dentro do sistema pra eu poder utilizar. Isso, a gestão interna, igual você tem ali do seu negócio, a gestão financeira. Eu pago meu aluguel, pago os funcionários, tenho que fazer a retirada, ter visão de lucro, quanto está dando, alguma projeção, essas coisas, entendeu? E o pagamento das contas também pelo sistema, como eu tinha falado antes: pagar luz, água, tudo por ali, entendeu?
+[25:27] Pedro: Certo.
+[25:28] Cliente: É, preciso disso. Vendas e CRM também é um módulo básico. Por quê? Hoje o corretor do escritório de vendas é só o Carlos. A gente não tem vários corretores, porque o nosso foco é mais administração e gestão de condomínio. Mas eu quero colocar um módulo de CRM de vendas, pra verificar os leads, cadastrar os imóveis disponíveis pra venda e ver como está a movimentação, entendeu?
+[25:55] Pedro: Eu estava até imaginando, conversando com a [nome incerto] lá fora, uma coisa que a gente pode pensar, não que seja algo primordial. Por exemplo, se vocês têm todas as casas, os imóveis de locação, cadastrados, a gente poderia colocar até um agente de IA que converse diretamente com o cliente. Não sei se você pensa nele mais pra algo interno, também pode ser. Mas pra quem começar a conversar, ele já [trecho incerto] e indica certinho o imóvel em que a pessoa tem interesse.
+[26:30] Cliente: Pra área de locação, eu quero, preciso disso, está aqui embaixo.
+[26:33] Pedro: Eu já pensei em algo assim [?]: o cliente coloca o que ele quer e faz um cadastro. Aí, vamos supor, assim que vocês tiverem um imóvel pra alugar, os clientes cadastrados já recebem a novidade antes de vocês postarem.
+[26:46] Cliente: É, pra locação isso talvez não seja tão interessante. Agora, pra vendas é muito interessante. A gente criar, por exemplo, um clube, um &quot;clube premium&quot;, sei lá, gratuito, só um exemplo, onde a gente tem contatos específicos de investidores. Quando surgir uma oportunidade, a gente [trecho incerto], põe o lançamento, já com todos os interesses dele lá, e manda a transmissãozinha.
+[27:17] Pedro: O pulo do gato [?].
+[27:18] Cliente: É isso mesmo. Aí, nesse módulo, é pra gente controlar as chaves dos imóveis à venda, os status de atendimento, as negociações, cadastrar os corretores responsáveis e os imóveis, entendeu? É isso.
+Continuando na parte de locação, que eu pus meio fora de ordem [?]: empréstimo e controle de chaves. O Allan veio ver o imóvel [?] e pegou a chave com a gente. O que eu faço hoje? Abro o Trello, faço um comentário lá dizendo que a chave está com o Allan, com o telefone dele e tal, e arrasto o cartão pra coluna dos emprestados, entendeu? Quando ele devolve, eu ponho lá &quot;Allan devolveu&quot; e arrasto de volta pros disponíveis. Preciso que isso funcione no sistema pra eu parar de usar o Trello pra isso. Eu mudo o status e ele automaticamente sai de uma coluna pra outra, sem precisar ficar arrastando. E eu consigo pesquisar chaves liberadas, chaves indisponíveis, chaves em reparo [?], alguma coisa assim, entendeu?
+Preciso controlar as chaves que a gente tem aqui, tanto de locação quanto de venda, e também dos prédios: a gente tem chaves de entrada dos prédios de que toma conta. Eu preciso de um controle de chaves.
+Automações e comunicação inteligente. Mensagens automáticas de aniversário pra clientes e funcionários, aquele lembrete que eu acho marcante demais [?]. Se eu cadastrei o Allan como cliente e coloquei a data de aniversário dele no contrato, o sistema já vai saber, e quando chegar o aniversário ele manda uma mensagem pra ele.
+[28:45] Pedro: Quando não manda, o cliente fica indiferente. Agora, se manda, é um diferencial também.
+[28:51] Cliente: É isso aí. Envio de avisos e comunicações, novidades, campanhas promocionais, isso opcionalmente, claro. Integração com WhatsApp e IA no atendimento inicial, treinada com os dados dos imóveis e as regras da ACA [?], pra responder dúvidas, apresentar imóveis, enviar fotos e informações, receber leads [?] e explicar formas e critérios de locação. Qualificação de leads e encaminhamento a um funcionário humano…
+Parte 5 — 29:12 a 38:55
+[29:12] Cliente: …cobrança automática [trecho incerto] integrada à IA, dentro das regras definidas [?]. É o que você tinha começado a falar. Como é que é? O que eu preciso?
+O Allan entrou em contato pra olhar o imóvel e mandou mensagem. A IA vai atender, e você fala do imóvel que quer. Se você fala do valor, ela sabe de quais imóveis naquele valor a gente está falando. Se você fala do código, que é o que a gente usa pra identificar os imóveis, ela já sabe especificamente qual é. Ela vai ter acesso às imagens de cada cadastro dentro do sistema, então vai te enviar as fotos.
+Se você quiser saber como faço pra alugar, ela vai te mandar as três opções [de garantia?]. Se quiser saber da vistoria, ela explica a vistoria e tira todas as suas dúvidas. Aí: &quot;Ah, eu quero ver o imóvel.&quot; Ela vai puxar no controle de chaves se a chave está disponível ou não e se tem alguém agendado.
+[30:04] Pedro: Opa, da hora.
+[30:05] Cliente: É isso que eu quero. &quot;Ah, Allan, a chave está agendada pro Pedro, cara.&quot;
+[30:09] Pedro: &quot;Não dá pra visitar nesse momento.&quot; Mas aí a gente pode, assim que a chave for devolvida, mandar uma mensagem automática: &quot;a chave está disponível, você ainda tem interesse?&quot; Pode até entrar numa fila, tipo assim.
+[30:20] Cliente: Exatamente. &quot;Você é o primeiro da fila, quer visitar agora?&quot; Quero isso mesmo, vai gerar uma fila organizada ali.
+[30:26] Pedro: Com base nas informações de disponibilidade que tem no sistema. Às vezes o cliente quer olhar o imóvel, mas outro cliente já fechou. Isso é dinâmico: &quot;Infelizmente você não vai poder visitar esse imóvel&quot;, essas coisas.
+[30:39] Cliente: E aí, na própria chave, a gente muda o status, por exemplo &quot;em fase de locação&quot;. A IA já vai entender que tem que virar pro Allan e falar: &quot;Allan, esse imóvel está em fase de locação, o cliente está apresentando a documentação. Caso você queira, pode visitar, mas estou te adiantando que pode acontecer de o outro cliente fechar antes.&quot; Aí ele escolhe se quer visitar mesmo ou não, porque tem gente que já quase fechou o imóvel.
+[31:03] Pedro: Certo.
+[31:05] Cliente: Então é esse atendimento todo, completo, e ainda pedir a documentação e avaliar se está faltando documento. Ela manda pro Allan: &quot;Eu preciso disso, disso e disso.&quot; &quot;Ah, não, faltou a cópia do comprovante de residência, preciso que você me envie.&quot; Depois que ele mandou tudo e está tudo pronto, ela direciona pro humano concluir a locação, entendeu? E eu até tinha olhado que já tem essa tecnologia da IA fazer o contrato ela mesma. Ela pegar e fazer tudo, cara, fazer a automação.
+[31:37] Pedro: A gente tem o que chama de boilerplate, um template, por exemplo. É a estrutura semiestruturada de um contrato. São poucas coisas que mudam: um contrato de casa pode ser quase sempre o mesmo, só muda a informação dinâmica, como o nome de quem está locando, o nome do locador, essas coisas. Então a gente constrói um template desse contrato que se altera de maneira dinâmica.
+[32:05] Cliente: Aí eu pensei que talvez a IA pudesse já fazer esse contrato, entendeu? Só que eu não sei até onde ela pode ir, nem até onde as minhas vontades vão em relação ao custo disso. Porque às vezes eu vou gerar um custo de tokens usando durante o dia e fica muito caro. Eu não sei, não tenho ideia.
+[32:27] Pedro: No caso, essa parte de criação de contrato: se é uma coisa semiestruturada em que você altera as informações de maneira dinâmica, a gente poderia tirar o peso da IA desse processo. Se já está estruturado e só muda de maneira dinâmica, dentro da própria programação a gente consegue fazer isso de forma programática, definindo como as informações entram. Seria diferente se fosse algo que muda de contrato pra contrato…
+[32:59] Cliente: Mas aí a gente vai ter que lançar, né? É um componente que tem que lançar.
+[33:03] Pedro: No caso, não. Vamos supor: dentro do contrato, o que muda de contrato pra contrato é cliente, locador e imóvel. São informações que já existem no sistema.
+[33:20] Cliente: Mas como o sistema vai pegar as informações do Allan?
+[33:25] Pedro: Pelo cadastro de cada uma dessas coisas. A partir do momento do…
+[33:29] Cliente: A IA faria esse cadastro automático?
+[33:30] Pedro: No caso, não seria a IA. Por exemplo, a gente fez o cadastro de cada cliente, de cada usuário, de cada locador. Como a gente vai ter um banco de dados, essas informações já estão lá dentro e dá pra usar. Então, se eu quero fazer o contrato desse cliente, o sistema pega o que já está cadastrado (nome, CPF, CNPJ) e já preenche. É uma determinada programação.
+[34:07] Cliente: Automático? Mas eu estou falando dos cadastros. Quem vai cadastrar o Allan como inquilino? Sou eu. Seria eu do mesmo jeito. Acho que poderia ter uma via direta, em que a pessoa, se tiver acesso ao sistema, pode se cadastrar.
+[34:23] Pedro: Exatamente. Quando a gente leva isso pro sistema, tira o peso de ter que fazer tudo de maneira manual, em cima da gente.
+[34:29] Cliente: É por isso que eu pensei que a IA pudesse fazer o cadastro do Allan, entendeu? Quando o Allan mandasse os documentos ali na conversa, a IA pegaria todas as informações dele e faria o cadastro como cliente locatário. Já o locador, que é o proprietário, a gente mesmo cadastra, porque já tem os nossos clientes aqui.
+[34:56] Pedro: Também é possível pegar essas informações dinamicamente na conversa com a IA, mas tem essa questão do custo que você falou. O que dá pra fazer também é: a IA conversa e interage com o usuário, e a gente tem formulários dinâmicos. Conforme ela conversa com a pessoa, &quot;você tem interesse nessa parte aqui? Toma esse formulário específico&quot;, e a pessoa já cai no sistema.
+[35:28] Cliente: Sem usar a IA, pra não…
+[35:30] Pedro: E a pessoa pode anexar o arquivo dentro do formulário. Não precisa de outra solução.
+[35:36] Cliente: Isso, isso. &quot;Quer fazer o seu cadastro?&quot;
+[35:39] Pedro: Clicou aqui, pum, foi pra lá.
+[35:42] Pedro: O contrato eu acho que não deveria ser feito automático, não.
+[35:47] Cliente: Pois é, isso é uma coisa muito sensível, [trecho incerto] é mais humano. Não estou falando nem de IA, mas às vezes, com a comodidade de já vir pronto, é muito fácil passar um erro batido. Então o ideal é que ela não faça isso, que o contrato seja feito manual, porque é onde pode nos dar problema. Mas chegando os cadastros, aí fica ótimo.
+[36:18] Pedro: &quot;Ah, beleza, você está com interesse nisso, três quartos, naquela região…&quot; Ela já fez aquele filtro bacana, já pegou as informações iniciais. &quot;Agora você deseja fazer um cadastro?&quot;
+[36:28] Cliente: Até os documentos que o cara mandar já caírem dentro do sistema. Acredito que isso é o mais fácil de acontecer: a pessoa vai mandando os dados e já vai caindo no sistema. É um fluxo. &quot;Agora quer concluir o cadastro? Clica no link e conclui.&quot;
+Eu acredito que uma coisa interessante também é o sistema pegar o histórico de mensagens e cadastrar. Algumas pessoas põem o nome no perfil, outras põem um apelido e não dá pra saber. Mas, pros que põem nome, fazer um pré-cadastro da pessoa com nome e telefone e integrar no sistema um histórico resumido da conversa, pra gente entender o que o cliente procurava quando entrou em contato.
+[37:13] Pedro: Sim, isso é possível.
+[37:14] Cliente: Por exemplo, o cliente procurou um imóvel de dois quartos [?], mas na época a gente não tinha.
+[37:18] Pedro: Uma análise da conversa.
+[37:19] Cliente: Coisas resumidas, pra gente poder buscar no histórico. Vai entrar um imóvel de luxo aqui, ou tem um cara que procurou há seis meses: &quot;deixa eu ligar pra esse cara, de repente ele quer mudar.&quot;
+[37:33] Pedro: Mas é um fluxo que a gente vai construindo conforme for iterando durante o desenvolvimento, se for algo que a gente for formalizar mesmo. Quando a gente for construir um módulo específico, a gente faz entrevistas semiestruturadas pra sentar com vocês e ver como se dá esse fluxo: o que vocês esperam, o que a gente pode fazer e o que se encaixaria como melhor solução pra cada coisa. Assim a gente faz funcionar da maneira mais adequada, seja usando IA, cadastro por formulários ou atendimento humano também.
+[38:11] Cliente: Aqui, ó: usuários, permissões e dashboard. É o que a gente falou: cadastro com permissões dentro do sistema, por setor e por níveis. O financeiro vai ter acesso a toda a parte financeira, e os demais, do operacional, não vão ver as partes financeiras. Então o dashboard do financeiro vai ser diferente do operacional do escritório.
+Uma coisa que a gente podia adiantar, não sei se tem como: quando o cara mandar o documento, o sistema já puxar a ficha dele toda.
+[38:40] Pedro: Como assim? Como você fala?
+[38:43] Cliente: Tipo assim, puxar antecedente criminal, negativação. Aí tem que fazer uma integração com o Serasa/SPC da vida [?] pra já gerar… pra já chegar mastigado.
+Parte 6 — 38:56 a 42:59
+[38:56] Cliente: …[esse] relatório, nossa, é fundamental, né? A gente faz, só que faz manual: a gente vai no site deles e pesquisa.
+[39:08] Pedro: O tempo vai render em relação ao tempo que você perde pesquisando em vários sites.
+[39:18] Cliente: Só que tem um detalhe: essa pesquisa é por consulta, cada busca é cobrada [?]. Então é só se o cara for alugar mesmo. Mas aí a IA ter esse entendimento… às vezes aquele cliente não é para aquele imóvel, pode ter alguma situação. Aí ela gera a pesquisa.
+[39:34] Pedro: Imagina, por exemplo: tem um cliente cadastrado, com algumas informações específicas que ele já preencheu, e um botão de &quot;pesquisa aprofundada&quot;. Aí o sistema já retorna a maior parte das informações necessárias pra conhecer um pouco mais esse cliente.
+[39:51] Cliente: É, alguma coisa assim. Relatórios e auditoria/histórico: relatórios completos de todos os módulos e relatórios de movimentações relevantes, que permitam identificar o usuário responsável por cada alteração. Basicamente é histórico. Cada movimentação no sistema tem que mostrar o nome de quem fez, a data e o tipo de movimentação. Se alguém fizer algo errado, a gente sabe o que houve.
+Módulo de manutenções da locação, muito importante, cara. Eu preciso de um módulo dentro da parte de locação onde a gente cadastre as manutenções. Por exemplo, a torneira: tem que trocar a torneira, o Allan entra na área do cliente dele e solicita a troca por lá. Aí cai pra mim que precisa fazer essa manutenção. Eu não vou precisar atender ele, ele não vai precisar mandar mensagem desabafando [?]. Vai ser rápido: cai pra mim, e o cliente marca se a demanda é urgente ou não urgente e o que é. Vai aparecer no dashboard do responsável: &quot;Opa, manutenção urgente pra ser resolvida&quot;, &quot;manutenção não urgente&quot;. E essa manutenção vai estar automaticamente atrelada ao contrato de locação, ao imóvel, a todo o histórico.
+[41:02] Pedro: Certo.
+[41:03] Cliente: Eu preciso disso também. E aí, dentro dela, poder inserir foto, acompanhar o status da manutenção, definir qual prestador vai fazer e fazer o pagamento do serviço por ali também, toda essa parte.
+Dashboard inicial: indicadores operacionais da parte de locação. No dashboard, aparecendo os contratos próximos do vencimento, os reajustes a serem feitos naquele mês, as manutenções pendentes em imóveis alugados, as manutenções dos desocupados, imóveis que precisam de pintura, imóveis sem placa de &quot;aluga-se&quot;, imóveis que faltam divulgar, pendências do checklist de locação e outros indicadores configuráveis conforme a necessidade. Eu preciso que o dashboard seja configurável, pra colocar as coisas de acordo com cada perfil, entendeu?
+[41:54] Pedro: Compreendido.
+[41:55] Cliente: Gestor de tarefas e agenda. Eu preciso basicamente de uma agenda do Google integrada a tudo do sistema, aos contratos, entendeu? Por exemplo: se eu agendar aquela manutenção, ela puxa automaticamente que é a troca da torneira do apartamento do Allan, vinculada ali, como se fosse a agenda do Google. Com todas as tarefas sendo feitas por cada funcionário, por cada equipe. E eu, como gestor, vou conseguir ter acesso a tudo.
+[42:23] Pedro: Isso. E o funcionário vai ter acesso limitado, à função dele.
+[42:30] Cliente: Documentos e arquivos: capacidade de anexar e organizar arquivos dos imóveis, os documentos. Eu preciso que o sistema tenha uma memória que dê conta de guardar tudo: os documentos dos contratos, vistorias, todos os cadastros, fotos dos imóveis, fotos das manutenções. Tudo dentro daquele sistema, entendeu? E documentos também, né?
+Integrações prioritárias. São coisas de que eu não posso abrir mão…
+Parte 7 — 42:59 a 47:56
+[42:59] Cliente: …pra conciliação, cobrança, pagamento e emissão de boletos; [pagamentos] via Pix, conforme a viabilidade; integração oficial com WhatsApp pra atendimento, boletos e mensagens automáticas; e a integração com o site. Isso aqui talvez sim, talvez não, tá?
+[43:14] Pedro: É um site, você fala? [?]
+[43:16] Cliente: Nós temos um site. Inclusive a gente está fazendo um novo: esse aqui é o antigo, e o novo fica pronto semana que vem. A gente está usando o antigo, mas o novo está terminando de ser desenvolvido por um parceiro nosso. A minha intenção era que esse cara que está fazendo o site conseguisse abrir uma API pro nosso sistema comunicar os imóveis disponíveis ao site. Assim eu não precisaria publicar os imóveis pela área do site: coloquei como disponível no sistema, o site já puxa e já lança.
+[43:59] Pedro: E, no caso, ele está construindo o site pra fazer a locação dos imóveis, ou é uma coisa mais de apresentação?
+[44:06] Cliente: Esse site não é pra fazer locação, é pra apresentar os imóveis e os nossos serviços.
+[44:14] Pedro: Entendi.
+[44:15] (Abrindo o site na tela; falas sobrepostas, trecho pouco audível) …
+[44:35] Pedro: Esse aqui é o antigo que você fala, o que está em uso? Ele é feito em WordPress, né?
+[44:42] Cliente: Tem umas coisinhas aí e também tem os imóveis. Esses imóveis eu queria que o site puxasse direto do que está disponível no sistema: cadastrou no sistema novo, já vai pro site automaticamente. É isso que eu queria. Se não tiver como, também não tem problema, entendeu? Porque eu sei que isso depende do cara do site também.
+[45:01] Pedro: É, eu acho que tem que ter uma API pra sincronizar. Se ele for responsável por todo esse sistema, ou se estiver usando um sistema de terceiro pra construir esse site novo, às vezes ele consegue gerar um webhook ou um endpoint de onde eu consigo puxar do meu serviço, entendeu?
+[45:24] Cliente: O imóvel disponível tem que poder entrar automaticamente no site.
+Então, o que eu falei agora: se possível, integração com assinatura eletrônica, caso haja API adequada, pra assinar todos os documentos direto pela área do cliente. Áreas do cliente: área do proprietário e área do inquilino, e o que cada uma deve conter.
+Requisitos prioritários:
+Gestor de tarefas integrado, que é basicamente a agenda do Google com a organização das tarefas.
+Checklist dos processos.
+Módulo de manutenções.
+Módulo de histórico.
+Integração total entre cadastros, lançamentos, documentos e processos.
+IA integrada, que possa apresentar imóveis, enviar fotos e qualificar leads antes de encaminhar ao humano.
+Cobrança automática de inadimplentes integrada à IA. O aluguel do Allan venceu dia 2 [?], ele não pagou, e a IA já manda a mensagem automática: &quot;Allan, o aluguel venceu, o senhor tem uma data pra pagar&quot; e tal. Ela vai cobrando até ele fazer um acordo, entendeu? Se ele quiser fazer acordo, tem que passar pro atendente, ou a IA manda: &quot;o atendente vai entrar em contato com você pra negociar&quot;.
+[46:34] Pedro: Certo.
+[46:35] Cliente: É isso. Continuando a lista:
+Atendimento automatizado com suporte a áudios, fotos, documentos e outros formatos, conforme os recursos disponíveis.
+Módulo de empréstimo e controle de chaves, que foi o que eu falei.
+Área do proprietário e do inquilino.
+Sincronização entre sistema e site e publicação dos imóveis, que é o que nós comentamos.
+Pontos estratégicos pro desenvolvedor avaliar [?]:
+Quais módulos podem ser desenvolvidos nativamente e quais dependem de API de terceiros [?].
+Quais bancos têm APIs adequadas pra boletos, recebimentos e conciliação de pagamentos.
+Viabilidade de pagamentos via Pix e código de barras pelo sistema.
+Integração oficial com WhatsApp e os custos envolvidos.
+Arquitetura da IA e integração com a base de dados dos imóveis e com o controle de chaves [?].
+Se possível, assinatura eletrônica.
+Segurança, logs, auditoria e backup.
+Uso no celular pras vistorias e o atendimento [de manutenção?].
+Possibilidade de expansão futura pra novos módulos e integrações. É o que eu falei do condomínio, se tiver interesse em ampliar aquele módulo, ou de vendas, se futuramente a gente focar nessa área.
+E se aparecer mais alguma coisa, eu ponho dentro. A ideia é essa [?].
+[47:42] Pedro: Massa, cara. Bastante coisa, né, mano? Mas a gente consegue. Eu acho muito interessante tudo isso que você falou. A gente consegue construir um projeto que, de certa forma, pode cobrir toda a sua operação.
+Parte 8 — 47:57 a 48:28
+[47:57] Cliente: Então, pra publicar, a gente publica de forma orgânica no Instagram, nem usa tráfego pago nem nada. Mesmo assim, chega muita mensagem quando a gente publica um imóvel pra aluguel. E a menina não dá conta de responder essa galera, é impossível. [trecho incerto] Que ruim, entendeu? Teve 160 mensagens: postamos às 3 [?], e às 3 da tarde já tinha 160 mensagens aqui. Foi numa sexta-feira, e uma galera ficou sem resposta [?]. Aí o povo fica bravo, mas ela não tem como dar conta, cara. Eu preciso que a IA dê esse atendimento até o cliente, já treinada…
+Parte 9 — 48:28 a 56:49
+Nesta parte aparece uma terceira voz, do lado do desenvolvedor, marcada como Participante 3. Ela pode ter falado em partes anteriores sem ter sido separada.
+[48:28] Cliente: …atender meus clientes, pelo menos a primeira mensagem. Preciso começar com isso aí. E a parte do banco é justamente já ter um ambiente pra gente fazer os lançamentos e o pagamento das contas. Se não conseguir vincular pra pagar as contas direto pelo sistema, pelo menos um sistema pra lançar as despesas e conferir com o banco, pra começar a usar isso mais rápido.
+[48:52] Participante 3: [trecho incerto]… E aí, vamos lá: esse sistema, pelo que eu vejo nas conversas, pra desenvolver ele inteiro (você que já está por dentro sabe), seria facilmente de três a seis meses, acredito que em torno disso. Pra gente conseguir desenvolver da melhor forma possível, com segurança pra vocês e pra nós, eu acredito no seguinte: com base no que você trouxe, você analisa todos os módulos e vê quais estão na prioridade emergencial, no foco urgente. Aí a gente, lá em casa, desenvolvendo, faz um planejamento: &quot;Beleza, isso que você precisa eu consigo te entregar em 15 dias.&quot; Sem virar noite, saúde mental também, porque se ficar doido, lascou o trem. [risos] &quot;Esse menino aqui faz em cinco dias.&quot; Calma, beleza? Então, dentro de 15 dias, o que seria legal?
+[50:12] Cliente: A IA eu preciso com mais urgência. Esse mês é possível colocar a IA pra atender meus clientes? Estamos no dia 2 [?]…
+[50:24] Pedro: Eu imagino que, como é um módulo prioritário… A gente fez aqui o levantamento de requisitos, você me passou tudo de que sente necessidade, os pontos que hoje são imprescindíveis pra gerir sua operação de maneira mais otimizada. Eu posso pegar esse primeiro módulo, o de atendimento no WhatsApp, e focar em estruturar tudo que ele precisa: todos os serviços, tudo que a gente pode integrar. Porque eu vou precisar de informações suas…
+[50:53] Cliente: …pra ela poder atender os clientes. E, se quiser, dá até pra integrar ela ao Trello no início, só pra puxar as informações de disponibilidade. No Trello a gente põe todas as chaves disponíveis, então ela já entende o que tem e o que não tem. Depois é só desvincular o Trello e passar pro sistema. Então pode ser feito.
+Aí, se ela demorar um mês ou dois pra ficar pronta, você me fala, entendeu? E o que você consegue entregar até o fim do ano? Consegue entregar os cadastros, pra eu colocar tudo, os imóveis lá? Se sim, ótimo, porque aí eu faço um mutirão aqui pra cadastrar tudo no sistema, e no ano que vem a gente começa a usar. O resto vai chegando.
+[51:44] Pedro: Vou estruturar de um jeito que a gente tenha alguns desses encontros também, pra eu conseguir estruturar e desenvolver isso até tal prazo, sempre buscando o que te atende da melhor forma possível. A partir dessa primeira conversa a gente já tem uma ideia do que você quer, mas, com uma estruturação mais elaborada, a gente consegue…
+[52:10] Cliente: Destrinchar melhor. Claro, claro. Uma coisa também, cara: no caso, você vai fazer um levantamento pra mim e me passar um orçamento, pra gente sentar e conversar, certo?
+[52:21] Pedro: Certo.
+[52:22] Cliente: O que eu estou buscando? Eu não estou buscando mensalidade. É disso que eu estou querendo fugir. Eu tenho um sistema que me entrega quase tudo isso, não tudo porque isso aqui está sendo feito pra gente, né? Ele custa 900 reais por mês, 883. Pra mim isso está pesado [?], porque em 5 anos eu vou gastar mais de 50 mil. Então eu não quero ter mensalidade.
+Eu sei que vou ter custos com tokens, às vezes com armazenamento dos dados, vou ter que pagar uma hospedagem [?], né? Essas coisas eu sei que não tem como fugir. Quanto isso vai custar pra mim por mês? Isso eu quero entender.
+Mas mensalidade não. Eu conversei com várias empresas. Uma delas fez um preço legal pra desenvolver o sistema e quer me cobrar 900 reais por mês. Eu falei: &quot;Vou comprar o sistema e pagar 900 por mês? Não preciso de suporte, o sistema é meu, é direito meu.&quot; Aí veio: &quot;Ah, não, eu faço a manutenção por 600.&quot; Não é isso que eu quero, entendeu? Se eu precisar do seu serviço depois, eu te pago, é lógico, pelo atendimento. Mas não quero aquela mensalidade, porque vai me gerar gasto. A IA eu sei que vai gerar custo. O WhatsApp oficial, vou ter que pagar à Meta. Isso é normal, entendeu? Mas mensalidade não. Eu queria comprar o sistema e ter o sistema pra mim.
+[53:59] Pedro: E ter o sistema pra você.
+[54:00] Cliente: E, fechou o negócio com a gente, você pode desenvolver pra outra pessoa. Isso não é nem problema meu. Acho importante deixar isso claro também, e também se precisar ampliar ou fazer qualquer coisa. Acho isso saudável, porque eu mesmo gostaria de ter o meu sistema. Se um dia a gente não tiver mais negócio, tudo certo.
+Senão, a gente vai alugar, cara. Esse sistema de 880 reais tem implantação de 1.400. Mano, 1.400, eu não vou descapitalizar: não gasto dinheiro nenhum agora, pago os 880 por mês, e o que não tiver ali dentro eu resolvo de outro jeito, entendeu? Por isso eu não quero mensalidade alta. Quero evitar um custo alto a longo prazo. Prefiro gastar o dinheiro agora e resolver…
+[54:56] Participante 3: …com uma solução que cubra toda a sua operação, e você vai ser dono mesmo. Compreendida a proposta. Aí eu acredito que a gente pode fazer o seguinte: na segunda que vem a gente se reúne de novo e traz pra vocês um feedback do que estiver estipulando. E aí a gente pensa no orçamento do sistema inteiro. Se você quiser fazer o pagamento à vista [?], é esse valor. Ou, como dentro de seis meses (cinco, seis, por cima) a gente termina o sistema inteiro, você pode ir pagando em blocos.
+[55:50] Cliente: Não, isso aí [trecho incerto]. Vocês podem pensar lá. Se vocês conseguirem me dar um retorno do custo na semana que vem [?], melhor, porque eu já olhei outras empresas, e fica até chato eu ficar segurando: &quot;vamos esperar conversar com eles&quot;, sendo que tem gente esperando pra dar retorno.
+[56:18] Pedro: Claro, claro.
+[56:22] Cliente: O ideal era fazer o levantamento [?] só do que vocês vão precisar pra atender a gente, e da questão da IA e do WhatsApp, que geram custos fora de vocês, né? Porque aí vocês vão ter noção do custo e do valor mais ou menos por mês… (fim da gravação)

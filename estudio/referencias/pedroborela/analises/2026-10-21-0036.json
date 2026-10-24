@@ -1,0 +1,205 @@
+{
+  "id": "2026-10-21-0036",
+  "resumo": "Analisei 60 reels de 4 perfis em inglês (@johnbucog, @ayoships, @raycfu, @kallawaymarketing), de 08/08 a 20/10/2026, comparando cada um com a mediana do próprio perfil. O sinal mais claro está no @johnbucog: os ganchos de confissão com um número concreto (“40+ pastas salvas que nunca abri”, “10TB de material”) foram 72,8x e 5,3x a mediana. Os ganchos de empolgação com ferramenta (“🤯 is insane”) ficaram quase todos perto de 1x. No @raycfu, o reel que mais passou da mediana fala de motion design (10,3x), que é o nicho do Pedro. Os reels dele que mais performam têm mais comentários do que curtidas, sinal de que o pedido de palavra-chave aparece dentro do vídeo. Os 5 reels mais acima da mediana duram entre 22 e 56 s. O 18x do @ayoships não tem explicação na legenda (“Like and follow”): o gancho está no vídeo, que estes dados não mostram.",
+  "padroes": [
+    {
+      "padrao": "Confissão com número concreto de algo acumulado e nunca usado supera os ganchos de empolgação com ferramenta no mesmo perfil",
+      "evidencia": [
+        {
+          "url": "https://www.instagram.com/p/DeZgoKJP__H/",
+          "numero": "72,8x mediana (“40+ saved folders I never opened”, 33,7 s)"
+        },
+        {
+          "url": "https://www.instagram.com/p/Dc3mgNJO73W/",
+          "numero": "5,3x mediana (“10TB of footage. Most of it will never see a timeline.”, 32,5 s)"
+        },
+        {
+          "url": "https://www.instagram.com/p/DeV3N_6NfoP/",
+          "numero": "0,5x mediana (gancho de empolgação “Never reshoot again 🤯”, para contraste)"
+        },
+        {
+          "url": "https://www.instagram.com/p/Dcys7v9uOyQ/",
+          "numero": "0,5x mediana (“Nobody told you AI could do this yet 🤯”, para contraste)"
+        }
+      ]
+    },
+    {
+      "padrao": "Ganchos de empolgação com ferramenta (“🤯”, “insane”, “just got crazier”) ficam perto da mediana mesmo com CTA de palavra-chave",
+      "evidencia": [
+        {
+          "url": "https://www.instagram.com/p/DePG8Iquotn/",
+          "numero": "2,4x (“AI Video just got crazier 🤯”)"
+        },
+        {
+          "url": "https://www.instagram.com/p/DbwijHWuRa8/",
+          "numero": "1,2x (“Seedance 2.5 is insane 🤯”)"
+        },
+        {
+          "url": "https://www.instagram.com/p/DcQ7niGu0ao/",
+          "numero": "1,3x (“Any footage, any world with one prompt 🤯”)"
+        },
+        {
+          "url": "https://www.instagram.com/p/DeS2r1NOIKh/",
+          "numero": "0,6x (“Higgsfield Motion Designer”)"
+        }
+      ]
+    },
+    {
+      "padrao": "“Faltava um efeito, então eu construí” e a peça mostrando o processo: o reel que mostra o resultado e como ele foi montado passou bem da mediana",
+      "evidencia": [
+        {
+          "url": "https://www.instagram.com/p/Dd9S4TCxpyW/",
+          "numero": "2,3x (“The shot I wanted doesn’t exist as an effect. So I made it one.”)"
+        },
+        {
+          "url": "https://www.instagram.com/p/DeHoSivx9E0/",
+          "numero": "17,7x (“My last two posts show how it came together”, 22,3 s)"
+        }
+      ]
+    },
+    {
+      "padrao": "Pedido de palavra-chave dentro do vídeo: no @raycfu os reels que mais performam têm mais comentários do que curtidas, mesmo sem CTA na legenda",
+      "evidencia": [
+        {
+          "url": "https://www.instagram.com/p/DeZRVmkvhiR/",
+          "numero": "10,3x; 11.319 comentários x 9.109 curtidas (tema: estúdio de motion design)"
+        },
+        {
+          "url": "https://www.instagram.com/p/DdhxWmIvDAA/",
+          "numero": "8,4x; 13.752 comentários x 7.920 curtidas"
+        },
+        {
+          "url": "https://www.instagram.com/p/DeNnxp5v_Fu/",
+          "numero": "4,2x; 8.223 comentários x 3.759 curtidas"
+        }
+      ]
+    },
+    {
+      "padrao": "Duração: os 5 reels mais acima da mediana ficam entre 22 e 56 s; os do @kallawaymarketing com mais de 110 s ficam em 1,3x ou menos",
+      "evidencia": [
+        {
+          "url": "https://www.instagram.com/p/DeZgoKJP__H/",
+          "numero": "33,7 s, 72,8x"
+        },
+        {
+          "url": "https://www.instagram.com/p/DenaJb2xyW-/",
+          "numero": "55,9 s, 18x"
+        },
+        {
+          "url": "https://www.instagram.com/p/DeHoSivx9E0/",
+          "numero": "22,3 s, 17,7x"
+        },
+        {
+          "url": "https://www.instagram.com/p/DeHIGAYRMkj/",
+          "numero": "150,5 s, 1,3x"
+        },
+        {
+          "url": "https://www.instagram.com/p/DeFA_f1uwLt/",
+          "numero": "122 s, 0,7x"
+        },
+        {
+          "url": "https://www.instagram.com/p/Derji4txGJD/",
+          "numero": "112 s, 0,8x"
+        }
+      ]
+    },
+    {
+      "padrao": "Uma trilha fixa como assinatura: os reels do @raycfu com a mesma música ficam acima dos dele com áudio original (que também são os patrocinados, então os dois fatores se misturam)",
+      "evidencia": [
+        {
+          "url": "https://www.instagram.com/p/DeZRVmkvhiR/",
+          "numero": "10,3x com “Every Living Breathing Moment”"
+        },
+        {
+          "url": "https://www.instagram.com/p/DdhxWmIvDAA/",
+          "numero": "8,4x com a mesma faixa"
+        },
+        {
+          "url": "https://www.instagram.com/p/Dd4m3LfPOzP/",
+          "numero": "0,5x com áudio original (patrocinado)"
+        },
+        {
+          "url": "https://www.instagram.com/p/DeUHKoWzQ8T/",
+          "numero": "1,0x com áudio original"
+        }
+      ]
+    }
+  ],
+  "ganchos": [
+    {
+      "original": "I had 40+ saved folders I never opened.",
+      "formula": "Confissão com número concreto (IG4 + número do IG1)",
+      "molde": "tenho {N real} referências salvas na pasta “um dia eu faço”. essa eu fiz.",
+      "url": "https://www.instagram.com/p/DeZgoKJP__H/"
+    },
+    {
+      "original": "10TB of footage. Most of it will never see a timeline.",
+      "formula": "Número seco + verdade incômoda (IG3)",
+      "molde": "{N real} ideias de animação no bloco de notas. a maioria nunca vai sair de lá.",
+      "url": "https://www.instagram.com/p/Dc3mgNJO73W/"
+    },
+    {
+      "original": "The shot I wanted doesn’t exist as an effect. So I made it one.",
+      "formula": "Falta + solução própria (IG9, quebra de padrão)",
+      "molde": "o efeito que eu queria não existia em nenhum template. então eu escrevi ele.",
+      "url": "https://www.instagram.com/p/Dd9S4TCxpyW/"
+    },
+    {
+      "original": "My last two posts show how it came together.",
+      "formula": "Resultado primeiro, processo depois (IG6 em reel)",
+      "molde": "isso aqui é o resultado. agora o caminho do rascunho até ele.",
+      "url": "https://www.instagram.com/p/DeHoSivx9E0/"
+    },
+    {
+      "original": "How to make a motion design studio with Claude Opus 5.5",
+      "formula": "Como eu fiz {resultado concreto} (IG10, em primeira pessoa)",
+      "molde": "como eu transformei {logo/foto do cliente} em {animação de N s} sem abrir {software esperado}",
+      "url": "https://www.instagram.com/p/DeZRVmkvhiR/"
+    }
+  ],
+  "evitar": [
+    "Ganchos de empolgação com ferramenta (“🤯”, “insano”, “ficou absurdo”): ficaram perto de 1x no @johnbucog e também batem de frente com a voz do Pedro",
+    "Promessa de dinheiro ou resultado milagroso (“transformou $50 em $5000”, “$15k/mês”): pode até performar no @raycfu, mas é exatamente o sensacionalismo que o Pedro não usa",
+    "Legenda vazia tipo “curte e segue”: não trabalha nada pelo reel, e pedir curtida é engagement bait que o Instagram rebaixa",
+    "Reels com mais de 100 s explicando um framework: no @kallawaymarketing quase todos ficaram em 1,3x ou menos",
+    "Repetir o mesmo CTA de venda em todo post (“Comment LAUNCH”): o @kallawaymarketing faz isso em série e a maioria fica perto da mediana",
+    "Anunciar “o resultado sai essa semana” ou continuação: vai contra a regra de não prometer série; cada reel tem que se fechar sozinho",
+    "Fazer da IA o tema do reel: ela entra como ferramenta, e o assunto é o resultado"
+  ],
+  "sugestoes": [
+    {
+      "assunto": "A pasta de referências salvas: abrir com o número real de referências guardadas e nunca feitas, escolher uma e mostrar ela virando animação em código. Fechar com a referência e o resultado lado a lado. Uns 30 s, cada frase na tela com tempo para leitura. CTA: “Comenta REFERÊNCIA que eu te mando a lista das que eu ainda vou fazer.”",
+      "formato": "reel",
+      "formula": "Confissão com número concreto (IG4) + resultado no fim, gancho no molde de DeZgoKJP__H",
+      "objetivo": "shares",
+      "porque": "É a confissão com número que bateu 72,8x e 5,3x no @johnbucog, e quem guarda referência e não usa se reconhece e manda para um amigo. O tema é motion, o nicho que deu o 10,3x do @raycfu."
+    },
+    {
+      "assunto": "“O efeito que eu queria não existia em nenhum template. então eu escrevi ele.” Primeiro 2 s do resultado final, depois o rascunho, 2 ou 3 etapas com rótulo na tela e de novo o resultado, com o último quadro emendando no primeiro. Uns 35 s, trilha fixa. CTA: “Comenta EFEITO que eu te mando como ele foi feito.”",
+      "formato": "reel",
+      "formula": "Falta + solução própria (IG9) com a estrutura resultado → processo (IG6) num reel só",
+      "objetivo": "follows",
+      "porque": "Junta o gancho de Dd9S4TCxpyW (2,3x) com o resultado e o processo de DeHoSivx9E0 (17,7x) num reel que se fecha sozinho, sem prometer continuação. E mostra a habilidade que faz alguém seguir o Pedro."
+    },
+    {
+      "assunto": "Para cliente: “seu site leva quanto tempo pra mostrar alguma coisa?” Analogia do restaurante que demora para trazer o cardápio: o cliente desiste antes de pedir. Animação em código do cardápio chegando tarde e depois rápido, sem código na tela, uns 30 s. Vende o resultado (o cliente fica e manda mensagem), não o método. CTA: “Comenta CARDÁPIO que eu te mando o checklist pra testar seu site.”",
+      "formato": "reel",
+      "formula": "Pergunta que quebra o padrão (IG9) + conceito com analogia do dia a dia",
+      "objetivo": "comments",
+      "porque": "Os reels do @raycfu com mais comentários que curtidas mostram o peso do pedido de palavra-chave, e os mais acima da mediana duram de 22 a 56 s. A pergunta direta dá para o dono do site testar na hora, o que puxa comentário sem pedir curtida."
+    }
+  ],
+  "limites": [
+    "Alcance, salvamentos, compartilhamentos e retenção desses perfis são privados; só vemos views, curtidas e comentários",
+    "vezesMediana compara cada reel só com o próprio perfil: são 4 contas, em inglês, de mercado americano. O resultado pode não se repetir com público brasileiro",
+    "Só temos a legenda, não o vídeo: o texto na tela, a fala e o visual dos primeiros 3 s não aparecem. Por isso o 18x do @ayoships (legenda “Like and follow”) fica sem explicação",
+    "Muitos reels do @johnbucog e alguns do @raycfu são patrocinados, o que mistura efeito do gancho com efeito da parceria (inclusive na comparação da trilha do @raycfu)",
+    "Reels de 18 a 20/10 ainda estão juntando views, então o multiplicador deles tende a subir",
+    "A contagem alta de comentários pode ser só o pedido de palavra-chave; não dá para saber quanto disso é conversa de verdade",
+    "Amostra de 60 de 80 reels; dois reels do @kallawaymarketing são colab com @markbrazil e entram na conta do perfil de origem"
+  ],
+  "descartados": 0,
+  "reels": 60,
+  "modelo": "opus",
+  "criadoEm": "2026-10-21T03:36:54.661Z"
+}

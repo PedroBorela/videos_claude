@@ -1,0 +1,627 @@
+{
+  "id": "2026-10-21-um-caso-real-do-pedro-a-pergunta-que-mud",
+  "titulo": "A pergunta que reorganizou as páginas de um site",
+  "ambiente": "pedroborela",
+  "status": "producao",
+  "criadoEm": "2026-10-21T05:01:56.040Z",
+  "atualizadoEm": "2026-10-21T14:43:45.425Z",
+  "briefing": {
+    "assunto": "Um caso real do Pedro: a pergunta que mudou a organização de um projeto de site, do rascunho à versão entregue.",
+    "formato": "carrossel",
+    "objetivo": "saves",
+    "pilar": "História",
+    "formulaSugerida": "IG6"
+  },
+  "perguntas": null,
+  "ganchos": [
+    {
+      "texto": "Uma pergunta mudou o site inteiro de um cliente.\n\nDo rascunho à versão entregue, em 6 slides.",
+      "formula": "IG6",
+      "porque": "Mostra o resultado (o site entregue) já no slide 1 e abre o loop entre rascunho e versão final, que puxa o swipe e o save do passo a passo.",
+      "objetivo": "saves"
+    },
+    {
+      "texto": "Eu tinha 9 seções no rascunho do site. O cliente fez uma pergunta e sobraram 4.",
+      "formula": "IG1",
+      "porque": "Um número específico e verificável (9 para 4) promete um método repetível e prova que é caso real, o que o público cobra; o Pedro precisa confirmar os números reais antes de postar.",
+      "objetivo": "saves"
+    },
+    {
+      "texto": "Como organizar as páginas de um site? Antes de desenhar qualquer coisa, faça esta pergunta ao seu cliente.",
+      "formula": "IG8",
+      "porque": "Transforma a pergunta do caso em um framework de uma frase que dá para salvar e reaplicar no próximo projeto, com a história como prova.",
+      "objetivo": "saves"
+    }
+  ],
+  "ganchoEscolhido": 2,
+  "blocos": [],
+  "slides": [
+    {
+      "titulo": "Gancho",
+      "texto": "Por onde começar um projeto de site com o cliente?\nAntes de desenhar qualquer coisa, faça uma pergunta.",
+      "nota": "Slide 1 abre o loop: a pergunta só aparece no slide 3. Fonte grande, uma ideia só. Já responde à dúvida do público: por onde começar."
+    },
+    {
+      "titulo": "O rascunho",
+      "texto": "Eu começava como quase todo mundo:\numa lista de páginas.\nHome, Sobre, Serviços, Contato.",
+      "nota": "Confirme que esse foi o rascunho real do caso. Se foi outro, troque a lista. Visual: caixinhas de página soltas, sem ordem. Momento de identificação: o cliente que já chega com a lista pronta."
+    },
+    {
+      "titulo": "O primeiro passo",
+      "texto": "O começo do projeto não é a lista de páginas.\nÉ uma pergunta no briefing:\n\"Quando alguém abrir o site, o que você quer que essa pessoa faça?\"",
+      "nota": "Slide mais forte, no 3 para segurar o swipe. Pedro: ajuste para a pergunta exata que você fez no projeto, se for diferente. Aqui responde direto: começar pelo briefing, com essa pergunta."
+    },
+    {
+      "titulo": "Por que ela funciona",
+      "texto": "A lista de páginas parte do que o cliente tem para mostrar.\nA pergunta parte do que quem visita precisa fazer.",
+      "nota": "Uma ideia: trocar o ponto de partida. Dois blocos curtos, contraste visual."
+    },
+    {
+      "titulo": "Páginas viram caminho",
+      "texto": "Com a ação definida, cada página vira um passo até ela.",
+      "nota": "Visual: as caixinhas do slide 2 ligadas por setas até um botão final."
+    },
+    {
+      "titulo": "O que sai do mapa",
+      "texto": "Página que não leva à ação sai.\nOu vira uma seção dentro de outra.",
+      "nota": "Regra prática que a pessoa pode aplicar amanhã."
+    },
+    {
+      "titulo": "Do rascunho à versão entregue",
+      "texto": "No mapa final, mandou a ação.\nA lista de assuntos do cliente se encaixou nela.",
+      "nota": "Fecha o caso. Se quiser, Pedro, acrescente aqui um fato real do projeto (quantas páginas ficaram, o que mudou); não inventei nenhum número."
+    },
+    {
+      "titulo": "Resumo para salvar",
+      "texto": "Por onde começar:\n1. Pergunte o que a pessoa deve fazer\n2. Ligue cada página a esse passo\n3. Corte ou una o que não leva à ação\n\nSalva para o próximo site.\n@pedroborela.dev",
+      "nota": "Slide de save: recap autossuficiente e um único pedido (salvar). Sem CTA de palavra nos comentários. O handle fica como assinatura."
+    }
+  ],
+  "legenda": "Por onde começar um projeto de site com o cliente? Antes de desenhar qualquer coisa, faça esta pergunta no briefing.\n\nNum projeto meu, o rascunho era só uma lista de páginas. Mudou quando eu perguntei o que o cliente queria que a pessoa fizesse ao abrir o site.\n\nDali em diante, cada página virou um passo até essa ação, e o que não levava a ela saiu ou virou seção.\n\nO resumo está no último slide. Salva para quando for começar o próximo site.",
+  "cta": "Salva este post para a próxima vez que for começar um projeto de site com um cliente.",
+  "hashtags": [
+    {
+      "tag": "#webdesignbrasil",
+      "tamanho": "nicho"
+    },
+    {
+      "tag": "#arquiteturadeinformacao",
+      "tamanho": "nicho"
+    },
+    {
+      "tag": "#freelancerdev",
+      "tamanho": "nicho"
+    },
+    {
+      "tag": "#webdesign",
+      "tamanho": "medio"
+    },
+    {
+      "tag": "#desenvolvimentoweb",
+      "tamanho": "amplo"
+    }
+  ],
+  "auditoria": {
+    "correcoes": [
+      {
+        "antes": "Legenda com \\n\\n escritos como texto literal entre os parágrafos",
+        "depois": "Quebras de linha reais entre os parágrafos",
+        "regra": "Instagram-format: layout nativo com linhas em branco; \\n literal aparece na legenda publicada"
+      },
+      {
+        "antes": "O mapa final seguiu a ação,\nnão a lista de assuntos do cliente.",
+        "depois": "No mapa final, mandou a ação.\nA lista de assuntos do cliente se encaixou nela.",
+        "regra": "Paralelismo negativo (\"não X, Y\"): reescrever como declarativas pareadas, sem inventar fato"
+      },
+      {
+        "antes": "Salva para o próximo site. Segue @pedroborela.dev",
+        "depois": "Salva para o próximo site.\n@pedroborela.dev",
+        "regra": "Um CTA só, com motivo: salvar. O handle fica como assinatura, sem segundo pedido"
+      },
+      {
+        "antes": "Meu rascunho começou como quase todo:",
+        "depois": "Meu rascunho começou como quase todo rascunho:",
+        "regra": "Clareza: a frase original deixava o substantivo implícito e soava truncada"
+      }
+    ],
+    "nota": 8
+  },
+  "conversa": [
+    {
+      "quem": "ia",
+      "texto": "Pedro, os 3 ganchos estão aí. Os números do segundo (9 seções para 4) são placeholder: troque pelos reais do projeto, senão vira invenção. Também falta a pergunta exata que mudou o projeto. Com ela, escrevo os slides e o CTA no formato \"Comenta PALAVRA que eu te mando …\".",
+      "etapa": "ganchos",
+      "em": "2026-10-21T14:38:41.011Z"
+    },
+    {
+      "quem": "ia",
+      "texto": "Pedro, o carrossel tem 8 slides (IG6 adaptado, objetivo saves). Atenção: o briefing não traz a pergunta exata nem os detalhes do caso, então não inventei número nem nome de cliente. Usei \"o que você quer que a pessoa faça ao abrir o site?\" e um rascunho típico (Home, Sobre, Serviços, Contato). Confira se bate com o que aconteceu de verdade e troque o que for diferente. O slide 7 tem espaço para um fato real do projeto. Também prometi enviar um roteiro de conversa com o cliente no CTA PERGUNTA: você precisa ter esse material pronto. Se não tiver, me diga que troco o CTA.",
+      "etapa": "roteiro",
+      "em": "2026-10-21T14:39:30.545Z"
+    },
+    {
+      "quem": "ia",
+      "texto": "Pedro, o roteiro já estava bom e mexi pouco. Corrigi 4 pontos: os \\n literais na legenda, o \"não X, Y\" do slide 7, o pedido duplo no slide 8 (salvar + seguir) e uma frase truncada no slide 2. Não há travessão em lugar nenhum. A nota é 8: falta um fato real do projeto (quantas páginas ficaram, o que mudou), que só você tem. Confirme também o rascunho do slide 2 e a pergunta exata do slide 3. A legenda pede comentário e o último slide pede save. Se o foco for save, troque o CTA da legenda por algo como \"Salva o último slide\". Senão, mantenha o \"Comenta PERGUNTA\", que está no seu formato.",
+      "etapa": "auditoria",
+      "em": "2026-10-21T14:39:57.226Z"
+    },
+    {
+      "quem": "pedro",
+      "texto": "não quero cta que leve pra isso de comentar uma plavra pra usar manychat",
+      "etapa": "ajuste",
+      "alvo": "tudo",
+      "em": "2026-10-21T14:40:48.201Z"
+    },
+    {
+      "quem": "ia",
+      "texto": "Troquei o CTA de \"comenta PALAVRA\" por um pedido só: salvar o post. Isso vale para a legenda, o campo de CTA e o último slide, que já pedia o save. O resto do carrossel ficou igual. Tirei também a linha da legenda que prometia mandar o roteiro da conversa com o cliente.",
+      "etapa": "ajuste",
+      "em": "2026-10-21T14:41:03.554Z"
+    },
+    {
+      "quem": "ia",
+      "texto": "Pedro, o roteiro atual já segue bem o IG6/IG8. O que as referências pedem é prova: se puder, coloque no slide 7 um fato real do projeto (páginas no rascunho e na versão final). Isso pesa mais para salvar do que qualquer ajuste de copy. Confirme também a pergunta exata que você fez e a lista do rascunho. Mantive só o pedido de salvar, sem palavra nos comentários.",
+      "etapa": "referencias",
+      "em": "2026-10-21T14:42:04.837Z"
+    },
+    {
+      "quem": "pedro",
+      "texto": "Faça o roteiro responder também a esta pergunta do público: Por onde começar um projeto de site com o cliente?",
+      "etapa": "ajuste",
+      "alvo": "tudo",
+      "em": "2026-10-21T14:42:33.931Z"
+    },
+    {
+      "quem": "ia",
+      "texto": "Ajustei o roteiro para responder \"por onde começar\": o gancho do slide 1 e o slide 3 agora dizem que o começo é uma pergunta no briefing, e o resumo final e a legenda seguem a mesma linha. Os demais slides ficaram como estavam. Continuo sem número inventado. Confirme a pergunta exata e, se quiser, acrescente um fato real do projeto no slide 7.",
+      "etapa": "ajuste",
+      "em": "2026-10-21T14:42:45.397Z"
+    }
+  ],
+  "origem": {
+    "semana": "2026-10-21",
+    "dia": "Quinta",
+    "horario": "12h"
+  },
+  "contexto": {
+    "analiseCom": "2026-10-21-0036",
+    "comentariosDe": "kallawaymarketing",
+    "reels": [
+      "https://www.instagram.com/p/DenaJb2xyW-/"
+    ]
+  },
+  "rev": 17,
+  "versoes": [
+    {
+      "em": "2026-10-21T14:39:30.545Z",
+      "antesDe": "roteiro",
+      "titulo": "Um caso real do Pedro: a pergunta que mudou a organização de um projeto de site, do rascun",
+      "perguntas": null,
+      "briefingOk": null,
+      "ganchos": [
+        {
+          "texto": "Uma pergunta mudou o site inteiro de um cliente.\n\nDo rascunho à versão entregue, em 6 slides.",
+          "formula": "IG6",
+          "porque": "Mostra o resultado (o site entregue) já no slide 1 e abre o loop entre rascunho e versão final, que puxa o swipe e o save do passo a passo.",
+          "objetivo": "saves"
+        },
+        {
+          "texto": "Eu tinha 9 seções no rascunho do site. O cliente fez uma pergunta e sobraram 4.",
+          "formula": "IG1",
+          "porque": "Um número específico e verificável (9 para 4) promete um método repetível e prova que é caso real, o que o público cobra; o Pedro precisa confirmar os números reais antes de postar.",
+          "objetivo": "saves"
+        },
+        {
+          "texto": "Como organizar as páginas de um site? Antes de desenhar qualquer coisa, faça esta pergunta ao seu cliente.",
+          "formula": "IG8",
+          "porque": "Transforma a pergunta do caso em um framework de uma frase que dá para salvar e reaplicar no próximo projeto, com a história como prova.",
+          "objetivo": "saves"
+        }
+      ],
+      "ganchoEscolhido": 2,
+      "blocos": [],
+      "slides": [],
+      "legenda": "",
+      "cta": "",
+      "hashtags": [],
+      "auditoria": null
+    },
+    {
+      "em": "2026-10-21T14:39:57.226Z",
+      "antesDe": "auditoria",
+      "titulo": "A pergunta que reorganizou as páginas de um site",
+      "perguntas": null,
+      "briefingOk": null,
+      "ganchos": [
+        {
+          "texto": "Uma pergunta mudou o site inteiro de um cliente.\n\nDo rascunho à versão entregue, em 6 slides.",
+          "formula": "IG6",
+          "porque": "Mostra o resultado (o site entregue) já no slide 1 e abre o loop entre rascunho e versão final, que puxa o swipe e o save do passo a passo.",
+          "objetivo": "saves"
+        },
+        {
+          "texto": "Eu tinha 9 seções no rascunho do site. O cliente fez uma pergunta e sobraram 4.",
+          "formula": "IG1",
+          "porque": "Um número específico e verificável (9 para 4) promete um método repetível e prova que é caso real, o que o público cobra; o Pedro precisa confirmar os números reais antes de postar.",
+          "objetivo": "saves"
+        },
+        {
+          "texto": "Como organizar as páginas de um site? Antes de desenhar qualquer coisa, faça esta pergunta ao seu cliente.",
+          "formula": "IG8",
+          "porque": "Transforma a pergunta do caso em um framework de uma frase que dá para salvar e reaplicar no próximo projeto, com a história como prova.",
+          "objetivo": "saves"
+        }
+      ],
+      "ganchoEscolhido": 2,
+      "blocos": [],
+      "slides": [
+        {
+          "titulo": "Gancho",
+          "texto": "Como organizar as páginas de um site?\nFaça uma pergunta ao cliente antes de desenhar.",
+          "nota": "Slide 1 abre o loop: a pergunta só aparece no slide 3. Fonte grande, uma ideia só."
+        },
+        {
+          "titulo": "O rascunho",
+          "texto": "Meu rascunho começou como quase todo:\numa lista de páginas.\nHome, Sobre, Serviços, Contato.",
+          "nota": "Confirme que esse foi o rascunho real do caso. Se foi outro, troque a lista. Visual: caixinhas de página soltas, sem ordem."
+        },
+        {
+          "titulo": "A pergunta",
+          "texto": "\"Quando alguém abrir o site, o que você quer que essa pessoa faça?\"",
+          "nota": "Slide mais forte, no 3 para segurar o swipe. Pedro: ajuste para a pergunta exata que você fez no projeto, se for diferente."
+        },
+        {
+          "titulo": "Por que ela funciona",
+          "texto": "A lista de páginas parte do que o cliente tem para mostrar.\nA pergunta parte do que quem visita precisa fazer.",
+          "nota": "Uma ideia: trocar o ponto de partida. Dois blocos curtos, contraste visual."
+        },
+        {
+          "titulo": "Páginas viram caminho",
+          "texto": "Com a ação definida, cada página vira um passo até ela.",
+          "nota": "Visual: as caixinhas do slide 2 ligadas por setas até um botão final."
+        },
+        {
+          "titulo": "O que sai do mapa",
+          "texto": "Página que não leva à ação sai.\nOu vira uma seção dentro de outra.",
+          "nota": "Regra prática que a pessoa pode aplicar amanhã."
+        },
+        {
+          "titulo": "Do rascunho à versão entregue",
+          "texto": "O mapa final seguiu a ação,\nnão a lista de assuntos do cliente.",
+          "nota": "Fecha o caso. Se quiser, Pedro, acrescente aqui um fato real do projeto (quantas páginas ficaram, o que mudou); não inventei nenhum número."
+        },
+        {
+          "titulo": "Resumo para salvar",
+          "texto": "Antes de desenhar:\n1. Pergunte o que a pessoa deve fazer\n2. Ligue cada página a esse passo\n3. Corte ou una o que não leva à ação\n\nSalva para o próximo site. Segue @pedroborela.dev",
+          "nota": "Slide de save: recap autossuficiente e um único pedido (salvar), com o handle como complemento natural."
+        }
+      ],
+      "legenda": "Como organizar as páginas de um site? Antes de desenhar qualquer coisa, faça esta pergunta ao seu cliente.\\n\\nNum projeto meu, o rascunho era só uma lista de páginas. Mudou quando eu perguntei o que o cliente queria que a pessoa fizesse ao abrir o site.\\n\\nDali em diante, cada página virou um passo até essa ação, e o que não levava a ela saiu ou virou seção.\\n\\nO resumo está no último slide.\\n\\nComenta PERGUNTA que eu te mando o roteiro dessa conversa com o cliente.",
+      "cta": "Comenta PERGUNTA que eu te mando o roteiro dessa conversa com o cliente.",
+      "hashtags": [
+        {
+          "tag": "#webdesignbrasil",
+          "tamanho": "nicho"
+        },
+        {
+          "tag": "#arquiteturadeinformacao",
+          "tamanho": "nicho"
+        },
+        {
+          "tag": "#freelancerdev",
+          "tamanho": "nicho"
+        },
+        {
+          "tag": "#webdesign",
+          "tamanho": "medio"
+        },
+        {
+          "tag": "#desenvolvimentoweb",
+          "tamanho": "amplo"
+        }
+      ],
+      "auditoria": null
+    },
+    {
+      "em": "2026-10-21T14:41:03.554Z",
+      "antesDe": "ajuste",
+      "titulo": "A pergunta que reorganizou as páginas de um site",
+      "perguntas": null,
+      "briefingOk": null,
+      "ganchos": [
+        {
+          "texto": "Uma pergunta mudou o site inteiro de um cliente.\n\nDo rascunho à versão entregue, em 6 slides.",
+          "formula": "IG6",
+          "porque": "Mostra o resultado (o site entregue) já no slide 1 e abre o loop entre rascunho e versão final, que puxa o swipe e o save do passo a passo.",
+          "objetivo": "saves"
+        },
+        {
+          "texto": "Eu tinha 9 seções no rascunho do site. O cliente fez uma pergunta e sobraram 4.",
+          "formula": "IG1",
+          "porque": "Um número específico e verificável (9 para 4) promete um método repetível e prova que é caso real, o que o público cobra; o Pedro precisa confirmar os números reais antes de postar.",
+          "objetivo": "saves"
+        },
+        {
+          "texto": "Como organizar as páginas de um site? Antes de desenhar qualquer coisa, faça esta pergunta ao seu cliente.",
+          "formula": "IG8",
+          "porque": "Transforma a pergunta do caso em um framework de uma frase que dá para salvar e reaplicar no próximo projeto, com a história como prova.",
+          "objetivo": "saves"
+        }
+      ],
+      "ganchoEscolhido": 2,
+      "blocos": [],
+      "slides": [
+        {
+          "titulo": "Gancho",
+          "texto": "Como organizar as páginas de um site?\nFaça uma pergunta ao cliente antes de desenhar.",
+          "nota": "Slide 1 abre o loop: a pergunta só aparece no slide 3. Fonte grande, uma ideia só."
+        },
+        {
+          "titulo": "O rascunho",
+          "texto": "Meu rascunho começou como quase todo rascunho:\numa lista de páginas.\nHome, Sobre, Serviços, Contato.",
+          "nota": "Confirme que esse foi o rascunho real do caso. Se foi outro, troque a lista. Visual: caixinhas de página soltas, sem ordem."
+        },
+        {
+          "titulo": "A pergunta",
+          "texto": "\"Quando alguém abrir o site, o que você quer que essa pessoa faça?\"",
+          "nota": "Slide mais forte, no 3 para segurar o swipe. Pedro: ajuste para a pergunta exata que você fez no projeto, se for diferente."
+        },
+        {
+          "titulo": "Por que ela funciona",
+          "texto": "A lista de páginas parte do que o cliente tem para mostrar.\nA pergunta parte do que quem visita precisa fazer.",
+          "nota": "Uma ideia: trocar o ponto de partida. Dois blocos curtos, contraste visual."
+        },
+        {
+          "titulo": "Páginas viram caminho",
+          "texto": "Com a ação definida, cada página vira um passo até ela.",
+          "nota": "Visual: as caixinhas do slide 2 ligadas por setas até um botão final."
+        },
+        {
+          "titulo": "O que sai do mapa",
+          "texto": "Página que não leva à ação sai.\nOu vira uma seção dentro de outra.",
+          "nota": "Regra prática que a pessoa pode aplicar amanhã."
+        },
+        {
+          "titulo": "Do rascunho à versão entregue",
+          "texto": "No mapa final, mandou a ação.\nA lista de assuntos do cliente se encaixou nela.",
+          "nota": "Fecha o caso. Se quiser, Pedro, acrescente aqui um fato real do projeto (quantas páginas ficaram, o que mudou); não inventei nenhum número."
+        },
+        {
+          "titulo": "Resumo para salvar",
+          "texto": "Antes de desenhar:\n1. Pergunte o que a pessoa deve fazer\n2. Ligue cada página a esse passo\n3. Corte ou una o que não leva à ação\n\nSalva para o próximo site.\n@pedroborela.dev",
+          "nota": "Slide de save: recap autossuficiente e um único pedido (salvar). O handle fica como assinatura, sem segundo pedido."
+        }
+      ],
+      "legenda": "Como organizar as páginas de um site? Antes de desenhar qualquer coisa, faça esta pergunta ao seu cliente.\n\nNum projeto meu, o rascunho era só uma lista de páginas. Mudou quando eu perguntei o que o cliente queria que a pessoa fizesse ao abrir o site.\n\nDali em diante, cada página virou um passo até essa ação, e o que não levava a ela saiu ou virou seção.\n\nO resumo está no último slide.\n\nComenta PERGUNTA que eu te mando o roteiro dessa conversa com o cliente.",
+      "cta": "Comenta PERGUNTA que eu te mando o roteiro dessa conversa com o cliente.",
+      "hashtags": [
+        {
+          "tag": "#webdesignbrasil",
+          "tamanho": "nicho"
+        },
+        {
+          "tag": "#arquiteturadeinformacao",
+          "tamanho": "nicho"
+        },
+        {
+          "tag": "#freelancerdev",
+          "tamanho": "nicho"
+        },
+        {
+          "tag": "#webdesign",
+          "tamanho": "medio"
+        },
+        {
+          "tag": "#desenvolvimentoweb",
+          "tamanho": "amplo"
+        }
+      ],
+      "auditoria": {
+        "correcoes": [
+          {
+            "antes": "Legenda com \\n\\n escritos como texto literal entre os parágrafos",
+            "depois": "Quebras de linha reais entre os parágrafos",
+            "regra": "Instagram-format: layout nativo com linhas em branco; \\n literal aparece na legenda publicada"
+          },
+          {
+            "antes": "O mapa final seguiu a ação,\nnão a lista de assuntos do cliente.",
+            "depois": "No mapa final, mandou a ação.\nA lista de assuntos do cliente se encaixou nela.",
+            "regra": "Paralelismo negativo (\"não X, Y\"): reescrever como declarativas pareadas, sem inventar fato"
+          },
+          {
+            "antes": "Salva para o próximo site. Segue @pedroborela.dev",
+            "depois": "Salva para o próximo site.\n@pedroborela.dev",
+            "regra": "Um CTA só, com motivo: salvar. O handle fica como assinatura, sem segundo pedido"
+          },
+          {
+            "antes": "Meu rascunho começou como quase todo:",
+            "depois": "Meu rascunho começou como quase todo rascunho:",
+            "regra": "Clareza: a frase original deixava o substantivo implícito e soava truncada"
+          }
+        ],
+        "nota": 8
+      }
+    },
+    {
+      "em": "2026-10-21T14:42:45.397Z",
+      "antesDe": "ajuste",
+      "titulo": "A pergunta que reorganizou as páginas de um site",
+      "perguntas": null,
+      "briefingOk": null,
+      "ganchos": [
+        {
+          "texto": "Uma pergunta mudou o site inteiro de um cliente.\n\nDo rascunho à versão entregue, em 6 slides.",
+          "formula": "IG6",
+          "porque": "Mostra o resultado (o site entregue) já no slide 1 e abre o loop entre rascunho e versão final, que puxa o swipe e o save do passo a passo.",
+          "objetivo": "saves"
+        },
+        {
+          "texto": "Eu tinha 9 seções no rascunho do site. O cliente fez uma pergunta e sobraram 4.",
+          "formula": "IG1",
+          "porque": "Um número específico e verificável (9 para 4) promete um método repetível e prova que é caso real, o que o público cobra; o Pedro precisa confirmar os números reais antes de postar.",
+          "objetivo": "saves"
+        },
+        {
+          "texto": "Como organizar as páginas de um site? Antes de desenhar qualquer coisa, faça esta pergunta ao seu cliente.",
+          "formula": "IG8",
+          "porque": "Transforma a pergunta do caso em um framework de uma frase que dá para salvar e reaplicar no próximo projeto, com a história como prova.",
+          "objetivo": "saves"
+        }
+      ],
+      "ganchoEscolhido": 2,
+      "blocos": [],
+      "slides": [
+        {
+          "titulo": "Gancho",
+          "texto": "Como organizar as páginas de um site?\nFaça uma pergunta ao cliente antes de desenhar.",
+          "nota": "Slide 1 abre o loop: a pergunta só aparece no slide 3. Fonte grande, uma ideia só."
+        },
+        {
+          "titulo": "O rascunho",
+          "texto": "Meu rascunho começou como quase todo rascunho:\numa lista de páginas.\nHome, Sobre, Serviços, Contato.",
+          "nota": "Confirme que esse foi o rascunho real do caso. Se foi outro, troque a lista. Visual: caixinhas de página soltas, sem ordem."
+        },
+        {
+          "titulo": "A pergunta",
+          "texto": "\"Quando alguém abrir o site, o que você quer que essa pessoa faça?\"",
+          "nota": "Slide mais forte, no 3 para segurar o swipe. Pedro: ajuste para a pergunta exata que você fez no projeto, se for diferente."
+        },
+        {
+          "titulo": "Por que ela funciona",
+          "texto": "A lista de páginas parte do que o cliente tem para mostrar.\nA pergunta parte do que quem visita precisa fazer.",
+          "nota": "Uma ideia: trocar o ponto de partida. Dois blocos curtos, contraste visual."
+        },
+        {
+          "titulo": "Páginas viram caminho",
+          "texto": "Com a ação definida, cada página vira um passo até ela.",
+          "nota": "Visual: as caixinhas do slide 2 ligadas por setas até um botão final."
+        },
+        {
+          "titulo": "O que sai do mapa",
+          "texto": "Página que não leva à ação sai.\nOu vira uma seção dentro de outra.",
+          "nota": "Regra prática que a pessoa pode aplicar amanhã."
+        },
+        {
+          "titulo": "Do rascunho à versão entregue",
+          "texto": "No mapa final, mandou a ação.\nA lista de assuntos do cliente se encaixou nela.",
+          "nota": "Fecha o caso. Se quiser, Pedro, acrescente aqui um fato real do projeto (quantas páginas ficaram, o que mudou); não inventei nenhum número."
+        },
+        {
+          "titulo": "Resumo para salvar",
+          "texto": "Antes de desenhar:\n1. Pergunte o que a pessoa deve fazer\n2. Ligue cada página a esse passo\n3. Corte ou una o que não leva à ação\n\nSalva para o próximo site.\n@pedroborela.dev",
+          "nota": "Slide de save: recap autossuficiente e um único pedido (salvar). Sem CTA de palavra nos comentários, como o Pedro pediu. O handle fica como assinatura."
+        }
+      ],
+      "legenda": "Como organizar as páginas de um site? Antes de desenhar qualquer coisa, faça esta pergunta ao seu cliente.\n\nNum projeto meu, o rascunho era só uma lista de páginas. Mudou quando eu perguntei o que o cliente queria que a pessoa fizesse ao abrir o site.\n\nDali em diante, cada página virou um passo até essa ação, e o que não levava a ela saiu ou virou seção.\n\nO resumo está no último slide. Salva para quando for começar o próximo site.",
+      "cta": "Salva este post para a próxima vez que for organizar as páginas de um site.",
+      "hashtags": [
+        {
+          "tag": "#webdesignbrasil",
+          "tamanho": "nicho"
+        },
+        {
+          "tag": "#arquiteturadeinformacao",
+          "tamanho": "nicho"
+        },
+        {
+          "tag": "#freelancerdev",
+          "tamanho": "nicho"
+        },
+        {
+          "tag": "#webdesign",
+          "tamanho": "medio"
+        },
+        {
+          "tag": "#desenvolvimentoweb",
+          "tamanho": "amplo"
+        }
+      ],
+      "auditoria": {
+        "correcoes": [
+          {
+            "antes": "Legenda com \\n\\n escritos como texto literal entre os parágrafos",
+            "depois": "Quebras de linha reais entre os parágrafos",
+            "regra": "Instagram-format: layout nativo com linhas em branco; \\n literal aparece na legenda publicada"
+          },
+          {
+            "antes": "O mapa final seguiu a ação,\nnão a lista de assuntos do cliente.",
+            "depois": "No mapa final, mandou a ação.\nA lista de assuntos do cliente se encaixou nela.",
+            "regra": "Paralelismo negativo (\"não X, Y\"): reescrever como declarativas pareadas, sem inventar fato"
+          },
+          {
+            "antes": "Salva para o próximo site. Segue @pedroborela.dev",
+            "depois": "Salva para o próximo site.\n@pedroborela.dev",
+            "regra": "Um CTA só, com motivo: salvar. O handle fica como assinatura, sem segundo pedido"
+          },
+          {
+            "antes": "Meu rascunho começou como quase todo:",
+            "depois": "Meu rascunho começou como quase todo rascunho:",
+            "regra": "Clareza: a frase original deixava o substantivo implícito e soava truncada"
+          }
+        ],
+        "nota": 8
+      }
+    }
+  ],
+  "insightsRef": {
+    "aprendizados": [
+      "O reel de referência (ayoships, 55,9 s, 18× a mediana) funciona por mostrar o \"por dentro\" de algo que o público já usa. Para o carrossel: abra mostrando o antes e depois de um site real, não a teoria. O slide 2 (rascunho) já faz isso, e vale deixar o visual bem concreto.",
+      "O público cobra prova: as objeções mais curtidas são de credibilidade (\"He didn't reverse engineer shit\", \"$0 in 7 days\"). Então o caso precisa de um fato real e checável (quantas páginas eram, quantas ficaram). Sem número real, melhor ficar sem número do que inventar.",
+      "Quem gosta de processo pede o passo a passo (\"how do you edit\", \"full walkthrough\", \"i need the tutorial\"). Isso favorece o IG6: mostrar a lista de páginas no rascunho e o mapa final lado a lado, com as etapas no meio. O slide 8 de resumo atende a quem quer salvar o método.",
+      "A repetição de palavras nos comentários (Launch 34×, Effort 14×) é efeito de CTA, não opinião. O objetivo aqui é saves, então o pedido único de salvar no último slide é coerente. Comentário com palavra-chave não é o que mede este post.",
+      "O comentário mais curtido do @kallawaymarketing vem de reconhecimento (\"history ALWAYS repeats itself\"). Para o carrossel, a frase que gera identificação é a do cliente que chega com uma lista de páginas pronta. Vale tratar isso como momento comum a quem faz site.",
+      "O gancho do slide 1 funciona como promessa com loop aberto (a pergunta só aparece no slide 3), o que segura o swipe. Mantenha essa estrutura e pague a promessa sem enrolar nos slides 2 a 3."
+    ],
+    "ganchos": [
+      {
+        "texto": "Meu rascunho de site era uma lista de páginas. Uma pergunta ao cliente jogou metade fora.",
+        "formula": "IG6",
+        "porque": "Mostra o depois e o antes no slide 1 e abre o loop da pergunta. Só use \"metade\" se for verdade no projeto; senão troque pelo fato real (ex.: \"de X páginas para Y\").",
+        "objetivo": "saves"
+      },
+      {
+        "texto": "Como organizar as páginas de um site? Antes de desenhar qualquer coisa, faça esta pergunta ao cliente.",
+        "formula": "IG8",
+        "porque": "É o gancho já escolhido: promete um método repetível e guarda a pergunta para o slide 3, o que segura o swipe e dá motivo para salvar.",
+        "objetivo": "saves"
+      },
+      {
+        "texto": "Todo cliente chega com a lista: Home, Sobre, Serviços, Contato. Eu parei de começar por ela.",
+        "formula": "IG3",
+        "porque": "Cold-open de reconhecimento para quem faz ou contrata site. Fica específico pela lista exata e abre o caso sem teoria.",
+        "objetivo": "comments"
+      }
+    ],
+    "perguntas": [
+      "Como organizar as páginas de um site antes de desenhar?",
+      "Por onde começar um projeto de site com o cliente?",
+      "Que pergunta fazer ao cliente no briefing?",
+      "Quantas páginas um site precisa ter?",
+      "O que cortar ou juntar quando o cliente quer muitas páginas?",
+      "Tem passo a passo ou resumo para eu usar no meu próximo projeto?"
+    ],
+    "palavras": [
+      "rascunho",
+      "mapa do site",
+      "páginas",
+      "cliente",
+      "briefing",
+      "ação",
+      "caminho",
+      "passo",
+      "versão entregue",
+      "do rascunho ao final",
+      "passo a passo",
+      "salva para o próximo site"
+    ],
+    "evitar": [
+      "Números inventados (páginas, prazos, resultado do cliente): o público cobra prova e o Pedro não passou nenhum.",
+      "CTA de palavra nos comentários (\"Comenta X\"): neste post o pedido é só salvar, e a repetição de palavras nas referências é efeito de CTA, não interesse real.",
+      "Termos como \"engenharia reversa\", \"rigged\" ou \"how is this legal\": são do nicho de apps do ayoships e soariam forçados num caso de organização de site.",
+      "Promessa de efeito (\"isso muda tudo\", \"o segredo dos sites que vendem\"): fora do tom direto do Pedro.",
+      "Vender o método ou falar de ferramenta/IA: o foco é a pergunta e o resultado para o cliente.",
+      "Mais de um em dash por slide, e lista de 3 ou mais pontos no corpo da legenda: uma ideia só."
+    ],
+    "em": "2026-10-21T14:42:04.837Z"
+  }
+}

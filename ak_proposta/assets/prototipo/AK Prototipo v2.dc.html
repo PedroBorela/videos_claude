@@ -1,0 +1,1292 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="_ds/pedro-borela-design-system-05061567-1d74-4f8c-912a-91aad5f30932/tokens/fonts.css">
+<link rel="stylesheet" href="_ds/pedro-borela-design-system-05061567-1d74-4f8c-912a-91aad5f30932/tokens/base.css">
+<link rel="stylesheet" href="_ds/pedro-borela-design-system-05061567-1d74-4f8c-912a-91aad5f30932/styles.css">
+<script src="_ds/pedro-borela-design-system-05061567-1d74-4f8c-912a-91aad5f30932/_ds_bundle.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F7F6F8;color:#1F1B21;font-family:'Plus Jakarta Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased;font-feature-settings:"tnum" 0}
+*{box-sizing:border-box}button,input,textarea{font-family:inherit}input::placeholder,textarea::placeholder{color:#9A929E}
+a{color:#43133F;font-weight:600}a:hover{color:#583D5C}
+@keyframes akSpin{to{transform:rotate(360deg)}}
+@keyframes akPulse{0%,100%{opacity:1}50%{opacity:.45}}
+@keyframes akIn{from{opacity:0;transform:translateY(10px) scale(.98)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style>
+</helmet>
+<div style="display:flex;min-height:100vh">
+
+<aside style="width:224px;flex:none;background:#fff;border-right:1px solid #E6E1E8;display:flex;flex-direction:column;padding:20px 12px;gap:22px;position:sticky;top:0;height:100vh">
+<div style="display:flex;align-items:center;gap:10px;padding:0 8px">
+<img src="assets/ak-logo-simbolo.png" alt="AK" style="width:42px;height:auto;display:block">
+<div style="display:flex;flex-direction:column;line-height:1.15"><span style="font-weight:800;font-size:14px;color:#43133F">AK Soluções</span><span style="font-size:10px;letter-spacing:.2em;color:#353535;font-weight:600">IMOBILIÁRIAS</span></div>
+</div>
+<nav style="display:flex;flex-direction:column;gap:2px">
+<sc-for list="{{ nav }}" as="n" hint-placeholder-count="4">
+<button onClick="{{ n.go }}" style="{{ n.style }}" style-focus="box-shadow:0 0 0 3px rgba(67,19,63,.22)"><span>{{ n.label }}</span><span style="{{ n.kbdStyle }}">{{ n.kbd }}</span></button>
+</sc-for>
+</nav>
+<div style="margin-top:auto;display:flex;flex-direction:column;gap:10px">
+<button onClick="{{ openHelp }}" style="display:flex;align-items:center;justify-content:space-between;padding:9px 12px;border-radius:8px;border:1px solid #E6E1E8;background:#fff;font-size:12px;font-weight:600;color:#5E5763;cursor:pointer" style-hover="background:#F7F6F8">Atalhos de teclado<span style="display:inline-flex;align-items:center;justify-content:center;min-width:18px;height:18px;padding:0 5px;border-radius:4px;border:1px solid #D9D3DC;border-bottom-width:2px;background:#fff;font:600 10px ui-monospace,Menlo,monospace;color:#5E5763">?</span></button>
+<div style="background:#F2EDF3;border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:5px">
+<div style="display:flex;align-items:center;gap:8px;font-size:12px;font-weight:700;color:#43133F"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;box-shadow:0 0 0 3px rgba(22,163,74,.18)"></span>IA atendendo</div>
+<span style="font-size:11px;line-height:1.45;color:#4D2E50">WhatsApp conectado · Trello sincronizado há 3 min</span>
+</div>
+<div style="display:flex;align-items:center;gap:10px;padding:2px 8px">
+<div style="width:32px;height:32px;border-radius:50%;background:#43133F;color:#fff;font-size:12px;font-weight:700;display:grid;place-items:center">MA</div>
+<div style="display:flex;flex-direction:column;line-height:1.3"><span style="font-size:12px;font-weight:700">Mariana</span><span style="font-size:11px;color:#5E5763">Admin · Locação</span></div><button onClick="{{ logout }}" title="Sair" style="margin-left:auto;height:28px;padding:0 8px;border-radius:6px;border:1px solid #E6E1E8;background:#fff;font-size:11px;font-weight:700;color:#5E5763;cursor:pointer" style-hover="background:#F7F6F8">Sair</button>
+</div>
+</div>
+</aside>
+
+<main style="flex:1;min-width:0;display:flex;flex-direction:column">
+<header style="height:64px;flex:none;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid #E6E1E8;display:flex;align-items:center;justify-content:space-between;padding:0 28px;gap:16px;position:sticky;top:0;z-index:20">
+<div style="display:flex;flex-direction:column;line-height:1.25;min-width:0">
+<span style="font-size:11px;color:#5E5763;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">AK Soluções / {{ crumb }}</span>
+<h1 style="margin:0;font-size:18px;font-weight:800;color:#1F1B21;letter-spacing:-.01em">{{ title }}</h1>
+</div>
+<div style="display:flex;align-items:center;gap:10px">
+<div style="position:relative;width:300px;max-width:32vw">
+<input ref="{{ searchRef }}" value="{{ q }}" onChange="{{ onSearch }}" placeholder="Buscar imóvel por código ou bairro" style="width:100%;height:38px;padding:0 36px 0 12px;border-radius:8px;border:1px solid #E6E1E8;background:#F7F6F8;font-size:13px;color:#1F1B21;outline:none;transition:border-color .15s,box-shadow .15s,background .15s" style-focus="background:#fff;border-color:#43133F;box-shadow:0 0 0 3px rgba(67,19,63,.16)">
+<span style="position:absolute;right:10px;top:10px;display:inline-flex;align-items:center;justify-content:center;min-width:18px;height:18px;padding:0 5px;border-radius:4px;border:1px solid #D9D3DC;border-bottom-width:2px;background:#fff;font:600 10px ui-monospace,Menlo,monospace;color:#5E5763">/</span>
+</div>
+<button onClick="{{ openDrawer }}" style="height:38px;padding:0 14px;border-radius:8px;border:0;background:#43133F;color:#fff;font-size:13px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:8px;white-space:nowrap;transition:background .15s,transform .1s,box-shadow .15s" style-hover="background:#4D2E50" style-active="transform:scale(.97)" style-focus="box-shadow:0 0 0 3px rgba(67,19,63,.28)">+ Novo imóvel
+<sc-if value="{{ hasDraft }}" hint-placeholder-val="{{ false }}"><span style="font-size:10px;font-weight:700;padding:2px 6px;border-radius:999px;background:#FEF3C7;color:#92400E">rascunho</span></sc-if>
+<span style="display:inline-flex;align-items:center;justify-content:center;min-width:18px;height:18px;padding:0 5px;border-radius:4px;background:rgba(255,255,255,.18);font:600 10px ui-monospace,Menlo,monospace;color:#fff">N</span></button>
+</div>
+</header>
+
+<div style="flex:1;padding:24px 28px 96px;display:flex;flex-direction:column;gap:18px;min-width:0">
+
+<sc-if value="{{ isDash }}" hint-placeholder-val="{{ true }}">
+<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px">
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px">
+<div style="display:flex;background:#EEEAF0;border-radius:8px;padding:3px;gap:2px">
+<sc-for list="{{ periods }}" as="p" hint-placeholder-count="3"><button onClick="{{ p.go }}" style="{{ p.style }}">{{ p.label }}</button></sc-for>
+</div>
+<div style="display:flex;gap:6px;flex-wrap:wrap">
+<sc-for list="{{ cats }}" as="c" hint-placeholder-count="3"><button onClick="{{ c.go }}" style="{{ c.style }}">{{ c.label }}</button></sc-for>
+</div>
+</div>
+<button onClick="{{ refresh }}" style="height:32px;padding:0 12px;border-radius:8px;border:1px solid #E6E1E8;background:#fff;font-size:12px;font-weight:600;color:#5E5763;cursor:pointer;display:inline-flex;align-items:center;gap:8px;white-space:nowrap;flex:none" style-hover="background:#F7F6F8"><span style="{{ refreshIcon }}">↻</span>{{ refreshLabel }}</button>
+</div>
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px">
+<sc-for list="{{ alerts }}" as="a" hint-placeholder-count="4">
+<button onClick="{{ a.go }}" style="text-align:left;background:#fff;border:1px solid #E6E1E8;border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:8px;cursor:pointer;transition:transform .15s,box-shadow .15s,border-color .15s" style-hover="transform:translateY(-2px);border-color:#C9BFCC;box-shadow:0 8px 20px rgba(67,19,63,.08)" style-active="transform:translateY(0) scale(.99)" style-focus="box-shadow:0 0 0 3px rgba(67,19,63,.22)">
+<div style="display:flex;align-items:center;justify-content:space-between;width:100%"><span style="{{ a.dotStyle }}">{{ a.tag }}</span><span style="font-size:12px;font-weight:700;color:#43133F">Ver →</span></div>
+<div style="display:flex;align-items:baseline;gap:8px"><span style="font-size:24px;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums">{{ a.count }}</span><span style="font-size:13px;font-weight:600">{{ a.label }}</span></div>
+<span style="font-size:11px;color:#5E5763;line-height:1.4">{{ a.sub }}</span>
+</button>
+</sc-for>
+</div>
+
+<sc-if value="{{ loading }}" hint-placeholder-val="{{ false }}">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px">
+<sc-for list="{{ skel4 }}" as="s" hint-placeholder-count="4"><div style="background:#fff;border:1px solid #E6E1E8;border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:10px"><div style="height:10px;width:50%;border-radius:4px;background:#EEEAF0;animation:akPulse 1.2s ease-in-out infinite"></div><div style="height:26px;width:70%;border-radius:6px;background:#EEEAF0;animation:akPulse 1.2s ease-in-out infinite"></div><div style="height:10px;width:40%;border-radius:4px;background:#EEEAF0;animation:akPulse 1.2s ease-in-out infinite"></div></div></sc-for>
+</div>
+</sc-if>
+<sc-if value="{{ notLoading }}" hint-placeholder-val="{{ true }}">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px">
+<sc-for list="{{ kpis }}" as="k" hint-placeholder-count="4">
+<div style="background:#fff;border:1px solid #E6E1E8;border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:6px">
+<span style="font-size:11px;font-weight:700;letter-spacing:.08em;color:#5E5763">{{ k.label }}</span>
+<div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap"><span style="font-size:26px;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums">{{ k.value }}</span><span style="{{ k.deltaStyle }}">{{ k.delta }}</span></div>
+<span style="font-size:12px;color:#5E5763">{{ k.sub }}</span>
+</div>
+</sc-for>
+</div>
+</sc-if>
+
+<div style="display:flex;flex-wrap:wrap;gap:16px;align-items:stretch">
+<div style="flex:2 1 480px;min-width:0;background:#fff;border:1px solid #E6E1E8;border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:14px">
+<div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap">
+<div style="display:flex;flex-direction:column;gap:2px"><span style="font-size:15px;font-weight:800">Leads captados por dia</span><span style="font-size:12px;color:#5E5763">Passe o mouse para ver valores · clique em um dia para detalhar</span></div>
+<div style="display:flex;gap:14px;font-size:11px;color:#5E5763;font-weight:600"><span style="display:flex;align-items:center;gap:6px"><span style="width:10px;height:10px;border-radius:3px;background:#43133F"></span>IA resolveu</span><span style="display:flex;align-items:center;gap:6px"><span style="width:10px;height:10px;border-radius:3px;background:#C9B6CC"></span>Transferido p/ equipe</span></div>
+</div>
+<sc-if value="{{ loading }}" hint-placeholder-val="{{ false }}"><div style="height:220px;border-radius:8px;background:#F2EDF3;animation:akPulse 1.2s ease-in-out infinite"></div></sc-if>
+<sc-if value="{{ notLoading }}" hint-placeholder-val="{{ true }}">
+<div style="position:relative;height:220px;display:flex;align-items:flex-end;padding-top:28px;border-bottom:1px solid #E6E1E8" onMouseLeave="{{ barLeave }}">
+<sc-for list="{{ bars }}" as="b" hint-placeholder-count="30">
+<div onMouseEnter="{{ b.enter }}" onClick="{{ b.click }}" style="{{ b.col }}">
+<span style="{{ b.mark }}"></span>
+<div style="{{ b.trans }}"></div>
+<div style="{{ b.ia }}"></div>
+</div>
+</sc-for>
+<sc-if value="{{ tip.show }}" hint-placeholder-val="{{ false }}">
+<div style="{{ tip.style }}"><span style="font-weight:800">{{ tip.date }}</span><span>{{ tip.total }} leads</span><span style="opacity:.8">{{ tip.split }}</span></div>
+</sc-if>
+</div>
+<div style="display:flex;justify-content:space-between;font-size:11px;color:#5E5763;font-weight:600;margin-top:-6px"><span>{{ axis.a }}</span><span>{{ axis.b }}</span><span>hoje</span></div>
+</sc-if>
+</div>
+
+<div style="flex:1 1 280px;min-width:0;background:#fff;border:1px solid #E6E1E8;border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:14px">
+<sc-if value="{{ day.has }}" hint-placeholder-val="{{ false }}">
+<div style="display:flex;justify-content:space-between;align-items:center"><span style="font-size:11px;font-weight:700;letter-spacing:.08em;color:#583D5C">DETALHE DO DIA</span><button onClick="{{ clearDay }}" style="border:0;background:transparent;font-size:12px;font-weight:600;color:#5E5763;cursor:pointer">Limpar ✕</button></div>
+<div style="display:flex;align-items:baseline;gap:8px"><span style="font-size:26px;font-weight:800;letter-spacing:-.02em">{{ day.total }}</span><span style="font-size:13px;font-weight:600;color:#5E5763">leads em {{ day.date }}</span></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+<div style="background:#F7F6F8;border-radius:8px;padding:10px;display:flex;flex-direction:column;gap:2px"><span style="font-size:18px;font-weight:800;color:#43133F">{{ day.ia }}</span><span style="font-size:11px;color:#5E5763">IA resolveu</span></div>
+<div style="background:#F7F6F8;border-radius:8px;padding:10px;display:flex;flex-direction:column;gap:2px"><span style="font-size:18px;font-weight:800;color:#583D5C">{{ day.trans }}</span><span style="font-size:11px;color:#5E5763">Transferidos</span></div>
+</div>
+</sc-if>
+<sc-if value="{{ day.none }}" hint-placeholder-val="{{ true }}">
+<span style="font-size:11px;font-weight:700;letter-spacing:.08em;color:#583D5C">BAIRROS MAIS PROCURADOS</span>
+<span style="font-size:12px;color:#5E5763;margin-top:-8px">{{ periodLabel }} · selecione um dia no gráfico para detalhar</span>
+</sc-if>
+<div style="display:flex;flex-direction:column;gap:10px">
+<sc-for list="{{ topBairros }}" as="t" hint-placeholder-count="5">
+<div style="display:flex;flex-direction:column;gap:4px"><div style="display:flex;justify-content:space-between;font-size:12px"><span style="font-weight:600">{{ t.label }}</span><span style="font-weight:700;font-variant-numeric:tabular-nums">{{ t.count }}</span></div><div style="height:6px;border-radius:3px;background:#F2EDF3;overflow:hidden"><div style="{{ t.bar }}"></div></div></div>
+</sc-for>
+</div>
+<sc-if value="{{ day.has }}" hint-placeholder-val="{{ false }}">
+<button onClick="{{ day.go }}" style="margin-top:auto;height:38px;border-radius:8px;border:0;background:#43133F;color:#fff;font-size:13px;font-weight:700;cursor:pointer;transition:background .15s" style-hover="background:#4D2E50">Ver os {{ day.total }} leads de {{ day.date }} →</button>
+</sc-if>
+</div>
+</div>
+
+<div style="display:flex;flex-wrap:wrap;gap:16px">
+<div style="flex:1 1 380px;min-width:0;background:#fff;border:1px solid #E6E1E8;border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:12px">
+<div style="display:flex;justify-content:space-between;align-items:baseline"><span style="font-size:15px;font-weight:800">Funil de atendimento</span><span style="font-size:12px;color:#5E5763">{{ periodLabel }}</span></div>
+<sc-for list="{{ funnel }}" as="f" hint-placeholder-count="5">
+<button onClick="{{ f.go }}" style="display:grid;grid-template-columns:120px minmax(0,1fr) 92px;align-items:center;gap:12px;padding:6px 8px;margin:0 -8px;border:0;border-radius:8px;background:transparent;cursor:pointer;text-align:left;transition:background .15s" style-hover="background:#F7F6F8">
+<span style="font-size:12px;font-weight:600">{{ f.label }}</span>
+<div style="height:22px;border-radius:6px;background:#F7F6F8;overflow:hidden"><div style="{{ f.bar }}"></div></div>
+<span style="font-size:12px;text-align:right;font-variant-numeric:tabular-nums"><b>{{ f.count }}</b> · {{ f.pct }}</span>
+</button>
+</sc-for>
+</div>
+<div style="flex:1 1 320px;min-width:0;background:#fff;border:1px solid #E6E1E8;border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:14px">
+<div style="display:flex;justify-content:space-between;align-items:baseline"><span style="font-size:15px;font-weight:800">Carteira de imóveis</span><span style="font-size:12px;color:#5E5763">{{ imvTotal }} cadastrados</span></div>
+<div style="display:flex;height:14px;border-radius:7px;overflow:hidden;gap:2px">
+<sc-for list="{{ carteira }}" as="c" hint-placeholder-count="4"><button onClick="{{ c.go }}" title="{{ c.label }}" style="{{ c.seg }}"></button></sc-for>
+</div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:6px">
+<sc-for list="{{ carteira }}" as="c" hint-placeholder-count="4">
+<button onClick="{{ c.go }}" style="display:flex;align-items:center;gap:8px;padding:8px;border:0;border-radius:8px;background:transparent;cursor:pointer;text-align:left;transition:background .15s" style-hover="background:#F7F6F8"><span style="{{ c.dot }}"></span><span style="font-size:12px;font-weight:600;flex:1">{{ c.label }}</span><span style="font-size:13px;font-weight:800;font-variant-numeric:tabular-nums">{{ c.count }}</span></button>
+</sc-for>
+</div>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ isImv }}" hint-placeholder-val="{{ false }}">
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px">
+<sc-for list="{{ stChips }}" as="c" hint-placeholder-count="5"><button onClick="{{ c.go }}" style="{{ c.style }}"><span>{{ c.label }}</span><span style="opacity:.7">{{ c.count }}</span></button></sc-for>
+<span style="width:1px;height:20px;background:#E6E1E8;margin:0 4px"></span>
+<button onClick="{{ toggleChave }}" style="{{ chaveChip }}">Chave emprestada</button>
+<button onClick="{{ toggleCapa }}" style="{{ capaChip }}">Sem foto de capa</button>
+<sc-if value="{{ anyFilter }}" hint-placeholder-val="{{ false }}"><button onClick="{{ clearFilters }}" style="border:0;background:transparent;font-size:12px;font-weight:700;color:#43133F;cursor:pointer;padding:0 6px">Limpar filtros</button></sc-if>
+</div>
+
+<sc-if value="{{ pageBanner }}" hint-placeholder-val="{{ false }}">
+<div style="display:flex;justify-content:center;align-items:center;gap:8px;padding:10px;border-radius:8px;background:#F2EDF3;font-size:12px;color:#43133F;flex-wrap:wrap">{{ pageBannerText }}<button onClick="{{ selectAllResults }}" style="border:0;background:transparent;font-size:12px;font-weight:800;color:#43133F;cursor:pointer;text-decoration:underline">{{ selectAllLabel }}</button></div>
+</sc-if>
+
+<div style="background:#fff;border:1px solid #E6E1E8;border-radius:12px;overflow-x:auto">
+<div style="display:grid;grid-template-columns:32px 72px minmax(150px,1.5fr) 92px minmax(110px,1fr) 156px;gap:12px;align-items:center;padding:10px 16px;border-bottom:1px solid #E6E1E8;min-width:640px;font-size:11px;font-weight:700;letter-spacing:.06em;color:#5E5763">
+<button onClick="{{ toggleAllPage }}" style="{{ headCbx }}">{{ headCbxGlyph }}</button>
+<button onClick="{{ sortCodigo }}" style="border:0;background:transparent;padding:0;text-align:left;font:inherit;letter-spacing:inherit;color:inherit;cursor:pointer">CÓDIGO {{ arrow.codigo }}</button>
+<span>IMÓVEL</span>
+<button onClick="{{ sortValor }}" style="border:0;background:transparent;padding:0;text-align:left;font:inherit;letter-spacing:inherit;color:inherit;cursor:pointer">ALUGUEL {{ arrow.valor }}</button>
+<span>CHAVE (TRELLO)</span><button onClick="{{ sortUpd }}" style="border:0;background:transparent;padding:0;text-align:left;font:inherit;letter-spacing:inherit;color:inherit;cursor:pointer">STATUS · ATUALIZ. {{ arrow.upd }}</button>
+</div>
+<sc-for list="{{ rows }}" as="r" hint-placeholder-count="10">
+<div style="{{ r.style }}">
+<button onClick="{{ r.toggle }}" style="{{ r.cbx }}" aria-label="Selecionar">{{ r.glyph }}</button>
+<span style="font-weight:800;font-size:13px;color:#43133F;font-variant-numeric:tabular-nums">{{ r.codigo }}</span>
+<div style="display:flex;flex-direction:column;gap:3px;min-width:0"><span style="font-weight:600;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{{ r.tipo }} · {{ r.bairro }}</span><div style="display:flex;gap:6px;align-items:center;font-size:11px;color:#5E5763"><span>{{ r.sub }}</span><sc-if value="{{ r.semCapa }}" hint-placeholder-val="{{ false }}"><span style="font-size:10px;font-weight:700;color:#92400E;background:#FEF3C7;padding:1px 6px;border-radius:999px">sem capa</span></sc-if></div></div>
+<span style="font-size:13px;font-weight:700;font-variant-numeric:tabular-nums">{{ r.valorFmt }}</span>
+<div style="display:flex;flex-direction:column;gap:2px"><span style="{{ r.chaveStyle }}">{{ r.chaveLabel }}</span><span style="font-size:11px;color:#5E5763">{{ r.chaveSub }}</span></div>
+<div style="display:flex;flex-direction:column;gap:3px;align-items:flex-start"><button onClick="{{ r.openMenu }}" style="{{ r.statusStyle }}">{{ r.statusLabel }} <span style="opacity:.6">▾</span></button><span style="font-size:10px;color:#5E5763">atualizado {{ r.upd }}</span></div>
+</div>
+</sc-for>
+<sc-if value="{{ noRows }}" hint-placeholder-val="{{ false }}">
+<div style="padding:48px 24px;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center"><span style="font-size:15px;font-weight:800">Nenhum imóvel com esses filtros</span><span style="font-size:13px;color:#5E5763">Ajuste a busca ou limpe os filtros para ver toda a carteira.</span><button onClick="{{ clearFilters }}" style="margin-top:6px;height:36px;padding:0 14px;border-radius:8px;border:1px solid #E6E1E8;background:#fff;font-size:13px;font-weight:700;color:#43133F;cursor:pointer">Limpar filtros</button></div>
+</sc-if>
+</div>
+<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+<span style="font-size:12px;color:#5E5763">{{ imvRange }}</span>
+<div style="display:flex;gap:4px;align-items:center">
+<button onClick="{{ imvPrev }}" style="{{ imvPrevStyle }}">‹ Anterior</button>
+<sc-for list="{{ imvPages }}" as="p" hint-placeholder-count="3"><button onClick="{{ p.go }}" style="{{ p.style }}">{{ p.label }}</button></sc-for>
+<button onClick="{{ imvNext }}" style="{{ imvNextStyle }}">Próxima ›</button>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ isLeads }}" hint-placeholder-val="{{ false }}">
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px">
+<sc-for list="{{ etChips }}" as="c" hint-placeholder-count="6"><button onClick="{{ c.go }}" style="{{ c.style }}"><span>{{ c.label }}</span><span style="opacity:.7">{{ c.count }}</span></button></sc-for>
+<span style="width:1px;height:20px;background:#E6E1E8;margin:0 4px"></span>
+<button onClick="{{ toggleHumano }}" style="{{ humanoChip }}">Aguardando atendente</button>
+<sc-if value="{{ hasDia }}" hint-placeholder-val="{{ false }}"><button onClick="{{ clearDia }}" style="height:32px;padding:0 12px;border-radius:999px;border:1px solid #43133F;background:#F2EDF3;color:#43133F;font-size:12px;font-weight:700;cursor:pointer;display:inline-flex;gap:6px;align-items:center">Dia {{ diaLabel }} ✕</button></sc-if>
+</div>
+<div style="background:#fff;border:1px solid #E6E1E8;border-radius:12px;overflow-x:auto">
+<div style="display:grid;grid-template-columns:minmax(150px,1.3fr) minmax(140px,1fr) 70px 112px 150px;gap:12px;padding:10px 16px;border-bottom:1px solid #E6E1E8;min-width:640px;font-size:11px;font-weight:700;letter-spacing:.06em;color:#5E5763"><span>CONTATO</span><span>INTERESSE</span><span>IMÓVEL</span><span>ETAPA</span><span>ATENDIMENTO</span></div>
+<sc-for list="{{ leadRows }}" as="l" hint-placeholder-count="12">
+<div style="{{ l.style }}">
+<div style="display:flex;flex-direction:column;gap:2px;min-width:0"><span style="font-size:13px;font-weight:700">{{ l.nome }}</span><span style="font-size:11px;color:#5E5763;font-variant-numeric:tabular-nums">{{ l.fone }} · {{ l.quando }}</span></div>
+<span style="font-size:12px">{{ l.faixa }} · {{ l.bairro }}</span>
+<span style="font-size:12px;font-weight:700;color:#43133F">{{ l.imovel }}</span>
+<span style="{{ l.etapaStyle }}">{{ l.etapaLabel }}</span>
+<span style="{{ l.modoStyle }}">{{ l.modoLabel }}</span>
+</div>
+</sc-for>
+<sc-if value="{{ noLeads }}" hint-placeholder-val="{{ false }}"><div style="padding:48px 24px;text-align:center;display:flex;flex-direction:column;gap:6px"><span style="font-size:15px;font-weight:800">Nenhum lead com esses filtros</span><span style="font-size:13px;color:#5E5763">Remova um filtro para ampliar a busca.</span></div></sc-if>
+</div>
+<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+<span style="font-size:12px;color:#5E5763">{{ leadRange }}</span>
+<div style="display:flex;gap:4px;align-items:center">
+<button onClick="{{ leadPrev }}" style="{{ leadPrevStyle }}">‹ Anterior</button>
+<sc-for list="{{ leadPages }}" as="p" hint-placeholder-count="3"><button onClick="{{ p.go }}" style="{{ p.style }}">{{ p.label }}</button></sc-for>
+<button onClick="{{ leadNext }}" style="{{ leadNextStyle }}">Próxima ›</button>
+</div>
+</div>
+</sc-if>
+
+
+<sc-if value="{{ isConv }}" hint-placeholder-val="{{ false }}">
+<div style="display:flex;align-items:flex-start;gap:10px;padding:10px 14px;border-radius:10px;background:#F2EDF3;font-size:12px;color:#43133F;line-height:1.5"><b style="white-space:nowrap">Modo contingência</b><span>Use esta tela só se o número não puder usar coexistência. Com coexistência, a equipe responde pelo app do WhatsApp e a conversa passa para o modo humano sozinha.</span></div>
+<div style="display:grid;grid-template-columns:minmax(200px,260px) minmax(340px,1fr);background:#fff;border:1px solid #E6E1E8;border-radius:12px;overflow:hidden;height:calc(100vh - 210px);min-height:520px">
+<div style="border-right:1px solid #E6E1E8;display:flex;flex-direction:column;min-height:0">
+<div style="padding:12px;display:flex;gap:6px;flex-wrap:wrap;border-bottom:1px solid #E6E1E8"><sc-for list="{{ cvFilters }}" as="c" hint-placeholder-count="4"><button onClick="{{ c.go }}" style="{{ c.style }}"><span>{{ c.label }}</span><span style="opacity:.7">{{ c.count }}</span></button></sc-for></div>
+<div style="flex:1;overflow-y:auto">
+<sc-for list="{{ cvList }}" as="t" hint-placeholder-count="5"><button onClick="{{ t.go }}" style="{{ t.style }}">
+<div style="display:flex;justify-content:space-between;gap:8px;width:100%"><span style="font-size:13px;font-weight:700">{{ t.nome }}</span><span style="font-size:11px;color:#5E5763;white-space:nowrap">{{ t.hora }}</span></div>
+<span style="font-size:12px;color:#5E5763;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;text-align:left">{{ t.last }}</span>
+<div style="display:flex;gap:6px;align-items:center;width:100%;flex-wrap:wrap"><span style="{{ t.modoStyle }}">{{ t.modoLabel }}</span><span style="{{ t.janStyle }}">{{ t.jan }}</span><span style="{{ t.unreadStyle }}">{{ t.unread }}</span></div>
+</button></sc-for>
+<sc-if value="{{ cvEmpty }}" hint-placeholder-val="{{ false }}"><div style="padding:32px 16px;text-align:center;font-size:12px;color:#5E5763">Nenhuma conversa neste filtro.</div></sc-if>
+</div>
+</div>
+<div style="display:flex;flex-direction:column;min-height:0;min-width:0">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid #E6E1E8;flex-wrap:wrap">
+<div style="display:flex;flex-direction:column;line-height:1.3;min-width:0"><span style="font-size:15px;font-weight:800;white-space:nowrap">{{ cv.nome }}</span><span style="font-size:12px;color:#5E5763">{{ cv.fone }} · {{ cv.imovel }}</span></div>
+<div style="display:flex;gap:8px;align-items:center"><span style="{{ cv.modoStyle }}">{{ cv.modoLabel }}</span><button onClick="{{ cv.toggle }}" style="{{ cv.toggleStyle }}">{{ cv.toggleLabel }}</button></div>
+</div>
+<div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:8px 16px;border-bottom:1px solid #E6E1E8;background:#fff">
+<div style="display:flex;align-items:center;gap:8px;min-width:150px;flex:1"><span style="font-size:11px;font-weight:700;letter-spacing:.06em;color:#583D5C;white-space:nowrap">JANELA</span><div style="flex:1;min-width:50px;max-width:120px;height:6px;border-radius:3px;background:#F2EDF3;overflow:hidden"><div style="{{ cv.janBar }}"></div></div><span style="font-size:12px;font-weight:700;white-space:nowrap">{{ cv.janLabel }}</span></div>
+<span style="{{ cv.etapaStyle }}">{{ cv.etapaLabel }}</span>
+<div style="display:flex;gap:6px"><button onClick="{{ cvForm }}" style="height:30px;padding:0 10px;border-radius:8px;border:1px solid #E6E1E8;background:#fff;font-size:12px;font-weight:700;color:#43133F;cursor:pointer;white-space:nowrap">Enviar formulário</button><button onClick="{{ cvOpenLead }}" style="height:30px;padding:0 10px;border-radius:8px;border:1px solid #E6E1E8;background:#fff;font-size:12px;font-weight:700;color:#43133F;cursor:pointer;white-space:nowrap">Abrir lead</button></div>
+</div>
+<div ref="{{ threadRef }}" style="flex:1;overflow-y:auto;background:#F7F6F8;padding:16px;display:flex;flex-direction:column;gap:10px">
+<sc-for list="{{ cv.msgs }}" as="m" hint-placeholder-count="4"><div style="{{ m.wrap }}"><span style="font-size:10px;font-weight:700;letter-spacing:.06em;color:#5E5763">{{ m.autor }} · {{ m.hora }}</span><div style="{{ m.bubble }}">{{ m.texto }}<span style="{{ m.stStyle }}">{{ m.st }}</span></div></div></sc-for>
+</div>
+<sc-if value="{{ cv.canType }}" hint-placeholder-val="{{ false }}">
+<div style="display:flex;gap:10px;align-items:flex-end;padding:12px 14px;border-top:1px solid #E6E1E8">
+<textarea value="{{ cv.draft }}" onChange="{{ cvDraft }}" onKeyDown="{{ cvKey }}" placeholder="Responder como Mariana… (Enter envia, Shift+Enter quebra linha)" style="flex:1;min-height:42px;max-height:120px;resize:none;padding:11px 12px;border-radius:8px;border:1px solid #D9D3DC;font-size:13px;line-height:1.45;outline:none" style-focus="border-color:#43133F;box-shadow:0 0 0 3px rgba(67,19,63,.16)"></textarea>
+<button onClick="{{ cvSend }}" style="{{ cv.sendStyle }}">Enviar</button>
+</div>
+</sc-if>
+<sc-if value="{{ cv.isIA }}" hint-placeholder-val="{{ false }}">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 16px;border-top:1px solid #E6E1E8;background:#fff"><span style="font-size:12px;color:#5E5763">A IA está respondendo esta conversa. Assuma o atendimento para escrever.</span><button onClick="{{ cv.toggle }}" style="height:40px;padding:0 16px;border-radius:8px;border:0;background:#43133F;color:#fff;font-size:13px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap;transition:background .15s,transform .1s;height:36px">Assumir atendimento</button></div>
+</sc-if>
+<sc-if value="{{ cv.closed }}" hint-placeholder-val="{{ false }}">
+<div style="display:flex;flex-direction:column;gap:10px;padding:12px 16px;border-top:1px solid #E6E1E8">
+<span style="font-size:12px;font-weight:700;color:#92400E">Janela de 24 h fechada · só templates aprovados pela Meta</span>
+<div style="display:flex;gap:6px;flex-wrap:wrap"><sc-for list="{{ cv.tpls }}" as="o" hint-placeholder-count="3"><button onClick="{{ o.go }}" style="{{ o.style }}">{{ o.label }}</button></sc-for></div>
+<div style="display:flex;gap:10px;align-items:center"><div style="flex:1;padding:10px 12px;border-radius:8px;background:#F7F6F8;border:1px dashed #D9D3DC;font-size:12px;line-height:1.5;color:#1F1B21">{{ cv.tplPreview }}</div><button onClick="{{ cvSendTpl }}" style="height:40px;padding:0 16px;border-radius:8px;border:0;background:#43133F;color:#fff;font-size:13px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap;transition:background .15s,transform .1s">Enviar template</button></div>
+</div>
+</sc-if>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ isImp }}" hint-placeholder-val="{{ false }}">
+<div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap"><sc-for list="{{ imSteps }}" as="s" hint-placeholder-count="4"><div style="display:flex;align-items:center;gap:8px"><span style="{{ s.circle }}">{{ s.glyph }}</span><span style="{{ s.lbl }}">{{ s.label }}</span><span style="{{ s.line }}"></span></div></sc-for></div>
+<sc-if value="{{ im.s0 }}" hint-placeholder-val="{{ true }}">
+<div style="display:flex;flex-wrap:wrap;gap:16px;align-items:stretch">
+<button onClick="{{ imPick }}" style="flex:2 1 420px;min-height:280px;border:2px dashed #C9BFCC;border-radius:14px;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;cursor:pointer;padding:24px;transition:border-color .15s,background .15s" style-hover="border-color:#43133F;background:#FBF9FC">
+<span style="width:56px;height:56px;border-radius:14px;background:#F2EDF3;color:#43133F;display:grid;place-items:center;font-size:24px;font-weight:800">↑</span>
+<span style="font-size:16px;font-weight:800;color:#1F1B21">{{ im.dropTitle }}</span>
+<span style="font-size:13px;color:#5E5763">{{ im.dropSub }}</span>
+<div style="{{ im.progWrap }}"><div style="{{ im.progBar }}"></div></div>
+</button>
+<div style="flex:1 1 260px;background:#fff;border:1px solid #E6E1E8;border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:12px">
+<span style="font-size:11px;font-weight:700;letter-spacing:.08em;color:#583D5C">ANTES DE IMPORTAR</span>
+<sc-for list="{{ imTips }}" as="t" hint-placeholder-count="4"><div style="display:flex;gap:10px;font-size:12px;line-height:1.5"><span style="color:#15803D;font-weight:800">✓</span><span>{{ t }}</span></div></sc-for>
+<button onClick="{{ imModelo }}" style="height:40px;padding:0 14px;border-radius:8px;border:1px solid #E6E1E8;background:#fff;color:#1F1B21;font-size:13px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:8px;white-space:nowrap;margin-top:auto;justify-content:center">Baixar planilha modelo (.xlsx)</button>
+</div>
+</div>
+</sc-if>
+<sc-if value="{{ im.s1 }}" hint-placeholder-val="{{ false }}">
+<div style="background:#fff;border:1px solid #E6E1E8;border-radius:12px;overflow-x:auto">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 18px;border-bottom:1px solid #E6E1E8;flex-wrap:wrap"><div style="display:flex;flex-direction:column;gap:2px"><span style="font-size:15px;font-weight:800">Ligue cada coluna a um campo do sistema</span><span style="font-size:12px;color:#5E5763">imoveis-ak-2026.xlsx · 152 linhas · detectamos 7 de 8 colunas</span></div></div>
+<div style="display:grid;grid-template-columns:minmax(140px,1fr) minmax(120px,1fr) 220px 150px;gap:14px;padding:10px 18px;font-size:11px;font-weight:700;letter-spacing:.06em;color:#5E5763;border-bottom:1px solid #E6E1E8;min-width:640px"><span>COLUNA DA PLANILHA</span><span>EXEMPLO</span><span>CAMPO NO SISTEMA</span><span></span></div>
+<sc-for list="{{ imMap }}" as="m" hint-placeholder-count="8"><div style="display:grid;grid-template-columns:minmax(140px,1fr) minmax(120px,1fr) 220px 150px;gap:14px;align-items:center;padding:10px 18px;border-bottom:1px solid #F0ECF1;min-width:640px">
+<span style="font-size:13px;font-weight:700">{{ m.col }}</span><span style="font-size:12px;color:#5E5763;font-family:ui-monospace,Menlo,monospace">{{ m.ex }}</span>
+<select value="{{ m.value }}" onChange="{{ m.onChange }}" style="height:38px;padding:0 10px;border-radius:8px;border:1px solid #D9D3DC;background:#fff;font-size:13px;color:#1F1B21;outline:none;cursor:pointer"><option value="">Ignorar coluna</option><option value="codigo">Código *</option><option value="tipo">Tipo *</option><option value="bairro">Bairro *</option><option value="aluguel">Aluguel *</option><option value="quartos">Quartos</option><option value="cond">Condomínio</option><option value="iptu">IPTU mensal</option><option value="status">Status</option><option value="descricao">Descrição</option></select>
+<span style="{{ m.tagStyle }}">{{ m.tag }}</span>
+</div></sc-for>
+</div>
+<sc-if value="{{ im.hasMissing }}" hint-placeholder-val="{{ false }}"><div style="padding:10px 14px;border-radius:8px;background:#FEE2E2;color:#991B1B;font-size:12px;font-weight:600">! Campos obrigatórios sem coluna: {{ im.missing }}</div></sc-if>
+<div style="display:flex;justify-content:space-between;gap:10px"><button onClick="{{ imBack }}" style="height:40px;padding:0 14px;border-radius:8px;border:1px solid #E6E1E8;background:#fff;color:#1F1B21;font-size:13px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:8px;white-space:nowrap">‹ Trocar arquivo</button><button onClick="{{ imToPreview }}" style="{{ im.nextStyle }}">Validar 152 linhas</button></div>
+</sc-if>
+<sc-if value="{{ im.s2 }}" hint-placeholder-val="{{ false }}">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px"><sc-for list="{{ imCounts }}" as="c" hint-placeholder-count="4"><button onClick="{{ c.go }}" style="{{ c.style }}"><span style="font-size:11px;font-weight:700;letter-spacing:.06em;color:#5E5763">{{ c.label }}</span><span style="{{ c.numStyle }}">{{ c.n }}</span><span style="font-size:11px;color:#5E5763">{{ c.sub }}</span></button></sc-for></div>
+<div style="background:#fff;border:1px solid #E6E1E8;border-radius:12px;overflow-x:auto">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid #E6E1E8;flex-wrap:wrap"><span style="font-size:12px;color:#5E5763">Amostra das linhas com o resultado da validação</span><sc-if value="{{ im.hasWarn }}" hint-placeholder-val="{{ false }}"><button onClick="{{ imFixAll }}" style="border:0;background:transparent;font-size:12px;font-weight:800;color:#43133F;cursor:pointer">Aplicar todas as sugestões</button></sc-if></div>
+<div style="display:grid;grid-template-columns:48px 82px 120px minmax(120px,1fr) 92px minmax(220px,1.6fr);gap:12px;padding:10px 16px;font-size:11px;font-weight:700;letter-spacing:.06em;color:#5E5763;border-bottom:1px solid #E6E1E8;min-width:760px"><span>LINHA</span><span>CÓDIGO</span><span>TIPO</span><span>BAIRRO</span><span>ALUGUEL</span><span>RESULTADO</span></div>
+<sc-for list="{{ imRows }}" as="r" hint-placeholder-count="8"><div style="{{ r.style }}">
+<span style="font-size:12px;color:#5E5763;font-variant-numeric:tabular-nums">{{ r.n }}</span><span style="font-size:12px;font-weight:800;color:#43133F">{{ r.codigo }}</span><span style="font-size:12px">{{ r.tipo }}</span><span style="font-size:12px;font-weight:600">{{ r.bairro }}</span><span style="font-size:12px;font-variant-numeric:tabular-nums">{{ r.aluguel }}</span>
+<div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap"><span style="{{ r.pill }}">{{ r.kindLabel }}</span><span style="font-size:12px;color:#5E5763">{{ r.msg }}</span><sc-if value="{{ r.canFix }}" hint-placeholder-val="{{ false }}"><button onClick="{{ r.fix }}" style="height:26px;padding:0 10px;border-radius:999px;border:1px solid #43133F;background:#fff;font-size:11px;font-weight:700;color:#43133F;cursor:pointer">Usar “{{ r.sug }}”</button></sc-if></div>
+</div></sc-for>
+</div>
+<div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><button onClick="{{ imBackMap }}" style="height:40px;padding:0 14px;border-radius:8px;border:1px solid #E6E1E8;background:#fff;color:#1F1B21;font-size:13px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:8px;white-space:nowrap">‹ Ajustar colunas</button>
+<div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><span style="font-size:12px;color:#5E5763">As 8 linhas com erro serão ignoradas e entram no relatório.</span><button onClick="{{ imRun }}" style="{{ im.runStyle }}"><span style="{{ im.runSpin }}"></span>{{ im.runLabel }}</button></div></div>
+<div style="{{ im.runWrap }}"><div style="{{ im.runBar }}"></div></div>
+</sc-if>
+<sc-if value="{{ im.s3 }}" hint-placeholder-val="{{ false }}">
+<div style="background:#fff;border:1px solid #E6E1E8;border-radius:12px;padding:40px 24px;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center">
+<div style="width:72px;height:72px;border-radius:50%;background:#DCFCE7;color:#15803D;display:grid;place-items:center;font-size:34px;font-weight:800;box-shadow:0 0 0 10px rgba(22,163,74,.08);animation:akIn .4s cubic-bezier(.34,1.56,.64,1)">✓</div>
+<span style="font-size:20px;font-weight:800">Importação concluída</span>
+<div style="display:flex;gap:28px;flex-wrap:wrap;justify-content:center"><div style="display:flex;flex-direction:column;gap:2px"><span style="font-size:28px;font-weight:800;color:#15803D">144</span><span style="font-size:12px;color:#5E5763">imóveis importados</span></div><div style="display:flex;flex-direction:column;gap:2px"><span style="font-size:28px;font-weight:800;color:#B91C1C">8</span><span style="font-size:12px;color:#5E5763">linhas ignoradas</span></div><div style="display:flex;flex-direction:column;gap:2px"><span style="font-size:28px;font-weight:800;color:#43133F">{{ im.fixedN }}</span><span style="font-size:12px;color:#5E5763">sugestões aplicadas</span></div></div>
+<span style="font-size:13px;color:#5E5763;max-width:440px;line-height:1.55">Os imóveis já estão disponíveis para a IA. Corrija as linhas ignoradas na planilha e importe de novo — códigos existentes não são duplicados.</span>
+<div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center"><button onClick="{{ imReport }}" style="height:40px;padding:0 14px;border-radius:8px;border:1px solid #E6E1E8;background:#fff;color:#1F1B21;font-size:13px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:8px;white-space:nowrap">Baixar relatório de erros (.csv)</button><button onClick="{{ imSeeList }}" style="height:40px;padding:0 16px;border-radius:8px;border:0;background:#43133F;color:#fff;font-size:13px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap;transition:background .15s,transform .1s">Ver imóveis</button></div>
+<button onClick="{{ imReset }}" style="border:0;background:transparent;font-size:12px;font-weight:700;color:#43133F;cursor:pointer">Nova importação</button>
+</div>
+</sc-if>
+</sc-if>
+
+<sc-if value="{{ isCfg }}" hint-placeholder-val="{{ false }}">
+<div style="display:flex;flex-wrap:wrap;gap:18px;align-items:flex-start">
+<div style="flex:0 0 210px;display:flex;flex-direction:column;gap:2px;background:#fff;border:1px solid #E6E1E8;border-radius:12px;padding:6px">
+<sc-for list="{{ cfTabs }}" as="t" hint-placeholder-count="5"><button onClick="{{ t.go }}" style="{{ t.style }}"><span style="font-size:13px;font-weight:700">{{ t.label }}</span><span style="font-size:11px;opacity:.8">{{ t.sub }}</span></button></sc-for>
+</div>
+<div style="flex:1 1 480px;min-width:0;display:flex;flex-direction:column;gap:16px">
+<sc-if value="{{ cf.tAt }}" hint-placeholder-val="{{ true }}">
+<div style="background:#fff;border:1px solid #E6E1E8;border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:6px">
+<span style="font-size:15px;font-weight:800">Horário de atendimento da equipe</span><span style="font-size:12px;color:#5E5763;margin-bottom:8px">Fora deste horário a IA continua respondendo e avisa que um atendente segue no próximo dia útil.</span>
+<sc-for list="{{ cfHor }}" as="d" hint-placeholder-count="7"><div style="display:grid;grid-template-columns:110px 52px 1fr;gap:12px;align-items:center;padding:8px 0;border-top:1px solid #F0ECF1">
+<span style="font-size:13px;font-weight:600">{{ d.dia }}</span>
+<button onClick="{{ d.toggle }}" style="{{ d.track }}"><span style="{{ d.knob }}"></span></button>
+<div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap"><sc-if value="{{ d.on }}" hint-placeholder-val="{{ true }}"><input type="time" value="{{ d.ini }}" onChange="{{ d.onIni }}" style="{{ d.inSt }}"><span style="font-size:12px;color:#5E5763">às</span><input type="time" value="{{ d.fim }}" onChange="{{ d.onFim }}" style="{{ d.inSt }}"><span style="font-size:11px;color:#B91C1C;font-weight:600">{{ d.err }}</span></sc-if><sc-if value="{{ d.off }}" hint-placeholder-val="{{ false }}"><span style="font-size:12px;color:#5E5763">Fechado · só IA</span></sc-if></div>
+</div></sc-for>
+</div>
+<div style="background:#fff;border:1px solid #E6E1E8;border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:8px"><span style="font-size:15px;font-weight:800">Mensagem fora do horário</span><textarea value="{{ cf.fora }}" onChange="{{ cfFora }}" style="min-height:90px;resize:vertical;padding:10px 12px;border-radius:8px;border:1px solid #D9D3DC;font-size:13px;line-height:1.5;outline:none" style-focus="border-color:#43133F;box-shadow:0 0 0 3px rgba(67,19,63,.16)"></textarea><span style="font-size:11px;color:#5E5763">A IA adapta o texto ao contexto, mantendo estas informações.</span></div>
+</sc-if>
+<sc-if value="{{ cf.tRg }}" hint-placeholder-val="{{ false }}">
+<div style="background:#fff;border:1px solid #E6E1E8;border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:12px"><span style="font-size:15px;font-weight:800">Garantias aceitas</span><div style="display:flex;gap:6px;flex-wrap:wrap"><sc-for list="{{ cfGar }}" as="g" hint-placeholder-count="4"><button onClick="{{ g.go }}" style="{{ g.style }}">{{ g.glyph }} {{ g.label }}</button></sc-for></div></div>
+<div style="background:#fff;border:1px solid #E6E1E8;border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:14px"><span style="font-size:15px;font-weight:800">Comportamento da IA</span>
+<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><div style="display:flex;flex-direction:column;gap:2px"><span style="font-size:13px;font-weight:700">Tom das respostas</span><span style="font-size:11px;color:#5E5763">Próximo segue o tom dos anúncios da AK</span></div><div style="display:flex;background:#EEEAF0;border-radius:8px;padding:3px;gap:2px;width:220px"><sc-for list="{{ cfTom }}" as="o" hint-placeholder-count="2"><button onClick="{{ o.go }}" style="{{ o.style }}">{{ o.label }}</button></sc-for></div></div>
+<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:12px;border-top:1px solid #F0ECF1"><div style="display:flex;flex-direction:column;gap:2px"><span style="font-size:13px;font-weight:700">Usar emojis com moderação</span><span style="font-size:11px;color:#5E5763">🏡 📍 💰 — no máximo um por mensagem</span></div><button onClick="{{ cfEmoji }}" style="{{ cf.emojiTrack }}"><span style="{{ cf.emojiKnob }}"></span></button></div>
+<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:12px;border-top:1px solid #F0ECF1"><div style="display:flex;flex-direction:column;gap:2px"><span style="font-size:13px;font-weight:700">Oferecer atendente após</span><span style="font-size:11px;color:#5E5763">Respostas da IA na mesma conversa</span></div><div style="display:flex;align-items:center;height:40px;border:1px solid #D9D3DC;border-radius:8px;overflow:hidden"><button onClick="{{ cfLimDec }}" style="width:36px;height:100%;border:0;background:#F7F6F8;font-size:16px;font-weight:700;color:#43133F;cursor:pointer">−</button><span style="width:56px;text-align:center;font-size:14px;font-weight:700">{{ cf.limite }}</span><button onClick="{{ cfLimInc }}" style="width:36px;height:100%;border:0;background:#F7F6F8;font-size:16px;font-weight:700;color:#43133F;cursor:pointer">+</button></div></div>
+</div>
+</sc-if>
+<sc-if value="{{ cf.tDc }}" hint-placeholder-val="{{ false }}">
+<sc-for list="{{ cfDocs }}" as="g" hint-placeholder-count="2"><div style="background:#fff;border:1px solid #E6E1E8;border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:6px"><span style="font-size:15px;font-weight:800">{{ g.title }}</span><span style="font-size:12px;color:#5E5763;margin-bottom:6px">Pedidos no formulário de cadastro. A IA cobra os obrigatórios que faltarem.</span>
+<sc-for list="{{ g.items }}" as="d" hint-placeholder-count="4"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 0;border-top:1px solid #F0ECF1"><span style="font-size:13px;font-weight:600">{{ d.nome }}</span><div style="display:flex;align-items:center;gap:10px"><span style="font-size:11px;color:#5E5763;font-weight:600">{{ d.lbl }}</span><button onClick="{{ d.toggle }}" style="{{ d.track }}"><span style="{{ d.knob }}"></span></button></div></div></sc-for>
+</div></sc-for>
+</sc-if>
+<sc-if value="{{ cf.tTr }}" hint-placeholder-val="{{ false }}">
+<div style="background:#fff;border:1px solid #E6E1E8;border-radius:12px;padding:20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><div style="display:flex;align-items:center;gap:12px"><span style="width:40px;height:40px;border-radius:10px;background:#DCFCE7;color:#15803D;display:grid;place-items:center;font-weight:800">✓</span><div style="display:flex;flex-direction:column;gap:2px"><span style="font-size:14px;font-weight:800">Quadro “Chaves AK” conectado</span><span style="font-size:12px;color:#5E5763">Somente leitura · webhook ativo · {{ cf.syncLabel }}</span></div></div><button onClick="{{ cfSync }}" style="height:40px;padding:0 14px;border-radius:8px;border:1px solid #E6E1E8;background:#fff;color:#1F1B21;font-size:13px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:8px;white-space:nowrap"><span style="{{ cf.syncSpin }}"></span>Sincronizar agora</button></div>
+<div style="background:#fff;border:1px solid #E6E1E8;border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:6px"><span style="font-size:15px;font-weight:800">Listas do Trello → status da chave</span><span style="font-size:12px;color:#5E5763;margin-bottom:6px">Quando um cartão muda de lista, a chave muda de status e a fila de visita é avisada.</span>
+<sc-for list="{{ cfTrello }}" as="t" hint-placeholder-count="4"><div style="display:grid;grid-template-columns:minmax(0,1fr) 24px 200px;gap:10px;align-items:center;padding:8px 0;border-top:1px solid #F0ECF1"><span style="font-size:13px;font-weight:600;padding:6px 10px;border-radius:6px;background:#F7F6F8;width:fit-content">{{ t.lista }}</span><span style="color:#857D8A;font-weight:700">→</span><select value="{{ t.value }}" onChange="{{ t.onChange }}" style="height:38px;padding:0 10px;border-radius:8px;border:1px solid #D9D3DC;background:#fff;font-size:13px;color:#1F1B21;outline:none;cursor:pointer"><option value="disponivel">Disponível</option><option value="emprestada">Emprestada</option><option value="agendada">Agendada</option><option value="indisponivel">Indisponível</option></select></div></sc-for>
+</div>
+</sc-if>
+<sc-if value="{{ cf.tWa }}" hint-placeholder-val="{{ false }}">
+<div style="background:#fff;border:1px solid #E6E1E8;border-radius:12px;padding:20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px"><div style="display:flex;flex-direction:column;gap:3px"><span style="font-size:11px;font-weight:700;letter-spacing:.08em;color:#583D5C">NÚMERO</span><span style="font-size:14px;font-weight:800">(33) 3331-0000</span><span style="font-size:11px;color:#15803D;font-weight:600">✓ Empresa verificada na Meta</span></div><div style="display:flex;flex-direction:column;gap:3px"><span style="font-size:11px;font-weight:700;letter-spacing:.08em;color:#583D5C">COEXISTÊNCIA</span><span style="font-size:14px;font-weight:800">Ativa</span><span style="font-size:11px;color:#5E5763">A equipe segue usando o app</span></div><div style="display:flex;flex-direction:column;gap:3px"><span style="font-size:11px;font-weight:700;letter-spacing:.08em;color:#583D5C">CONSUMO NO MÊS</span><span style="font-size:14px;font-weight:800">R$ 92,10</span><span style="font-size:11px;color:#5E5763">38 conversas de utilidade</span></div></div>
+<div style="background:#fff;border:1px solid #E6E1E8;border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:6px"><span style="font-size:15px;font-weight:800">Templates (categoria utilidade)</span><span style="font-size:12px;color:#5E5763;margin-bottom:6px">Usados fora da janela de 24 h. Novos textos passam por aprovação da Meta.</span>
+<sc-for list="{{ cfTpls }}" as="t" hint-placeholder-count="3"><div style="display:grid;grid-template-columns:180px minmax(0,1fr) 110px;gap:12px;align-items:center;padding:10px 0;border-top:1px solid #F0ECF1"><span style="font-size:12px;font-weight:700;font-family:ui-monospace,Menlo,monospace">{{ t.k }}</span><span style="font-size:12px;color:#5E5763;line-height:1.45">{{ t.txt }}</span><span style="{{ t.pill }}">{{ t.st }}</span></div></sc-for>
+</div>
+</sc-if>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ isUsr }}" hint-placeholder-val="{{ false }}">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><span style="font-size:13px;color:#5E5763">{{ us.summary }}</span><button onClick="{{ usInviteOpen }}" style="height:40px;padding:0 16px;border-radius:8px;border:0;background:#43133F;color:#fff;font-size:13px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap;transition:background .15s,transform .1s">+ Convidar usuário</button></div>
+<sc-if value="{{ us.mfaWarn }}" hint-placeholder-val="{{ false }}"><div style="padding:10px 14px;border-radius:8px;background:#FEF3C7;color:#92400E;font-size:12px;font-weight:600;line-height:1.5">! {{ us.mfaText }}</div></sc-if>
+<div style="background:#fff;border:1px solid #E6E1E8;border-radius:12px;overflow-x:auto">
+<div style="display:grid;grid-template-columns:minmax(220px,1.6fr) 140px 130px 90px minmax(130px,1fr) 150px;gap:12px;padding:10px 16px;font-size:11px;font-weight:700;letter-spacing:.06em;color:#5E5763;border-bottom:1px solid #E6E1E8;min-width:860px"><span>USUÁRIO</span><span>PAPEL</span><span>STATUS</span><span>2FA</span><span>ÚLTIMO ACESSO</span><span></span></div>
+<sc-for list="{{ usRows }}" as="u" hint-placeholder-count="6"><div style="{{ u.rowStyle }}">
+<div style="display:flex;align-items:center;gap:10px;min-width:0"><span style="{{ u.av }}">{{ u.ini }}</span><div style="display:flex;flex-direction:column;gap:1px;min-width:0"><span style="font-size:13px;font-weight:700">{{ u.nome }}</span><span style="font-size:11px;color:#5E5763;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{{ u.email }}</span></div></div>
+<select value="{{ u.papel }}" onChange="{{ u.onRole }}" disabled="{{ u.lock }}" title="{{ u.lockTip }}" style="{{ u.selStyle }}"><option value="admin">Admin</option><option value="atendente">Atendente</option></select>
+<span style="{{ u.stPill }}">{{ u.stLabel }}</span>
+<span style="{{ u.mfaPill }}">{{ u.mfaLabel }}</span>
+<span style="font-size:12px;color:#5E5763">{{ u.acesso }}</span>
+<div style="display:flex;gap:6px;justify-content:flex-end"><sc-if value="{{ u.canAct }}" hint-placeholder-val="{{ false }}"><button onClick="{{ u.act }}" style="{{ u.actStyle }}">{{ u.actLabel }}</button></sc-if></div>
+</div></sc-for>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px"><div style="background:#fff;border:1px solid #E6E1E8;border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:6px"><span style="font-size:13px;font-weight:800">Admin</span><span style="font-size:12px;color:#5E5763;line-height:1.5">Tudo do atendente + Importação, Configurações, Consumo e Usuários.</span></div><div style="background:#fff;border:1px solid #E6E1E8;border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:6px"><span style="font-size:13px;font-weight:800">Atendente</span><span style="font-size:12px;color:#5E5763;line-height:1.5">Imóveis, Leads, Conversas e Filas. Assume e devolve atendimentos.</span></div></div>
+</sc-if>
+
+<sc-if value="{{ isDocs }}" hint-placeholder-val="{{ false }}">
+<div style="background:#fff;border:1px solid #E6E1E8;border-radius:12px;padding:22px;display:flex;flex-direction:column;gap:16px">
+<div style="display:flex;flex-direction:column;gap:4px"><span style="font-size:11px;font-weight:700;letter-spacing:.08em;color:#583D5C">01 · USER FLOW</span><span style="font-size:18px;font-weight:800">Jornadas e transições</span><span style="font-size:13px;color:#5E5763">Rotas em roxo, sobreposições (drawer, modal, popover) em contorno e feedback em verde.</span></div>
+<sc-for list="{{ flows }}" as="f" hint-placeholder-count="5">
+<div style="display:grid;grid-template-columns:180px minmax(0,1fr);gap:14px;align-items:start;padding-top:14px;border-top:1px solid #F0ECF1">
+<div style="display:flex;flex-direction:column;gap:2px"><span style="font-size:13px;font-weight:800">{{ f.title }}</span><span style="font-size:11px;color:#5E5763">{{ f.sub }}</span></div>
+<div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center">
+<sc-for list="{{ f.steps }}" as="s" hint-placeholder-count="5"><div style="display:flex;align-items:center;gap:6px"><span style="{{ s.arrow }}">→</span><span style="{{ s.box }}">{{ s.label }}</span></div></sc-for>
+</div>
+</div>
+</sc-for>
+</div>
+
+<div style="background:#fff;border:1px solid #E6E1E8;border-radius:12px;padding:22px;display:flex;flex-direction:column;gap:14px">
+<div style="display:flex;flex-direction:column;gap:4px"><span style="font-size:11px;font-weight:700;letter-spacing:.08em;color:#583D5C">02 · MAPA DE INTERAÇÕES</span><span style="font-size:18px;font-weight:800">Gatilho, resposta e heurística</span></div>
+<div style="overflow-x:auto"><div style="min-width:760px;display:flex;flex-direction:column">
+<div style="display:grid;grid-template-columns:1.1fr 1.4fr 1.3fr 1fr;gap:14px;padding:8px 0;font-size:11px;font-weight:700;letter-spacing:.06em;color:#5E5763;border-bottom:1px solid #E6E1E8"><span>GATILHO</span><span>RESPOSTA DO SISTEMA</span><span>FEEDBACK</span><span>HEURÍSTICA</span></div>
+<sc-for list="{{ imap }}" as="m" hint-placeholder-count="8"><div style="display:grid;grid-template-columns:1.1fr 1.4fr 1.3fr 1fr;gap:14px;padding:10px 0;font-size:12px;line-height:1.5;border-bottom:1px solid #F0ECF1"><span style="font-weight:700">{{ m.t }}</span><span>{{ m.r }}</span><span style="color:#5E5763">{{ m.f }}</span><span style="font-weight:600;color:#43133F">{{ m.h }}</span></div></sc-for>
+</div></div>
+</div>
+
+<div style="display:flex;flex-wrap:wrap;gap:16px">
+<div style="flex:1 1 420px;min-width:0;background:#fff;border:1px solid #E6E1E8;border-radius:12px;padding:22px;display:flex;flex-direction:column;gap:14px">
+<div style="display:flex;flex-direction:column;gap:4px"><span style="font-size:11px;font-weight:700;letter-spacing:.08em;color:#583D5C">03 · TOKENS · COR</span><span style="font-size:18px;font-weight:800">Marca, neutros e funcionais</span></div>
+<sc-for list="{{ palette }}" as="g" hint-placeholder-count="3">
+<div style="display:flex;flex-direction:column;gap:8px"><span style="font-size:12px;font-weight:700;color:#5E5763">{{ g.group }}</span>
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:8px">
+<sc-for list="{{ g.items }}" as="c" hint-placeholder-count="4"><div style="display:flex;flex-direction:column;gap:6px"><div style="{{ c.sw }}"></div><div style="display:flex;flex-direction:column;line-height:1.35"><span style="font-size:12px;font-weight:700">{{ c.name }}</span><span style="font-size:11px;color:#5E5763;font-family:ui-monospace,Menlo,monospace">{{ c.hex }}</span><span style="font-size:11px;color:#5E5763">{{ c.use }}</span></div></div></sc-for>
+</div></div>
+</sc-for>
+</div>
+<div style="flex:1 1 360px;min-width:0;display:flex;flex-direction:column;gap:16px">
+<div style="background:#fff;border:1px solid #E6E1E8;border-radius:12px;padding:22px;display:flex;flex-direction:column;gap:12px">
+<div style="display:flex;flex-direction:column;gap:4px"><span style="font-size:11px;font-weight:700;letter-spacing:.08em;color:#583D5C">04 · TIPOGRAFIA</span><span style="font-size:13px;color:#5E5763">Plus Jakarta Sans · números tabulares em valores e tabelas</span></div>
+<sc-for list="{{ typeScale }}" as="t" hint-placeholder-count="6"><div style="display:grid;grid-template-columns:92px minmax(0,1fr);gap:12px;align-items:baseline;border-top:1px solid #F0ECF1;padding-top:8px"><span style="font-size:11px;color:#5E5763;font-family:ui-monospace,Menlo,monospace">{{ t.spec }}</span><span style="{{ t.style }}">{{ t.sample }}</span></div></sc-for>
+</div>
+<div style="background:#fff;border:1px solid #E6E1E8;border-radius:12px;padding:22px;display:flex;flex-direction:column;gap:12px">
+<span style="font-size:11px;font-weight:700;letter-spacing:.08em;color:#583D5C">05 · ESPAÇO, RAIO, MOVIMENTO</span>
+<div style="display:flex;align-items:flex-end;gap:10px;flex-wrap:wrap"><sc-for list="{{ spaces }}" as="s" hint-placeholder-count="8"><div style="display:flex;flex-direction:column;align-items:center;gap:4px"><div style="{{ s.box }}"></div><span style="font-size:10px;color:#5E5763;font-family:ui-monospace,Menlo,monospace">{{ s.v }}</span></div></sc-for></div>
+<div style="display:flex;gap:10px;flex-wrap:wrap"><sc-for list="{{ radii }}" as="r" hint-placeholder-count="4"><div style="display:flex;flex-direction:column;align-items:center;gap:4px"><div style="{{ r.box }}"></div><span style="font-size:10px;color:#5E5763;text-align:center">{{ r.v }}</span></div></sc-for></div>
+<sc-for list="{{ motion }}" as="m" hint-placeholder-count="4"><div style="display:flex;justify-content:space-between;gap:10px;font-size:12px;border-top:1px solid #F0ECF1;padding-top:7px"><span style="font-weight:600">{{ m.k }}</span><span style="color:#5E5763;font-family:ui-monospace,Menlo,monospace;font-size:11px;text-align:right">{{ m.v }}</span></div></sc-for>
+</div>
+</div>
+</div>
+
+<div style="background:#fff;border:1px solid #E6E1E8;border-radius:12px;padding:22px;display:flex;flex-direction:column;gap:18px">
+<div style="display:flex;flex-direction:column;gap:4px"><span style="font-size:11px;font-weight:700;letter-spacing:.08em;color:#583D5C">06 · COMPONENTES E ESTADOS</span><span style="font-size:18px;font-weight:800">Estados de UI completos</span></div>
+<div style="display:flex;flex-direction:column;gap:8px"><span style="font-size:12px;font-weight:700;color:#5E5763">Botão primário</span>
+<div style="display:flex;flex-wrap:wrap;gap:14px;align-items:flex-end">
+<div style="display:flex;flex-direction:column;gap:6px;align-items:flex-start"><button style="height:40px;padding:0 16px;border-radius:8px;border:0;background:#43133F;color:#fff;font-size:13px;font-weight:700">Continuar</button><span style="font-size:10px;color:#5E5763">Default</span></div>
+<div style="display:flex;flex-direction:column;gap:6px;align-items:flex-start"><button style="height:40px;padding:0 16px;border-radius:8px;border:0;background:#4D2E50;color:#fff;font-size:13px;font-weight:700">Continuar</button><span style="font-size:10px;color:#5E5763">Hover</span></div>
+<div style="display:flex;flex-direction:column;gap:6px;align-items:flex-start"><button style="height:40px;padding:0 16px;border-radius:8px;border:0;background:#43133F;color:#fff;font-size:13px;font-weight:700;transform:scale(.97)">Continuar</button><span style="font-size:10px;color:#5E5763">Active · 0.97</span></div>
+<div style="display:flex;flex-direction:column;gap:6px;align-items:flex-start"><button style="height:40px;padding:0 16px;border-radius:8px;border:0;background:#43133F;color:#fff;font-size:13px;font-weight:700;box-shadow:0 0 0 3px rgba(67,19,63,.28)">Continuar</button><span style="font-size:10px;color:#5E5763">Focus</span></div>
+<div style="display:flex;flex-direction:column;gap:6px;align-items:flex-start"><button style="height:40px;padding:0 16px;border-radius:8px;border:0;background:#43133F;color:#fff;font-size:13px;font-weight:700;display:inline-flex;align-items:center;gap:8px;opacity:.85"><span style="width:14px;height:14px;border-radius:50%;border:2px solid rgba(255,255,255,.35);border-top-color:#fff;animation:akSpin .7s linear infinite"></span>Cadastrando…</button><span style="font-size:10px;color:#5E5763">Loading</span></div>
+<div style="display:flex;flex-direction:column;gap:6px;align-items:flex-start"><button style="height:40px;padding:0 16px;border-radius:8px;border:0;background:#E6E1E8;color:#857D8A;font-size:13px;font-weight:700">Continuar</button><span style="font-size:10px;color:#5E5763">Disabled</span></div>
+<div style="display:flex;flex-direction:column;gap:6px;align-items:flex-start"><button style="height:40px;padding:0 16px;border-radius:8px;border:0;background:#15803D;color:#fff;font-size:13px;font-weight:700">✓ Salvo</button><span style="font-size:10px;color:#5E5763">Success</span></div>
+</div></div>
+<div style="display:flex;flex-direction:column;gap:8px"><span style="font-size:12px;font-weight:700;color:#5E5763">Campo de texto</span>
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:14px">
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:42px;border-radius:8px;border:1px solid #D9D3DC;padding:0 12px;display:flex;align-items:center;font-size:13px;color:#9A929E">000.000.000-00</div><span style="font-size:10px;color:#5E5763">Default</span></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:42px;border-radius:8px;border:1px solid #43133F;box-shadow:0 0 0 3px rgba(67,19,63,.16);padding:0 12px;display:flex;align-items:center;font-size:13px">529.982.2</div><span style="font-size:10px;color:#5E5763">Focus · máscara aplicada</span></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:42px;border-radius:8px;border:1px solid #DC2626;box-shadow:0 0 0 3px rgba(220,38,38,.12);padding:0 12px;display:flex;align-items:center;font-size:13px">111.111.111-11</div><span style="font-size:10px;color:#B91C1C;font-weight:600">CPF inválido — confira os dígitos</span></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:42px;border-radius:8px;border:1px solid #16A34A;padding:0 12px;display:flex;align-items:center;justify-content:space-between;font-size:13px">529.982.247-25<span style="color:#15803D;font-weight:800">✓</span></div><span style="font-size:10px;color:#5E5763">Success</span></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:42px;border-radius:8px;border:1px solid #E6E1E8;background:#F7F6F8;padding:0 12px;display:flex;align-items:center;font-size:13px;color:#857D8A">Manhuaçu / MG</div><span style="font-size:10px;color:#5E5763">Disabled</span></div>
+</div></div>
+<div style="display:flex;flex-wrap:wrap;gap:28px">
+<div style="display:flex;flex-direction:column;gap:8px"><span style="font-size:12px;font-weight:700;color:#5E5763">Status do imóvel</span><div style="display:flex;gap:6px;flex-wrap:wrap"><span style="font-size:11px;font-weight:700;padding:4px 9px;border-radius:999px;background:#DCFCE7;color:#166534">Disponível</span><span style="font-size:11px;font-weight:700;padding:4px 9px;border-radius:999px;background:#FEF3C7;color:#92400E">Em fase de locação</span><span style="font-size:11px;font-weight:700;padding:4px 9px;border-radius:999px;background:#F2EDF3;color:#43133F">Alugado</span><span style="font-size:11px;font-weight:700;padding:4px 9px;border-radius:999px;background:#F3F4F6;color:#374151">Indisponível</span></div></div>
+<div style="display:flex;flex-direction:column;gap:8px"><span style="font-size:12px;font-weight:700;color:#5E5763">Toggle · checkbox</span><div style="display:flex;gap:12px;align-items:center"><span style="width:38px;height:22px;border-radius:11px;background:#43133F;position:relative;display:block"><span style="position:absolute;top:3px;left:19px;width:16px;height:16px;border-radius:50%;background:#fff"></span></span><span style="width:38px;height:22px;border-radius:11px;background:#D9D3DC;position:relative;display:block"><span style="position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:#fff"></span></span><span style="width:18px;height:18px;border-radius:5px;background:#43133F;color:#fff;font-size:11px;font-weight:800;display:grid;place-items:center">✓</span><span style="width:18px;height:18px;border-radius:5px;background:#43133F;color:#fff;font-size:11px;font-weight:800;display:grid;place-items:center">–</span><span style="width:18px;height:18px;border-radius:5px;border:1.5px solid #B9B0BD"></span></div></div>
+<div style="display:flex;flex-direction:column;gap:8px"><span style="font-size:12px;font-weight:700;color:#5E5763">Skeleton</span><div style="display:flex;flex-direction:column;gap:6px;width:180px"><div style="height:10px;width:60%;border-radius:4px;background:#EEEAF0;animation:akPulse 1.2s ease-in-out infinite"></div><div style="height:22px;border-radius:6px;background:#EEEAF0;animation:akPulse 1.2s ease-in-out infinite"></div></div></div>
+</div>
+</div>
+</sc-if>
+
+</div>
+</main>
+</div>
+
+<sc-if value="{{ menu.open }}" hint-placeholder-val="{{ false }}">
+<div onClick="{{ closeMenu }}" style="position:fixed;inset:0;z-index:40"></div>
+<div style="{{ menu.style }}">
+<span style="font-size:10px;font-weight:700;letter-spacing:.08em;color:#5E5763;padding:6px 10px 4px">MUDAR STATUS · {{ menu.codigo }}</span>
+<sc-for list="{{ menu.opts }}" as="o" hint-placeholder-count="4"><button onClick="{{ o.go }}" style="display:flex;align-items:center;gap:10px;padding:8px 10px;border:0;border-radius:6px;background:transparent;font-size:13px;font-weight:600;color:#1F1B21;cursor:pointer;text-align:left" style-hover="background:#F7F6F8"><span style="{{ o.dot }}"></span><span style="flex:1">{{ o.label }}</span><span style="color:#43133F;font-weight:800">{{ o.check }}</span></button></sc-for>
+</div>
+</sc-if>
+
+<div style="{{ bulk.style }}">
+<span style="font-size:13px;font-weight:800;white-space:nowrap">{{ bulk.count }} selecionado(s)</span>
+<span style="width:1px;height:22px;background:rgba(255,255,255,.2)"></span>
+<span style="font-size:12px;opacity:.8;white-space:nowrap">Mudar para</span>
+<sc-for list="{{ bulk.opts }}" as="o" hint-placeholder-count="4"><button onClick="{{ o.go }}" style="height:30px;padding:0 10px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:transparent;color:#fff;font-size:12px;font-weight:600;cursor:pointer;white-space:nowrap;display:inline-flex;align-items:center;gap:6px;transition:background .15s" style-hover="background:rgba(255,255,255,.12)"><span style="{{ o.dot }}"></span>{{ o.label }}</button></sc-for>
+<span style="width:1px;height:22px;background:rgba(255,255,255,.2)"></span>
+<button onClick="{{ exportCsv }}" style="height:30px;padding:0 12px;border-radius:8px;border:0;background:#fff;color:#43133F;font-size:12px;font-weight:700;cursor:pointer;white-space:nowrap">Exportar CSV</button>
+<button onClick="{{ clearSel }}" style="height:30px;padding:0 8px;border:0;background:transparent;color:#fff;font-size:12px;font-weight:600;cursor:pointer;white-space:nowrap;opacity:.85">Limpar <span style="font:600 10px ui-monospace,Menlo,monospace;border:1px solid rgba(255,255,255,.35);border-radius:4px;padding:1px 4px">Esc</span></button>
+</div>
+
+<div onClick="{{ closeDrawer }}" style="{{ dr.overlay }}"></div>
+<aside role="dialog" aria-label="Novo imóvel" style="{{ dr.panel }}">
+<div style="padding:18px 24px 14px;border-bottom:1px solid #E6E1E8;display:flex;flex-direction:column;gap:14px;flex:none">
+<div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px">
+<div style="display:flex;flex-direction:column;gap:3px"><span style="font-size:18px;font-weight:800;letter-spacing:-.01em">Novo imóvel</span><span style="{{ dr.saveStyle }}"><span style="{{ dr.spin }}"></span>{{ dr.saveLabel }}</span></div>
+<button onClick="{{ closeDrawer }}" style="height:32px;padding:0 10px;border-radius:8px;border:1px solid #E6E1E8;background:#fff;font-size:12px;font-weight:600;color:#5E5763;cursor:pointer;display:inline-flex;align-items:center;gap:6px" style-hover="background:#F7F6F8">Fechar <span style="font:600 10px ui-monospace,Menlo,monospace;border:1px solid #D9D3DC;border-radius:4px;padding:1px 4px">Esc</span></button>
+</div>
+<sc-if value="{{ dr.notSuccess }}" hint-placeholder-val="{{ true }}">
+<div style="display:flex;align-items:center;gap:6px">
+<sc-for list="{{ dr.steps }}" as="s" hint-placeholder-count="4">
+<button onClick="{{ s.go }}" style="{{ s.btn }}"><span style="{{ s.circle }}">{{ s.glyph }}</span><span style="{{ s.lbl }}">{{ s.label }}</span></button>
+<span style="{{ s.line }}"></span>
+</sc-for>
+</div>
+</sc-if>
+</div>
+
+<div ref="{{ bodyRef }}" style="flex:1;overflow-y:auto;overflow-x:hidden">
+<sc-if value="{{ dr.success }}" hint-placeholder-val="{{ false }}">
+<div style="padding:56px 32px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px">
+<div style="{{ dr.check }}">✓</div>
+<span style="font-size:20px;font-weight:800;letter-spacing:-.01em">{{ dr.newCode }} cadastrado</span>
+<span style="font-size:14px;color:#5E5763;line-height:1.55;max-width:360px;text-wrap:pretty">O imóvel já aparece na lista e a IA passa a oferecê-lo no WhatsApp. Fotos podem ser adicionadas na página do imóvel.</span>
+<div style="display:flex;gap:8px;margin-top:8px">
+<button onClick="{{ another }}" style="height:40px;padding:0 16px;border-radius:8px;border:1px solid #E6E1E8;background:#fff;font-size:13px;font-weight:700;color:#1F1B21;cursor:pointer" style-hover="background:#F7F6F8">Cadastrar outro</button>
+<button onClick="{{ viewInList }}" style="height:40px;padding:0 16px;border-radius:8px;border:0;background:#43133F;font-size:13px;font-weight:700;color:#fff;cursor:pointer" style-hover="background:#4D2E50">Ver na lista</button>
+</div>
+</div>
+</sc-if>
+<sc-if value="{{ dr.notSuccess }}" hint-placeholder-val="{{ true }}">
+<sc-if value="{{ dr.resumed }}" hint-placeholder-val="{{ false }}"><div style="margin:16px 24px 0;padding:10px 12px;border-radius:8px;background:#F2EDF3;font-size:12px;color:#43133F;font-weight:600">Rascunho retomado de onde você parou.</div></sc-if>
+<sc-if value="{{ dr.hasStepErr }}" hint-placeholder-val="{{ false }}"><div style="margin:16px 24px 0;padding:10px 12px;border-radius:8px;background:#FEE2E2;font-size:12px;color:#991B1B;font-weight:600;animation:akIn .25s ease-out">! {{ dr.stepErrText }}</div></sc-if>
+<sc-if value="{{ dr.submitErr }}" hint-placeholder-val="{{ false }}"><div style="margin:16px 24px 0;padding:12px;border-radius:8px;background:#FEE2E2;display:flex;flex-direction:column;gap:4px;animation:akIn .25s ease-out"><span style="font-size:13px;color:#991B1B;font-weight:800">Não foi possível cadastrar agora</span><span style="font-size:12px;color:#991B1B;line-height:1.45">A conexão com o servidor falhou. Seus dados continuam salvos no rascunho. Tente novamente.</span></div></sc-if>
+<div style="overflow:hidden">
+<div style="{{ dr.track }}">
+
+<div style="{{ dr.p0 }}">
+<div style="display:flex;background:#EEEAF0;border-radius:8px;padding:3px;gap:2px">
+<button onClick="{{ setOwnerBuscar }}" style="{{ dr.segBuscar }}">Proprietário já cadastrado</button>
+<button onClick="{{ setOwnerNovo }}" style="{{ dr.segNovo }}">Novo proprietário</button>
+</div>
+<sc-if value="{{ dr.ownerBuscar }}" hint-placeholder-val="{{ true }}">
+<sc-if value="{{ dr.ownerPicked }}" hint-placeholder-val="{{ false }}">
+<div style="border:1px solid #16A34A;border-radius:12px;padding:14px;display:flex;align-items:center;gap:12px;background:#F7FDF9">
+<div style="width:40px;height:40px;border-radius:50%;background:#43133F;color:#fff;font-weight:800;font-size:14px;display:grid;place-items:center">{{ dr.owner.ini }}</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:2px;min-width:0"><span style="font-size:14px;font-weight:700">{{ dr.owner.nome }}</span><span style="font-size:12px;color:#5E5763">{{ dr.owner.doc }} · {{ dr.owner.fone }}</span><span style="font-size:11px;color:#5E5763">{{ dr.owner.qtd }} imóvel(is) na carteira</span></div>
+<button onClick="{{ unpickOwner }}" style="height:32px;padding:0 12px;border-radius:8px;border:1px solid #E6E1E8;background:#fff;font-size:12px;font-weight:700;color:#43133F;cursor:pointer">Trocar</button>
+</div>
+</sc-if>
+<sc-if value="{{ dr.ownerNotPicked }}" hint-placeholder-val="{{ true }}">
+<div style="display:flex;flex-direction:column;gap:6px">
+<span style="font-size:12px;font-weight:600">Buscar proprietário <span style="color:#B91C1C">*</span></span>
+<input value="{{ F.ownerQ.v }}" onChange="{{ on.ownerQ }}" onFocus="{{ acOwnerOpen }}" onBlur="{{ bl.ownerQ }}" onKeyDown="{{ acOwnerKey }}" placeholder="Nome, CPF ou CNPJ" style="{{ F.ownerQ.st }}" style-focus="border-color:#43133F;box-shadow:0 0 0 3px rgba(67,19,63,.16)">
+<sc-if value="{{ dr.acOwner }}" hint-placeholder-val="{{ false }}">
+<div style="border:1px solid #E6E1E8;border-radius:10px;padding:4px;display:flex;flex-direction:column;box-shadow:0 8px 24px rgba(31,27,33,.08);animation:akIn .15s ease-out">
+<sc-for list="{{ dr.ownerOpts }}" as="o" hint-placeholder-count="4"><button onMouseDown="{{ o.pick }}" style="{{ o.style }}"><span style="font-size:13px;font-weight:700">{{ o.nome }}</span><span style="font-size:11px;color:#5E5763">{{ o.sub }}</span></button></sc-for>
+<button onMouseDown="{{ pickNewOwner }}" style="{{ dr.newOwnerOpt }}">+ Cadastrar novo proprietário {{ dr.newOwnerName }}</button>
+</div>
+</sc-if>
+<span style="{{ F.ownerQ.ms }}">{{ F.ownerQ.msg }}</span>
+</div>
+</sc-if>
+</sc-if>
+<sc-if value="{{ dr.ownerNovo }}" hint-placeholder-val="{{ false }}">
+<label style="display:flex;flex-direction:column;gap:6px"><span style="font-size:12px;font-weight:600">Nome completo ou razão social <span style="color:#B91C1C">*</span></span><div style="position:relative"><input value="{{ F.nome.v }}" onChange="{{ on.nome }}" onBlur="{{ bl.nome }}" placeholder="Ex.: Maria Aparecida Souza" style="{{ F.nome.st }}" style-focus="border-color:#43133F;box-shadow:0 0 0 3px rgba(67,19,63,.16)"><span style="{{ F.nome.ok }}">✓</span></div><span style="{{ F.nome.ms }}">{{ F.nome.msg }}</span></label>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+<label style="display:flex;flex-direction:column;gap:6px"><span style="font-size:12px;font-weight:600">CPF ou CNPJ <span style="color:#B91C1C">*</span></span><div style="position:relative"><input value="{{ F.doc.v }}" onChange="{{ on.doc }}" onBlur="{{ bl.doc }}" placeholder="000.000.000-00" style="{{ F.doc.st }}" style-focus="border-color:#43133F;box-shadow:0 0 0 3px rgba(67,19,63,.16)"><span style="{{ F.doc.ok }}">✓</span></div><span style="{{ F.doc.ms }}">{{ F.doc.msg }}</span></label>
+<label style="display:flex;flex-direction:column;gap:6px"><span style="font-size:12px;font-weight:600">WhatsApp <span style="color:#B91C1C">*</span></span><div style="position:relative"><input value="{{ F.fone.v }}" onChange="{{ on.fone }}" onBlur="{{ bl.fone }}" placeholder="(33) 99999-9999" style="{{ F.fone.st }}" style-focus="border-color:#43133F;box-shadow:0 0 0 3px rgba(67,19,63,.16)"><span style="{{ F.fone.ok }}">✓</span></div><span style="{{ F.fone.ms }}">{{ F.fone.msg }}</span></label>
+</div>
+<label style="display:flex;flex-direction:column;gap:6px"><span style="font-size:12px;font-weight:600">E-mail <span style="font-weight:500;color:#5E5763">(opcional)</span></span><div style="position:relative"><input value="{{ F.email.v }}" onChange="{{ on.email }}" onBlur="{{ bl.email }}" placeholder="nome@email.com" style="{{ F.email.st }}" style-focus="border-color:#43133F;box-shadow:0 0 0 3px rgba(67,19,63,.16)"><span style="{{ F.email.ok }}">✓</span></div><span style="{{ F.email.ms }}">{{ F.email.msg }}</span></label>
+</sc-if>
+</div>
+
+<div style="{{ dr.p1 }}">
+<div style="display:flex;flex-direction:column;gap:8px"><span style="font-size:12px;font-weight:600">Finalidade e tipo <span style="color:#B91C1C">*</span></span>
+<div style="display:flex;background:#EEEAF0;border-radius:8px;padding:3px;gap:2px"><sc-for list="{{ dr.fins }}" as="o" hint-placeholder-count="2"><button onClick="{{ o.go }}" style="{{ o.style }}">{{ o.label }}</button></sc-for></div>
+<div style="display:flex;flex-wrap:wrap;gap:6px"><sc-for list="{{ dr.tipos }}" as="o" hint-placeholder-count="3"><button onClick="{{ o.go }}" style="{{ o.style }}">{{ o.label }}</button></sc-for></div>
+<span style="{{ F.tipo.ms }}">{{ F.tipo.msg }}</span>
+</div>
+<div style="display:grid;grid-template-columns:160px minmax(0,1fr);gap:14px">
+<label style="display:flex;flex-direction:column;gap:6px"><span style="font-size:12px;font-weight:600">CEP</span><div style="position:relative"><input value="{{ F.cep.v }}" onChange="{{ on.cep }}" onBlur="{{ bl.cep }}" placeholder="36900-055" style="{{ F.cep.st }}" style-focus="border-color:#43133F;box-shadow:0 0 0 3px rgba(67,19,63,.16)"><span style="{{ dr.cepSpin }}"></span></div></label>
+<label style="display:flex;flex-direction:column;gap:6px"><span style="font-size:12px;font-weight:600">Rua <span style="color:#B91C1C">*</span></span><div style="position:relative"><input value="{{ F.rua.v }}" onChange="{{ on.rua }}" onBlur="{{ bl.rua }}" placeholder="Preenchido pelo CEP" style="{{ F.rua.st }}" style-focus="border-color:#43133F;box-shadow:0 0 0 3px rgba(67,19,63,.16)"><span style="{{ F.rua.ok }}">✓</span></div><span style="{{ F.rua.ms }}">{{ F.rua.msg }}</span></label>
+</div>
+<span style="{{ dr.cepMsgStyle }}">{{ dr.cepMsg }}</span>
+<div style="display:grid;grid-template-columns:110px minmax(0,1fr);gap:14px">
+<label style="display:flex;flex-direction:column;gap:6px"><span style="font-size:12px;font-weight:600">Número <span style="color:#B91C1C">*</span></span><input value="{{ F.numero.v }}" onChange="{{ on.numero }}" onBlur="{{ bl.numero }}" placeholder="210" style="{{ F.numero.st }}" style-focus="border-color:#43133F;box-shadow:0 0 0 3px rgba(67,19,63,.16)"><span style="{{ F.numero.ms }}">{{ F.numero.msg }}</span></label>
+<label style="display:flex;flex-direction:column;gap:6px"><span style="font-size:12px;font-weight:600">Complemento</span><input value="{{ F.compl.v }}" onChange="{{ on.compl }}" placeholder="Apto 302, bloco B" style="{{ F.compl.st }}" style-focus="border-color:#43133F;box-shadow:0 0 0 3px rgba(67,19,63,.16)"></label>
+</div>
+<div style="display:flex;flex-direction:column;gap:6px">
+<span style="font-size:12px;font-weight:600">Bairro <span style="color:#B91C1C">*</span></span>
+<div style="position:relative"><input value="{{ F.bairro.v }}" onChange="{{ on.bairro }}" onFocus="{{ acBairroOpen }}" onBlur="{{ bl.bairro }}" onKeyDown="{{ acBairroKey }}" placeholder="Comece a digitar" style="{{ F.bairro.st }}" style-focus="border-color:#43133F;box-shadow:0 0 0 3px rgba(67,19,63,.16)"><span style="{{ F.bairro.ok }}">✓</span></div>
+<sc-if value="{{ dr.acBairro }}" hint-placeholder-val="{{ false }}">
+<div style="border:1px solid #E6E1E8;border-radius:10px;padding:4px;display:flex;flex-direction:column;box-shadow:0 8px 24px rgba(31,27,33,.08);animation:akIn .15s ease-out">
+<sc-for list="{{ dr.bairroOpts }}" as="o" hint-placeholder-count="4"><button onMouseDown="{{ o.pick }}" style="{{ o.style }}"><span style="font-size:13px;font-weight:600">{{ o.nome }}</span></button></sc-for>
+</div>
+</sc-if>
+<span style="{{ F.bairro.ms }}">{{ F.bairro.msg }}</span>
+</div>
+<div style="display:grid;grid-template-columns:repeat(3,1fr) 120px;gap:12px;align-items:end">
+<sc-for list="{{ dr.counters }}" as="c" hint-placeholder-count="3">
+<div style="display:flex;flex-direction:column;gap:6px"><span style="font-size:12px;font-weight:600">{{ c.label }}</span>
+<div style="display:flex;align-items:center;height:42px;border:1px solid #D9D3DC;border-radius:8px;overflow:hidden">
+<button onClick="{{ c.dec }}" style="width:36px;height:100%;border:0;background:#F7F6F8;font-size:16px;font-weight:700;color:#43133F;cursor:pointer" style-active="background:#EEEAF0">−</button>
+<span style="flex:1;text-align:center;font-size:14px;font-weight:700;font-variant-numeric:tabular-nums">{{ c.v }}</span>
+<button onClick="{{ c.inc }}" style="width:36px;height:100%;border:0;background:#F7F6F8;font-size:16px;font-weight:700;color:#43133F;cursor:pointer" style-active="background:#EEEAF0">+</button>
+</div></div>
+</sc-for>
+<label style="display:flex;flex-direction:column;gap:6px"><span style="font-size:12px;font-weight:600">Área <span style="color:#B91C1C">*</span></span><div style="position:relative"><input value="{{ F.area.v }}" onChange="{{ on.area }}" onBlur="{{ bl.area }}" placeholder="0" style="{{ F.area.st }}" style-focus="border-color:#43133F;box-shadow:0 0 0 3px rgba(67,19,63,.16)"><span style="position:absolute;right:12px;top:12px;font-size:12px;color:#5E5763;font-weight:600">m²</span></div></label>
+</div>
+<span style="{{ F.area.ms }}">{{ F.area.msg }}</span>
+</div>
+
+<div style="{{ dr.p2 }}">
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px">
+<label style="display:flex;flex-direction:column;gap:6px"><span style="font-size:12px;font-weight:600">Aluguel <span style="color:#B91C1C">*</span></span><input value="{{ F.aluguel.v }}" onChange="{{ on.aluguel }}" onBlur="{{ bl.aluguel }}" placeholder="R$ 0,00" style="{{ F.aluguel.st }}" style-focus="border-color:#43133F;box-shadow:0 0 0 3px rgba(67,19,63,.16)"></label>
+<label style="display:flex;flex-direction:column;gap:6px"><span style="font-size:12px;font-weight:600">Condomínio</span><input value="{{ F.cond.v }}" onChange="{{ on.cond }}" placeholder="R$ 0,00" style="{{ F.cond.st }}" style-focus="border-color:#43133F;box-shadow:0 0 0 3px rgba(67,19,63,.16)"></label>
+<label style="display:flex;flex-direction:column;gap:6px"><span style="font-size:12px;font-weight:600">IPTU mensal</span><input value="{{ F.iptu.v }}" onChange="{{ on.iptu }}" placeholder="R$ 0,00" style="{{ F.iptu.st }}" style-focus="border-color:#43133F;box-shadow:0 0 0 3px rgba(67,19,63,.16)"></label>
+</div>
+<span style="{{ F.aluguel.ms }}">{{ F.aluguel.msg }}</span>
+<div style="display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border-radius:10px;background:#F2EDF3"><span style="font-size:12px;font-weight:600;color:#43133F">Total mensal para o inquilino</span><span style="font-size:16px;font-weight:800;color:#43133F;font-variant-numeric:tabular-nums">{{ dr.total }}</span></div>
+<div style="display:flex;flex-direction:column;gap:8px"><span style="font-size:12px;font-weight:600">Garantias aceitas <span style="color:#B91C1C">*</span></span>
+<div style="display:flex;flex-wrap:wrap;gap:6px"><sc-for list="{{ dr.garantias }}" as="o" hint-placeholder-count="4"><button onClick="{{ o.go }}" style="{{ o.style }}">{{ o.glyph }} {{ o.label }}</button></sc-for></div>
+<span style="{{ F.garantias.ms }}">{{ F.garantias.msg }}</span>
+</div>
+<button onClick="{{ togglePet }}" style="display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px;border:1px solid #E6E1E8;border-radius:10px;background:#fff;cursor:pointer;text-align:left"><div style="display:flex;flex-direction:column;gap:2px"><span style="font-size:13px;font-weight:700">Aceita animais de estimação</span><span style="font-size:11px;color:#5E5763">A IA informa isso quando o cliente perguntar</span></div><span style="{{ dr.petTrack }}"><span style="{{ dr.petKnob }}"></span></span></button>
+<label style="display:flex;flex-direction:column;gap:6px"><span style="display:flex;justify-content:space-between;font-size:12px;font-weight:600"><span>Condições de locação</span><span style="{{ dr.countStyle }}">{{ dr.count }}</span></span><textarea value="{{ F.condicoes.v }}" onChange="{{ on.condicoes }}" placeholder="Ex.: fiador com imóvel em Manhuaçu, vistoria na entrega das chaves…" style="min-height:84px;resize:vertical;padding:10px 12px;border-radius:8px;border:1px solid #D9D3DC;font-size:13px;line-height:1.5;outline:none;color:#1F1B21" style-focus="border-color:#43133F;box-shadow:0 0 0 3px rgba(67,19,63,.16)"></textarea></label>
+<div style="display:grid;grid-template-columns:150px minmax(0,1fr);gap:14px;align-items:start">
+<label style="display:flex;flex-direction:column;gap:6px"><span style="font-size:12px;font-weight:600">Código <span style="color:#B91C1C">*</span></span><div style="position:relative"><input value="{{ F.codigo.v }}" onChange="{{ on.codigo }}" onBlur="{{ bl.codigo }}" style="{{ F.codigo.st }}" style-focus="border-color:#43133F;box-shadow:0 0 0 3px rgba(67,19,63,.16)"><span style="{{ F.codigo.ok }}">✓</span></div><span style="{{ F.codigo.ms }}">{{ F.codigo.msg }}</span></label>
+<div style="display:flex;flex-direction:column;gap:6px"><span style="font-size:12px;font-weight:600">Status inicial</span><div style="display:flex;background:#EEEAF0;border-radius:8px;padding:3px;gap:2px;height:42px"><sc-for list="{{ dr.statusIni }}" as="o" hint-placeholder-count="2"><button onClick="{{ o.go }}" style="{{ o.style }}">{{ o.label }}</button></sc-for></div></div>
+</div>
+</div>
+
+<div style="{{ dr.p3 }}">
+<sc-for list="{{ dr.review }}" as="g" hint-placeholder-count="3">
+<div style="border:1px solid #E6E1E8;border-radius:12px;overflow:hidden">
+<div style="display:flex;justify-content:space-between;align-items:center;padding:10px 14px;background:#F7F6F8"><span style="font-size:12px;font-weight:800">{{ g.title }}</span><button onClick="{{ g.edit }}" style="border:0;background:transparent;font-size:12px;font-weight:700;color:#43133F;cursor:pointer">Editar</button></div>
+<div style="display:flex;flex-direction:column;padding:4px 14px 10px">
+<sc-for list="{{ g.rows }}" as="r" hint-placeholder-count="3"><div style="display:grid;grid-template-columns:130px minmax(0,1fr);gap:10px;padding:6px 0;font-size:12px;border-bottom:1px solid #F0ECF1"><span style="color:#5E5763">{{ r.k }}</span><span style="font-weight:600;text-wrap:pretty">{{ r.v }}</span></div></sc-for>
+</div>
+</div>
+</sc-for>
+<button onClick="{{ toggleConfirm }}" style="display:flex;align-items:flex-start;gap:10px;padding:12px 14px;border:1px solid #E6E1E8;border-radius:10px;background:#fff;cursor:pointer;text-align:left"><span style="{{ dr.confirmBox }}">{{ dr.confirmGlyph }}</span><span style="font-size:12px;line-height:1.5">Conferi os dados com o proprietário. O imóvel ficará visível para a IA assim que for cadastrado.</span></button>
+<span style="{{ F.confirm.ms }}">{{ F.confirm.msg }}</span>
+</div>
+
+</div>
+</div>
+</sc-if>
+</div>
+
+<sc-if value="{{ dr.notSuccess }}" hint-placeholder-val="{{ true }}">
+<div style="flex:none;padding:14px 24px;border-top:1px solid #E6E1E8;display:flex;justify-content:space-between;align-items:center;gap:12px;background:#fff">
+<button onClick="{{ back }}" style="{{ dr.backStyle }}">‹ Voltar</button>
+<span style="font-size:11px;color:#5E5763;display:flex;align-items:center;gap:4px"><span style="font:600 10px ui-monospace,Menlo,monospace;border:1px solid #D9D3DC;border-bottom-width:2px;border-radius:4px;padding:1px 5px">Ctrl</span>+<span style="font:600 10px ui-monospace,Menlo,monospace;border:1px solid #D9D3DC;border-bottom-width:2px;border-radius:4px;padding:1px 5px">Enter</span></span>
+<button onClick="{{ next }}" style="{{ dr.nextStyle }}" style-hover="filter:brightness(1.12)" style-active="transform:scale(.97)" style-focus="box-shadow:0 0 0 3px rgba(67,19,63,.28)"><span style="{{ dr.nextSpin }}"></span>{{ dr.nextLabel }}</button>
+</div>
+</sc-if>
+</aside>
+
+<div onClick="{{ closeModal }}" style="{{ md.overlay }}">
+<div onClick="{{ stop }}" role="dialog" style="{{ md.box }}">
+<sc-if value="{{ md.discard }}" hint-placeholder-val="{{ false }}">
+<span style="font-size:17px;font-weight:800">Sair sem cadastrar?</span>
+<span style="font-size:13px;color:#5E5763;line-height:1.55">Você preencheu dados deste imóvel. Salve como rascunho para continuar depois, ou descarte tudo.</span>
+<div style="display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap;margin-top:6px">
+<button onClick="{{ discard }}" style="height:38px;padding:0 14px;border-radius:8px;border:0;background:transparent;font-size:13px;font-weight:700;color:#B91C1C;cursor:pointer" style-hover="background:#FEE2E2">Descartar</button>
+<button onClick="{{ closeModal }}" style="height:38px;padding:0 14px;border-radius:8px;border:1px solid #E6E1E8;background:#fff;font-size:13px;font-weight:700;color:#1F1B21;cursor:pointer" style-hover="background:#F7F6F8">Continuar editando</button>
+<button onClick="{{ keepDraft }}" style="height:38px;padding:0 14px;border-radius:8px;border:0;background:#43133F;font-size:13px;font-weight:700;color:#fff;cursor:pointer" style-hover="background:#4D2E50">Salvar rascunho e sair</button>
+</div>
+</sc-if>
+<sc-if value="{{ md.status }}" hint-placeholder-val="{{ false }}">
+<span style="font-size:17px;font-weight:800">{{ md.title }}</span>
+<span style="font-size:13px;color:#5E5763;line-height:1.55;text-wrap:pretty">{{ md.text }}</span>
+<div style="display:flex;gap:8px;justify-content:flex-end;margin-top:6px">
+<button onClick="{{ closeModal }}" style="height:38px;padding:0 14px;border-radius:8px;border:1px solid #E6E1E8;background:#fff;font-size:13px;font-weight:700;color:#1F1B21;cursor:pointer" style-hover="background:#F7F6F8">Cancelar</button>
+<button onClick="{{ md.confirm }}" style="height:38px;padding:0 14px;border-radius:8px;border:0;background:#43133F;font-size:13px;font-weight:700;color:#fff;cursor:pointer" style-hover="background:#4D2E50">{{ md.cta }}</button>
+</div>
+</sc-if>
+
+<sc-if value="{{ mx.invite }}" hint-placeholder-val="{{ false }}">
+<span style="font-size:17px;font-weight:800">Convidar usuário</span>
+<span style="font-size:13px;color:#5E5763;line-height:1.5">A pessoa recebe um link por e-mail para criar a senha e ativar a verificação em duas etapas.</span>
+<label style="display:flex;flex-direction:column;gap:6px;margin-top:4px"><span style="font-size:12px;font-weight:600">E-mail <span style="color:#B91C1C">*</span></span><input value="{{ mx.email }}" onChange="{{ usEmail }}" onBlur="{{ usEmailBlur }}" placeholder="nome@akconcept.com.br" style="{{ mx.emailSt }}" style-focus="border-color:#43133F;box-shadow:0 0 0 3px rgba(67,19,63,.16)"><span style="{{ mx.emailMsgSt }}">{{ mx.emailMsg }}</span></label>
+<span style="font-size:12px;font-weight:600">Papel</span>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><sc-for list="{{ mx.roles }}" as="r" hint-placeholder-count="2"><button onClick="{{ r.go }}" style="{{ r.style }}"><span style="font-size:13px;font-weight:800">{{ r.label }}</span><span style="font-size:11px;color:#5E5763;line-height:1.4">{{ r.sub }}</span></button></sc-for></div>
+<div style="display:flex;gap:8px;justify-content:flex-end;margin-top:8px"><button onClick="{{ closeModal }}" style="height:40px;padding:0 14px;border-radius:8px;border:1px solid #E6E1E8;background:#fff;color:#1F1B21;font-size:13px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:8px;white-space:nowrap;height:38px">Cancelar</button><button onClick="{{ usInviteSend }}" style="{{ mx.sendStyle }}"><span style="{{ mx.sendSpin }}"></span>{{ mx.sendLabel }}</button></div>
+</sc-if>
+<sc-if value="{{ mx.deact }}" hint-placeholder-val="{{ false }}">
+<span style="font-size:17px;font-weight:800">Desativar {{ mx.who }}?</span>
+<span style="font-size:13px;color:#5E5763;line-height:1.55">O acesso é bloqueado na hora. Atendimentos assumidos por essa pessoa voltam para a IA. O histórico e a auditoria são mantidos.</span>
+<div style="display:flex;gap:8px;justify-content:flex-end;margin-top:6px"><button onClick="{{ closeModal }}" style="height:40px;padding:0 14px;border-radius:8px;border:1px solid #E6E1E8;background:#fff;color:#1F1B21;font-size:13px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:8px;white-space:nowrap;height:38px">Cancelar</button><button onClick="{{ mx.confirm }}" style="height:38px;padding:0 14px;border-radius:8px;border:0;background:#B91C1C;color:#fff;font-size:13px;font-weight:700;cursor:pointer">Desativar acesso</button></div>
+</sc-if>
+<sc-if value="{{ md.help }}" hint-placeholder-val="{{ false }}">
+<div style="display:flex;justify-content:space-between;align-items:center"><span style="font-size:17px;font-weight:800">Atalhos de teclado</span><button onClick="{{ closeModal }}" style="border:0;background:transparent;font-size:12px;font-weight:600;color:#5E5763;cursor:pointer">Fechar · Esc</button></div>
+<div style="display:flex;flex-direction:column">
+<sc-for list="{{ shortcuts }}" as="s" hint-placeholder-count="8"><div style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:9px 0;border-bottom:1px solid #F0ECF1"><span style="font-size:13px">{{ s.label }}</span><span style="font:600 11px ui-monospace,Menlo,monospace;border:1px solid #D9D3DC;border-bottom-width:2px;border-radius:5px;padding:2px 7px;color:#1F1B21;white-space:nowrap">{{ s.keys }}</span></div></sc-for>
+</div>
+</sc-if>
+</div>
+</div>
+
+<sc-if value="{{ gHint }}" hint-placeholder-val="{{ false }}">
+<div style="position:fixed;left:50%;top:76px;transform:translateX(-50%);z-index:70;background:#1F1B21;color:#fff;border-radius:10px;padding:8px 14px;font-size:12px;font-weight:600;display:flex;gap:14px;animation:akIn .15s ease-out"><span>Ir para:</span><span>D Dashboard</span><span>I Imóveis</span><span>L Leads</span><span>C Conversas</span><span>U Usuários</span><span>F Fluxo</span></div>
+</sc-if>
+
+
+<div style="{{ cfBar.style }}"><span style="font-size:13px;font-weight:700;white-space:nowrap">Alterações não salvas</span><span style="font-size:12px;color:#FCA5A5;font-weight:600">{{ cfBar.err }}</span><button onClick="{{ cfDiscard }}" style="height:32px;padding:0 12px;border:0;background:transparent;color:#fff;font-size:12px;font-weight:700;cursor:pointer;opacity:.85">Descartar</button><button onClick="{{ cfSave }}" style="{{ cfBar.btn }}"><span style="{{ cfBar.spin }}"></span>{{ cfBar.label }}</button></div>
+
+<sc-if value="{{ lg.show }}" hint-placeholder-val="{{ false }}">
+<div style="position:fixed;inset:0;z-index:90;background:#F7F6F8;display:flex;align-items:center;justify-content:center;padding:24px;overflow:auto">
+<div style="width:100%;max-width:420px;display:flex;flex-direction:column;gap:20px">
+<div style="display:flex;flex-direction:column;align-items:center;gap:10px"><img src="assets/ak-logo-concept.png" alt="AK Concept" style="width:118px;height:auto;display:block"><span style="font-size:13px;color:#5E5763">Painel interno · AK Soluções Imobiliárias</span></div>
+<div style="background:#fff;border:1px solid #E6E1E8;border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:16px;box-shadow:0 16px 48px rgba(67,19,63,.08)">
+<sc-if value="{{ lg.isForm }}" hint-placeholder-val="{{ true }}">
+<form onSubmit="{{ lgSubmit }}" style="display:flex;flex-direction:column;gap:16px;margin:0">
+<span style="font-size:20px;font-weight:800;letter-spacing:-.01em">Entrar</span>
+<div style="display:flex;background:#EEEAF0;border-radius:8px;padding:3px;gap:2px"><button type="button" onClick="{{ lgSenha }}" style="{{ lg.segA }}">Com senha</button><button type="button" onClick="{{ lgLink }}" style="{{ lg.segB }}">Link mágico</button></div>
+<label style="display:flex;flex-direction:column;gap:6px"><span style="font-size:12px;font-weight:600">E-mail</span><input type="email" value="{{ lg.email }}" onChange="{{ lgEmail }}" placeholder="nome@akconcept.com.br" style="{{ lg.emailSt }}" style-focus="border-color:#43133F;box-shadow:0 0 0 3px rgba(67,19,63,.16)"></label>
+<sc-if value="{{ lg.isSenha }}" hint-placeholder-val="{{ true }}">
+<label style="display:flex;flex-direction:column;gap:6px"><span style="display:flex;justify-content:space-between;font-size:12px;font-weight:600"><span>Senha</span><a href="#" onClick="{{ lgForgot }}" style="font-size:12px">Esqueci minha senha</a></span><div style="position:relative"><input type="{{ lg.passType }}" value="{{ lg.pass }}" onChange="{{ lgPass }}" onKeyUp="{{ lgCaps }}" placeholder="Mínimo de 8 caracteres" style="height:42px;width:100%;padding:0 12px;border-radius:8px;border:1px solid #D9D3DC;background:#fff;font-size:14px;color:#1F1B21;outline:none;transition:border-color .15s,box-shadow .15s;padding-right:70px" style-focus="border-color:#43133F;box-shadow:0 0 0 3px rgba(67,19,63,.16)"><button type="button" onClick="{{ lgShow }}" style="position:absolute;right:6px;top:6px;height:30px;padding:0 10px;border:0;border-radius:6px;background:#F7F6F8;font-size:11px;font-weight:700;color:#43133F;cursor:pointer">{{ lg.showLabel }}</button></div><span style="{{ lg.capsSt }}">⇪ Caps Lock está ativado</span></label>
+</sc-if>
+<sc-if value="{{ lg.isLink }}" hint-placeholder-val="{{ false }}"><span style="font-size:12px;color:#5E5763;line-height:1.5;margin-top:-6px">Enviamos um link de acesso válido por 15 minutos. Não precisa de senha.</span></sc-if>
+<sc-if value="{{ lg.hasErr }}" hint-placeholder-val="{{ false }}"><div style="padding:10px 12px;border-radius:8px;background:#FEE2E2;color:#991B1B;font-size:12px;font-weight:600;animation:akIn .2s ease-out">! {{ lg.err }}</div></sc-if>
+<button type="submit" style="height:40px;padding:0 16px;border-radius:8px;border:0;background:#43133F;color:#fff;font-size:13px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap;transition:background .15s,transform .1s;height:44px;width:100%" style-hover="background:#4D2E50" style-active="transform:scale(.98)" style-focus="box-shadow:0 0 0 3px rgba(67,19,63,.28)"><span style="{{ lg.spin }}"></span>{{ lg.btnLabel }}</button>
+</form>
+</sc-if>
+<sc-if value="{{ lg.is2fa }}" hint-placeholder-val="{{ false }}">
+<span style="font-size:20px;font-weight:800">Verificação em duas etapas</span>
+<span style="font-size:13px;color:#5E5763;line-height:1.5">Digite o código de 6 dígitos do seu app autenticador.</span>
+<input value="{{ lg.code }}" onChange="{{ lgCode }}" placeholder="000000" style="{{ lg.codeSt }}" style-focus="border-color:#43133F;box-shadow:0 0 0 3px rgba(67,19,63,.16)">
+<sc-if value="{{ lg.hasErr }}" hint-placeholder-val="{{ false }}"><div style="padding:10px 12px;border-radius:8px;background:#FEE2E2;color:#991B1B;font-size:12px;font-weight:600;animation:akIn .2s ease-out">! {{ lg.err }}</div></sc-if>
+<span style="font-size:12px;color:#5E5763;display:flex;align-items:center;gap:8px;min-height:16px"><span style="{{ lg.spin2 }}"></span>{{ lg.codeHint }}</span>
+<button onClick="{{ lgBack }}" style="border:0;background:transparent;font-size:12px;font-weight:700;color:#43133F;cursor:pointer;align-self:flex-start;padding:0">‹ Voltar</button>
+</sc-if>
+<sc-if value="{{ lg.isSent }}" hint-placeholder-val="{{ false }}">
+<div style="width:56px;height:56px;border-radius:50%;background:#F2EDF3;color:#43133F;display:grid;place-items:center;font-size:24px;align-self:center;animation:akIn .3s ease-out">✉</div>
+<span style="font-size:20px;font-weight:800;text-align:center">Verifique seu e-mail</span>
+<span style="font-size:13px;color:#5E5763;line-height:1.55;text-align:center">Enviamos um link de acesso para <b style="color:#1F1B21">{{ lg.email }}</b>. Ele vale por 15 minutos.</span>
+<button onClick="{{ lgEnter }}" style="height:40px;padding:0 16px;border-radius:8px;border:0;background:#43133F;color:#fff;font-size:13px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap;transition:background .15s,transform .1s;height:44px;width:100%">Abrir link do e-mail (simulação)</button>
+<button onClick="{{ lgResend }}" style="{{ lg.resendSt }}">{{ lg.resendLabel }}</button>
+<button onClick="{{ lgBack }}" style="border:0;background:transparent;font-size:12px;font-weight:700;color:#43133F;cursor:pointer;padding:0">‹ Usar outro e-mail</button>
+</sc-if>
+</div>
+<span style="font-size:11px;color:#5E5763;text-align:center">Acesso restrito à equipe da AK · conexão protegida</span>
+</div>
+</div>
+</sc-if>
+<div style="position:fixed;right:20px;bottom:20px;z-index:95;display:flex;flex-direction:column;gap:8px;align-items:flex-end;pointer-events:none">
+<sc-for list="{{ toasts }}" as="t" hint-placeholder-count="0">
+<div style="{{ t.style }}"><span style="{{ t.icon }}">{{ t.glyph }}</span><span style="flex:1;font-size:13px;font-weight:600;line-height:1.4">{{ t.text }}</span>
+<sc-if value="{{ t.hasUndo }}" hint-placeholder-val="{{ false }}"><button onClick="{{ t.undo }}" style="border:0;background:transparent;color:#E9D5EC;font-size:12px;font-weight:800;cursor:pointer;text-decoration:underline">Desfazer</button></sc-if>
+<button onClick="{{ t.close }}" aria-label="Fechar" style="border:0;background:transparent;color:rgba(255,255,255,.7);font-size:14px;cursor:pointer">✕</button>
+</div>
+</sc-for>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;simularErroEnvio&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:false,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Teste de usabilidade&quot;},&quot;densidade&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Confortável&quot;,&quot;Compacta&quot;],&quot;default&quot;:&quot;Confortável&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Teste de usabilidade&quot;}}">
+const D=s=>String(s||'').replace(/\D/g,'');
+const norm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const mDoc=d=>{d=d.slice(0,14);if(d.length<=11)return d.replace(/(\d{3})(\d)/,'$1.$2').replace(/(\d{3})(\d)/,'$1.$2').replace(/(\d{3})(\d{1,2})$/,'$1-$2');return d.replace(/^(\d{2})(\d)/,'$1.$2').replace(/^(\d{2})\.(\d{3})(\d)/,'$1.$2.$3').replace(/\.(\d{3})(\d)/,'.$1/$2').replace(/(\d{4})(\d)/,'$1-$2');};
+const mTel=d=>{d=d.slice(0,11);if(!d)return '';if(d.length<3)return '('+d;const r=d.slice(2),cut=d.length>10?5:4;return '('+d.slice(0,2)+') '+r.slice(0,cut)+(r.length>cut?'-'+r.slice(cut):'');};
+const mCEP=d=>{d=d.slice(0,8);return d.length>5?d.slice(0,5)+'-'+d.slice(5):d;};
+const money=c=>c?'R$ '+(c/100).toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2}):'';
+const BRL=v=>'R$ '+v.toLocaleString('pt-BR');
+const vCPF=c=>{if(c.length!==11||/^(\d)\1+$/.test(c))return false;for(let t=9;t<11;t++){let s=0;for(let i=0;i<t;i++)s+=+c[i]*(t+1-i);if(((s*10)%11)%10!==+c[t])return false;}return true;};
+const vCNPJ=c=>{if(c.length!==14||/^(\d)\1+$/.test(c))return false;const calc=n=>{let s=0,p=n-7;for(let i=0;i<n;i++){s+=+c[i]*p--;if(p<2)p=9;}const r=s%11;return r<2?0:11-r;};return calc(12)===+c[12]&&calc(13)===+c[13];};
+const mkCPF=b=>{let c=b;for(let t=9;t<11;t++){let s=0;for(let i=0;i<t;i++)s+=+c[i]*(t+1-i);c+=((s*10)%11)%10;}return c;};
+function rng(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+const R=rng(11),pick=a=>a[Math.floor(R()*a.length)];
+const TODAY=new Date(2026,9,3);
+const dOf=k=>new Date(2026,9,3-k);
+const fd=k=>{const d=dOf(k);return String(d.getDate()).padStart(2,'0')+'/'+String(d.getMonth()+1).padStart(2,'0');};
+const SERIES=Array.from({length:180},(_,k)=>{const w=dOf(k).getDay();let v=7+3*Math.sin(k/4.3)+R()*4;if(w===0)v*=.4;if(w===6)v*=.65;return Math.max(1,Math.round(v));});
+Object.assign(SERIES,{10:15,11:21,12:33,13:46,14:9});
+const FIRST=['Ana','Bruno','Camila','Diego','Elaine','Fábio','Gabriela','Hugo','Isabela','João','Karina','Lucas','Marina','Natália','Otávio','Paula','Rafael','Sabrina','Thiago','Vanessa','Wesley','Yasmin','Beatriz','Cláudio','Débora','Renan'];
+const LAST=['Silva','Souza','Oliveira','Costa','Pereira','Almeida','Ribeiro','Martins','Carvalho','Lopes','Gomes','Barbosa','Rocha','Freitas','Moreira','Teixeira'];
+const BAIRROS=['Centro','Coqueiro','Bom Pastor','Engenho da Serra','Petrina','Santana','São Vicente','Ponte da Aldeia','Matinha','Alfa Sul','Santa Luzia','Colina','Bela Vista','São Francisco de Assis'];
+const LEADS=[],LBD=Array.from({length:90},()=>[]);let lid=1;
+for(let k=0;k<90;k++)for(let j=0;j<SERIES[k];j++){const r=R();const etapa=k<2?(r<.6?'novo':r<.85?'qualificado':'documentacao'):(r<.22?'novo':r<.5?'qualificado':r<.62?'documentacao':r<.78?'encaminhado':'perdido');const trans=R()<.16;const l={id:lid++,nome:pick(FIRST)+' '+pick(LAST),fone:mTel('339'+String(Math.floor(R()*1e8)).padStart(8,'0')),k,hora:String(8+Math.floor(R()*12)).padStart(2,'0')+':'+String(Math.floor(R()*60)).padStart(2,'0'),fin:R()<.82?'Residencial':'Comercial',bairro:pick(BAIRROS.slice(0,9)),faixa:'até '+BRL(800+Math.floor(R()*14)*100),etapa,trans,modo:trans&&k<3?'humano':(k<2?'ia':'encerrada'),imovel:R()<.6?'AK-0'+(98+2*Math.floor(R()*23)):'—'};LEADS.push(l);LBD[k].push(l);}
+const TR=['Apartamento','Casa','Kitnet'],TC=['Sala comercial','Loja','Galpão'];
+const IMOVEIS0=[];for(let n=142;n>=98;n-=2){const com=R()<.2;const tipo=com?pick(TC):pick(TR);const r=R();const status=r<.45?'disponivel':r<.57?'em_fase_de_locacao':r<.9?'alugado':'indisponivel';const cr=R();const chave=status==='alugado'||status==='indisponivel'?'indisponivel':cr<.5?'disponivel':cr<.85?'emprestada':'agendada';IMOVEIS0.push({codigo:'AK-0'+n,tipo,fin:com?'Comercial':'Residencial',bairro:pick(BAIRROS.slice(0,9)),quartos:com?0:tipo==='Kitnet'?1:1+Math.floor(R()*3),area:tipo==='Kitnet'?28+Math.floor(R()*10):40+Math.floor(R()*110),valor:(tipo==='Kitnet'?700:900)+Math.floor(R()*24)*50,status,chave,chaveH:chave==='emprestada'?2+Math.floor(R()*60):0,fila:status==='disponivel'||status==='em_fase_de_locacao'?(R()<.45?1+Math.floor(R()*3):0):0,capa:R()>.2,upd:Math.floor(R()*20)});}
+const OWNERS=[['Carlos Menezes','229345671','(33) 99871-2234'],['Rosângela Pires','318572904','(33) 98412-7710'],['Maria Aparecida Souza','140983557','(33) 99120-4483'],['José Lucas Ferreira','407615238','(33) 98877-0921'],['Helena Duarte Rocha','265019843','(33) 99734-5502']].map(([n,b,f],i)=>({id:i+1,nome:n,docD:mkCPF(b),fone:f,qtd:1+i%4}));
+OWNERS.push({id:6,nome:'Construtora Serra Verde Ltda',docD:'11222333000181',fone:'(33) 3331-2040',qtd:7});
+const CEPS={'36900055':['Rua Desembargador Alonso Starling','Centro'],'36900000':['','Centro'],'36902120':['Rua José Pedro de Souza','Coqueiro'],'36903040':['Avenida Getúlio Vargas','Bom Pastor'],'36904210':['Rua das Acácias','Petrina']};
+const ST={disponivel:['Disponível','#DCFCE7','#166534','#16A34A'],em_fase_de_locacao:['Em fase de locação','#FEF3C7','#92400E','#D97706'],alugado:['Alugado','#F2EDF3','#43133F','#43133F'],indisponivel:['Indisponível','#F3F4F6','#374151','#9CA3AF']};
+const CH={disponivel:['Disponível','#15803D'],emprestada:['Emprestada','#B45309'],agendada:['Agendada','#1D4ED8'],indisponivel:['—','#5E5763']};
+const ET={novo:['Novo','#DBEAFE','#1E40AF'],qualificado:['Qualificado','#F2EDF3','#43133F'],documentacao:['Documentação','#FEF3C7','#92400E'],encaminhado:['Encaminhado','#DCFCE7','#166534'],perdido:['Perdido','#F3F4F6','#374151']};
+const STEP_FIELDS=[['ownerQ','nome','doc','fone','email'],['tipo','cep','rua','numero','bairro','area'],['aluguel','garantias','codigo'],['confirm']];
+const GAR=['Fiador','Seguro-fiança','Caução','Título de capitalização'];
+const pill=(bg,fg)=>({display:'inline-flex',alignItems:'center',gap:4,fontSize:11,fontWeight:700,padding:'4px 9px',borderRadius:999,background:bg,color:fg,border:0,whiteSpace:'nowrap',width:'fit-content'});
+const chip=a=>({height:32,padding:'0 12px',borderRadius:999,border:'1px solid '+(a?'#43133F':'#E6E1E8'),background:a?'#43133F':'#fff',color:a?'#fff':'#1F1B21',fontSize:12,fontWeight:600,cursor:'pointer',display:'inline-flex',alignItems:'center',gap:6,whiteSpace:'nowrap',flex:'none',transition:'background .15s,border-color .15s,color .15s'});
+const seg=a=>({flex:1,minHeight:32,padding:'0 12px',borderRadius:6,border:0,background:a?'#fff':'transparent',color:a?'#43133F':'#5E5763',fontSize:12,fontWeight:700,cursor:'pointer',boxShadow:a?'0 1px 2px rgba(31,27,33,.12)':'none',whiteSpace:'nowrap',transition:'all .15s'});
+const cbx=s=>({width:18,height:18,borderRadius:5,border:'1.5px solid '+(s?'#43133F':'#B9B0BD'),background:s?'#43133F':'#fff',color:'#fff',display:'grid',placeItems:'center',fontSize:11,fontWeight:800,cursor:'pointer',padding:0,flex:'none',lineHeight:1,transition:'all .12s'});
+const spinS=on=>on?{width:12,height:12,borderRadius:'50%',border:'2px solid rgba(67,19,63,.2)',borderTopColor:'#43133F',animation:'akSpin .7s linear infinite',display:'inline-block'}:{display:'none'};
+const hhmm=()=>{const d=new Date();return String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0');};
+const quando=k=>k===0?'hoje':k===1?'ontem':fd(k);
+const EMPTY=c=>({ownerMode:'buscar',ownerId:null,ownerQ:'',nome:'',doc:'',fone:'',email:'',fin:'Residencial',tipo:'',cep:'',rua:'',numero:'',compl:'',bairro:'',quartos:2,banheiros:1,vagas:1,area:'',aluguel:0,cond:0,iptu:0,garantias:[],pet:false,condicoes:'',codigo:c,statusIni:'disponivel',confirm:false});
+const nextCode=list=>'AK-'+String(Math.max(...list.map(i=>+i.codigo.slice(3)))+1).padStart(4,'0');
+function errs(f,imv){const e={};
+ if(f.ownerMode==='buscar'){if(!f.ownerId)e.ownerQ='Selecione um proprietário da lista ou cadastre um novo';}
+ else{if(f.nome.trim().split(/\s+/).filter(Boolean).length<2)e.nome=f.nome.trim()?'Informe nome e sobrenome':'Obrigatório';
+  const d=D(f.doc);if(!d)e.doc='Obrigatório';else if(d.length===11){if(!vCPF(d))e.doc='CPF inválido — confira os dígitos';}else if(d.length===14){if(!vCNPJ(d))e.doc='CNPJ inválido — confira os dígitos';}else e.doc='Digite CPF (11) ou CNPJ (14 dígitos)';
+  const dup=!e.doc&&OWNERS.find(o=>o.docD===d);if(dup)e.doc='Já cadastrado para '+dup.nome+' — use a busca';
+  const t=D(f.fone).length;if(t<10)e.fone=t?'Telefone incompleto':'Obrigatório';
+  if(f.email&&!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(f.email))e.email='Formato de e-mail inválido';}
+ if(!f.tipo)e.tipo='Escolha o tipo do imóvel';
+ const c=D(f.cep).length;if(c&&c<8)e.cep='CEP incompleto';
+ if(!f.rua.trim())e.rua='Obrigatório';if(!f.numero.trim())e.numero='Use S/N se não houver';if(!f.bairro.trim())e.bairro='Obrigatório';
+ if(!(+f.area>0))e.area='Informe a área em m²';
+ if(f.aluguel<30000)e.aluguel=f.aluguel?'Aluguel mínimo: R$ 300,00':'Informe o valor do aluguel';
+ if(!f.garantias.length)e.garantias='Selecione ao menos uma garantia';
+ if(!/^AK-\d{4}$/.test(f.codigo))e.codigo='Formato: AK-0000';else if(imv.some(i=>i.codigo===f.codigo))e.codigo='Código já usado';
+ if(!f.confirm)e.confirm='Marque a confirmação para cadastrar';
+ return e;}
+const PAGE=10,LPAGE=12;
+
+
+const IMP_COLS=[['Cód','AK-0201'],['Tipo imóvel','Apartamento'],['Bairro','Centro'],['Qtos','2'],['Valor aluguel','1.350,00'],['Condomínio','220,00'],['Situação','Livre'],['Obs','pintura nova']];
+const IMP_LBL={codigo:'Código',tipo:'Tipo',bairro:'Bairro',aluguel:'Aluguel'};
+const IMP_ROWS=[[2,'AK-0201','Apartamento','Centro','R$ 1.350','ok'],[3,'AK-0202','Casa','Coqueiro','R$ 1.900','ok'],[4,'AK-0203','Kitnet','Sta Luzia','R$ 780','warn','Bairro não está na lista','Santa Luzia'],[5,'AK-0118','Apartamento','Bom Pastor','R$ 1.100','error','Código já cadastrado no sistema'],[6,'AK-0204','Sala comercial','Centro','—','error','Aluguel vazio'],[7,'AK-0205','Apartamento','Petrina','R$ 1.250','ok'],[8,'AK-0206','Casa','Sao Vicente','R$ 1.400','warn','Bairro sem acento','São Vicente'],[9,'AK-0207','Apartamento','Engenho da Serra','R$ 1.050','ok'],[10,'AK-0207','Apartamento','Engenho da Serra','R$ 1.050','error','Código repetido na linha 9'],[11,'AK-0208','Loja','centro','R$ 2.300','warn','Bairro em minúsculas','Centro']];
+const TPLS={chave_disponivel:['Chave disponível','Olá, [nome]! A chave do imóvel [codigo] ficou disponível. Quer agendar sua visita? É só responder esta mensagem.'],documentos_pendentes:['Documentos pendentes','Olá, [nome]! Ainda faltam documentos no seu cadastro do imóvel [codigo]. Você pode enviar pelo mesmo link do formulário.'],retorno_atendente:['Retorno da equipe','Olá, [nome]! Aqui é da AK Soluções. Temos um retorno sobre o imóvel [codigo]. Podemos continuar por aqui?']};
+const CONV0=()=>[
+ {id:1,nome:'Allan Ribeiro',fone:'(33) 99912-3456',modo:'humano',janela:21,etapa:'documentacao',imovel:'AK-0142',unread:0,msgs:[['cliente','14:20','Oi, gostei muito do apartamento do centro, como faço pra alugar?'],['ia','14:20','Que bom, Allan! Para seguir com o AK-0142, preencha seu cadastro neste link. Ele vale por 7 dias.'],['cliente','14:29','Mandei quase tudo. Meu fiador manda a renda amanhã. Dá pra segurar o apê até lá?'],['ia','14:30','Reservas são tratadas pela equipe. Já passei seu pedido com o resumo da conversa para uma atendente.']]},
+ {id:2,nome:'Roberto Almeida',fone:'(33) 99701-8870',modo:'humano',janela:19,etapa:'qualificado',imovel:'AK-0137',unread:2,msgs:[['cliente','13:40','Se eu fechar por 30 meses vocês fazem 1.700?'],['ia','13:41','Valores e condições especiais são tratados pela equipe. Já passei seu pedido.'],['cliente','13:55','Ok, aguardo'],['cliente','14:10','Alguma novidade?']]},
+ {id:3,nome:'Juliana Costa',fone:'(33) 98845-1022',modo:'ia',janela:23,etapa:'novo',imovel:'AK-0118',unread:0,msgs:[['cliente','14:15','Boa tarde, vi o post. Tem algo até mil reais?'],['ia','14:16','Boa tarde, Juliana! Encontrei o AK-0118, kitnet no Engenho da Serra por R$ 850. Quer ver as fotos?'],['cliente','14:18','[áudio transcrito] Quero sim, e dá pra visitar quando?']]},
+ {id:4,nome:'Fernanda Lima',fone:'(33) 98432-7781',modo:'ia',janela:17,etapa:'qualificado',imovel:'AK-0129',unread:0,msgs:[['cliente','12:02','Esse do Bom Pastor ainda tá disponível?'],['ia','12:03','O AK-0129 está em fase de locação. Posso colocar você na fila de visita.'],['cliente','12:07','Pode colocar sim'],['ia','12:07','Pronto, você é a 1ª da fila do AK-0129.']]},
+ {id:5,nome:'Paulo Henrique',fone:'(33) 99120-4455',modo:'humano',janela:0,etapa:'encaminhado',imovel:'AK-0091',unread:0,msgs:[['ia','ontem 17:40','Recebemos todos os seus documentos, Paulo! A equipe entra em contato no próximo dia útil.']]}];
+const CFG0=()=>({hor:[['Segunda',true,'08:00','18:00'],['Terça',true,'08:00','18:00'],['Quarta',true,'08:00','18:00'],['Quinta',true,'08:00','18:00'],['Sexta',true,'08:00','18:00'],['Sábado',true,'08:00','12:00'],['Domingo',false,'08:00','12:00']],fora:'Nossa equipe atende de segunda a sexta, das 8h às 18h, e sábado até 12h. Sigo te ajudando por aqui, e um atendente continua no próximo dia útil.',gar:{'Fiador':true,'Seguro-fiança':true,'Caução':true,'Título de capitalização':false},limite:25,tom:'Próximo',emoji:true,docs:[['Inquilino',[['RG ou CNH',true],['Comprovante de renda',true],['Comprovante de endereço',true],['Certidão de casamento',false]]],['Fiador',[['RG ou CNH',true],['Comprovante de renda',true],['Matrícula de imóvel em Manhuaçu',true]]]],trello:[['Disponível','disponivel'],['Emprestada','emprestada'],['Visita agendada','agendada'],['Em reforma','indisponivel']]});
+const USERS0=()=>[{id:1,nome:'Mariana Alves',email:'mariana@akconcept.com.br',papel:'admin',status:'ativo',mfa:true,acesso:'agora',voce:true},{id:2,nome:'Ricardo Lima',email:'ricardo@akconcept.com.br',papel:'admin',status:'ativo',mfa:true,acesso:'hoje 09:12'},{id:3,nome:'Juliana Prado',email:'juliana@akconcept.com.br',papel:'atendente',status:'ativo',mfa:true,acesso:'hoje 13:40'},{id:4,nome:'Tiago Rocha',email:'tiago@akconcept.com.br',papel:'atendente',status:'ativo',mfa:false,acesso:'ontem 17:05'},{id:5,nome:'Convite pendente',email:'financeiro@akconcept.com.br',papel:'atendente',status:'convite',mfa:false,acesso:'enviado há 2 dias'},{id:6,nome:'Denise Faria',email:'denise@akconcept.com.br',papel:'atendente',status:'desativado',mfa:true,acesso:'desativada em 12/09'}];
+const EXTRA=()=>({lg:{mode:'senha',email:'mariana@akconcept.com.br',pass:'',show:false,step:'form',loading:false,err:'',code:'',caps:false,count:0},im:{step:0,upl:false,prog:0,map:{0:'codigo',1:'tipo',2:'bairro',3:'quartos',4:'aluguel',5:'cond',6:'status',7:''},filter:'todos',fixed:{},running:false,run:0},cv:{sel:1,filter:'todas',draft:'',threads:CONV0(),tpl:'chave_disponivel'},cf:{tab:'atendimento',data:CFG0(),saved:CFG0(),saving:false,syncing:false,syncAt:'há 3 min'},us:{list:USERS0(),inv:{email:'',papel:'atendente',t:false,loading:false}}});
+const tgl=(on,big)=>({track:{width:40,height:24,borderRadius:12,border:0,padding:0,background:on?'#43133F':'#D9D3DC',position:'relative',display:'block',flex:'none',cursor:'pointer',transition:'background .2s'},knob:{position:'absolute',top:3,left:on?19:3,width:18,height:18,borderRadius:'50%',background:'#fff',boxShadow:'0 1px 3px rgba(0,0,0,.2)',transition:'left .2s cubic-bezier(.16,1,.3,1)'}});
+
+class Component extends DCLogic {
+  constructor(p){super(p);this.searchRef=React.createRef();this.bodyRef=React.createRef();this.threadRef=React.createRef();
+    this.state={route:'dashboard',loading:false,refreshing:false,period:30,cat:'todos',hoverBar:null,selBar:null,
+      imoveis:IMOVEIS0,fStatus:'todos',fChave:false,fCapa:false,q:'',sort:['upd',1],page:0,sel:{},lastIdx:null,menu:null,highlight:null,
+      lEtapa:'todos',lHumano:false,lDia:null,lPage:0,
+      drawer:false,step:0,maxStep:0,form:EMPTY(nextCode(IMOVEIS0)),touched:{},save:'idle',savedAt:'',dirty:false,draft:false,resumed:false,cep:'idle',ac:null,acIdx:0,submitting:false,submitErr:false,failedOnce:false,success:false,successIn:false,stepErr:0,newCode:'',
+      modal:null,toasts:[],gKey:false,...EXTRA()};}
+  componentDidMount(){this.kh=e=>this.onKey(e);window.addEventListener('keydown',this.kh);}
+  componentWillUnmount(){window.removeEventListener('keydown',this.kh);clearInterval(this.cti);}
+  componentDidUpdate(){const el=this.threadRef.current;if(el){const t=this.state.cv.threads.find(x=>x.id===this.state.cv.sel);const k=this.state.cv.sel+':'+(t?t.msgs.length:0);if(k!==this._tk){this._tk=k;el.scrollTop=el.scrollHeight;}}}
+  up(k,v){this.setState(p=>({[k]:{...p[k],...(typeof v==='function'?v(p[k]):v)}}));}
+  toast(text,kind='success',undo){const id=Math.random();this.setState(p=>({toasts:[...p.toasts,{id,text,kind,undo}].slice(-3)}));setTimeout(()=>this.setState(p=>({toasts:p.toasts.filter(t=>t.id!==id)})),5500);}
+  go(route,extra={}){this.setState({route,menu:null,...extra});window.scrollTo(0,0);}
+  selCount(){return Object.values(this.state.sel).filter(Boolean).length;}
+  onKey(e){const s=this.state,tag=(e.target.tagName||'').toLowerCase(),typing=tag==='input'||tag==='textarea';
+    if(e.key==='Escape'){if(s.menu)return this.setState({menu:null});if(s.ac)return this.setState({ac:null});if(s.modal)return this.setState({modal:null});if(s.drawer)return this.closeDrawer();if(this.selCount())return this.setState({sel:{}});if(typing)e.target.blur();return;}
+    if((e.ctrlKey||e.metaKey)&&e.key==='Enter'&&s.drawer&&!s.success){e.preventDefault();return this.next();}
+    if(typing||e.ctrlKey||e.metaKey||e.altKey||s.modal||s.drawer||s.route==='login')return;
+    if(s.gKey){this.setState({gKey:false});const m={d:'dashboard',i:'imoveis',l:'leads',f:'docs',c:'conversas',u:'usuarios'}[e.key.toLowerCase()];if(m)this.go(m);return;}
+    if(e.key==='g'){this.setState({gKey:true});clearTimeout(this.gt);this.gt=setTimeout(()=>this.setState({gKey:false}),1500);return;}
+    if(e.key==='/'){e.preventDefault();this.searchRef.current&&this.searchRef.current.focus();return;}
+    if(e.key==='n'||e.key==='N'){e.preventDefault();return this.openDrawer();}
+    if(e.key==='?')return this.setState({modal:{kind:'help'}});
+    if(s.route==='dashboard'&&['1','2','3'].includes(e.key))this.setPeriod([7,30,90][+e.key-1]);
+    if(s.route==='imoveis'&&e.key==='ArrowRight')this.setState(p=>({page:p.page+1}));
+    if(s.route==='imoveis'&&e.key==='ArrowLeft')this.setState(p=>({page:Math.max(0,p.page-1)}));}
+  setPeriod(p){this.setState({period:p,loading:true,selBar:null,hoverBar:null});clearTimeout(this.lt);this.lt=setTimeout(()=>this.setState({loading:false}),480);}
+  setCat(c){this.setState({cat:c,loading:true,selBar:null});clearTimeout(this.lt);this.lt=setTimeout(()=>this.setState({loading:false}),420);}
+  // ---- form
+  setF(k,v,extra={}){this.setState(p=>({form:{...p.form,[k]:v},dirty:true,save:'saving',resumed:false,submitErr:false,...(typeof extra==='function'?extra(p):extra)}));clearTimeout(this.svt);this.svt=setTimeout(()=>this.setState({save:'saved',savedAt:hhmm(),draft:true}),800);}
+  touch(k){this.setState(p=>({touched:{...p.touched,[k]:true}}));}
+  lookupCep(d){this.setState({cep:'loading'});clearTimeout(this.ct);this.ct=setTimeout(()=>{const h=CEPS[d];if(h)this.setState(p=>({cep:'ok',form:{...p.form,rua:p.form.rua||h[0],bairro:p.form.bairro||h[1]},touched:{...p.touched,bairro:true,rua:!!(p.form.rua||h[0])}}));else this.setState({cep:'notfound'});},750);}
+  openDrawer(){const s=this.state;if(s.drawer)return;if(s.draft&&!s.success)this.setState({drawer:true,resumed:true,modal:null,menu:null});else this.setState({drawer:true,success:false,successIn:false,form:EMPTY(nextCode(s.imoveis)),touched:{},step:0,maxStep:0,dirty:false,save:'idle',cep:'idle',submitErr:false,failedOnce:false,stepErr:0,resumed:false,menu:null});}
+  closeDrawer(){const s=this.state;if(s.submitting)return;if(s.success)return this.setState({drawer:false,success:false,draft:false,dirty:false});if(s.dirty)return this.setState({modal:{kind:'discard'}});this.setState({drawer:false,ac:null});}
+  next(){const s=this.state;if(s.submitting)return;const e=errs(s.form,s.imoveis);
+    if(s.step===3){const bad=Object.keys(e);if(bad.length){const first=STEP_FIELDS.findIndex(f=>f.some(k=>e[k]));const allT={};STEP_FIELDS.flat().forEach(k=>allT[k]=true);return this.setState({touched:allT,step:first,stepErr:STEP_FIELDS[first].filter(k=>e[k]).length});}return this.submit();}
+    const bad=STEP_FIELDS[s.step].filter(k=>e[k]);
+    if(bad.length){const t={};STEP_FIELDS[s.step].forEach(k=>t[k]=true);return this.setState(p=>({touched:{...p.touched,...t},stepErr:bad.length}));}
+    this.setState(p=>({step:p.step+1,maxStep:Math.max(p.maxStep,p.step+1),stepErr:0,ac:null}));if(this.bodyRef.current)this.bodyRef.current.scrollTop=0;}
+  submit(){this.setState({submitting:true,submitErr:false});setTimeout(()=>{const s=this.state;
+    if(this.props.simularErroEnvio&&!s.failedOnce){this.setState({submitting:false,submitErr:true,failedOnce:true});return this.toast('Falha de conexão ao cadastrar','error');}
+    const f=s.form,n={codigo:f.codigo,tipo:f.tipo,fin:f.fin,bairro:f.bairro,quartos:f.quartos,area:+f.area,valor:Math.round(f.aluguel/100),status:f.statusIni,chave:'disponivel',chaveH:0,fila:0,capa:false,upd:0};
+    this.setState(p=>({imoveis:[n,...p.imoveis],submitting:false,success:true,successIn:false,newCode:f.codigo,draft:false,dirty:false,highlight:f.codigo}));
+    setTimeout(()=>this.setState({successIn:true}),40);setTimeout(()=>this.setState({highlight:null}),4000);
+    this.toast(f.codigo+' cadastrado e disponível para a IA');},1100);}
+  applyStatus(codes,status,ok){const s=this.state;const risky=(status==='alugado'||status==='indisponivel');const withFila=s.imoveis.filter(i=>codes.includes(i.codigo)&&i.fila>0);
+    if(risky&&!ok&&withFila.length)return this.setState({menu:null,modal:{kind:'status',codes,status,fila:withFila.reduce((a,i)=>a+i.fila,0),nf:withFila.length}});
+    const prev={};s.imoveis.forEach(i=>{if(codes.includes(i.codigo))prev[i.codigo]=i.status;});
+    this.setState(p=>({imoveis:p.imoveis.map(i=>codes.includes(i.codigo)?{...i,status,upd:0}:i),menu:null,modal:null,sel:{}}));
+    this.toast((codes.length>1?codes.length+' imóveis':codes[0])+' → '+ST[status][0],'success',()=>this.setState(p=>({imoveis:p.imoveis.map(i=>prev[i.codigo]?{...i,status:prev[i.codigo]}:i)})));}
+  acKey(kind,opts,pickFn){return e=>{const s=this.state;if(e.key==='ArrowDown'){e.preventDefault();this.setState({ac:kind,acIdx:Math.min(s.acIdx+1,opts.length-1)});}else if(e.key==='ArrowUp'){e.preventDefault();this.setState({acIdx:Math.max(s.acIdx-1,0)});}else if(e.key==='Enter'&&s.ac===kind&&opts[s.acIdx]){e.preventDefault();pickFn(opts[s.acIdx]);}};}
+  pager(page,pages,go){const items=[];for(let p=0;p<pages;p++){if(p===0||p===pages-1||Math.abs(p-page)<=1){const a=p===page;items.push({label:String(p+1),go:()=>go(p),style:{minWidth:32,height:32,borderRadius:8,border:'1px solid '+(a?'#43133F':'#E6E1E8'),background:a?'#43133F':'#fff',color:a?'#fff':'#1F1B21',fontSize:12,fontWeight:700,cursor:'pointer'}});}else if(items[items.length-1].label!=='…')items.push({label:'…',go:()=>{},style:{minWidth:20,height:32,border:0,background:'transparent',color:'#857D8A',fontSize:12}});}return items;}
+  navBtn(dis){return {height:32,padding:'0 10px',borderRadius:8,border:'1px solid #E6E1E8',background:'#fff',fontSize:12,fontWeight:600,color:dis?'#B9B0BD':'#1F1B21',cursor:dis?'default':'pointer'};}
+
+  extraVals(s,set){
+    const up=(k,v)=>this.up(k,v),sp=on=>on?{width:14,height:14,borderRadius:'50%',border:'2px solid rgba(255,255,255,.35)',borderTopColor:'#fff',animation:'akSpin .7s linear infinite',display:'inline-block'}:{display:'none'};
+    const INPS={height:42,width:'100%',padding:'0 12px',borderRadius:8,border:'1px solid #D9D3DC',background:'#fff',fontSize:14,color:'#1F1B21',outline:'none',transition:'border-color .15s,box-shadow .15s'};
+    const errIn=b=>b?{...INPS,border:'1px solid #DC2626',boxShadow:'0 0 0 3px rgba(220,38,38,.10)'}:INPS;
+    const emailRe=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+    // LOGIN
+    const L=s.lg;
+    const doLogin=()=>{this.setState(p=>({route:'dashboard',lg:{...p.lg,step:'form',pass:'',code:'',loading:false,err:''}}));clearInterval(this.cti);this.toast('Bem-vinda de volta, Mariana');};
+    const startCount=()=>{clearInterval(this.cti);this.cti=setInterval(()=>{const c=this.state.lg.count;if(c<=1){clearInterval(this.cti);up('lg',{count:0});}else up('lg',{count:c-1});},1000);};
+    const lg={show:s.route==='login',isForm:L.step==='form',is2fa:L.step==='2fa',isSent:L.step==='sent',isSenha:L.mode==='senha',isLink:L.mode==='link',segA:{flex:1,minHeight:32,borderRadius:6,border:0,background:L.mode==='senha'?'#fff':'transparent',color:L.mode==='senha'?'#43133F':'#5E5763',fontSize:12,fontWeight:700,cursor:'pointer',boxShadow:L.mode==='senha'?'0 1px 2px rgba(31,27,33,.12)':'none'},segB:{flex:1,minHeight:32,borderRadius:6,border:0,background:L.mode==='link'?'#fff':'transparent',color:L.mode==='link'?'#43133F':'#5E5763',fontSize:12,fontWeight:700,cursor:'pointer',boxShadow:L.mode==='link'?'0 1px 2px rgba(31,27,33,.12)':'none'},
+      email:L.email,pass:L.pass,passType:L.show?'text':'password',showLabel:L.show?'Ocultar':'Mostrar',emailSt:errIn(L.err&&!emailRe.test(L.email)),capsSt:L.caps?{fontSize:11,fontWeight:600,color:'#B45309'}:{display:'none'},
+      hasErr:!!L.err,err:L.err,spin:sp(L.loading),btnLabel:L.loading?(L.mode==='senha'?'Entrando…':'Enviando…'):(L.mode==='senha'?'Entrar':'Enviar link de acesso'),
+      code:L.code,codeSt:{...errIn(!!L.err),height:56,textAlign:'center',fontSize:26,fontWeight:800,letterSpacing:'.4em',fontVariantNumeric:'tabular-nums'},spin2:L.loading?{width:12,height:12,borderRadius:'50%',border:'2px solid rgba(67,19,63,.2)',borderTopColor:'#43133F',animation:'akSpin .7s linear infinite',display:'inline-block'}:{display:'none'},codeHint:L.loading?'Verificando…':'O código é verificado assim que você digitar os 6 dígitos.',
+      resendLabel:L.count?'Reenviar link em '+L.count+' s':'Reenviar link',resendSt:{height:38,borderRadius:8,border:'1px solid #E6E1E8',background:'#fff',fontSize:13,fontWeight:700,color:L.count?'#9A929E':'#43133F',cursor:L.count?'default':'pointer'}};
+    // IMPORT
+    const I=s.im,mapped=Object.values(I.map),missing=['codigo','tipo','bairro','aluguel'].filter(r=>!mapped.includes(r));
+    const dupl=mapped.filter((v,i)=>v&&mapped.indexOf(v)!==i);
+    const fixedN=Object.keys(I.fixed).length,warnLeft=3-fixedN;
+    const rowsAll=IMP_ROWS.map(r=>{const fx=I.fixed[r[0]];const kind=fx?'ok':r[5];return {n:r[0],codigo:r[1],tipo:r[2],bairro:fx?r[7]:r[3],aluguel:r[4],kind,msg:fx?'Sugestão aplicada':r[6]||'Pronto para importar',sug:r[7],canFix:kind==='warn',fix:()=>up('im',x=>({fixed:{...x.fixed,[r[0]]:true}})),kindLabel:{ok:'Pronto',warn:'Aviso',error:'Erro'}[kind],pill:pill(...{ok:['#DCFCE7','#166534'],warn:['#FEF3C7','#92400E'],error:['#FEE2E2','#991B1B']}[kind]),
+      style:{display:'grid',gridTemplateColumns:'48px 82px 120px minmax(120px,1fr) 92px minmax(220px,1.6fr)',gap:12,alignItems:'center',padding:'10px 16px',borderBottom:'1px solid #F0ECF1',minWidth:760,background:kind==='error'?'#FFFAFA':'#fff',transition:'background .3s'}};});
+    const IST=['Arquivo','Colunas','Validação','Concluído'];
+    const im={s0:I.step===0,s1:I.step===1,s2:I.step===2,s3:I.step===3,fixedN,
+      dropTitle:I.upl?'Lendo imoveis-ak-2026.xlsx…':'Arraste a planilha ou clique para escolher',dropSub:I.upl?I.prog+'% · 152 linhas encontradas até agora':'.xlsx ou .csv · até 5 MB · uma linha por imóvel',
+      progWrap:I.upl?{width:'60%',height:6,borderRadius:3,background:'#F2EDF3',overflow:'hidden'}:{display:'none'},progBar:{height:'100%',width:I.prog+'%',background:'#43133F',transition:'width .14s'},
+      hasMissing:missing.length>0,missing:missing.map(k=>IMP_LBL[k]).join(', '),
+      nextStyle:{height:40,padding:'0 16px',borderRadius:8,border:0,background:missing.length||dupl.length?'#E6E1E8':'#43133F',color:missing.length||dupl.length?'#857D8A':'#fff',fontSize:13,fontWeight:700,cursor:missing.length||dupl.length?'not-allowed':'pointer'},
+      hasWarn:warnLeft>0,runStyle:{height:40,padding:'0 16px',borderRadius:8,border:0,background:'#43133F',color:'#fff',fontSize:13,fontWeight:700,cursor:I.running?'wait':'pointer',display:'inline-flex',alignItems:'center',gap:8},runSpin:sp(I.running),runLabel:I.running?'Importando… '+I.run+'%':'Importar 144 imóveis',
+      runWrap:I.running?{height:6,borderRadius:3,background:'#F2EDF3',overflow:'hidden'}:{display:'none'},runBar:{height:'100%',width:I.run+'%',background:'#16A34A',transition:'width .15s'}};
+    const fcard=(k,label,n,sub,col)=>{const a=I.filter===k;return {label,n,sub,go:()=>up('im',{filter:k}),numStyle:{fontSize:24,fontWeight:800,color:col,letterSpacing:'-.02em'},style:{textAlign:'left',background:'#fff',border:'1px solid '+(a?'#43133F':'#E6E1E8'),boxShadow:a?'0 0 0 3px rgba(67,19,63,.12)':'none',borderRadius:12,padding:'14px 16px',display:'flex',flexDirection:'column',gap:4,cursor:'pointer',transition:'all .15s'}};};
+    // CONVERSAS
+    const C=s.cv,TH=C.threads;
+    const fl={todas:()=>true,comigo:t=>t.modo==='humano'&&t.janela>0,ia:t=>t.modo==='ia',fora:t=>t.janela===0};
+    const th=TH.find(t=>t.id===C.sel)||TH[0];
+    const MO={ia:['IA respondendo','#F2EDF3','#43133F'],humano:['Com você','#FEF3C7','#92400E']};
+    const setTh=(id,fn)=>up('cv',x=>({threads:x.threads.map(t=>t.id===id?fn(t):t)}));
+    const pushMsg=(txt)=>{const id=th.id,idx=th.msgs.length;setTh(id,t=>({...t,msgs:[...t.msgs,['atendente',hhmm(),txt,'enviando']]}));
+      const st=v=>setTh(id,t=>({...t,msgs:t.msgs.map((m,i)=>i===idx?[m[0],m[1],m[2],v]:m)}));setTimeout(()=>st('entregue'),700);setTimeout(()=>st('lido'),2200);};
+    const send=()=>{const d=C.draft.trim();if(!d)return;pushMsg(d);up('cv',{draft:''});};
+    const SA={cliente:'CLIENTE',ia:'IA AK',atendente:'MARIANA'};
+    const cv={nome:th.nome,fone:th.fone,imovel:th.imovel,draft:C.draft,modoLabel:th.janela===0?'Janela fechada':MO[th.modo][0],modoStyle:th.janela===0?pill('#F3F4F6','#374151'):pill(MO[th.modo][1],MO[th.modo][2]),
+      canType:th.modo==='humano'&&th.janela>0,isIA:th.modo==='ia'&&th.janela>0,closed:th.janela===0,
+      toggleLabel:th.modo==='humano'?'Devolver para a IA':'Assumir atendimento',toggleStyle:th.modo==='humano'?{whiteSpace:'nowrap',height:34,padding:'0 12px',borderRadius:8,border:'1px solid #E6E1E8',background:'#fff',color:'#43133F',fontSize:12,fontWeight:700,cursor:'pointer'}:{whiteSpace:'nowrap',height:34,padding:'0 12px',borderRadius:8,border:0,background:'#43133F',color:'#fff',fontSize:12,fontWeight:700,cursor:'pointer'},
+      toggle:()=>{const h=th.modo==='humano';setTh(th.id,t=>({...t,modo:h?'ia':'humano'}));this.toast(h?'Conversa devolvida para a IA':'Você assumiu o atendimento de '+th.nome.split(' ')[0],'info');},
+      msgs:th.msgs.map(([a,h,t,st])=>{const me=a!=='cliente';return {autor:SA[a],hora:h,texto:t,st:st==='enviando'?' ◷':st==='entregue'?' ✓✓':st==='lido'?' ✓✓':'',stStyle:{marginLeft:6,fontSize:11,fontWeight:700,color:st==='lido'?'#9EC9FF':'rgba(255,255,255,.7)'},
+        wrap:{display:'flex',flexDirection:'column',gap:4,alignItems:me?'flex-end':'flex-start',animation:st?'akIn .2s ease-out':'none'},
+        bubble:{maxWidth:'78%',padding:'10px 13px',borderRadius:12,fontSize:13,lineHeight:1.5,whiteSpace:'pre-line',background:a==='cliente'?'#fff':a==='ia'?'#43133F':'#583D5C',color:a==='cliente'?'#1F1B21':'#fff',border:a==='cliente'?'1px solid #E6E1E8':'0',borderBottomRightRadius:me?4:12,borderBottomLeftRadius:me?12:4}};}),
+      sendStyle:{height:42,padding:'0 16px',borderRadius:8,border:0,background:C.draft.trim()?'#43133F':'#E6E1E8',color:C.draft.trim()?'#fff':'#857D8A',fontSize:13,fontWeight:700,cursor:C.draft.trim()?'pointer':'default',transition:'background .15s'},
+      tpls:Object.keys(TPLS).map(k=>({label:TPLS[k][0],go:()=>up('cv',{tpl:k}),style:chip(C.tpl===k)})),tplPreview:TPLS[C.tpl][1].replace('[nome]',th.nome.split(' ')[0]).replace('[codigo]',th.imovel),
+      janLabel:th.janela?'Aberta · '+th.janela+' h restantes':'Fechada',janBar:{height:'100%',width:(th.janela/24*100)+'%',background:th.janela>4?'#16A34A':'#D97706'},
+      etapaLabel:ET[th.etapa][0],etapaStyle:pill(ET[th.etapa][1],ET[th.etapa][2])};
+    const cvList=TH.filter(fl[C.filter]).map(t=>{const a=t.id===th.id,lm=t.msgs[t.msgs.length-1];return {nome:t.nome,hora:lm[1],last:(lm[0]==='cliente'?'':SA[lm[0]].charAt(0)+SA[lm[0]].slice(1).toLowerCase()+': ')+lm[2],
+      modoLabel:t.janela===0?'Fechada':MO[t.modo][0],modoStyle:t.janela===0?pill('#F3F4F6','#374151'):pill(MO[t.modo][1],MO[t.modo][2]),jan:t.janela?t.janela+' h':'só template',janStyle:{fontSize:11,color:t.janela&&t.janela<=4?'#B45309':'#5E5763',fontWeight:600},
+      unread:t.unread||'',unreadStyle:t.unread?{marginLeft:'auto',minWidth:20,height:20,borderRadius:10,background:'#43133F',color:'#fff',fontSize:11,fontWeight:800,display:'grid',placeItems:'center',padding:'0 6px'}:{display:'none'},
+      go:()=>up('cv',x=>({sel:t.id,draft:'',threads:x.threads.map(y=>y.id===t.id?{...y,unread:0}:y)})),
+      style:{width:'100%',display:'flex',flexDirection:'column',alignItems:'flex-start',gap:6,padding:'12px 14px',border:0,borderBottom:'1px solid #F0ECF1',background:a?'#F7F2F8':'#fff',boxShadow:a?'inset 3px 0 0 #43133F':'none',cursor:'pointer',textAlign:'left',transition:'background .15s'}};});
+    // CONFIG
+    const G=s.cf,Dt=G.data,dirty=JSON.stringify(Dt)!==JSON.stringify(G.saved);
+    const ed=fn=>up('cf',x=>{const d=JSON.parse(JSON.stringify(x.data));fn(d);return {data:d};});
+    const horErr=Dt.hor.some(h=>h[1]&&h[2]>=h[3]);
+    const CT=[['atendimento','Atendimento','Horários e mensagens'],['regras','Regras de locação','Garantias e IA'],['documentos','Documentos','Inquilino e fiador'],['trello','Trello','Chaves · provisório'],['whatsapp','WhatsApp','Número e templates']];
+    return {
+      logout:()=>{this.setState(p=>({route:'login',drawer:false,modal:null,lg:{...p.lg,step:'form',pass:'',err:'',loading:false}}));},
+      lg,lgSenha:()=>up('lg',{mode:'senha',err:''}),lgLink:()=>up('lg',{mode:'link',err:''}),lgEmail:e=>up('lg',{email:e.target.value,err:''}),lgPass:e=>up('lg',{pass:e.target.value,err:''}),lgShow:()=>up('lg',x=>({show:!x.show})),
+      lgCaps:e=>up('lg',{caps:!!(e.getModifierState&&e.getModifierState('CapsLock'))}),lgForgot:e=>{e.preventDefault();up('lg',{mode:'link',err:''});this.toast('Use o link mágico para entrar e redefinir a senha','info');},
+      lgSubmit:e=>{e.preventDefault();if(L.loading)return;if(!emailRe.test(L.email))return up('lg',{err:'Digite um e-mail válido.'});if(L.mode==='senha'&&L.pass.length<8)return up('lg',{err:'E-mail ou senha incorretos. A senha tem pelo menos 8 caracteres.'});
+        up('lg',{loading:true,err:''});setTimeout(()=>{if(this.state.lg.mode==='senha')up('lg',{loading:false,step:'2fa',code:''});else{up('lg',{loading:false,step:'sent',count:30});startCount();}},900);},
+      lgCode:e=>{const c=D(e.target.value).slice(0,6);up('lg',{code:c,err:''});if(c.length===6){up('lg',{loading:true});setTimeout(()=>{if(c==='000000')up('lg',{loading:false,err:'Código inválido ou expirado. Gere um novo no app.',code:''});else doLogin();},700);}},
+      lgBack:()=>{clearInterval(this.cti);up('lg',{step:'form',err:'',code:'',loading:false});},lgEnter:doLogin,lgResend:()=>{if(L.count)return;up('lg',{count:30});startCount();this.toast('Novo link enviado para '+L.email,'info');},
+      isConv:s.route==='conversas',isImp:s.route==='importacao',isCfg:s.route==='configuracoes',isUsr:s.route==='usuarios',
+      // conversas
+      cv,cvList,cvEmpty:cvList.length===0,threadRef:this.threadRef,
+      cvFilters:[['todas','Todas'],['comigo','Comigo'],['ia','Com a IA'],['fora','Janela fechada']].map(([k,l])=>({label:l,count:TH.filter(fl[k]).length,go:()=>up('cv',{filter:k}),style:chip(C.filter===k)})),
+      cvDraft:e=>up('cv',{draft:e.target.value}),cvKey:e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();send();}},cvSend:send,
+      cvSendTpl:()=>{pushMsg('[Template · '+TPLS[C.tpl][0]+'] '+cv.tplPreview);this.toast('Template enviado. A janela abre quando o cliente responder.','info');},
+      cvForm:()=>{if(th.janela===0)return this.toast('Janela fechada: use o template “Documentos pendentes”','error');pushMsg('Segue o link do seu cadastro: ak.imob.br/cadastro/… (válido por 7 dias)');},
+      cvOpenLead:()=>this.go('leads',{lEtapa:th.etapa,lHumano:false,lDia:null,lPage:0}),
+      // import
+      im,imSteps:IST.map((l,i)=>{const cur=i===I.step,done=i<I.step;return {label:l,glyph:done?'✓':String(i+1),circle:{width:26,height:26,borderRadius:'50%',display:'grid',placeItems:'center',fontSize:12,fontWeight:800,background:cur?'#43133F':done?'#DCFCE7':'#fff',color:cur?'#fff':done?'#15803D':'#857D8A',border:cur||done?'0':'1.5px solid #D9D3DC',boxShadow:cur?'0 0 0 4px rgba(67,19,63,.14)':'none',transition:'all .25s'},lbl:{fontSize:13,fontWeight:cur?800:600,color:cur?'#1F1B21':'#5E5763'},line:i<3?{width:40,height:2,borderRadius:1,background:done?'#43133F':'#E6E1E8'}:{display:'none'}};}),
+      imTips:['Uma linha por imóvel, com cabeçalho na primeira linha','Código no formato AK-0000 (é o que o cliente digita)','Valores em reais, com ou sem “R$”','Códigos já cadastrados não são duplicados'],
+      imPick:()=>{if(I.upl)return;up('im',{upl:true,prog:0});let p=0;const t=setInterval(()=>{p=Math.min(100,p+6+Math.floor(Math.random()*14));if(p>=100){clearInterval(t);up('im',{upl:false,prog:100,step:1});this.toast('152 linhas lidas de imoveis-ak-2026.xlsx','info');}else up('im',{prog:p});},130);},
+      imModelo:()=>this.toast('Modelo baixado: modelo-imoveis-ak.xlsx','info'),
+      imMap:IMP_COLS.map(([col,ex],i)=>{const v=I.map[i]||'',isD=v&&dupl.includes(v);return {col,ex,value:v,onChange:e=>up('im',x=>({map:{...x.map,[i]:e.target.value}})),tag:isD?'! Campo repetido':v?'✓ Ligado':'Será ignorada',tagStyle:{fontSize:12,fontWeight:700,color:isD?'#B91C1C':v?'#15803D':'#857D8A'}};}),
+      imBack:()=>up('im',{step:0,prog:0}),imToPreview:()=>{if(missing.length||dupl.length)return;up('im',{step:2});},imBackMap:()=>!I.running&&up('im',{step:1}),
+      imCounts:[fcard('todos','LINHAS',152,'na planilha','#1F1B21'),fcard('ok','PRONTAS',141+fixedN,'serão importadas','#15803D'),fcard('warn','AVISOS',warnLeft,'importadas com sugestão','#B45309'),fcard('error','ERROS',8,'serão ignoradas','#B91C1C')],
+      imRows:rowsAll.filter(r=>I.filter==='todos'||r.kind===I.filter),imFixAll:()=>up('im',{fixed:{4:true,8:true,11:true}}),
+      imRun:()=>{if(I.running)return;up('im',{running:true,run:0});let p=0;const t=setInterval(()=>{p=Math.min(100,p+8);if(p>=100){clearInterval(t);up('im',{running:false,run:100,step:3});this.toast('144 imóveis importados');}else up('im',{run:p});},120);},
+      imReport:()=>this.toast('relatorio-erros-importacao.csv baixado (8 linhas)','info'),imSeeList:()=>this.go('imoveis',{fStatus:'todos',fChave:false,fCapa:false,q:'',page:0}),imReset:()=>up('im',{step:0,prog:0,fixed:{},filter:'todos',run:0}),
+      // config
+      cf:{tAt:G.tab==='atendimento',tRg:G.tab==='regras',tDc:G.tab==='documentos',tTr:G.tab==='trello',tWa:G.tab==='whatsapp',fora:Dt.fora,limite:Dt.limite,emojiTrack:tgl(Dt.emoji).track,emojiKnob:tgl(Dt.emoji).knob,syncLabel:G.syncing?'sincronizando…':'última sincronização '+G.syncAt,syncSpin:G.syncing?{width:12,height:12,borderRadius:'50%',border:'2px solid rgba(67,19,63,.2)',borderTopColor:'#43133F',animation:'akSpin .7s linear infinite',display:'inline-block'}:{display:'none'}},
+      cfTabs:CT.map(([k,l,sb])=>{const a=G.tab===k;return {label:l,sub:sb,go:()=>up('cf',{tab:k}),style:{display:'flex',flexDirection:'column',alignItems:'flex-start',gap:2,padding:'10px 12px',border:0,borderRadius:8,background:a?'#43133F':'transparent',color:a?'#fff':'#1F1B21',cursor:'pointer',textAlign:'left',transition:'background .15s'}};}),
+      cfHor:Dt.hor.map((h,i)=>{const t=tgl(h[1]),bad=h[1]&&h[2]>=h[3];return {dia:h[0],on:h[1],off:!h[1],ini:h[2],fim:h[3],track:t.track,knob:t.knob,toggle:()=>ed(d=>{d.hor[i][1]=!d.hor[i][1];}),onIni:e=>{const v=e.target.value;ed(d=>{d.hor[i][2]=v;});},onFim:e=>{const v=e.target.value;ed(d=>{d.hor[i][3]=v;});},err:bad?'Fim deve ser depois do início':'',inSt:{height:36,padding:'0 8px',borderRadius:8,border:'1px solid '+(bad?'#DC2626':'#D9D3DC'),fontSize:13,color:'#1F1B21',outline:'none',fontFamily:'inherit'}};}),
+      cfFora:e=>{const v=e.target.value;ed(d=>{d.fora=v;});},
+      cfGar:Object.keys(Dt.gar).map(g=>({label:g,glyph:Dt.gar[g]?'✓':'+',style:chip(Dt.gar[g]),go:()=>ed(d=>{d.gar[g]=!d.gar[g];})})),
+      cfTom:['Próximo','Formal'].map(t=>({label:t,style:seg(Dt.tom===t),go:()=>ed(d=>{d.tom=t;})})),cfEmoji:()=>ed(d=>{d.emoji=!d.emoji;}),
+      cfLimDec:()=>ed(d=>{d.limite=Math.max(10,d.limite-5);}),cfLimInc:()=>ed(d=>{d.limite=Math.min(50,d.limite+5);}),
+      cfDocs:Dt.docs.map(([title,items],gi)=>({title:'Documentos do '+title.toLowerCase(),items:items.map(([n,ob],ii)=>{const t=tgl(ob);return {nome:n,lbl:ob?'Obrigatório':'Opcional',track:t.track,knob:t.knob,toggle:()=>ed(d=>{d.docs[gi][1][ii][1]=!d.docs[gi][1][ii][1];})};})})),
+      cfTrello:Dt.trello.map(([l,v],i)=>({lista:l,value:v,onChange:e=>{const nv=e.target.value;ed(d=>{d.trello[i][1]=nv;});}})),
+      cfSync:()=>{if(G.syncing)return;up('cf',{syncing:true});setTimeout(()=>{up('cf',{syncing:false,syncAt:'agora'});this.toast('23 cartões sincronizados · 1 chave mudou de status','info');},1200);},
+      cfTpls:Object.keys(TPLS).map((k,i)=>({k,txt:TPLS[k][1],st:i===2?'Em análise':'Aprovado',pill:i===2?pill('#FEF3C7','#92400E'):pill('#DCFCE7','#166534')})),
+      cfBar:{err:horErr?'Corrija os horários antes de salvar':'',label:G.saving?'Salvando…':'Salvar alterações',spin:sp(G.saving),btn:{height:34,padding:'0 14px',borderRadius:8,border:0,background:horErr?'#5E5763':'#fff',color:horErr?'#B9B0BD':'#43133F',fontSize:12,fontWeight:800,cursor:horErr?'not-allowed':'pointer',display:'inline-flex',alignItems:'center',gap:8,whiteSpace:'nowrap'},
+        style:{position:'fixed',left:'50%',bottom:24,zIndex:30,transform:'translate(-50%,'+(dirty&&s.route==='configuracoes'?'0':'160%')+')',opacity:dirty&&s.route==='configuracoes'?1:0,transition:'transform .3s cubic-bezier(.16,1,.3,1),opacity .2s',background:'#1F1B21',color:'#fff',borderRadius:14,padding:'10px 12px 10px 18px',display:'flex',alignItems:'center',gap:12,boxShadow:'0 16px 40px rgba(31,27,33,.28)',maxWidth:'calc(100vw - 32px)'}},
+      cfDiscard:()=>up('cf',x=>({data:JSON.parse(JSON.stringify(x.saved))})),
+      cfSave:()=>{if(horErr||G.saving)return;up('cf',{saving:true});setTimeout(()=>{up('cf',x=>({saving:false,saved:JSON.parse(JSON.stringify(x.data))}));this.toast('Configurações salvas · a IA já usa as novas regras');},900);},
+      // users
+      ...this.usersVals(s,set,up,sp,errIn,emailRe)
+    };
+  }
+  usersVals(s,set,up,sp,errIn,emailRe){
+    const U=s.us,list=U.list,inv=U.inv;
+    const admins=list.filter(u=>u.papel==='admin'&&u.status==='ativo').length;
+    const noMfa=list.filter(u=>u.status==='ativo'&&!u.mfa);
+    const STU={ativo:['Ativo','#DCFCE7','#166534'],convite:['Convite pendente','#DBEAFE','#1E40AF'],desativado:['Desativado','#F3F4F6','#374151']};
+    const setU=(id,fn)=>up('us',x=>({list:x.list.map(u=>u.id===id?{...u,...fn(u)}:u)}));
+    const m=this.lastModal||{};
+    const eTrim=inv.email.trim().toLowerCase(),eErr=!eTrim?'Obrigatório':!emailRe.test(eTrim)?'Formato de e-mail inválido':list.some(u=>u.email===eTrim)?'Este e-mail já tem acesso ou convite':'';
+    const showE=inv.t&&eErr;
+    const deactU=m.kind==='deact'&&list.find(u=>u.id===m.id);
+    return {
+      us:{summary:list.filter(u=>u.status==='ativo').length+' ativos · '+list.filter(u=>u.status==='convite').length+' convite pendente · '+admins+' admins',mfaWarn:noMfa.length>0,mfaText:noMfa.map(u=>u.nome.split(' ')[0]).join(', ')+' ainda não ativou a verificação em duas etapas, obrigatória nas contas da AK. O acesso é bloqueado no próximo login.'},
+      usRows:list.map(u=>{const [sl,sb,sf]=STU[u.status],lock=!!u.voce||u.status==='desativado';
+        const act=u.status==='ativo'&&!u.voce?['Desativar',()=>this.setState({modal:{kind:'deact',id:u.id}})]:u.status==='desativado'?['Reativar',()=>{setU(u.id,()=>({status:'ativo',acesso:'reativada agora'}));this.toast(u.nome+' reativado(a)');}]:u.status==='convite'?['Reenviar convite',()=>{setU(u.id,()=>({acesso:'reenviado agora'}));this.toast('Convite reenviado para '+u.email,'info');}]:null;
+        return {nome:u.nome+(u.voce?' (você)':''),email:u.email,ini:u.status==='convite'?'✉':u.nome.split(' ').map(w=>w[0]).slice(0,2).join(''),papel:u.papel,lock,lockTip:u.voce?'Você não pode alterar o próprio papel':'',
+          av:{width:34,height:34,borderRadius:'50%',flex:'none',display:'grid',placeItems:'center',fontSize:12,fontWeight:800,background:u.status==='desativado'?'#F3F4F6':u.status==='convite'?'#DBEAFE':'#F2EDF3',color:u.status==='desativado'?'#9CA3AF':u.status==='convite'?'#1E40AF':'#43133F'},
+          selStyle:{height:34,padding:'0 8px',borderRadius:8,border:'1px solid #D9D3DC',background:lock?'#F7F6F8':'#fff',fontSize:12,fontWeight:600,color:lock?'#857D8A':'#1F1B21',cursor:lock?'not-allowed':'pointer',outline:'none',fontFamily:'inherit'},
+          onRole:e=>{const v=e.target.value;if(u.papel==='admin'&&v!=='admin'&&admins<=1)return this.toast('É preciso manter ao menos um admin ativo','error');const prev=u.papel;setU(u.id,()=>({papel:v}));this.toast(u.nome.split(' ')[0]+' agora é '+(v==='admin'?'Admin':'Atendente'),'success',()=>setU(u.id,()=>({papel:prev})));},
+          stLabel:sl,stPill:pill(sb,sf),mfaLabel:u.status==='convite'?'—':u.mfa?'Ativo':'Pendente',mfaPill:u.status==='convite'?{fontSize:12,color:'#857D8A'}:u.mfa?pill('#DCFCE7','#166534'):pill('#FEF3C7','#92400E'),acesso:u.acesso,
+          canAct:!!act,actLabel:act?act[0]:'',act:act?act[1]:()=>{},actStyle:{height:30,padding:'0 10px',borderRadius:8,border:'1px solid '+(act&&act[0]==='Desativar'?'#FECACA':'#E6E1E8'),background:'#fff',fontSize:12,fontWeight:700,color:act&&act[0]==='Desativar'?'#B91C1C':'#43133F',cursor:'pointer',whiteSpace:'nowrap'},
+          rowStyle:{display:'grid',gridTemplateColumns:'minmax(220px,1.6fr) 140px 130px 90px minmax(130px,1fr) 150px',gap:12,alignItems:'center',padding:'12px 16px',borderBottom:'1px solid #F0ECF1',minWidth:860,opacity:u.status==='desativado'?.65:1,transition:'opacity .3s'}};}),
+      usInviteOpen:()=>this.setState(p=>({modal:{kind:'invite'},us:{...p.us,inv:{email:'',papel:'atendente',t:false,loading:false}}})),
+      usEmail:e=>up('us',x=>({inv:{...x.inv,email:e.target.value}})),usEmailBlur:()=>up('us',x=>({inv:{...x.inv,t:true}})),
+      usInviteSend:()=>{if(inv.loading)return;if(eErr)return up('us',x=>({inv:{...x.inv,t:true}}));up('us',x=>({inv:{...x.inv,loading:true}}));setTimeout(()=>{this.setState(p=>({modal:null,us:{...p.us,inv:{...p.us.inv,loading:false},list:[...p.us.list,{id:Date.now(),nome:'Convite pendente',email:eTrim,papel:inv.papel,status:'convite',mfa:false,acesso:'enviado agora'}]}}));this.toast('Convite enviado para '+eTrim);},800);},
+      mx:{invite:m.kind==='invite',deact:m.kind==='deact',email:inv.email,emailSt:errIn(showE),emailMsg:showE?eErr:'Use o e-mail profissional da pessoa',emailMsgSt:{fontSize:11,fontWeight:showE?600:500,color:showE?'#B91C1C':'#5E5763'},
+        roles:[['atendente','Atendente','Imóveis, leads, conversas e filas'],['admin','Admin','Tudo + importação, configurações, consumo e usuários']].map(([k,l,sb])=>{const a=inv.papel===k;return {label:l,sub:sb,go:()=>up('us',x=>({inv:{...x.inv,papel:k}})),style:{display:'flex',flexDirection:'column',alignItems:'flex-start',gap:3,padding:12,borderRadius:10,border:'1.5px solid '+(a?'#43133F':'#E6E1E8'),background:a?'#F7F2F8':'#fff',cursor:'pointer',textAlign:'left',transition:'all .15s'}};}),
+        sendStyle:{height:38,padding:'0 14px',borderRadius:8,border:0,background:'#43133F',color:'#fff',fontSize:13,fontWeight:700,cursor:inv.loading?'wait':'pointer',display:'inline-flex',alignItems:'center',gap:8},sendSpin:sp(inv.loading),sendLabel:inv.loading?'Enviando…':'Enviar convite',
+        who:deactU?deactU.nome:'',confirm:()=>{if(!deactU)return;const prev=deactU.status;setU(deactU.id,()=>({status:'desativado',acesso:'desativada agora'}));this.setState({modal:null});this.toast(deactU.nome+' desativado(a)','success',()=>setU(deactU.id,()=>({status:prev,acesso:'reativada agora'})));}}
+    };
+  }
+
+  renderVals(){
+    const s=this.state,set=o=>()=>this.setState(o),f=s.form,P=s.period;
+    const compact=this.props.densidade==='Compacta';
+    // nav
+    const NAV=[['dashboard','Dashboard','G D'],['imoveis','Imóveis','G I'],['leads','Leads','G L'],['conversas','Conversas','G C'],['importacao','Importação',''],['configuracoes','Configurações',''],['usuarios','Usuários','G U'],['docs','Fluxo & specs','G F']];
+    const TT={dashboard:['Dashboard','Visão geral'],imoveis:['Imóveis','Carteira de locação'],leads:['Leads','Captados pela IA no WhatsApp'],docs:['Fluxo & specs','User flow, interações e tokens'],conversas:['Conversas','Atendimento manual na janela de 24 h'],importacao:['Importação','Planilha de imóveis · admin'],configuracoes:['Configurações','Regras da AK usadas pela IA · admin'],usuarios:['Usuários','Acessos e papéis · admin'],login:['Entrar','Acesso']};
+    // dashboard data
+    const inCat=l=>s.cat==='todos'||l.fin===s.cat;
+    const LP=[];for(let k=0;k<P;k++)LBD[k].forEach(l=>{if(inCat(l))LP.push(l);});
+    const share=s.cat==='todos'?1:LP.length/Math.max(1,Array.from({length:P},(_,k)=>LBD[k].length).reduce((a,b)=>a+b,0));
+    let prev=0;for(let k=P;k<2*P;k++)prev+=SERIES[k];prev=Math.round(prev*share);
+    const cur=LP.length,dl=prev?Math.round((cur-prev)/prev*100):0;
+    const qual=LP.filter(l=>['qualificado','documentacao','encaminhado'].includes(l.etapa)).length;
+    const trans=LP.filter(l=>l.trans).length;
+    const dpill=(txt,good)=>({...pill(good?'#DCFCE7':'#FEE2E2',good?'#166534':'#991B1B'),fontSize:11});
+    const kpis=[{label:'LEADS CAPTADOS',value:cur.toLocaleString('pt-BR'),delta:(dl>=0?'▲ ':'▼ ')+Math.abs(dl)+'%',deltaStyle:dpill('',dl>=0),sub:'vs. '+P+' dias anteriores ('+prev+')'},
+      {label:'TAXA DE QUALIFICAÇÃO',value:Math.round(qual/Math.max(1,cur)*100)+'%',delta:'meta 40%',deltaStyle:dpill('',qual/Math.max(1,cur)>=.4),sub:qual+' leads avançaram de etapa'},
+      {label:'RESPOSTA MÉDIA DA IA',value:{7:'10,8 s',30:'11,4 s',90:'11,9 s'}[P],delta:'SLA 15 s',deltaStyle:dpill('',true),sub:'8 s de agrupamento + processamento'},
+      {label:'TRANSFERIDOS P/ EQUIPE',value:String(trans),delta:Math.round(trans/Math.max(1,cur)*100)+'%',deltaStyle:{...pill('#F2EDF3','#43133F')},sub:'negociação, visita confirmada ou dúvida'}];
+    const days=[];for(let k=P-1;k>=0;k--)days.push(k);
+    const dayData=days.map(k=>{const ls=LBD[k].filter(inCat);return {k,total:ls.length,trans:ls.filter(l=>l.trans).length};});
+    const mx=Math.max(1,...dayData.map(d=>d.total));
+    const gap=P===7?10:P===30?3:1;
+    const bars=dayData.map((d,i)=>{const h=d.total/mx*100,th=d.total?d.trans/d.total*h:0,sel=s.selBar===d.k,dim=s.selBar!=null&&!sel;
+      return {enter:()=>this.state.hoverBar!==d.k&&this.setState({hoverBar:d.k}),click:()=>this.setState(p=>({selBar:p.selBar===d.k?null:d.k})),
+        col:{flex:1,height:'100%',display:'flex',flexDirection:'column',justifyContent:'flex-end',cursor:'pointer',margin:'0 '+gap/2+'px',position:'relative',opacity:dim?.35:1,transition:'opacity .2s'},
+        mark:d.k===13?{position:'absolute',top:-14,left:'50%',width:7,height:7,marginLeft:-3.5,borderRadius:'50%',background:'#D97706'}:{display:'none'},
+        trans:{height:th+'%',background:s.hoverBar===d.k||sel?'#A98BAE':'#C9B6CC',borderRadius:'3px 3px 0 0',transition:'height .4s cubic-bezier(.16,1,.3,1),background .15s'},
+        ia:{height:(h-th)+'%',background:s.hoverBar===d.k||sel?'#583D5C':'#43133F',borderRadius:th?0:'3px 3px 0 0',transition:'height .4s cubic-bezier(.16,1,.3,1),background .15s'}};});
+    const hv=dayData.findIndex(d=>d.k===s.hoverBar);
+    const tip=hv<0?{show:false}:{show:true,date:fd(s.hoverBar)+(s.hoverBar===13?' · post no Instagram':''),total:dayData[hv].total,split:(dayData[hv].total-dayData[hv].trans)+' IA · '+dayData[hv].trans+' equipe',
+      style:{position:'absolute',top:-6,left:Math.min(88,Math.max(12,(hv+.5)/dayData.length*100))+'%',transform:'translate(-50%,-100%)',background:'#1F1B21',color:'#fff',borderRadius:8,padding:'7px 10px',fontSize:11,display:'flex',flexDirection:'column',gap:1,pointerEvents:'none',whiteSpace:'nowrap',zIndex:2,boxShadow:'0 6px 16px rgba(31,27,33,.2)'}};
+    const srcLeads=s.selBar!=null?LBD[s.selBar].filter(inCat):LP;
+    const bc={};srcLeads.forEach(l=>bc[l.bairro]=(bc[l.bairro]||0)+1);
+    const tb=Object.entries(bc).sort((a,b)=>b[1]-a[1]).slice(0,5),tbm=Math.max(1,...tb.map(t=>t[1]));
+    const sd=s.selBar!=null?dayData.find(d=>d.k===s.selBar):null;
+    const day=sd?{has:true,none:false,date:fd(sd.k),total:sd.total,ia:sd.total-sd.trans,trans:sd.trans,go:()=>this.go('leads',{lDia:sd.k,lEtapa:'todos',lHumano:false,lPage:0})}:{has:false,none:true};
+    const reached=[['novo','Novos (total)',cur],['qualificado','Qualificados',qual],['documentacao','Em documentação',LP.filter(l=>['documentacao','encaminhado'].includes(l.etapa)).length],['encaminhado','Encaminhados p/ contrato',LP.filter(l=>l.etapa==='encaminhado').length],['perdido','Perdidos',LP.filter(l=>l.etapa==='perdido').length]];
+    const funnel=reached.map(([k,l,c])=>({label:l,count:c,pct:Math.round(c/Math.max(1,cur)*100)+'%',go:()=>this.go('leads',{lEtapa:k==='novo'?'todos':k,lDia:null,lHumano:false,lPage:0}),bar:{height:'100%',width:(c/Math.max(1,cur)*100)+'%',background:k==='perdido'?'#C9C3CC':k==='encaminhado'?'#16A34A':'#43133F',opacity:k==='qualificado'?.85:k==='documentacao'?.7:1,borderRadius:6,transition:'width .5s cubic-bezier(.16,1,.3,1)'}}));
+    const imv=s.imoveis,sc={};imv.forEach(i=>sc[i.status]=(sc[i.status]||0)+1);
+    const carteira=Object.keys(ST).map(k=>({label:ST[k][0],count:sc[k]||0,go:()=>this.go('imoveis',{fStatus:k,fChave:false,fCapa:false,q:'',page:0}),seg:{flex:sc[k]||0,background:ST[k][3],border:0,padding:0,cursor:'pointer',transition:'flex .4s'},dot:{width:10,height:10,borderRadius:3,background:ST[k][3],flex:'none'}}));
+    const humanos=LEADS.filter(l=>l.modo==='humano').length,docs=LEADS.filter(l=>l.etapa==='documentacao'&&l.k<14).length,emp24=imv.filter(i=>i.chave==='emprestada'&&i.chaveH>24).length,semCapa=imv.filter(i=>!i.capa).length;
+    const tag=(t,bg,fg)=>({...pill(bg,fg),fontSize:10,letterSpacing:'.06em'});
+    const alerts=[{tag:'URGENTE',dotStyle:tag('','#FEE2E2','#991B1B'),count:humanos,label:'aguardando atendente',sub:'A IA transferiu e ninguém assumiu ainda',go:()=>this.go('leads',{lHumano:true,lEtapa:'todos',lDia:null,lPage:0})},
+      {tag:'HOJE',dotStyle:tag('','#FEF3C7','#92400E'),count:docs,label:'com documentação',sub:'Cadastros recebidos pelo formulário para análise',go:()=>this.go('leads',{lEtapa:'documentacao',lHumano:false,lDia:null,lPage:0})},
+      {tag:'CHAVES',dotStyle:tag('','#DBEAFE','#1E40AF'),count:emp24,label:'emprestadas há +24 h',sub:'Conferir devolução no Trello',go:()=>this.go('imoveis',{fChave:true,fStatus:'todos',fCapa:false,q:'',page:0})},
+      {tag:'CADASTRO',dotStyle:tag('','#F2EDF3','#43133F'),count:semCapa,label:'sem foto de capa',sub:'A IA envia a galeria; sem capa o anúncio perde força',go:()=>this.go('imoveis',{fCapa:true,fStatus:'todos',fChave:false,q:'',page:0})}];
+    // imoveis list
+    const qn=norm(s.q);
+    const base=imv.filter(i=>(!qn||norm(i.codigo+' '+i.bairro+' '+i.tipo).includes(qn))&&(!s.fChave||i.chave==='emprestada')&&(!s.fCapa||!i.capa));
+    const cnt={todos:base.length};base.forEach(i=>cnt[i.status]=(cnt[i.status]||0)+1);
+    const [sk,sdir]=s.sort;
+    const filtered=base.filter(i=>s.fStatus==='todos'||i.status===s.fStatus).slice().sort((a,b)=>{const va=sk==='codigo'?a.codigo:sk==='valor'?a.valor:a.upd,vb=sk==='codigo'?b.codigo:sk==='valor'?b.valor:b.upd;return (va>vb?1:va<vb?-1:0)*sdir;});
+    const pages=Math.max(1,Math.ceil(filtered.length/PAGE)),page=Math.min(s.page,pages-1);
+    const pageItems=filtered.slice(page*PAGE,page*PAGE+PAGE);
+    const pageSelAll=pageItems.length&&pageItems.every(i=>s.sel[i.codigo]),pageSelSome=pageItems.some(i=>s.sel[i.codigo]);
+    const selN=this.selCount();
+    const rows=pageItems.map((i,ix)=>{const idx=page*PAGE+ix,on=!!s.sel[i.codigo],[sl,sb,sf]=ST[i.status],[cl,cc]=CH[i.chave],hl=s.highlight===i.codigo;
+      return {...i,valorFmt:BRL(i.valor),statusLabel:sl,semCapa:!i.capa,sub:(i.fin==='Comercial'?'Comercial':(i.quartos+' qto'+(i.quartos>1?'s':'')))+' · '+i.area+' m²',
+        chaveLabel:cl,chaveStyle:{fontSize:12,fontWeight:700,color:cc},chaveSub:i.chave==='emprestada'?'há '+i.chaveH+' h'+(i.fila?' · fila '+i.fila:''):i.fila?'fila de '+i.fila:i.chave==='agendada'?'visita marcada':'',
+        upd:i.upd===0?'hoje':i.upd===1?'ontem':'há '+i.upd+' dias',glyph:on?'✓':'',cbx:cbx(on),
+        statusStyle:{...pill(sb,sf),cursor:'pointer',height:26},
+        style:{display:'grid',gridTemplateColumns:'32px 72px minmax(150px,1.5fr) 92px minmax(110px,1fr) 156px',gap:12,alignItems:'center',padding:(compact?8:12)+'px 16px',borderBottom:'1px solid #F0ECF1',minWidth:640,background:hl?'#ECFDF3':on?'#F7F2F8':'#fff',transition:'background 1.2s'},
+        toggle:e=>{const sh=e.shiftKey&&s.lastIdx!=null;this.setState(p=>{const n={...p.sel};if(sh){const [a,b]=[Math.min(p.lastIdx,idx),Math.max(p.lastIdx,idx)];filtered.slice(a,b+1).forEach(x=>n[x.codigo]=true);}else n[i.codigo]=!n[i.codigo];return {sel:n,lastIdx:idx};});},
+        openMenu:e=>{const r=e.currentTarget.getBoundingClientRect();this.setState({menu:{codigo:i.codigo,x:r.left,y:r.bottom+6}});}};});
+    const allFilteredSel=filtered.length&&filtered.every(i=>s.sel[i.codigo]);
+    const arrow=k=>sk===k?(sdir===1?'↑':'↓'):'';
+    const sortBy=k=>()=>this.setState(p=>({sort:[k,p.sort[0]===k?-p.sort[1]:1],page:0}));
+    // menu
+    const mi=s.menu&&imv.find(i=>i.codigo===s.menu.codigo);
+    const menu=mi?{open:true,codigo:mi.codigo,style:{position:'fixed',top:Math.min(s.menu.y,window.innerHeight-210),left:Math.min(s.menu.x,window.innerWidth-230),zIndex:41,width:220,background:'#fff',border:'1px solid #E6E1E8',borderRadius:10,boxShadow:'0 12px 32px rgba(31,27,33,.16)',padding:4,display:'flex',flexDirection:'column',animation:'akIn .15s ease-out'},
+      opts:Object.keys(ST).map(k=>({label:ST[k][0],check:mi.status===k?'✓':'',dot:{width:8,height:8,borderRadius:'50%',background:ST[k][3]},go:()=>mi.status===k?this.setState({menu:null}):this.applyStatus([mi.codigo],k)}))}:{open:false};
+    const bulk={count:selN,style:{position:'fixed',left:'50%',bottom:24,zIndex:30,transform:'translate(-50%,'+(selN&&s.route==='imoveis'?'0':'140%')+')',opacity:selN&&s.route==='imoveis'?1:0,transition:'transform .3s cubic-bezier(.16,1,.3,1),opacity .2s',background:'#1F1B21',color:'#fff',borderRadius:14,padding:'10px 12px 10px 18px',display:'flex',alignItems:'center',gap:10,boxShadow:'0 16px 40px rgba(31,27,33,.28)',maxWidth:'calc(100vw - 32px)',overflowX:'auto'},
+      opts:Object.keys(ST).map(k=>({label:ST[k][0],dot:{width:8,height:8,borderRadius:'50%',background:k==='alugado'?'#C9B6CC':ST[k][3]},go:()=>this.applyStatus(Object.keys(s.sel).filter(c=>s.sel[c]),k)}))};
+    // leads
+    const lbase=LEADS.filter(l=>(s.lDia==null||l.k===s.lDia)&&(!s.lHumano||l.modo==='humano'));
+    const ecnt={todos:lbase.length};lbase.forEach(l=>ecnt[l.etapa]=(ecnt[l.etapa]||0)+1);
+    const lf=lbase.filter(l=>s.lEtapa==='todos'||l.etapa===s.lEtapa);
+    const lpages=Math.max(1,Math.ceil(lf.length/LPAGE)),lpage=Math.min(s.lPage,lpages-1);
+    const MODO={ia:['IA respondendo','#F2EDF3','#43133F'],humano:['Aguardando atendente','#FEE2E2','#991B1B'],encerrada:['Encerrada','#F3F4F6','#374151']};
+    const leadRows=lf.slice(lpage*LPAGE,lpage*LPAGE+LPAGE).map(l=>({...l,quando:quando(l.k)+' '+l.hora,etapaLabel:ET[l.etapa][0],etapaStyle:pill(ET[l.etapa][1],ET[l.etapa][2]),modoLabel:MODO[l.modo][0],modoStyle:pill(MODO[l.modo][1],MODO[l.modo][2]),
+      style:{display:'grid',gridTemplateColumns:'minmax(150px,1.3fr) minmax(140px,1fr) 70px 112px 150px',gap:12,alignItems:'center',padding:(compact?8:12)+'px 16px',borderBottom:'1px solid #F0ECF1',minWidth:640}}));
+    // drawer / form
+    const E=errs(f,imv),T=s.touched;
+    const val={ownerQ:f.ownerQ,nome:f.nome,doc:f.doc,fone:f.fone,email:f.email,cep:f.cep,rua:f.rua,numero:f.numero,compl:f.compl,bairro:f.bairro,area:f.area,aluguel:money(f.aluguel),cond:money(f.cond),iptu:money(f.iptu),codigo:f.codigo,condicoes:f.condicoes};
+    const helper={doc:'Validamos os dígitos verificadores',fone:'Usado para avisos sobre o imóvel',ownerQ:'Digite ao menos 2 letras ou números do documento',aluguel:'Valor mensal anunciado pela IA',codigo:'É o que o cliente digita no WhatsApp',bairro:norm(f.bairro)&&!BAIRROS.some(b=>norm(b)===norm(f.bairro))?'Bairro novo — será adicionado à lista':''};
+    const F={};
+    ['ownerQ','nome','doc','fone','email','tipo','cep','rua','numero','compl','bairro','area','aluguel','cond','iptu','garantias','codigo','condicoes','confirm'].forEach(k=>{const bad=T[k]&&E[k],good=T[k]&&!E[k]&&val[k];
+      F[k]={v:val[k]||'',msg:bad?E[k]:(helper[k]||''),ms:{fontSize:11,lineHeight:1.4,fontWeight:bad?600:500,color:bad?'#B91C1C':'#5E5763',minHeight:bad||helper[k]?15:0,display:bad||helper[k]?'block':'none'},
+        ok:good?{position:'absolute',right:12,top:11,color:'#15803D',fontWeight:800,fontSize:13}:{display:'none'},
+        st:{width:'100%',height:42,padding:'0 34px 0 12px',borderRadius:8,border:'1px solid '+(bad?'#DC2626':good?'#16A34A':'#D9D3DC'),background:'#fff',fontSize:14,fontWeight:500,color:'#1F1B21',outline:'none',boxShadow:bad?'0 0 0 3px rgba(220,38,38,.10)':'none',transition:'border-color .15s,box-shadow .15s',fontVariantNumeric:'tabular-nums'}};});
+    const on={},bl={};
+    ['nome','email','rua','numero','compl'].forEach(k=>on[k]=e=>this.setF(k,e.target.value));
+    on.doc=e=>this.setF('doc',mDoc(D(e.target.value)));on.fone=e=>this.setF('fone',mTel(D(e.target.value)));
+    on.cep=e=>{const v=mCEP(D(e.target.value));this.setF('cep',v);if(D(v).length===8)this.lookupCep(D(v));else this.setState({cep:'idle'});};
+    on.area=e=>this.setF('area',D(e.target.value).slice(0,5));
+    ['aluguel','cond','iptu'].forEach(k=>on[k]=e=>this.setF(k,Math.min(99999999,parseInt(D(e.target.value)||'0',10))));
+    on.condicoes=e=>this.setF('condicoes',e.target.value.slice(0,500));
+    on.codigo=e=>this.setF('codigo',e.target.value.toUpperCase().slice(0,7));
+    on.ownerQ=e=>this.setF('ownerQ',e.target.value,{ac:'owner',acIdx:0});
+    on.bairro=e=>this.setF('bairro',e.target.value,{ac:'bairro',acIdx:0});
+    ['nome','doc','fone','email','cep','rua','numero','area','aluguel','codigo'].forEach(k=>bl[k]=()=>this.touch(k));
+    bl.ownerQ=()=>setTimeout(()=>this.setState(p=>({ac:p.ac==='owner'?null:p.ac,touched:{...p.touched,ownerQ:true}})),120);
+    bl.bairro=()=>setTimeout(()=>this.setState(p=>({ac:p.ac==='bairro'?null:p.ac,touched:{...p.touched,bairro:true}})),120);
+    const oq=norm(f.ownerQ),oqd=D(f.ownerQ);
+    const ownerList=OWNERS.filter(o=>!oq||norm(o.nome).includes(oq)||(oqd.length>=2&&o.docD.includes(oqd))).slice(0,5);
+    const pickOwner=o=>this.setF('ownerId',o.id,p=>({form:{...p.form,ownerId:o.id,ownerQ:o.nome},ac:null,touched:{...p.touched,ownerQ:true}}));
+    const optStyle=a=>({display:'flex',flexDirection:'column',alignItems:'flex-start',gap:1,padding:'8px 10px',border:0,borderRadius:6,background:a?'#F2EDF3':'transparent',cursor:'pointer',textAlign:'left',color:'#1F1B21'});
+    const bq=norm(f.bairro);const bairroList=BAIRROS.filter(b=>!bq||norm(b).includes(bq)).slice(0,6);
+    const pickBairro=b=>this.setF('bairro',b,p=>({form:{...p.form,bairro:b},ac:null,touched:{...p.touched,bairro:true}}));
+    const own=OWNERS.find(o=>o.id===f.ownerId);
+    const stepHasErr=i=>STEP_FIELDS[i].some(k=>T[k]&&E[k]);
+    const LBL=['Proprietário','Imóvel','Valores','Revisão'];
+    const steps=LBL.map((l,i)=>{const cur=i===s.step,reach=i<=s.maxStep,done=reach&&!cur&&i<s.maxStep||i<s.step,err=!cur&&stepHasErr(i);
+      return {label:l,glyph:err?'!':done?'✓':String(i+1),go:()=>reach&&this.setState({step:i,stepErr:0,ac:null}),
+        btn:{display:'flex',alignItems:'center',gap:8,border:0,background:'transparent',padding:0,cursor:reach?'pointer':'default',flex:'none'},
+        circle:{width:24,height:24,borderRadius:'50%',display:'grid',placeItems:'center',fontSize:11,fontWeight:800,transition:'all .25s',background:err?'#FEE2E2':cur?'#43133F':done?'#DCFCE7':'#fff',color:err?'#B91C1C':cur?'#fff':done?'#15803D':'#857D8A',border:cur||done||err?'0':'1.5px solid #D9D3DC',boxShadow:cur?'0 0 0 4px rgba(67,19,63,.14)':'none'},
+        lbl:{fontSize:12,fontWeight:cur?800:600,color:cur?'#1F1B21':'#5E5763',whiteSpace:'nowrap'},
+        line:i<3?{flex:1,height:2,minWidth:12,borderRadius:1,background:i<s.maxStep?'#43133F':'#E6E1E8',transition:'background .3s'}:{display:'none'}};});
+    const panel=i=>({width:'25%',flex:'none',padding:'20px 24px 28px',display:'flex',flexDirection:'column',gap:16,visibility:i===s.step?'visible':'hidden',height:i===s.step?'auto':0,overflow:i===s.step?'visible':'hidden',opacity:i===s.step?1:0,transition:'opacity .3s ease'});
+    const tiposList=f.fin==='Comercial'?TC:TR;
+    const tot=f.aluguel+f.cond+f.iptu;
+    const cnt2=f.condicoes.length;
+    const fmtOwner=own?own.nome+' · '+mDoc(own.docD):(f.nome||'—')+' · '+(f.doc||'—');
+    const review=[{title:'Proprietário',edit:set({step:0}),rows:[{k:'Nome',v:own?own.nome:f.nome||'—'},{k:'Documento',v:own?mDoc(own.docD):f.doc||'—'},{k:'WhatsApp',v:own?own.fone:f.fone||'—'}]},
+      {title:'Imóvel',edit:set({step:1}),rows:[{k:'Tipo',v:(f.tipo||'—')+' · '+f.fin},{k:'Endereço',v:(f.rua||'—')+', '+(f.numero||'s/n')+(f.compl?' · '+f.compl:'')+' — '+(f.bairro||'—')+', Manhuaçu/MG'+(f.cep?' · CEP '+f.cep:'')},{k:'Características',v:(f.fin==='Comercial'?'':f.quartos+' qto(s) · ')+f.banheiros+' banh. · '+f.vagas+' vaga(s) · '+(f.area||'—')+' m²'}]},
+      {title:'Valores e condições',edit:set({step:2}),rows:[{k:'Aluguel',v:money(f.aluguel)||'—'},{k:'Total mensal',v:money(tot)||'—'},{k:'Garantias',v:f.garantias.join(', ')||'—'},{k:'Pet',v:f.pet?'Aceita':'Não aceita'},{k:'Condições',v:f.condicoes||'—'},{k:'Código · status',v:f.codigo+' · '+ST[f.statusIni][0]}]}];
+    const sub=s.submitting;
+    const dr={overlay:{position:'fixed',inset:0,background:'rgba(31,27,33,.36)',zIndex:50,opacity:s.drawer?1:0,pointerEvents:s.drawer?'auto':'none',transition:'opacity .3s'},
+      panel:{position:'fixed',top:0,right:0,bottom:0,width:600,maxWidth:'100vw',background:'#fff',zIndex:51,display:'flex',flexDirection:'column',boxShadow:'-16px 0 48px rgba(31,27,33,.18)',transform:s.drawer?'translateX(0)':'translateX(104%)',transition:'transform .38s cubic-bezier(.16,1,.3,1)'},
+      saveLabel:s.save==='saving'?'Salvando rascunho…':s.save==='saved'?'✓ Rascunho salvo às '+s.savedAt:'Etapa '+(s.step+1)+' de 4 · salvamento automático',
+      saveStyle:{fontSize:12,fontWeight:600,color:s.save==='saved'?'#15803D':'#5E5763',display:'flex',alignItems:'center',gap:6,transition:'color .2s'},spin:spinS(s.save==='saving'),
+      success:s.success,notSuccess:!s.success,steps,resumed:s.resumed,
+      hasStepErr:s.stepErr>0&&STEP_FIELDS[s.step].some(k=>E[k]),stepErrText:STEP_FIELDS[s.step].filter(k=>E[k]).length+' campo(s) precisam de atenção antes de continuar',submitErr:s.submitErr,
+      track:{display:'flex',width:'400%',transform:'translateX(-'+s.step*25+'%)',transition:'transform .4s cubic-bezier(.16,1,.3,1)',alignItems:'flex-start'},
+      p0:panel(0),p1:panel(1),p2:panel(2),p3:panel(3),
+      segBuscar:seg(f.ownerMode==='buscar'),segNovo:seg(f.ownerMode==='novo'),ownerBuscar:f.ownerMode==='buscar',ownerNovo:f.ownerMode==='novo',ownerPicked:!!own,ownerNotPicked:!own,
+      owner:own?{ini:own.nome.split(' ').map(w=>w[0]).slice(0,2).join(''),nome:own.nome,doc:mDoc(own.docD),fone:own.fone,qtd:own.qtd}:{},
+      acOwner:s.ac==='owner',ownerOpts:ownerList.map((o,i)=>({nome:o.nome,sub:mDoc(o.docD)+' · '+o.fone,pick:e=>{e.preventDefault();pickOwner(o);},style:optStyle(i===s.acIdx)})),
+      newOwnerOpt:{padding:'9px 10px',border:0,borderTop:'1px solid #F0ECF1',background:'transparent',cursor:'pointer',textAlign:'left',fontSize:12,fontWeight:700,color:'#43133F',borderRadius:0},newOwnerName:f.ownerQ&&!oqd?'“'+f.ownerQ+'”':'',
+      acBairro:s.ac==='bairro'&&bairroList.length>0&&!(bairroList.length===1&&bairroList[0]===f.bairro),bairroOpts:bairroList.map((b,i)=>({nome:b,pick:e=>{e.preventDefault();pickBairro(b);},style:optStyle(i===s.acIdx)})),
+      fins:['Residencial','Comercial'].map(x=>({label:x,style:seg(f.fin===x),go:()=>this.setF('fin',x,p=>({form:{...p.form,fin:x,tipo:''}}))})),
+      tipos:tiposList.map(x=>({label:x,style:chip(f.tipo===x),go:()=>this.setF('tipo',x,p=>({touched:{...p.touched,tipo:true}}))})),
+      cepSpin:s.cep==='loading'?{position:'absolute',right:12,top:14,...spinS(true)}:{display:'none'},
+      cepMsg:s.cep==='loading'?'Buscando endereço…':s.cep==='ok'?'✓ Endereço encontrado — '+(f.bairro||'')+', Manhuaçu/MG':s.cep==='notfound'?'CEP não encontrado na base. Preencha o endereço manualmente.':(T.cep&&E.cep)?E.cep:'Digite o CEP para preencher rua e bairro automaticamente',
+      cepMsgStyle:{fontSize:11,fontWeight:600,marginTop:-8,color:s.cep==='ok'?'#15803D':s.cep==='notfound'?'#B45309':(T.cep&&E.cep)?'#B91C1C':'#5E5763'},
+      counters:(f.fin==='Comercial'?[['banheiros','Banheiros'],['vagas','Vagas']]:[['quartos','Quartos'],['banheiros','Banheiros'],['vagas','Vagas']]).map(([k,l])=>({label:l,v:f[k],dec:()=>this.setF(k,Math.max(0,f[k]-1)),inc:()=>this.setF(k,Math.min(20,f[k]+1))})),
+      total:money(tot)||'R$ 0,00',
+      garantias:GAR.map(g=>{const a=f.garantias.includes(g);return {label:g,glyph:a?'✓':'+',style:chip(a),go:()=>this.setF('garantias',a?f.garantias.filter(x=>x!==g):[...f.garantias,g],p=>({touched:{...p.touched,garantias:true}}))};}),
+      petTrack:{width:40,height:24,borderRadius:12,background:f.pet?'#43133F':'#D9D3DC',position:'relative',display:'block',flex:'none',transition:'background .2s'},
+      petKnob:{position:'absolute',top:3,left:f.pet?19:3,width:18,height:18,borderRadius:'50%',background:'#fff',boxShadow:'0 1px 3px rgba(0,0,0,.2)',transition:'left .2s cubic-bezier(.16,1,.3,1)'},
+      count:cnt2+'/500',countStyle:{fontSize:11,fontWeight:600,color:cnt2>=450?'#B45309':'#5E5763'},
+      statusIni:[['disponivel','Disponível'],['indisponivel','Indisponível']].map(([k,l])=>({label:l,style:seg(f.statusIni===k),go:()=>this.setF('statusIni',k)})),
+      review,confirmBox:{...cbx(f.confirm),marginTop:1},confirmGlyph:f.confirm?'✓':'',
+      check:{width:72,height:72,borderRadius:'50%',background:'#DCFCE7',color:'#15803D',display:'grid',placeItems:'center',fontSize:34,fontWeight:800,transform:s.successIn?'scale(1)':'scale(.4)',opacity:s.successIn?1:0,transition:'transform .5s cubic-bezier(.34,1.56,.64,1),opacity .3s',boxShadow:'0 0 0 10px rgba(22,163,74,.08)'},newCode:s.newCode,
+      backStyle:{height:40,padding:'0 14px',borderRadius:8,border:'1px solid #E6E1E8',background:'#fff',fontSize:13,fontWeight:700,color:s.step===0?'#B9B0BD':'#1F1B21',cursor:s.step===0?'default':'pointer',visibility:s.step===0?'hidden':'visible'},
+      nextStyle:{height:40,padding:'0 18px',borderRadius:8,border:0,background:'#43133F',color:'#fff',fontSize:13,fontWeight:700,cursor:sub?'wait':'pointer',display:'inline-flex',alignItems:'center',gap:8,opacity:sub?.85:1,transition:'transform .1s,box-shadow .15s,filter .15s'},
+      nextSpin:sub?{width:14,height:14,borderRadius:'50%',border:'2px solid rgba(255,255,255,.35)',borderTopColor:'#fff',animation:'akSpin .7s linear infinite',display:'inline-block'}:{display:'none'},
+      nextLabel:sub?'Cadastrando…':s.step===3?(s.submitErr?'Tentar novamente':'Cadastrar imóvel'):'Continuar'};
+    // modal
+    if(s.modal)this.lastModal=s.modal;const m=this.lastModal||{};
+    const md={overlay:{position:'fixed',inset:0,zIndex:60,background:'rgba(31,27,33,.4)',display:'grid',placeItems:'center',padding:16,opacity:s.modal?1:0,pointerEvents:s.modal?'auto':'none',transition:'opacity .2s'},
+      box:{width:m.kind==='help'?460:440,maxWidth:'100%',background:'#fff',borderRadius:14,padding:22,display:'flex',flexDirection:'column',gap:10,boxShadow:'0 24px 64px rgba(31,27,33,.25)',transform:s.modal?'scale(1)':'scale(.96)',transition:'transform .2s cubic-bezier(.16,1,.3,1)'},
+      discard:m.kind==='discard',status:m.kind==='status',help:m.kind==='help',
+      title:m.kind==='status'?'Marcar '+(m.codes.length>1?m.codes.length+' imóveis':m.codes[0])+' como '+ST[m.status][0].toLowerCase()+'?':'',
+      text:m.kind==='status'?m.nf+' imóvel(is) tem fila de visita com '+m.fila+' pessoa(s). A IA deixa de oferecer o imóvel e a fila fica pausada até o status voltar para Disponível.':'',
+      cta:m.kind==='status'?'Sim, marcar como '+ST[m.status][0].toLowerCase():'',confirm:()=>m.kind==='status'&&this.applyStatus(m.codes,m.status,true)};
+    const TK={success:['✓','#16A34A'],error:['!','#DC2626'],info:['i','#583D5C']};
+    const SHORT=[{label:'Busca global',keys:'/'},{label:'Novo imóvel',keys:'N'},{label:'Ir para Dashboard · Imóveis · Leads · Fluxo',keys:'G → D / I / L / F'},{label:'Período 7 · 30 · 90 dias (Dashboard)',keys:'1 / 2 / 3'},{label:'Página anterior / próxima (Imóveis)',keys:'← / →'},{label:'Selecionar intervalo de linhas',keys:'Shift + clique'},{label:'Avançar etapa / cadastrar',keys:'Ctrl + Enter'},{label:'Navegar sugestões do autocomplete',keys:'↑ ↓ Enter'},{label:'Fechar camada / limpar seleção',keys:'Esc'},{label:'Ir para Conversas · Usuários',keys:'G → C / U'},{label:'Esta lista',keys:'?'}];
+    const box=k=>({fontSize:12,fontWeight:600,padding:'6px 10px',borderRadius:8,whiteSpace:'nowrap',...(k==='r'?{background:'#43133F',color:'#fff'}:k==='o'?{background:'#fff',color:'#43133F',border:'1.5px dashed #583D5C'}:{background:'#DCFCE7',color:'#166534'})});
+    const FL=[['Entrada','Login → painel',[['Login (e-mail ou link mágico)','r'],['Dashboard','r']]],
+      ['Drill-down','Dashboard → listas filtradas',[['Cartão de alerta','r'],['Leads ou Imóveis já filtrados','r'],['Chip de filtro removível','g']]],
+      ['Análise','Gráfico interativo',[['Hover no dia','g'],['Clique = detalhe do dia','o'],['Ver leads do dia','r']]],
+      ['Status','Mudança unitária ou em massa',[['Popover de status / barra em massa','o'],['Confirmação se houver fila','o'],['Toast + Desfazer','g']]],
+      ['Cadastro','Novo imóvel (N)',[['Drawer','o'],['1 Proprietário','o'],['2 Imóvel','o'],['3 Valores','o'],['4 Revisão','o'],['Sucesso animado + item destacado na lista','g']]],
+      ['Exceções','Prevenção e recuperação',[['Fechar com dados','o'],['Modal: continuar · salvar rascunho · descartar','o'],['Erro de envio → banner + Tentar novamente','g']]]];
+    const flows=FL.map(([t,sb,st])=>({title:t,sub:sb,steps:st.map(([l,k],i)=>({label:l,box:box(k),arrow:i?{color:'#857D8A',fontWeight:700}:{display:'none'}}))}));
+    const imap=[{t:'Digitar CPF/CNPJ',r:'Máscara aplicada ao vivo; troca para CNPJ após 11 dígitos',f:'Borda verde + ✓ ou mensagem específica ao sair do campo',h:'Prevenção de erros'},
+      {t:'Documento já existente',r:'Bloqueia e indica o proprietário dono do documento',f:'Mensagem com ação: usar a busca',h:'Prevenção de erros'},
+      {t:'CEP com 8 dígitos',r:'Consulta e preenche rua e bairro',f:'Spinner no campo → confirmação verde ou aviso âmbar',h:'Visibilidade do status'},
+      {t:'Continuar com campos inválidos',r:'Não avança; marca todos os campos da etapa',f:'Banner com contagem + passo com “!” no stepper',h:'Reconhecer e recuperar erros'},
+      {t:'Qualquer edição no cadastro',r:'Salva rascunho após 0,8 s sem digitar',f:'“Salvando…” → “✓ Rascunho salvo às hh:mm”',h:'Visibilidade do status'},
+      {t:'Fechar drawer com dados',r:'Abre modal com 3 saídas',f:'Nada se perde sem decisão explícita',h:'Controle e liberdade'},
+      {t:'Mudar status para Alugado/Indisponível',r:'Confirma se existe fila de visita',f:'Toast com Desfazer por 5 s',h:'Controle e liberdade'},
+      {t:'Selecionar linhas',r:'Barra de ações flutuante; Shift seleciona intervalo',f:'Contagem ao vivo; Esc limpa',h:'Flexibilidade e eficiência'},
+      {t:'Trocar período/categoria',r:'Recalcula métricas e gráfico',f:'Skeleton enquanto carrega',h:'Visibilidade do status'},
+      {t:'Clique em alerta ou etapa do funil',r:'Navega com filtros aplicados',f:'Chip ativo mostra o recorte',h:'Consistência e padrões'}];
+    const sw=(name,hex,use,border)=>({name,hex,use,sw:{height:44,borderRadius:8,background:hex,border:border?'1px solid #E6E1E8':'0'}});
+    const palette=[{group:'Marca (logo AK)',items:[sw('Berinjela','#43133F','Primário, ações'),sw('Ameixa','#4D2E50','Hover, ativo'),sw('Ameixa clara','#583D5C','Rótulos, destaques'),sw('Grafite','#353535','Marca textual')]},
+      {group:'Neutros',items:[sw('Texto','#1F1B21','Títulos e corpo'),sw('Texto 2','#5E5763','Apoio · 6,6:1'),sw('Borda','#E6E1E8','Divisores',true),sw('Superfície','#F7F6F8','Fundo da app',true),sw('Lavanda','#F2EDF3','Seleção, realce',true)]},
+      {group:'Funcionais (fundo / texto)',items:[sw('Sucesso','#16A34A','#DCFCE7 / #166534'),sw('Atenção','#D97706','#FEF3C7 / #92400E'),sw('Erro','#DC2626','#FEE2E2 / #991B1B'),sw('Info','#1D4ED8','#DBEAFE / #1E40AF')]}];
+    const typeScale=[['28 / 800 / -2%','Visão geral',{fontSize:28,fontWeight:800,letterSpacing:'-.02em'}],['18 / 800','Novo imóvel',{fontSize:18,fontWeight:800}],['15 / 800','Funil de atendimento',{fontSize:15,fontWeight:800}],['14 / 500','Corpo e campos de formulário',{fontSize:14,fontWeight:500}],['12 / 600','Rótulos e chips',{fontSize:12,fontWeight:600}],['11 / 700 / +8%','EYEBROW DE SEÇÃO',{fontSize:11,fontWeight:700,letterSpacing:'.08em',color:'#583D5C'}]].map(([spec,sample,style])=>({spec,sample,style}));
+    const spaces=[4,8,12,16,20,24,32,40].map(v=>({v,box:{width:v,height:v,background:'#43133F',borderRadius:2}}));
+    const radii=[[6,'6 · chips'],[8,'8 · controles'],[12,'12 · cards'],[999,'pill · status']].map(([r,v])=>({v,box:{width:48,height:36,border:'2px solid #43133F',borderRadius:r,background:'#F2EDF3'}}));
+    const motion=[{k:'Hover / cor',v:'150 ms ease'},{k:'Entrada (toast, popover)',v:'150–250 ms ease-out'},{k:'Drawer / troca de etapa',v:'380–400 ms cubic-bezier(.16,1,.3,1)'},{k:'Confirmação de sucesso',v:'500 ms cubic-bezier(.34,1.56,.64,1)'},{k:'Pressionar',v:'scale(.97) · 100 ms'},{k:'Movimento reduzido',v:'prefers-reduced-motion respeitado'}];
+    return {...this.extraVals(s,set),
+      nav:NAV.map(([k,l,kb])=>{const a=s.route===k;return {label:l,kbd:kb,go:()=>this.go(k),style:{display:'flex',justifyContent:'space-between',alignItems:'center',padding:'10px 12px',borderRadius:8,border:0,cursor:'pointer',fontSize:13,fontWeight:a?700:500,background:a?'#43133F':'transparent',color:a?'#fff':'#1F1B21',textAlign:'left',transition:'background .15s'},kbdStyle:{fontSize:10,fontFamily:'ui-monospace,Menlo,monospace',fontWeight:600,opacity:a?.75:.55}};}),
+      openHelp:set({modal:{kind:'help'}}),crumb:TT[s.route][1],title:TT[s.route][0],
+      searchRef:this.searchRef,bodyRef:this.bodyRef,q:s.q,onSearch:e=>this.setState({q:e.target.value,page:0,route:'imoveis'}),
+      openDrawer:()=>this.openDrawer(),hasDraft:s.draft&&!s.drawer,
+      isDash:s.route==='dashboard',isImv:s.route==='imoveis',isLeads:s.route==='leads',isDocs:s.route==='docs',
+      periods:[[7,'7 dias'],[30,'30 dias'],[90,'90 dias']].map(([p,l])=>({label:l,go:()=>this.setPeriod(p),style:seg(P===p)})),
+      cats:[['todos','Todas as finalidades'],['Residencial','Residencial'],['Comercial','Comercial']].map(([c,l])=>({label:l,go:()=>this.setCat(c),style:chip(s.cat===c)})),
+      refresh:()=>{if(s.refreshing)return;this.setState({refreshing:true});setTimeout(()=>{this.setState({refreshing:false});this.toast('Dados atualizados','info');},900);},
+      refreshIcon:{display:'inline-block',animation:s.refreshing?'akSpin .8s linear infinite':'none'},refreshLabel:s.refreshing?'Atualizando…':'Atualizado agora',
+      alerts,loading:s.loading,notLoading:!s.loading,skel4:[1,2,3,4],kpis,bars,tip,barLeave:set({hoverBar:null}),axis:{a:fd(P-1),b:fd(Math.floor(P/2))},
+      day,clearDay:set({selBar:null}),periodLabel:'Últimos '+P+' dias'+(s.cat==='todos'?'':' · '+s.cat),
+      topBairros:tb.map(([l,c])=>({label:l,count:c,bar:{height:'100%',width:(c/tbm*100)+'%',background:'#583D5C',borderRadius:3,transition:'width .4s cubic-bezier(.16,1,.3,1)'}})),
+      funnel,carteira,imvTotal:imv.length,
+      stChips:[['todos','Todos'],...Object.keys(ST).map(k=>[k,ST[k][0]])].map(([k,l])=>({label:l,count:cnt[k]||0,go:()=>this.setState({fStatus:k,page:0}),style:chip(s.fStatus===k)})),
+      toggleChave:()=>this.setState(p=>({fChave:!p.fChave,page:0})),chaveChip:chip(s.fChave),toggleCapa:()=>this.setState(p=>({fCapa:!p.fCapa,page:0})),capaChip:chip(s.fCapa),
+      anyFilter:s.fStatus!=='todos'||s.fChave||s.fCapa||!!s.q,clearFilters:set({fStatus:'todos',fChave:false,fCapa:false,q:'',page:0}),
+      pageBanner:pageSelAll&&filtered.length>pageItems.length,pageBannerText:allFilteredSel?'Todos os '+filtered.length+' resultados estão selecionados.':'Os '+pageItems.length+' imóveis desta página estão selecionados.',
+      selectAllLabel:allFilteredSel?'Limpar seleção':'Selecionar todos os '+filtered.length+' resultados',
+      selectAllResults:()=>{if(allFilteredSel)return this.setState({sel:{}});const n={};filtered.forEach(i=>n[i.codigo]=true);this.setState({sel:n});},
+      toggleAllPage:()=>this.setState(p=>{const n={...p.sel};pageItems.forEach(i=>n[i.codigo]=!pageSelAll);return {sel:n};}),
+      headCbx:cbx(pageSelAll||pageSelSome),headCbxGlyph:pageSelAll?'✓':pageSelSome?'–':'',
+      sortCodigo:sortBy('codigo'),sortValor:sortBy('valor'),sortUpd:sortBy('upd'),arrow:{codigo:arrow('codigo'),valor:arrow('valor'),upd:arrow('upd')},
+      rows,noRows:filtered.length===0,imvRange:filtered.length?'Mostrando '+(page*PAGE+1)+'–'+(page*PAGE+pageItems.length)+' de '+filtered.length+' imóveis':'0 imóveis',
+      imvPages:this.pager(page,pages,p=>this.setState({page:p})),imvPrev:()=>page>0&&this.setState({page:page-1}),imvNext:()=>page<pages-1&&this.setState({page:page+1}),imvPrevStyle:this.navBtn(page===0),imvNextStyle:this.navBtn(page>=pages-1),
+      menu,closeMenu:set({menu:null}),bulk,clearSel:set({sel:{}}),
+      exportCsv:()=>{const cs=imv.filter(i=>s.sel[i.codigo]);const csv='codigo;tipo;bairro;aluguel;status\n'+cs.map(i=>[i.codigo,i.tipo,i.bairro,i.valor,ST[i.status][0]].join(';')).join('\n');try{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='imoveis-ak.csv';a.click();}catch(e){}this.toast('CSV com '+cs.length+' imóveis exportado','info');},
+      etChips:[['todos','Todas'],...Object.keys(ET).map(k=>[k,ET[k][0]])].map(([k,l])=>({label:l,count:ecnt[k]||0,go:()=>this.setState({lEtapa:k,lPage:0}),style:chip(s.lEtapa===k)})),
+      toggleHumano:()=>this.setState(p=>({lHumano:!p.lHumano,lPage:0})),humanoChip:chip(s.lHumano),hasDia:s.lDia!=null,diaLabel:s.lDia!=null?fd(s.lDia):'',clearDia:set({lDia:null,lPage:0}),
+      leadRows,noLeads:lf.length===0,leadRange:lf.length?'Mostrando '+(lpage*LPAGE+1)+'–'+Math.min(lf.length,lpage*LPAGE+LPAGE)+' de '+lf.length+' leads':'0 leads',
+      leadPages:this.pager(lpage,lpages,p=>this.setState({lPage:p})),leadPrev:()=>lpage>0&&this.setState({lPage:lpage-1}),leadNext:()=>lpage<lpages-1&&this.setState({lPage:lpage+1}),leadPrevStyle:this.navBtn(lpage===0),leadNextStyle:this.navBtn(lpage>=lpages-1),
+      dr,F,on,bl,closeDrawer:()=>this.closeDrawer(),next:()=>this.next(),back:()=>s.step>0&&this.setState({step:s.step-1,stepErr:0,ac:null}),
+      setOwnerBuscar:()=>this.setF('ownerMode','buscar'),setOwnerNovo:()=>this.setF('ownerMode','novo',p=>({form:{...p.form,ownerMode:'novo',ownerId:null}})),
+      unpickOwner:()=>this.setF('ownerId',null,p=>({form:{...p.form,ownerId:null,ownerQ:''},ac:'owner',acIdx:0})),
+      acOwnerOpen:set({ac:'owner',acIdx:0}),acOwnerKey:this.acKey('owner',ownerList,pickOwner),
+      pickNewOwner:e=>{e.preventDefault();const nm=oqd?'':f.ownerQ;this.setF('ownerMode','novo',p=>({form:{...p.form,ownerMode:'novo',ownerId:null,nome:nm,doc:oqd?mDoc(oqd):p.form.doc},ac:null}));},
+      acBairroOpen:set({ac:'bairro',acIdx:0}),acBairroKey:this.acKey('bairro',bairroList,pickBairro),
+      togglePet:()=>this.setF('pet',!f.pet),toggleConfirm:()=>this.setF('confirm',!f.confirm,p=>({touched:{...p.touched,confirm:true}})),
+      another:()=>this.setState({success:false,successIn:false,form:EMPTY(nextCode(s.imoveis)),touched:{},step:0,maxStep:0,dirty:false,save:'idle',cep:'idle',failedOnce:false,submitErr:false}),
+      viewInList:()=>this.setState({drawer:false,success:false,route:'imoveis',fStatus:'todos',fChave:false,fCapa:false,q:'',sort:['upd',1],page:0}),
+      md,closeModal:set({modal:null}),stop:e=>e.stopPropagation(),
+      discard:()=>{this.setState({modal:null,drawer:false,draft:false,dirty:false,form:EMPTY(nextCode(s.imoveis)),touched:{},step:0,maxStep:0,save:'idle'});this.toast('Rascunho descartado','info');},
+      keepDraft:()=>{this.setState({modal:null,drawer:false,draft:true,dirty:false,save:'saved',savedAt:s.savedAt||hhmm()});this.toast('Rascunho salvo. Continue quando quiser.','info');},
+      shortcuts:SHORT,gHint:s.gKey,
+      toasts:s.toasts.map(t=>({text:t.text,glyph:TK[t.kind][0],hasUndo:!!t.undo,undo:()=>{t.undo();this.setState(p=>({toasts:p.toasts.filter(x=>x.id!==t.id)}));this.toast('Alteração desfeita','info');},close:()=>this.setState(p=>({toasts:p.toasts.filter(x=>x.id!==t.id)})),
+        style:{pointerEvents:'auto',display:'flex',alignItems:'center',gap:10,minWidth:280,maxWidth:400,background:'#1F1B21',color:'#fff',borderRadius:12,padding:'10px 12px',boxShadow:'0 12px 32px rgba(31,27,33,.28)',animation:'akIn .25s cubic-bezier(.16,1,.3,1)'},
+        icon:{width:22,height:22,borderRadius:'50%',background:TK[t.kind][1],display:'grid',placeItems:'center',fontSize:12,fontWeight:800,flex:'none'}})),
+      flows,imap,palette,typeScale,spaces,radii,motion
+    };
+  }
+}
+</script>
+</body>
+</html>

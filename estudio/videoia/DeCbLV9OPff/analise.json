@@ -1,0 +1,320 @@
+{
+  "versao": 1,
+  "id": "DeCbLV9OPff",
+  "fonte": {
+    "id": "DeCbLV9OPff",
+    "tipo": "referencia",
+    "url": "https://www.instagram.com/p/DeCbLV9OPff/",
+    "titulo": "Como assim você tem mais de 18 anos e não da flores pra sua mulher?! 😡",
+    "legenda": "Como assim você tem mais de 18 anos e não da flores pra sua mulher?! 😡\n\n#trend #flores",
+    "data": "2026-10-03",
+    "views": 116628,
+    "curtidas": 4032,
+    "comentarios": 20,
+    "dono": "dnafloricultura",
+    "musica": "Whispers in the rain — Uwera Sandie"
+  },
+  "video": "estudio/videoia/DeCbLV9OPff/video.mp4",
+  "dur": 28.42,
+  "cortes": [
+    17.2333,
+    18.0667,
+    19.7,
+    20.5333,
+    21.3667
+  ],
+  "transcricao": {
+    "idioma": "en",
+    "certeza": 0.333,
+    "segmentos": []
+  },
+  "dinamica": {
+    "dur": 28.4,
+    "cortes": 5,
+    "cortesPorMin": 10.6,
+    "planoMedio": 4.7,
+    "planoMaisLongo": 17.2,
+    "primeiroCorte": 17.2,
+    "palavras": 0,
+    "palavrasPorMin": null,
+    "primeiraFala": null,
+    "fala": 0
+  },
+  "cenas": [
+    {
+      "n": 1,
+      "inicio": 0,
+      "fim": 2.87,
+      "corte": true,
+      "quadro": 1.44,
+      "arquivo": "estudio/videoia/DeCbLV9OPff/quadros/c01.jpg",
+      "titulo": "4 anos",
+      "naTela": "Três mulheres na floricultura: a da esquerda abre a mão, a do meio faz sinal positivo e a da direita se inclina para a câmera.",
+      "textoNaTela": "Nossa reação se um homem falasse que não compra flores pra sua mulher com: 4 anos",
+      "funcao": "Estabelece a premissa e a escala de idades.",
+      "tecnica": "Plano vertical fixo; texto branco com contorno preto no alto.",
+      "fala": ""
+    },
+    {
+      "n": 2,
+      "inicio": 2.87,
+      "fim": 5.74,
+      "corte": false,
+      "quadro": 4.31,
+      "arquivo": "estudio/videoia/DeCbLV9OPff/quadros/c02.jpg",
+      "titulo": "11 anos",
+      "naTela": "As três permanecem no mesmo lugar, com expressões de desaprovação.",
+      "textoNaTela": "11 anos",
+      "funcao": "Confirma a regra de que cada idade traz uma nova reação.",
+      "tecnica": "Continuação do mesmo plano; substituição do número na tela.",
+      "fala": ""
+    },
+    {
+      "n": 3,
+      "inicio": 5.74,
+      "fim": 8.62,
+      "corte": false,
+      "quadro": 7.18,
+      "arquivo": "estudio/videoia/DeCbLV9OPff/quadros/c03.jpg",
+      "titulo": "18 anos",
+      "naTela": "A mulher de branco sorri e ergue as mãos; a do meio aponta para si ou para trás; a da esquerda observa de lado.",
+      "textoNaTela": "18 anos",
+      "funcao": "Marca a passagem para a idade adulta com gestos maiores.",
+      "tecnica": "Mesmo enquadramento, com atuação em diferentes profundidades.",
+      "fala": ""
+    },
+    {
+      "n": 4,
+      "inicio": 8.62,
+      "fim": 11.49,
+      "corte": false,
+      "quadro": 10.06,
+      "arquivo": "estudio/videoia/DeCbLV9OPff/quadros/c04.jpg",
+      "titulo": "23 anos",
+      "naTela": "A mulher da esquerda se aproxima e gesticula; a de branco ergue o punho; a do meio também levanta o braço.",
+      "textoNaTela": "23 anos",
+      "funcao": "Aumenta a indignação física.",
+      "tecnica": "Câmera fixa; aproximação das personagens dentro do quadro.",
+      "fala": ""
+    },
+    {
+      "n": 5,
+      "inicio": 11.49,
+      "fim": 14.36,
+      "corte": false,
+      "quadro": 12.93,
+      "arquivo": "estudio/videoia/DeCbLV9OPff/quadros/c05.jpg",
+      "titulo": "30 anos",
+      "naTela": "As três recuam; a mulher de branco sorri e segura uma haste verde.",
+      "textoNaTela": "30 anos",
+      "funcao": "Introduz um objeto para variar os próximos gestos.",
+      "tecnica": "Mesmo plano aberto, com ação distribuída pelo quadro.",
+      "fala": ""
+    },
+    {
+      "n": 6,
+      "inicio": 14.36,
+      "fim": 17.23,
+      "corte": false,
+      "quadro": 15.8,
+      "arquivo": "estudio/videoia/DeCbLV9OPff/quadros/c06.jpg",
+      "titulo": "35 anos",
+      "naTela": "A mulher de branco ergue uma flor ou arranjo roxo preso à haste, enquanto as outras duas observam.",
+      "textoNaTela": "35 anos",
+      "funcao": "Traz o produto da floricultura para a encenação.",
+      "tecnica": "Continuação do plano fixo; objeto entra pelo lado direito.",
+      "fala": ""
+    },
+    {
+      "n": 7,
+      "inicio": 17.23,
+      "fim": 18.07,
+      "corte": true,
+      "quadro": 17.65,
+      "arquivo": "estudio/videoia/DeCbLV9OPff/quadros/c07.jpg",
+      "titulo": "46 anos",
+      "naTela": "A mulher da esquerda põe a mão no pescoço e mostra a língua; a de branco leva as mãos à cabeça; a do meio ergue um objeto marrom.",
+      "textoNaTela": "46 anos",
+      "funcao": "Entrega a reação mais teatral e inicia uma sequência de cortes curtos.",
+      "tecnica": "Corte para nova pose no mesmo cenário.",
+      "fala": ""
+    },
+    {
+      "n": 8,
+      "inicio": 18.07,
+      "fim": 19.7,
+      "corte": true,
+      "quadro": 18.88,
+      "arquivo": "estudio/videoia/DeCbLV9OPff/quadros/c08.jpg",
+      "titulo": "48 anos",
+      "naTela": "A mulher da esquerda mantém a língua de fora; a de branco gesticula junto à cabeça; a do meio fica ao fundo.",
+      "textoNaTela": "48 anos",
+      "funcao": "Prolonga a reação exagerada com pequena mudança de pose.",
+      "tecnica": "Corte curto e manutenção do enquadramento.",
+      "fala": ""
+    },
+    {
+      "n": 9,
+      "inicio": 19.7,
+      "fim": 20.53,
+      "corte": true,
+      "quadro": 20.12,
+      "arquivo": "estudio/videoia/DeCbLV9OPff/quadros/c09.jpg",
+      "titulo": "49 anos",
+      "naTela": "Retorna a pose com mão no pescoço, mãos na cabeça e objeto erguido ao fundo.",
+      "textoNaTela": "49 anos",
+      "funcao": "Repete o gag visual enquanto a contagem avança.",
+      "tecnica": "Reuso de pose por corte rápido.",
+      "fala": ""
+    },
+    {
+      "n": 10,
+      "inicio": 20.53,
+      "fim": 21.37,
+      "corte": true,
+      "quadro": 20.95,
+      "arquivo": "estudio/videoia/DeCbLV9OPff/quadros/c10.jpg",
+      "titulo": "50 anos",
+      "naTela": "A mesma reação exagerada aparece novamente, agora sob o número 50.",
+      "textoNaTela": "50 anos",
+      "funcao": "Fecha a sequência rápida de idades próximas.",
+      "tecnica": "Corte curto com troca do número.",
+      "fala": ""
+    },
+    {
+      "n": 11,
+      "inicio": 21.37,
+      "fim": 24.9,
+      "corte": true,
+      "quadro": 23.14,
+      "arquivo": "estudio/videoia/DeCbLV9OPff/quadros/c11.jpg",
+      "titulo": "60 anos",
+      "naTela": "A mulher de branco aparece sozinha em primeiro plano, apontando o dedo para a câmera.",
+      "textoNaTela": "60 anos",
+      "funcao": "Cria um pico de confronto visual.",
+      "tecnica": "Mudança para close por aproximação da personagem.",
+      "fala": ""
+    },
+    {
+      "n": 12,
+      "inicio": 24.9,
+      "fim": 28.42,
+      "corte": false,
+      "quadro": 26.66,
+      "arquivo": "estudio/videoia/DeCbLV9OPff/quadros/c12.jpg",
+      "titulo": "80 anos",
+      "naTela": "As três voltam ao quadro; a mulher da esquerda gesticula perto do rosto, a do meio ergue os braços e a de branco encara a câmera.",
+      "textoNaTela": "80 anos",
+      "funcao": "Conclui a escala com uma última reação coletiva.",
+      "tecnica": "Continuação do plano final, com as personagens reposicionadas.",
+      "fala": ""
+    }
+  ],
+  "ia": {
+    "resumo": "Três mulheres encenam reações cada vez mais indignadas à ideia de um homem não comprar flores para a parceira, enquanto a idade dela sobe de 4 a 80 anos na tela. A contagem cria expectativa pela próxima reação e termina com uma bronca em destaque.",
+    "formato": "Trend de reação em vídeo vertical, com câmera fixa, texto sobreposto, atuação sem fala reconhecida e música.",
+    "gancho": {
+      "ate": 2.9,
+      "fala": "Sem fala reconhecida.",
+      "naTela": "Três mulheres em uma floricultura; texto: “Nossa reação se um homem falasse que não compra flores pra sua mulher com:” e, abaixo, “4 anos”.",
+      "formula": "Hipótese provocativa + progressão numérica",
+      "porQueFunciona": "Apresenta uma situação fácil de entender e faz a pessoa esperar como a reação mudará quando a idade aumentar."
+    },
+    "hooks": [
+      {
+        "inicio": 17.2,
+        "fim": 18.1,
+        "trecho": "“46 anos”: uma mulher faz gesto de enforcamento, outra leva as mãos à cabeça e a terceira ergue um objeto.",
+        "porque": "É a reação visual mais exagerada e pode interromper a rolagem antes da explicação.",
+        "comoUsar": "Abrir com esse quadro e o texto: “Aos 46, nossa reação a quem não compra flores já era essa…”"
+      },
+      {
+        "inicio": 21.4,
+        "fim": 24.9,
+        "trecho": "“60 anos”: a mulher de branco avança sozinha até a câmera e aponta o dedo.",
+        "porque": "O close e o gesto direto transformam a reação coletiva em confronto com quem assiste.",
+        "comoUsar": "Abrir com o close e o texto: “Você ainda diz que não compra flores pra ela?”"
+      },
+      {
+        "inicio": 24.9,
+        "fim": 28.4,
+        "trecho": "“80 anos”: as três voltam ao quadro com expressões sérias e gestos de reprovação.",
+        "porque": "Mostra o extremo da escala e desperta curiosidade sobre como a cena chegou ali.",
+        "comoUsar": "Começar em “80 anos” e voltar ao início com: “Como nossa reação chegou nesse ponto?”"
+      }
+    ],
+    "estrutura": [
+      {
+        "parte": "Gancho e regra da brincadeira",
+        "de": 0,
+        "ate": 2.9,
+        "oQueFaz": "Apresenta a hipótese sobre não comprar flores e inicia a escala em 4 anos."
+      },
+      {
+        "parte": "Escalada gradual",
+        "de": 2.9,
+        "ate": 17.2,
+        "oQueFaz": "Troca as idades para 11, 18, 23, 30 e 35 anos; as mulheres variam expressões e gestos no mesmo enquadramento."
+      },
+      {
+        "parte": "Virada exagerada",
+        "de": 17.2,
+        "ate": 21.4,
+        "oQueFaz": "Aos 46–50 anos, os gestos ficam mais teatrais e os cortes aceleram a repetição."
+      },
+      {
+        "parte": "Close de confronto",
+        "de": 21.4,
+        "ate": 24.9,
+        "oQueFaz": "Aos 60 anos, uma mulher ocupa o primeiro plano e aponta para a câmera."
+      },
+      {
+        "parte": "Payoff final",
+        "de": 24.9,
+        "ate": 28.4,
+        "oQueFaz": "A escala chega a 80 anos com as três personagens novamente em cena."
+      }
+    ],
+    "ritmo": {
+      "leitura": "O vídeo dura 28,4 s e tem 5 cortes, ou 10,6 por minuto. O primeiro corte só ocorre em 17,2 s; até lá, a troca das idades a cada cena e os gestos sustentam o mesmo plano. Depois, cortes curtos entre 46 e 50 anos aceleram a piada. Não há fala reconhecida: 0 palavras e fala em 0% do tempo.",
+      "observacoes": [
+        "O plano médio medido é de 4,7 s; o mais longo dura 17,2 s.",
+        "A progressão numérica dá ao público um motivo simples para esperar a próxima idade.",
+        "A floricultura permanece visível, ligando a piada ao produto sem interromper a atuação."
+      ]
+    },
+    "audio": {
+      "voz": "Sem fala reconhecida; a mensagem depende do texto e das expressões.",
+      "musica": "“Whispers in the rain”, de Uwera Sandie, informada nos dados do post.",
+      "efeitos": "Nenhum efeito sonoro identificável pelos dados fornecidos."
+    },
+    "cta": "Não há chamada explícita para ação no vídeo. A legenda provoca o público: “Como assim você tem mais de 18 anos e não da flores pra sua mulher?!”",
+    "padroes": [
+      {
+        "padrao": "Premissa única com variável crescente",
+        "comoAplicar": "Escrever uma frase fixa no topo e mudar só um número ou condição a cada etapa."
+      },
+      {
+        "padrao": "Escalada de reação no mesmo cenário",
+        "comoAplicar": "Manter a câmera parada e aumentar expressões, gestos e uso de objetos conforme a variável avança."
+      },
+      {
+        "padrao": "Mudança de ritmo perto do fim",
+        "comoAplicar": "Depois de uma sequência previsível, usar cortes mais curtos e valores próximos para acelerar a expectativa."
+      },
+      {
+        "padrao": "Close como pico da piada",
+        "comoAplicar": "Reservar a aproximação à câmera para a reação mais direta ou enfática."
+      },
+      {
+        "padrao": "Produto integrado à cena",
+        "comoAplicar": "Usar o objeto associado ao tema como parte da ação, sem parar o vídeo para explicá-lo."
+      }
+    ]
+  },
+  "modelo": "gpt-6-sol",
+  "whisper": "small",
+  "segundosIA": 35,
+  "criadoEm": "2026-10-21T21:50:06.185Z",
+  "transposicoes": []
+}

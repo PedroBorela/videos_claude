@@ -1,0 +1,154 @@
+{
+  "w": 1080,
+  "h": 1920,
+  "fps": 60,
+  "dur": 15,
+  "pagina": "index.html",
+  "audio": "out/score.wav",
+  "seletor": "",
+  "controles": {
+    "outro1": {
+      "tipo": "texto",
+      "rotulo": "Fim · linha 1 (cor de destaque)",
+      "valor": "PEDRO",
+      "trecho": "13,1–15 s"
+    },
+    "outro2": {
+      "tipo": "texto",
+      "rotulo": "Fim · linha 2",
+      "valor": "BORELA",
+      "trecho": "13,1–15 s"
+    },
+    "outro3": {
+      "tipo": "texto",
+      "rotulo": "Fim · linha 3 (a bolinha pousa ao lado)",
+      "valor": "MOTION EM CÓDIGO",
+      "trecho": "13,1–15 s"
+    },
+    "outroLinha": {
+      "tipo": "texto",
+      "rotulo": "Fim · linha digitada embaixo",
+      "valor": "@pedroborela.dev",
+      "trecho": "13,4–15 s"
+    },
+    "outroTopo": {
+      "tipo": "texto",
+      "rotulo": "Fim · linha digitada em cima",
+      "valor": "PORTFÓLIO — 2026",
+      "trecho": "13,8–15 s"
+    },
+    "outroDestaque1": {
+      "tipo": "booleano",
+      "rotulo": "Fim · linha 1 na cor de destaque",
+      "valor": true,
+      "trecho": "13,1–15 s"
+    },
+    "outroLargura1": {
+      "tipo": "numero",
+      "rotulo": "Fim · largura da linha 1 (px)",
+      "valor": 620,
+      "passo": 10,
+      "trecho": "12,9–15 s"
+    },
+    "outroLargura2": {
+      "tipo": "numero",
+      "rotulo": "Fim · largura da linha 2 (px)",
+      "valor": 740,
+      "passo": 10,
+      "trecho": "12,9–15 s"
+    },
+    "outroLargura3": {
+      "tipo": "numero",
+      "rotulo": "Fim · largura da linha 3 (px) — move a bolinha",
+      "valor": 800,
+      "passo": 10,
+      "trecho": "12,9–15 s"
+    },
+    "outroDigitacao": {
+      "tipo": "numero",
+      "rotulo": "Fim · velocidade da digitação (letras/s)",
+      "valor": 72,
+      "passo": 1,
+      "trecho": "13,4–15 s"
+    },
+    "abertura1": {
+      "tipo": "texto",
+      "rotulo": "Abertura · linha 1",
+      "valor": "EU FAÇO",
+      "trecho": "0–3,8 s"
+    },
+    "abertura2": {
+      "tipo": "texto",
+      "rotulo": "Abertura · linha 2",
+      "valor": "TUDO SE",
+      "trecho": "0–3,8 s"
+    },
+    "abertura3": {
+      "tipo": "texto",
+      "rotulo": "Abertura · linha 3",
+      "valor": "MOVER",
+      "trecho": "0–3,8 s"
+    },
+    "palavrasFaixas": {
+      "tipo": "texto",
+      "rotulo": "Abertura · palavras das faixas (vírgula)",
+      "valor": "TEMPO, ESPAÇAMENTO, PESO, RITMO, CURVAS, ARCOS, COMPRESSÃO, ELASTICIDADE, SOBREPOSIÇÃO, CADÊNCIA, INÉRCIA, POSE, IMPACTO, SALTO, EXAGERO, ANTECIPAÇÃO",
+      "trecho": "0–3,8 s"
+    },
+    "palavraForma": {
+      "tipo": "texto",
+      "rotulo": "Cena forma · palavra",
+      "valor": "FORMA",
+      "trecho": "3,7–5,7 s"
+    },
+    "palavraCurvas": {
+      "tipo": "texto",
+      "rotulo": "Cena curvas · palavra",
+      "valor": "CURVAS",
+      "trecho": "5,6–7,6 s"
+    },
+    "palavrasTunel": {
+      "tipo": "texto",
+      "rotulo": "Túnel · 3 palavras (vírgula)",
+      "valor": "ESPAÇO, VELOCIDADE, ESCALA",
+      "trecho": "7,5–9,4 s"
+    },
+    "palavraTraco": {
+      "tipo": "texto",
+      "rotulo": "Cena traço · palavra",
+      "valor": "TRAÇO",
+      "trecho": "9,3–11,3 s"
+    },
+    "corFundo": {
+      "tipo": "cor",
+      "rotulo": "Cor · fundo",
+      "valor": "#141413",
+      "trecho": "filme todo"
+    },
+    "corTinta": {
+      "tipo": "cor",
+      "rotulo": "Cor · tinta (textos e linhas)",
+      "valor": "#F0EEE6",
+      "trecho": "filme todo"
+    },
+    "corDestaque": {
+      "tipo": "cor",
+      "rotulo": "Cor · destaque (bolinha, cursor)",
+      "valor": "#D97757",
+      "trecho": "filme todo"
+    },
+    "corBloco": {
+      "tipo": "cor",
+      "rotulo": "Cor · blocos da grade",
+      "valor": "#262522",
+      "trecho": "11,2–13,2 s"
+    },
+    "desfoqueSubquadros": {
+      "tipo": "numero",
+      "rotulo": "Desfoque de movimento (subquadros; 1 = desligado, mais rápido)",
+      "valor": 8,
+      "passo": 1,
+      "trecho": "filme todo"
+    }
+  }
+}

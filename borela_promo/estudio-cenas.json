@@ -1,0 +1,500 @@
+{
+  "versao": 1,
+  "video": "borela_promo/out/borela_promo.mp4",
+  "dur": 25.806,
+  "resumo": "O reel abre com uma provocação visual: “isso aqui” parece editado, mas a virada revela que foi programado. Depois apresenta Pedro Borela e seus campos de atuação em cortes ritmados; fecha reunindo tudo em “CODE”, com o perfil e a chamada para novos projetos.",
+  "cenas": [
+    {
+      "inicio": 0,
+      "fim": 0.47,
+      "titulo": "Gancho manuscrito",
+      "oQueFaz": "A palavra “isso” aparece como um rabisco sobre papel, prendendo a atenção pela simplicidade.",
+      "como": "SC.scribble desenha os traços progressivamente com brush.spline, câmera levemente instável e textura de grão.",
+      "efeitos": [
+        "escrita à mão",
+        "grão",
+        "vinheta"
+      ],
+      "som": "Risco de caneta e início da batida.",
+      "quadro": 0.01
+    },
+    {
+      "inicio": 0.47,
+      "fim": 1.17,
+      "titulo": "Ampliação",
+      "oQueFaz": "“Isso aqui” toma a tela entre linhas-guia, criando expectativa sobre o que está sendo mostrado.",
+      "como": "SC.ecu desliza tipografia enorme, desenha guias verdes e um sublinhado com p5.brush.",
+      "efeitos": [
+        "deslizamento de texto",
+        "sublinhado",
+        "câmera manual"
+      ],
+      "som": "Hit no corte e continuação da batida.",
+      "quadro": 0.94
+    },
+    {
+      "inicio": 1.17,
+      "fim": 2.11,
+      "titulo": "Falsa edição",
+      "oQueFaz": "O enquadramento recua, mostra uma caixa de seleção e digita “não foi editado.”",
+      "como": "SC.zoomout reduz a fonte com easing exponencial, usa blur durante o recuo, selBox e typed com cursor.",
+      "efeitos": [
+        "zoom out",
+        "blur",
+        "caixa de seleção",
+        "texto digitado"
+      ],
+      "som": "Cliques de digitação e risco de caneta.",
+      "quadro": 1.41
+    },
+    {
+      "inicio": 2.11,
+      "fim": 2.23,
+      "titulo": "Flash",
+      "oQueFaz": "A palavra “código.” explode em verde e faz a primeira virada da mensagem.",
+      "como": "SC.flash troca o fundo por verde, gira a palavra e sobrepõe estrela e moldura de seleção.",
+      "efeitos": [
+        "flash verde",
+        "rotação",
+        "estrela"
+      ],
+      "som": "Hit curto de transição.",
+      "quadro": 2.35
+    },
+    {
+      "inicio": 2.23,
+      "fim": 3.98,
+      "titulo": "Revelação",
+      "oQueFaz": "“Foi programado.” aparece com window.seek(t) e a ideia de que cada frame depende do tempo.",
+      "como": "SC.question combina texto digitado, ícones pixelados com rastros, estrela em gradiente e escurecimento com brilho verde antes do corte.",
+      "efeitos": [
+        "typewriter",
+        "motion blur",
+        "bloom verde",
+        "escurecimento"
+      ],
+      "som": "Batida, cliques por caractere e preparação para o próximo hit.",
+      "quadro": 3.29
+    },
+    {
+      "inicio": 3.98,
+      "fim": 6.56,
+      "titulo": "Mostrar, não explicar",
+      "oQueFaz": "No fundo preto, um orbe de pontos acompanha a frase “você não explica.”, que muda para “você só mostra”.",
+      "como": "SC.orbdark usa o motor ORB no estado searching; typed revela as frases com cursor e a câmera avança discretamente.",
+      "efeitos": [
+        "orbe de partículas",
+        "texto digitado",
+        "zoom sutil"
+      ],
+      "som": "Hit na entrada e cliques de digitação sobre a batida.",
+      "quadro": 5.16
+    },
+    {
+      "inicio": 6.56,
+      "fim": 7.5,
+      "titulo": "Virada para pixels",
+      "oQueFaz": "A frase se fixa no papel claro enquanto o orbe se fragmenta em pixels.",
+      "como": "SC.orbflip inverte a paleta e aumenta quant e chunk no desenho do orbe, criando o glitch pixelado.",
+      "efeitos": [
+        "inversão claro/escuro",
+        "pixelização",
+        "cursor piscante"
+      ],
+      "som": "Hit de corte e pulso da trilha.",
+      "quadro": 7.04
+    },
+    {
+      "inicio": 7.5,
+      "fim": 9.38,
+      "titulo": "Apresentação",
+      "oQueFaz": "Revela “pedro borela” e “dev full-stack & motion”, cercados por ícones das áreas de trabalho.",
+      "como": "SC.ring posiciona ícones pixelados em elipse; uma bola de tinta percorre o anel, deixa rastro de carvão e reage aos impactos.",
+      "efeitos": [
+        "anel de ícones",
+        "bola de tinta",
+        "rastro",
+        "impactos verdes"
+      ],
+      "som": "Hit de entrada e blips de 8 bits sincronizados aos impactos.",
+      "quadro": 8.44
+    },
+    {
+      "inicio": 9.38,
+      "fim": 10.31,
+      "titulo": "Sistemas",
+      "oQueFaz": "Abre a sequência de competências com “sistemas.” e um ícone de banco de dados.",
+      "como": "SC.w_sistemas usa wordShot: fundo escuro, riscos velozes, texto digitado, ícone que cresce e estrela verde.",
+      "efeitos": [
+        "riscos de velocidade",
+        "typewriter",
+        "escala"
+      ],
+      "som": "Hit, clique das letras e whoosh.",
+      "quadro": 9.85
+    },
+    {
+      "inicio": 10.31,
+      "fim": 11.72,
+      "titulo": "Fluxo técnico",
+      "oQueFaz": "Concretiza sistemas como um fluxo do webhook ao painel, passando por API e Postgres.",
+      "como": "SC.conga1 move a fileira de ícones pixelados horizontalmente, com entrada e saída rápidas e fantasmas de movimento.",
+      "efeitos": [
+        "whip horizontal",
+        "motion blur",
+        "linhas de velocidade"
+      ],
+      "som": "Hit e whoosh na saída.",
+      "quadro": 10.78
+    },
+    {
+      "inicio": 11.72,
+      "fim": 12.66,
+      "titulo": "Dados",
+      "oQueFaz": "Destaca “dados.” com um gráfico como prova visual da especialidade.",
+      "como": "SC.w_dados reaproveita wordShot e desenha com brush um rastro verde de marcador atrás do ícone de gráfico.",
+      "efeitos": [
+        "texto digitado",
+        "rastro de tinta",
+        "riscos"
+      ],
+      "som": "Hit e cliques de digitação.",
+      "quadro": 12.19
+    },
+    {
+      "inicio": 12.66,
+      "fim": 14.06,
+      "titulo": "Produtos digitais",
+      "oQueFaz": "Mostra a amplitude de entrega: sites, apps e 3D, com landing, aplicativos, cubo e UX.",
+      "como": "SC.conga2 aplica a mesma fileira deslizante de SC.conga1, com ícones pixelados, setas e blur por velocidade.",
+      "efeitos": [
+        "whip horizontal",
+        "ícones pixelados",
+        "linhas de velocidade"
+      ],
+      "som": "Hit e whoosh de passagem.",
+      "quadro": 13.13
+    },
+    {
+      "inicio": 14.06,
+      "fim": 15,
+      "titulo": "Interfaces",
+      "oQueFaz": "Nomeia “interfaces.” enquanto um orbe e sinais de código reforçam o trabalho visual e interativo.",
+      "como": "SC.w_interfaces combina wordShot, ORB no estado solving e símbolos que entram com easing outBack.",
+      "efeitos": [
+        "orbe",
+        "símbolos de código",
+        "typewriter"
+      ],
+      "som": "Hit e cliques na batida.",
+      "quadro": 14.53
+    },
+    {
+      "inicio": 15,
+      "fim": 16.41,
+      "titulo": "IA aplicada",
+      "oQueFaz": "Apresenta “IA. na prática.” como mais uma competência.",
+      "como": "SC.w_ia usa ORB no estado connecting e duas linhas digitadas, a segunda em verde.",
+      "efeitos": [
+        "orbe de partículas",
+        "texto digitado",
+        "contraste verde"
+      ],
+      "som": "Hit e cliques por caractere.",
+      "quadro": 15.47
+    },
+    {
+      "inicio": 16.41,
+      "fim": 17.81,
+      "titulo": "Convergência",
+      "oQueFaz": "Os ícones retornam, se espalham e viram manchas de tinta, preparando a síntese final.",
+      "como": "SC.scatter traça uma espiral de carvão com brush; SCAT dispersa os ícones por easing e splat cria respingos.",
+      "efeitos": [
+        "espiral de carvão",
+        "dispersão",
+        "respingos"
+      ],
+      "som": "Hit e acentos da batida.",
+      "quadro": 17.35
+    },
+    {
+      "inicio": 17.81,
+      "fim": 19.69,
+      "titulo": "Escala completa",
+      "oQueFaz": "A frase vai “do banco de dados à última micro-interação”, ligando infraestrutura ao detalhe de interface.",
+      "como": "SC.orbbig põe um orbe entre órbitas desenhadas; ele colapsa em um ponto verde que voa até o ponto final da frase.",
+      "efeitos": [
+        "órbitas",
+        "partículas",
+        "colapso",
+        "ponto em movimento"
+      ],
+      "som": "Hit e pulsos sincronizados às pequenas faíscas.",
+      "quadro": 18.75
+    },
+    {
+      "inicio": 19.69,
+      "fim": 21.56,
+      "titulo": "CODE",
+      "oQueFaz": "As letras C, O, D e E entram uma por batida, condensando o argumento do reel.",
+      "como": "SC.code alterna fundos e ícones a cada beat; cada letra escala com outBack e permanece para formar CODE.",
+      "efeitos": [
+        "cortes por batida",
+        "escala elástica",
+        "troca de cor"
+      ],
+      "som": "Quatro stabs, um para cada letra.",
+      "quadro": 20.16
+    },
+    {
+      "inicio": 21.56,
+      "fim": 21.8,
+      "titulo": "Pincelada de passagem",
+      "oQueFaz": "Dois traços atravessam CODE e conduzem ao fecho.",
+      "como": "SC.swish desenha duas curvas caligráficas com brush; head e tail recortam os segmentos em movimento.",
+      "efeitos": [
+        "swish de tinta",
+        "rastro de carvão"
+      ],
+      "som": "Whoosh de transição.",
+      "quadro": 21.09
+    },
+    {
+      "inicio": 21.8,
+      "fim": 23.44,
+      "titulo": "Letras soltas",
+      "oQueFaz": "CODE se desmancha em letras flutuantes cercadas por círculos verdes.",
+      "como": "SC.float usa a timeline seekable do anime.js para separar e mover letras; brush desenha os laços em torno delas.",
+      "efeitos": [
+        "tipografia flutuante",
+        "laços de tinta",
+        "partículas"
+      ],
+      "som": "Whoosh crescente e continuidade da música.",
+      "quadro": 22.8
+    },
+    {
+      "inicio": 23.44,
+      "fim": 25.81,
+      "titulo": "Assinatura e CTA",
+      "oQueFaz": "As letras se reúnem em CODE, aparece @pedroborela.dev e, por fim, “agenda aberta para novos projetos”.",
+      "como": "SC.knot fecha a coreografia da timeline, desenha pétalas e arabescos com brush, digita o perfil e segura o quadro final.",
+      "efeitos": [
+        "reunião das letras",
+        "pétalas verdes",
+        "typewriter",
+        "quadro final estável"
+      ],
+      "som": "Hit de fecho, cliques do perfil e sustentação final da trilha.",
+      "quadro": 24
+    }
+  ],
+  "quadros": [
+    {
+      "t": 0.01,
+      "arquivo": "borela_promo/out/sheet/b00.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 0.48,
+      "arquivo": "borela_promo/out/sheet/b01.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 0.94,
+      "arquivo": "borela_promo/out/sheet/b02.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 1.41,
+      "arquivo": "borela_promo/out/sheet/b03.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 2.35,
+      "arquivo": "borela_promo/out/sheet/b05.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 2.82,
+      "arquivo": "borela_promo/out/sheet/b06.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 3.29,
+      "arquivo": "borela_promo/out/sheet/b07.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 3.76,
+      "arquivo": "borela_promo/out/sheet/b08.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 4.69,
+      "arquivo": "borela_promo/out/sheet/b10.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 5.16,
+      "arquivo": "borela_promo/out/sheet/b11.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 5.63,
+      "arquivo": "borela_promo/out/sheet/b12.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 6.1,
+      "arquivo": "borela_promo/out/sheet/b13.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 7.04,
+      "arquivo": "borela_promo/out/sheet/b15.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 7.5,
+      "arquivo": "borela_promo/out/sheet/b16.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 7.97,
+      "arquivo": "borela_promo/out/sheet/b17.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 8.44,
+      "arquivo": "borela_promo/out/sheet/b18.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 9.38,
+      "arquivo": "borela_promo/out/sheet/b20.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 9.85,
+      "arquivo": "borela_promo/out/sheet/b21.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 10.32,
+      "arquivo": "borela_promo/out/sheet/b22.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 10.78,
+      "arquivo": "borela_promo/out/sheet/b23.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 11.72,
+      "arquivo": "borela_promo/out/sheet/b25.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 12.19,
+      "arquivo": "borela_promo/out/sheet/b26.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 12.66,
+      "arquivo": "borela_promo/out/sheet/b27.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 13.13,
+      "arquivo": "borela_promo/out/sheet/b28.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 14.07,
+      "arquivo": "borela_promo/out/sheet/b30.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 14.53,
+      "arquivo": "borela_promo/out/sheet/b31.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 15,
+      "arquivo": "borela_promo/out/sheet/b32.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 15.47,
+      "arquivo": "borela_promo/out/sheet/b33.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 16.41,
+      "arquivo": "borela_promo/out/sheet/b35.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 16.88,
+      "arquivo": "borela_promo/out/sheet/b36.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 17.35,
+      "arquivo": "borela_promo/out/sheet/b37.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 17.81,
+      "arquivo": "borela_promo/out/sheet/b38.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 18.75,
+      "arquivo": "borela_promo/out/sheet/b40.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 19.22,
+      "arquivo": "borela_promo/out/sheet/b41.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 19.69,
+      "arquivo": "borela_promo/out/sheet/b42.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 20.16,
+      "arquivo": "borela_promo/out/sheet/b43.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 21.09,
+      "arquivo": "borela_promo/out/sheet/b45.png",
+      "fonte": "sheet"
+    },
+    {
+      "t": 22,
+      "arquivo": "borela_promo/out/estudio/cenas/q_22.00.jpg",
+      "fonte": "video"
+    },
+    {
+      "t": 22.8,
+      "arquivo": "borela_promo/out/still_22.80.png",
+      "fonte": "still"
+    },
+    {
+      "t": 24,
+      "arquivo": "borela_promo/out/estudio/cenas/q_24.00.jpg",
+      "fonte": "video"
+    }
+  ],
+  "fontes": [
+    "borela_promo/lib/brush.js",
+    "borela_promo/film.js"
+  ],
+  "geradoEm": "2026-10-21T05:25:39.246Z",
+  "modelo": "gpt-6-sol"
+}

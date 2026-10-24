@@ -1,0 +1,413 @@
+{
+  "id": "2026-10-21-o-diferencial-que-um-site-pode-trazer-pr",
+  "titulo": "Dois negócios iguais. Qual você chamaria?",
+  "ambiente": "pedroborela",
+  "status": "producao",
+  "criadoEm": "2026-10-21T04:28:49.498Z",
+  "atualizadoEm": "2026-10-21T04:49:40.633Z",
+  "briefing": {
+    "assunto": "o diferencial que um site pode trazer pro seu negócio",
+    "duracao": 30
+  },
+  "perguntas": [
+    {
+      "campo": "duracao",
+      "pergunta": "Quantos segundos deve ter o reel?",
+      "padrao": "30 segundos",
+      "opcoes": [
+        "20 segundos",
+        "30 segundos",
+        "45 segundos"
+      ]
+    }
+  ],
+  "ganchos": [
+    {
+      "texto": "Tela: “Seu cliente lembra do seu site depois que fecha a aba?” Fala: “Olha como um detalhe em movimento pode ajudar sua marca a ficar na memória.”",
+      "formula": "IG9",
+      "porque": "A pergunta abre uma dúvida concreta e a demonstração visual pode respondê-la nos primeiros segundos.",
+      "objetivo": "shares"
+    },
+    {
+      "texto": "Tela: “3 coisas que eu mostro antes de criar um site para um negócio” Fala: “Primeiro, eu descubro o que o cliente precisa entender em poucos segundos.”",
+      "formula": "IG10",
+      "porque": "Promete um processo curto e aplicável que o público pode guardar como referência.",
+      "objetivo": "saves"
+    },
+    {
+      "texto": "Tela: “Dois negócios iguais. Qual você chamaria?” Fala: “Vou te mostrar como a apresentação no site muda essa escolha.”",
+      "formula": "IG9",
+      "porque": "A comparação visual convida o público a escolher e dá um motivo para comentar.",
+      "objetivo": "comments"
+    }
+  ],
+  "ganchoEscolhido": 2,
+  "blocos": [
+    {
+      "fala": "Vou te mostrar como a apresentação no site muda essa escolha.",
+      "naTela": "Dois cartões de negócios fictícios, lado a lado. Texto: \"Dois negócios iguais. Qual você chamaria?\"",
+      "seg": 5
+    },
+    {
+      "fala": "Imagina duas lojas com o mesmo produto e o mesmo preço.",
+      "naTela": "Os cartões revelam o mesmo produto e o mesmo preço. A câmera enquadra os dois por igual.",
+      "seg": 4
+    },
+    {
+      "fala": "Na primeira, você entra e precisa procurar o que ela vende, quanto custa e como pedir.",
+      "naTela": "Um dos cartões vira uma página confusa. O olhar percorre a tela até encontrar o botão de contato.",
+      "seg": 6
+    },
+    {
+      "fala": "Na segunda, você bate o olho e já entende tudo isso.",
+      "naTela": "O outro cartão vira uma página clara. Produto, preço e botão de contato entram em sequência e permanecem visíveis.",
+      "seg": 5
+    },
+    {
+      "fala": "O site funciona como a vitrine da loja: ele ajuda a pessoa a decidir se vale entrar em contato.",
+      "naTela": "As páginas voltam a aparecer lado a lado. Uma pessoa toca no botão de contato da página clara.",
+      "seg": 6
+    },
+    {
+      "fala": "Eu sou o Pedro Borela. Crio sites que ajudam negócios a mostrar o que oferecem e facilitar o primeiro contato.",
+      "naTela": "Seu nome e @pedroborela.dev entram na tela e permanecem até o fim.",
+      "seg": 4
+    }
+  ],
+  "slides": [],
+  "legenda": "Dois negócios com o mesmo produto e preço. Qual site faria você chamar primeiro?\n\nPensa na primeira tela como a vitrine de uma loja: a pessoa precisa entender o que você oferece e encontrar o caminho para falar com você.\n\nSe ela precisa procurar essas respostas, a escolha fica mais difícil.\n\nSou Pedro Borela, dev full-stack. Crio sites para negócios que querem apresentar melhor o que oferecem e facilitar o primeiro contato. @pedroborela.dev\n\n#sitesparanegocios #designparanegocios #criacaodesites #webdesign",
+  "cta": "Comenta SITE que eu te mando um checklist do que mostrar na primeira tela.",
+  "hashtags": [
+    {
+      "tag": "#sitesparanegocios",
+      "tamanho": "nicho"
+    },
+    {
+      "tag": "#designparanegocios",
+      "tamanho": "nicho"
+    },
+    {
+      "tag": "#criacaodesites",
+      "tamanho": "medio"
+    },
+    {
+      "tag": "#webdesign",
+      "tamanho": "amplo"
+    }
+  ],
+  "auditoria": {
+    "correcoes": [
+      {
+        "antes": "“Dois negócios iguais. Qual você chamaria?”",
+        "depois": "\"Dois negócios iguais. Qual você chamaria?\"",
+        "regra": "Trocar aspas curvas por aspas retas."
+      },
+      {
+        "antes": "“Comenta SITE” e, abaixo, “Checklist da primeira tela”",
+        "depois": "\"Comenta SITE\" e, abaixo, \"Checklist da primeira tela\"",
+        "regra": "Trocar aspas curvas por aspas retas."
+      }
+    ],
+    "nota": 9
+  },
+  "conversa": [
+    {
+      "quem": "ia",
+      "texto": "Pedro, pensei em um reel para donos de negócio, com foco no resultado que um site pode trazer. Só preciso definir a duração.",
+      "etapa": "briefing",
+      "em": "2026-10-21T04:29:01.083Z"
+    },
+    {
+      "quem": "ia",
+      "texto": "Pedro, os três caminhos focam no que o site muda para o negócio: lembrança, clareza e escolha.",
+      "etapa": "ganchos",
+      "em": "2026-10-21T04:29:28.247Z"
+    },
+    {
+      "quem": "ia",
+      "texto": "Pedro, o roteiro compara duas vitrines digitais com o mesmo produto e preço. A diferença fica na clareza da primeira tela, sem prometer resultado.",
+      "etapa": "roteiro",
+      "em": "2026-10-21T04:31:31.544Z"
+    },
+    {
+      "quem": "ia",
+      "texto": "Pedro, o roteiro já está direto e no seu tom. Só ajustei as aspas; a legenda, a estrutura e o CTA funcionam bem.",
+      "etapa": "auditoria",
+      "em": "2026-10-21T04:31:45.757Z"
+    },
+    {
+      "quem": "pedro",
+      "texto": "altere o 6 \npois não quero cta de comentar site, apresnete minha marca",
+      "etapa": "ajuste",
+      "alvo": "tudo",
+      "em": "2026-10-21T04:48:16.728Z"
+    },
+    {
+      "quem": "ia",
+      "texto": "Pedro, troquei o bloco 6 por uma apresentação da sua marca e alinhei a legenda.",
+      "etapa": "ajuste",
+      "em": "2026-10-21T04:48:27.773Z"
+    }
+  ],
+  "contexto": {
+    "analiseRef": null,
+    "analiseCom": null,
+    "comentariosDe": "raycfu",
+    "reels": [
+      "https://www.instagram.com/p/DeZRVmkvhiR/",
+      "https://www.instagram.com/p/DdhxWmIvDAA/",
+      "https://www.instagram.com/p/DeFu5m4PCkq/",
+      "https://www.instagram.com/p/DeAr43JPbqv/",
+      "https://www.instagram.com/p/Dd2dbtOPpv-/"
+    ]
+  },
+  "rev": 12,
+  "briefingOk": true,
+  "versoes": [
+    {
+      "em": "2026-10-21T04:31:31.544Z",
+      "antesDe": "roteiro",
+      "titulo": "o diferencial que um site pode trazer pro seu negócio",
+      "perguntas": [
+        {
+          "campo": "duracao",
+          "pergunta": "Quantos segundos deve ter o reel?",
+          "padrao": "30 segundos",
+          "opcoes": [
+            "20 segundos",
+            "30 segundos",
+            "45 segundos"
+          ]
+        }
+      ],
+      "briefingOk": true,
+      "ganchos": [
+        {
+          "texto": "Tela: “Seu cliente lembra do seu site depois que fecha a aba?” Fala: “Olha como um detalhe em movimento pode ajudar sua marca a ficar na memória.”",
+          "formula": "IG9",
+          "porque": "A pergunta abre uma dúvida concreta e a demonstração visual pode respondê-la nos primeiros segundos.",
+          "objetivo": "shares"
+        },
+        {
+          "texto": "Tela: “3 coisas que eu mostro antes de criar um site para um negócio” Fala: “Primeiro, eu descubro o que o cliente precisa entender em poucos segundos.”",
+          "formula": "IG10",
+          "porque": "Promete um processo curto e aplicável que o público pode guardar como referência.",
+          "objetivo": "saves"
+        },
+        {
+          "texto": "Tela: “Dois negócios iguais. Qual você chamaria?” Fala: “Vou te mostrar como a apresentação no site muda essa escolha.”",
+          "formula": "IG9",
+          "porque": "A comparação visual convida o público a escolher e dá um motivo para comentar.",
+          "objetivo": "comments"
+        }
+      ],
+      "ganchoEscolhido": 2,
+      "blocos": [],
+      "slides": [],
+      "legenda": "",
+      "cta": "",
+      "hashtags": [],
+      "auditoria": null
+    },
+    {
+      "em": "2026-10-21T04:31:45.757Z",
+      "antesDe": "auditoria",
+      "titulo": "Dois negócios iguais. Qual você chamaria?",
+      "perguntas": [
+        {
+          "campo": "duracao",
+          "pergunta": "Quantos segundos deve ter o reel?",
+          "padrao": "30 segundos",
+          "opcoes": [
+            "20 segundos",
+            "30 segundos",
+            "45 segundos"
+          ]
+        }
+      ],
+      "briefingOk": true,
+      "ganchos": [
+        {
+          "texto": "Tela: “Seu cliente lembra do seu site depois que fecha a aba?” Fala: “Olha como um detalhe em movimento pode ajudar sua marca a ficar na memória.”",
+          "formula": "IG9",
+          "porque": "A pergunta abre uma dúvida concreta e a demonstração visual pode respondê-la nos primeiros segundos.",
+          "objetivo": "shares"
+        },
+        {
+          "texto": "Tela: “3 coisas que eu mostro antes de criar um site para um negócio” Fala: “Primeiro, eu descubro o que o cliente precisa entender em poucos segundos.”",
+          "formula": "IG10",
+          "porque": "Promete um processo curto e aplicável que o público pode guardar como referência.",
+          "objetivo": "saves"
+        },
+        {
+          "texto": "Tela: “Dois negócios iguais. Qual você chamaria?” Fala: “Vou te mostrar como a apresentação no site muda essa escolha.”",
+          "formula": "IG9",
+          "porque": "A comparação visual convida o público a escolher e dá um motivo para comentar.",
+          "objetivo": "comments"
+        }
+      ],
+      "ganchoEscolhido": 2,
+      "blocos": [
+        {
+          "fala": "Vou te mostrar como a apresentação no site muda essa escolha.",
+          "naTela": "Dois cartões de negócios fictícios, lado a lado. Texto: “Dois negócios iguais. Qual você chamaria?”",
+          "seg": 5
+        },
+        {
+          "fala": "Imagina duas lojas com o mesmo produto e o mesmo preço.",
+          "naTela": "Os cartões revelam o mesmo produto e o mesmo preço. A câmera enquadra os dois por igual.",
+          "seg": 4
+        },
+        {
+          "fala": "Na primeira, você entra e precisa procurar o que ela vende, quanto custa e como pedir.",
+          "naTela": "Um dos cartões vira uma página confusa. O olhar percorre a tela até encontrar o botão de contato.",
+          "seg": 6
+        },
+        {
+          "fala": "Na segunda, você bate o olho e já entende tudo isso.",
+          "naTela": "O outro cartão vira uma página clara. Produto, preço e botão de contato entram em sequência e permanecem visíveis.",
+          "seg": 5
+        },
+        {
+          "fala": "O site funciona como a vitrine da loja: ele ajuda a pessoa a decidir se vale entrar em contato.",
+          "naTela": "As páginas voltam a aparecer lado a lado. Uma pessoa toca no botão de contato da página clara.",
+          "seg": 6
+        },
+        {
+          "fala": "Comenta SITE que eu te mando um checklist do que mostrar na primeira tela.",
+          "naTela": "Pedro aparece ao lado da página clara. Texto: “Comenta SITE” e, abaixo, “Checklist da primeira tela”.",
+          "seg": 4
+        }
+      ],
+      "slides": [],
+      "legenda": "Dois negócios com o mesmo produto e preço. Qual site faria você chamar primeiro?\n\nPensa na primeira tela como a vitrine de uma loja: a pessoa precisa entender o que você oferece e encontrar o caminho para falar com você.\n\nSe ela precisa procurar essas respostas, a escolha fica mais difícil.\n\nComenta SITE que eu te mando um checklist do que mostrar na primeira tela.\n\n#sitesparanegocios #designparanegocios #criacaodesites #webdesign",
+      "cta": "Comenta SITE que eu te mando um checklist do que mostrar na primeira tela.",
+      "hashtags": [
+        {
+          "tag": "#sitesparanegocios",
+          "tamanho": "nicho"
+        },
+        {
+          "tag": "#designparanegocios",
+          "tamanho": "nicho"
+        },
+        {
+          "tag": "#criacaodesites",
+          "tamanho": "medio"
+        },
+        {
+          "tag": "#webdesign",
+          "tamanho": "amplo"
+        }
+      ],
+      "auditoria": null
+    },
+    {
+      "em": "2026-10-21T04:48:27.772Z",
+      "antesDe": "ajuste",
+      "titulo": "Dois negócios iguais. Qual você chamaria?",
+      "perguntas": [
+        {
+          "campo": "duracao",
+          "pergunta": "Quantos segundos deve ter o reel?",
+          "padrao": "30 segundos",
+          "opcoes": [
+            "20 segundos",
+            "30 segundos",
+            "45 segundos"
+          ]
+        }
+      ],
+      "briefingOk": true,
+      "ganchos": [
+        {
+          "texto": "Tela: “Seu cliente lembra do seu site depois que fecha a aba?” Fala: “Olha como um detalhe em movimento pode ajudar sua marca a ficar na memória.”",
+          "formula": "IG9",
+          "porque": "A pergunta abre uma dúvida concreta e a demonstração visual pode respondê-la nos primeiros segundos.",
+          "objetivo": "shares"
+        },
+        {
+          "texto": "Tela: “3 coisas que eu mostro antes de criar um site para um negócio” Fala: “Primeiro, eu descubro o que o cliente precisa entender em poucos segundos.”",
+          "formula": "IG10",
+          "porque": "Promete um processo curto e aplicável que o público pode guardar como referência.",
+          "objetivo": "saves"
+        },
+        {
+          "texto": "Tela: “Dois negócios iguais. Qual você chamaria?” Fala: “Vou te mostrar como a apresentação no site muda essa escolha.”",
+          "formula": "IG9",
+          "porque": "A comparação visual convida o público a escolher e dá um motivo para comentar.",
+          "objetivo": "comments"
+        }
+      ],
+      "ganchoEscolhido": 2,
+      "blocos": [
+        {
+          "fala": "Vou te mostrar como a apresentação no site muda essa escolha.",
+          "naTela": "Dois cartões de negócios fictícios, lado a lado. Texto: \"Dois negócios iguais. Qual você chamaria?\"",
+          "seg": 5
+        },
+        {
+          "fala": "Imagina duas lojas com o mesmo produto e o mesmo preço.",
+          "naTela": "Os cartões revelam o mesmo produto e o mesmo preço. A câmera enquadra os dois por igual.",
+          "seg": 4
+        },
+        {
+          "fala": "Na primeira, você entra e precisa procurar o que ela vende, quanto custa e como pedir.",
+          "naTela": "Um dos cartões vira uma página confusa. O olhar percorre a tela até encontrar o botão de contato.",
+          "seg": 6
+        },
+        {
+          "fala": "Na segunda, você bate o olho e já entende tudo isso.",
+          "naTela": "O outro cartão vira uma página clara. Produto, preço e botão de contato entram em sequência e permanecem visíveis.",
+          "seg": 5
+        },
+        {
+          "fala": "O site funciona como a vitrine da loja: ele ajuda a pessoa a decidir se vale entrar em contato.",
+          "naTela": "As páginas voltam a aparecer lado a lado. Uma pessoa toca no botão de contato da página clara.",
+          "seg": 6
+        },
+        {
+          "fala": "Comenta SITE que eu te mando um checklist do que mostrar na primeira tela.",
+          "naTela": "Pedro aparece ao lado da página clara. Texto: \"Comenta SITE\" e, abaixo, \"Checklist da primeira tela\".",
+          "seg": 4
+        }
+      ],
+      "slides": [],
+      "legenda": "Dois negócios com o mesmo produto e preço. Qual site faria você chamar primeiro?\n\nPensa na primeira tela como a vitrine de uma loja: a pessoa precisa entender o que você oferece e encontrar o caminho para falar com você.\n\nSe ela precisa procurar essas respostas, a escolha fica mais difícil.\n\nComenta SITE que eu te mando um checklist do que mostrar na primeira tela.\n\n#sitesparanegocios #designparanegocios #criacaodesites #webdesign",
+      "cta": "Comenta SITE que eu te mando um checklist do que mostrar na primeira tela.",
+      "hashtags": [
+        {
+          "tag": "#sitesparanegocios",
+          "tamanho": "nicho"
+        },
+        {
+          "tag": "#designparanegocios",
+          "tamanho": "nicho"
+        },
+        {
+          "tag": "#criacaodesites",
+          "tamanho": "medio"
+        },
+        {
+          "tag": "#webdesign",
+          "tamanho": "amplo"
+        }
+      ],
+      "auditoria": {
+        "correcoes": [
+          {
+            "antes": "“Dois negócios iguais. Qual você chamaria?”",
+            "depois": "\"Dois negócios iguais. Qual você chamaria?\"",
+            "regra": "Trocar aspas curvas por aspas retas."
+          },
+          {
+            "antes": "“Comenta SITE” e, abaixo, “Checklist da primeira tela”",
+            "depois": "\"Comenta SITE\" e, abaixo, \"Checklist da primeira tela\"",
+            "regra": "Trocar aspas curvas por aspas retas."
+          }
+        ],
+        "nota": 9
+      }
+    }
+  ]
+}

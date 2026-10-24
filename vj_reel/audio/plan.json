@@ -1,0 +1,279 @@
+{
+ "BPM": 134,
+ "BEAT": 0.44776119402985076,
+ "FPS": 23.976023976023978,
+ "BEATS": 60,
+ "DUR": 26.865671641791046,
+ "DROP": 21,
+ "PHRASES": [
+  {
+   "from": 0,
+   "to": 5,
+   "pose": "think",
+   "lines": [
+    [
+     "ninguém",
+     0
+    ],
+    [
+     "nasce",
+     1
+    ],
+    [
+     "sabendo.",
+     2
+    ]
+   ]
+  },
+  {
+   "from": 5,
+   "to": 11,
+   "pose": "laptop",
+   "lines": [
+    [
+     "todo projeto",
+     5
+    ],
+    [
+     "começa com um",
+     6
+    ],
+    [
+     "arquivo vazio.",
+     7
+    ]
+   ]
+  },
+  {
+   "from": 11,
+   "to": 17,
+   "pose": "facepalm",
+   "lines": [
+    [
+     "você erra.",
+     11
+    ],
+    [
+     "quebra.",
+     13
+    ],
+    [
+     "refaz.",
+     15
+    ]
+   ]
+  },
+  {
+   "from": 17,
+   "to": 21,
+   "pose": "walk",
+   "lines": [
+    [
+     "até",
+     17
+    ],
+    [
+     "funcionar.",
+     19,
+     true
+    ]
+   ]
+  },
+  {
+   "from": 21,
+   "to": 27,
+   "pose": "stand",
+   "lines": [
+    [
+     "a IA não faz",
+     21
+    ],
+    [
+     "por você.",
+     23
+    ]
+   ]
+  },
+  {
+   "from": 27,
+   "to": 31,
+   "pose": "reach",
+   "lines": [
+    [
+     "ela faz",
+     27
+    ],
+    [
+     "COM você.",
+     28,
+     true
+    ]
+   ]
+  },
+  {
+   "from": 31,
+   "to": 35,
+   "pose": "present",
+   "lines": [
+    [
+     "eu mostro",
+     31
+    ],
+    [
+     "o processo",
+     32
+    ]
+   ]
+  },
+  {
+   "from": 35,
+   "to": 39,
+   "pose": "present",
+   "lines": [
+    [
+     "do zero",
+     35
+    ],
+    [
+     "ao pronto.",
+     36,
+     true
+    ]
+   ]
+  },
+  {
+   "from": 39,
+   "to": 45,
+   "pose": "jump",
+   "lines": [
+    [
+     "código.",
+     39
+    ],
+    [
+     "design.",
+     41
+    ],
+    [
+     "IA.",
+     43,
+     true
+    ]
+   ]
+  },
+  {
+   "from": 45,
+   "to": 49,
+   "pose": "jump",
+   "lines": [
+    [
+     "na",
+     45
+    ],
+    [
+     "prática.",
+     46,
+     true
+    ]
+   ]
+  },
+  {
+   "from": 49,
+   "to": 54,
+   "pose": "point",
+   "lines": [
+    [
+     "segue o",
+     49
+    ],
+    [
+     "@pedroborela.dev",
+     50,
+     true
+    ]
+   ]
+  },
+  {
+   "from": 54,
+   "to": 60,
+   "pose": "wave",
+   "lines": [
+    [
+     "@pedroborela.dev",
+     54,
+     true
+    ],
+    [
+     "e cria",
+     55
+    ],
+    [
+     "junto.",
+     56
+    ]
+   ]
+  }
+ ],
+ "LOOKS": [
+  1,
+  9,
+  3,
+  1,
+  5,
+  11,
+  6,
+  12,
+  2,
+  11,
+  8,
+  2,
+  9,
+  6,
+  7,
+  5,
+  9,
+  12,
+  6,
+  14,
+  3,
+  13,
+  10,
+  4,
+  15,
+  8,
+  3,
+  8,
+  10,
+  4,
+  13,
+  14,
+  11,
+  15,
+  3,
+  10,
+  13,
+  4,
+  1,
+  13,
+  15,
+  10,
+  4,
+  8,
+  13,
+  15,
+  1,
+  10,
+  4,
+  15,
+  10,
+  13,
+  1,
+  8,
+  15,
+  10,
+  13,
+  4,
+  15,
+  10
+ ]
+}

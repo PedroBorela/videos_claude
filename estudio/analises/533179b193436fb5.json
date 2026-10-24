@@ -1,0 +1,211 @@
+{
+  "plano": {
+    "titulo": "PHP e Railway: dois alertas, duas ações diferentes",
+    "resumo": "Gancho: no mesmo dia, surgiram alertas graves sobre PHP e Railway. O vídeo abre a pergunta sobre o que cada caso exige, explica o risco do PHP e retoma a curiosidade com o incidente da Railway antes de entregar a resposta prática: atualizar o PHP e revisar credenciais armazenadas na plataforma. CTA: salvar as duas verificações para consultar depois.",
+    "idioma": "pt-BR",
+    "duracao": 58,
+    "falas": [
+      {
+        "inicio": 0,
+        "fim": 7,
+        "texto": "No mesmo dia, vieram dois alertas para quem mantém sites no ar: falhas críticas no PHP e um incidente de segurança na Railway. O que você precisa verificar?"
+      },
+      {
+        "inicio": 7,
+        "fim": 18,
+        "texto": "Primeiro, o PHP. Segundo a ENISA, duas falhas podem permitir executar código em servidores vulneráveis sem senha. A equipe do PHP publicou correções em 21 de outubro."
+      },
+      {
+        "inicio": 18,
+        "fim": 27,
+        "texto": "Isso explica por que alguns serviços foram retirados do ar por precaução. Mas tem uma segunda pergunta: se o seu aplicativo estava hospedado na Railway, atualizar o PHP resolve tudo?"
+      },
+      {
+        "inicio": 27,
+        "fim": 40,
+        "texto": "Não. A Railway informou que um terceiro pode ter acessado variáveis de ambiente e obtido o conteúdo descriptografado de algumas delas. Essas variáveis podem guardar chaves de API, banco de dados e registry privado."
+      },
+      {
+        "inicio": 40,
+        "fim": 51,
+        "texto": "São problemas diferentes, sem relação causal confirmada. A correção do PHP trata a falha no código. Já uma chave potencialmente exposta precisa ser revogada no serviço que a emitiu."
+      },
+      {
+        "inicio": 51,
+        "fim": 58,
+        "texto": "Então confira a versão do PHP, aplique a correção indicada e revise as credenciais guardadas na Railway. Salva essas duas verificações."
+      }
+    ],
+    "cenas": [
+      {
+        "inicio": 0,
+        "fim": 7,
+        "titulo": "Gancho: dois alertas",
+        "fala": "No mesmo dia, vieram dois alertas para quem mantém sites no ar: falhas críticas no PHP e um incidente de segurança na Railway. O que você precisa verificar?",
+        "naTela": "Quadro 9:16 dividido em dois cartões tipográficos: “PHP: corrigir falhas” e “Railway: revisar credenciais”. Um cursor para entre os dois, deixando a pergunta em destaque. Pedro aparece em vídeo no centro inferior; legendas acompanham a voz.",
+        "efeitos": [
+          "swiss-grid",
+          "legendas-voz"
+        ],
+        "assets": [
+          {
+            "descricao": "Pedro falando para a câmera em enquadramento vertical",
+            "acao": "gravar"
+          },
+          {
+            "descricao": "Cartões e cursor originais em HTML/canvas, sem logos",
+            "acao": "criar"
+          }
+        ],
+        "transicao": "O cartão PHP cresce e ocupa a tela."
+      },
+      {
+        "inicio": 7,
+        "fim": 18,
+        "titulo": "O risco no PHP",
+        "fala": "Primeiro, o PHP. Segundo a ENISA, duas falhas podem permitir executar código em servidores vulneráveis sem senha. A equipe do PHP publicou correções em 21 de outubro.",
+        "naTela": "Um navegador envia uma requisição a um servidor desenhado em linhas. O servidor mostra “2 falhas críticas” e depois “correções: 21 OUT 2026”. Rodapé legível: “Fonte: ENISA / equipe do PHP”. O desenho indica risco possível, sem simular uma invasão real.",
+        "efeitos": [
+          "hairline",
+          "hud-holograma",
+          "legendas-voz"
+        ],
+        "assets": [
+          {
+            "descricao": "Diagrama original de navegador e servidor",
+            "acao": "criar"
+          }
+        ],
+        "transicao": "O servidor se transforma em uma grade de sites."
+      },
+      {
+        "inicio": 18,
+        "fim": 27,
+        "titulo": "Consequência e nova pergunta",
+        "fala": "Isso explica por que alguns serviços foram retirados do ar por precaução. Mas tem uma segunda pergunta: se o seu aplicativo estava hospedado na Railway, atualizar o PHP resolve tudo?",
+        "naTela": "Sites genéricos escurecem com o rótulo “pausa preventiva”. A grade recua e revela novamente os dois cartões do gancho. O cartão Railway permanece fechado enquanto a pergunta aparece; nenhuma tela sugere que os incidentes tenham a mesma causa.",
+        "efeitos": [
+          "swiss-grid",
+          "transicoes-v1",
+          "legendas-voz"
+        ],
+        "assets": [
+          {
+            "descricao": "Páginas fictícias e cartões de comparação desenhados em código",
+            "acao": "criar"
+          }
+        ],
+        "transicao": "O cartão Railway abre como um painel de variáveis."
+      },
+      {
+        "inicio": 27,
+        "fim": 40,
+        "titulo": "O que a Railway informou",
+        "fala": "Não. A Railway informou que um terceiro pode ter acessado variáveis de ambiente e obtido o conteúdo descriptografado de algumas delas. Essas variáveis podem guardar chaves de API, banco de dados e registry privado.",
+        "naTela": "Painel fictício de variáveis com valores sempre ocultos por blocos sólidos. Surgem as categorias “API”, “BANCO” e “REGISTRY PRIVADO”. Um selo “segundo a Railway” e a data “21 OUT 2026” permanecem visíveis. Não mostrar credenciais reais.",
+        "efeitos": [
+          "ascii-terminal",
+          "hud-holograma",
+          "legendas-voz"
+        ],
+        "assets": [
+          {
+            "descricao": "Interface fictícia de variáveis de ambiente, sem dados reais",
+            "acao": "criar"
+          }
+        ],
+        "transicao": "O painel se divide em duas colunas de ação."
+      },
+      {
+        "inicio": 40,
+        "fim": 51,
+        "titulo": "Duas respostas",
+        "fala": "São problemas diferentes, sem relação causal confirmada. A correção do PHP trata a falha no código. Já uma chave potencialmente exposta precisa ser revogada no serviço que a emitiu.",
+        "naTela": "Comparação persistente: à esquerda “PHP → aplicar correção”; à direita “CREDENCIAL → revogar no emissor”. As setas são animadas uma de cada vez. Um pequeno aviso “sem relação causal confirmada” impede que a montagem sugira ligação entre os incidentes.",
+        "efeitos": [
+          "swiss-grid",
+          "checklist",
+          "legendas-voz"
+        ],
+        "assets": [
+          {
+            "descricao": "Diagrama comparativo e checklist originais",
+            "acao": "criar"
+          }
+        ],
+        "transicao": "As duas colunas se condensam no checklist final."
+      },
+      {
+        "inicio": 51,
+        "fim": 58,
+        "titulo": "Resposta e encerramento",
+        "fala": "Então confira a versão do PHP, aplique a correção indicada e revise as credenciais guardadas na Railway. Salva essas duas verificações.",
+        "naTela": "Checklist marca “VERSÃO DO PHP”, “CORREÇÃO APLICÁVEL” e “CREDENCIAIS NA RAILWAY”. “SALVA PARA CONSULTAR” entra apenas na última frase. O vídeo termina logo após a resposta, sem tela de despedida.",
+        "efeitos": [
+          "checklist",
+          "legendas-voz"
+        ],
+        "assets": [
+          {
+            "descricao": "Checklist final e assinatura @borelacoding em código",
+            "acao": "criar"
+          }
+        ],
+        "transicao": "Corte seco no fim da última palavra."
+      }
+    ],
+    "precisa": [
+      {
+        "item": "Gravar as seis falas e o vídeo do Pedro",
+        "quem": "voce",
+        "tipo": "gravar",
+        "detalhe": "PT-BR, tom direto, enquadramento vertical; os tempos serão ajustados à gravação."
+      },
+      {
+        "item": "Revalidar os comunicados antes de publicar",
+        "quem": "claude",
+        "tipo": "verificar",
+        "detalhe": "Conferir https://www.enisa.europa.eu/news/joint-statement-on-critical-php-vulnerabilities, https://cert.europa.eu/publications/security-advisories/2026-018/ e https://blog.railway.com/p/security-disclosure-wednesday-october-21st."
+      },
+      {
+        "item": "Produzir a composição vertical",
+        "quem": "claude",
+        "tipo": "criar",
+        "detalhe": "HTML/canvas em 1080×1920, renderizado quadro a quadro, com texto dentro das áreas seguras do Instagram."
+      },
+      {
+        "item": "Alinhar legendas, trilha e efeitos à voz",
+        "quem": "claude",
+        "tipo": "criar",
+        "detalhe": "Trilha ambiente sintetizada e discreta; SFX apenas nas entradas dos cartões e nas marcações finais."
+      },
+      {
+        "item": "Incluir fontes na legenda do post",
+        "quem": "claude",
+        "tipo": "criar",
+        "detalhe": "Citar os comunicados da ENISA, do CERT-EU e da Railway com data de consulta."
+      }
+    ],
+    "riscos": [
+      "Os dois alertas ocorreram no mesmo período, mas as fontes consultadas não estabelecem relação causal entre as falhas do PHP e o incidente da Railway.",
+      "A Railway informa que um terceiro pode ter obtido o conteúdo descriptografado de algumas variáveis; o alcance por conta ainda estava sob investigação no comunicado de 21 de outubro. Não afirmar que todas as contas foram comprometidas.",
+      "Não tratar a possibilidade de execução de código no PHP como prova de invasão de um site específico.",
+      "O status operacional e as orientações de segurança podem mudar; conferir as fontes oficiais perto da publicação e evitar dizer que builds continuam pausados sem nova verificação.",
+      "Não reutilizar vídeo, áudio, interface, logo ou captura dos posts de @viewcci e de terceiros sem autorização. A estrutura narrativa serve como referência; os gráficos e painéis serão originais.",
+      "Creditar ENISA, CERT-EU e Railway na legenda e nos cartões que apresentam suas afirmações."
+    ],
+    "perguntas": [],
+    "estilo": "swiss-motion",
+    "trilha": "ambiente",
+    "sfx": [
+      "digital_click",
+      "open_ui",
+      "confirm"
+    ]
+  },
+  "nome": "texto colado",
+  "criadoEm": "2026-10-23T03:54:59.440Z",
+  "modelo": "gpt-6-sol",
+  "segundos": 102,
+  "custo": null
+}

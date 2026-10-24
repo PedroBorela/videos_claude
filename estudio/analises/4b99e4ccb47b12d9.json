@@ -1,0 +1,532 @@
+{
+  "plano": {
+    "titulo": "Subway Surfers: o jogo que muda pra cada jogador",
+    "resumo": "Gancho: dois celulares lado a lado com o mesmo jogo de corrida e o mesmo hoverboard, um custando 300 moedas e o outro 1000. A mensagem, sempre atribuída à engenharia reversa do criador original: o Subway Surfers usa um motor de regras que lê dados do seu perfil e recebe do servidor configurações em JSON que mudam preços, anúncios, power-ups e velocidade, com mais de cem variantes em teste ao mesmo tempo. CTA: \"qual jogo você quer ver desmontado no próximo?\", fechando com a assinatura @borelacoding.",
+    "idioma": "pt-BR",
+    "duracao": 66,
+    "falas": [
+      {
+        "inicio": 0,
+        "fim": 5.2,
+        "texto": "O Subway Surfers muda dependendo de quanto dinheiro você pode dar pra ele."
+      },
+      {
+        "inicio": 5.2,
+        "fim": 14,
+        "texto": "É o que mostra a engenharia reversa de [criador]. Segundo ele, o jogo ainda fatura mais de 60 milhões de dólares por ano."
+      },
+      {
+        "inicio": 14,
+        "fim": 19.6,
+        "texto": "Ele achou um motor de regras que lê até 158 dados do seu perfil:"
+      },
+      {
+        "inicio": 19.6,
+        "fim": 27.2,
+        "texto": "se já pagou, quanto gastou, há quantas horas viu um anúncio e até se tem outros jogos da empresa."
+      },
+      {
+        "inicio": 27.2,
+        "fim": 34,
+        "texto": "Essas regras decidem preço da loja, anúncios, quais power-ups aparecem e até a velocidade máxima da corrida."
+      },
+      {
+        "inicio": 34,
+        "fim": 41.2,
+        "texto": "E elas chegam do servidor em arquivos JSON. Então dá pra mudar tudo pra qualquer jogador, a qualquer momento."
+      },
+      {
+        "inicio": 41.2,
+        "fim": 50,
+        "texto": "Segundo ele, havia 112 versões em teste, e cada anúncio assistido é registrado com quanto rendeu e em qual versão você estava."
+      },
+      {
+        "inicio": 50,
+        "fim": 58,
+        "texto": "Numa versão, o hoverboard custa 300 moedas ou um anúncio. Na outra, custa 1000 moedas, sem opção de anúncio."
+      },
+      {
+        "inicio": 58,
+        "fim": 62,
+        "texto": "Ou seja: o jogo não é o mesmo pra todo mundo."
+      },
+      {
+        "inicio": 62,
+        "fim": 66,
+        "texto": "Qual jogo você quer ver desmontado no próximo? Comenta aí."
+      }
+    ],
+    "cenas": [
+      {
+        "inicio": 0,
+        "fim": 5.2,
+        "titulo": "Gancho: mesmo jogo, preço diferente",
+        "fala": "O Subway Surfers muda dependendo de quanto dinheiro você pode dar pra ele.",
+        "naTela": "Quadro já cheio no frame 0: dois celulares lado a lado, cada um rodando o mesmo runner fictício em low-poly (três trilhos, trem genérico, personagem genérico, nada do jogo real). Em ~1,2s os dois abrem a mesma loja e a etiqueta do hoverboard se divide: esquerda 300 moedas, direita 1000. Em 'dinheiro' a etiqueta da direita dá um punch-in. Texto bold em General Sans na cor de destaque: 'MESMO JOGO. PREÇO DIFERENTE.' Legenda palavra a palavra embaixo.",
+        "efeitos": [
+          "legendas-voz",
+          "transicoes-v1"
+        ],
+        "assets": [
+          {
+            "descricao": "Runner fictício em three.js (pista, trens, moedas, personagem genérico), função pura de t",
+            "acao": "criar"
+          },
+          {
+            "descricao": "Mockup de celular e tela de loja fictícia com hoverboard genérico desenhado em código",
+            "acao": "criar"
+          },
+          {
+            "descricao": "Fonte display General Sans Bold",
+            "acao": "usar",
+            "caminho": "apresentacao_marca/fonts/GeneralSans-Bold.woff"
+          },
+          {
+            "descricao": "Hit no split de preço",
+            "acao": "usar",
+            "caminho": "sfx_lib/sounds/cinestrike.wav"
+          },
+          {
+            "descricao": "Narração do Pedro, trecho 1",
+            "acao": "gravar"
+          }
+        ],
+        "transicao": "Corte seco no beat: a etiqueta 1000 vira o número '60' da cena seguinte (match cut)."
+      },
+      {
+        "inicio": 5.2,
+        "fim": 14,
+        "titulo": "Crédito à fonte e a cifra",
+        "fala": "É o que mostra a engenharia reversa de [criador]. Segundo ele, o jogo ainda fatura mais de 60 milhões de dólares por ano.",
+        "naTela": "Grid suíço em fundo #0B0D12. Primeiro um card de crédito com 'engenharia reversa por @[criador]' em JetBrains Mono, que fica fixo no rodapé até 41s. Depois o número 'US$ 60 mi / ano' se monta em tipografia gigante, com contador rolando de 0 a 60 e asterisco '*segundo [criador]'. Em 'por ano' entra uma linha do tempo fina de 2012 até hoje, que se desenha da esquerda pra direita.",
+        "efeitos": [
+          "swiss-grid",
+          "hairline",
+          "legendas-voz"
+        ],
+        "assets": [
+          {
+            "descricao": "Fonte de código/UI JetBrains Mono 500",
+            "acao": "usar",
+            "caminho": "apresentacao_marca/fonts/jetbrains-mono-latin-500-normal.woff2"
+          },
+          {
+            "descricao": "Fonte display General Sans Semibold",
+            "acao": "usar",
+            "caminho": "apresentacao_marca/fonts/GeneralSans-Semibold.woff"
+          },
+          {
+            "descricao": "Handle/nome do criador original e link do vídeo dele",
+            "acao": "obter"
+          },
+          {
+            "descricao": "Tique do contador",
+            "acao": "usar",
+            "caminho": "sfx_lib/sounds/digital_click.wav"
+          },
+          {
+            "descricao": "Assento no 60",
+            "acao": "usar",
+            "caminho": "sfx_lib/sounds/sub_drop.wav"
+          }
+        ],
+        "transicao": "Push-in (transicoes-v1) para dentro do zero do '60', que vira o cursor do editor."
+      },
+      {
+        "inicio": 14,
+        "fim": 19.6,
+        "titulo": "Enum UserStatKind (158 dados)",
+        "fala": "Ele achou um motor de regras que lê até 158 dados do seu perfil:",
+        "naTela": "Editor de código fictício escuro com o arquivo user-stats.cs (reconstituído). Primeiro aparece o bloco inteiro e legível. Depois uma máscara escura atenua o resto e uma caixa arredondada, com 20% de opacidade na cor de destaque, abraça a declaração 'UserStatKind'. A câmera faz zoom de 100% a 140% nela. Um contador '158' sobe no canto do editor, dentro do layout e não como rótulo solto. Selo discreto e fixo na aba do editor: 'reconstituição ilustrativa'.",
+        "efeitos": [
+          "legendas-voz",
+          "transicoes-v1"
+        ],
+        "assets": [
+          {
+            "descricao": "Editor de código fictício em HTML/canvas (abas, numeração de linhas, syntax highlight C#/JSON, máscara dimmer, caixa de foco, câmera virtual)",
+            "acao": "criar"
+          },
+          {
+            "descricao": "user-stats.cs sintético só com as entradas citadas (TotalGames, TotalIAPs, TotalIAPCurrencySpent, NumSessions, DaysPlayed, HoursSinceLastAdWatch)",
+            "acao": "criar"
+          },
+          {
+            "descricao": "Abertura do editor",
+            "acao": "usar",
+            "caminho": "sfx_lib/sounds/open_ui.wav"
+          },
+          {
+            "descricao": "Digitação de fundo",
+            "acao": "usar",
+            "caminho": "sfx_lib/sounds/typing_soft.wav"
+          }
+        ],
+        "transicao": "A caixa de foco desce direto para a primeira linha da cena seguinte, sem corte."
+      },
+      {
+        "inicio": 19.6,
+        "fim": 27.2,
+        "titulo": "O que ele lê: pagou, gastou, anúncio",
+        "fala": "se já pagou, quanto gastou, há quantas horas viu um anúncio e até se tem outros jogos da empresa.",
+        "naTela": "A faixa de destaque anda linha a linha no ritmo das palavras: 'pagou' → IsPayee / IsNonPayee (requirements.cs), 'gastou' → TotalIAPCurrencySpent, 'anúncio' → HoursSinceLastAdWatch. Em ~23s há um corte para o bloco RequirementType, com a linha ativa iluminada e o resto a 35%. Em 'outros jogos da empresa' NÃO se destaca código, porque não há linha correspondente no material. Entra só um chip de texto 'outros jogos instalados (relatado)' encaixado ao lado do editor.",
+        "efeitos": [
+          "legendas-voz"
+        ],
+        "assets": [
+          {
+            "descricao": "requirements.cs sintético com o enum RequirementType do documento",
+            "acao": "criar"
+          },
+          {
+            "descricao": "Clique a cada salto de linha",
+            "acao": "usar",
+            "caminho": "sfx_lib/sounds/select.wav"
+          },
+          {
+            "descricao": "Pop do chip 'outros jogos'",
+            "acao": "usar",
+            "caminho": "sfx_lib/sounds/ui_pop.wav"
+          }
+        ],
+        "transicao": "Split (transicoes-v1): o editor desliza pra cima e o JSON de regras sobe por baixo."
+      },
+      {
+        "inicio": 27.2,
+        "fim": 34,
+        "titulo": "Regras decidem loja, anúncio, power-up e velocidade",
+        "fala": "Essas regras decidem preço da loja, anúncios, quais power-ups aparecem e até a velocidade máxima da corrida.",
+        "naTela": "Metade de cima: o JSON adOffer_keys_promo. O destaque cai em 'type' e depois em 'operator'/'value: 168'. Metade de baixo: quatro slots acendem um a um, cada palavra com seu visual: ícone de loja, ícone de anúncio, power-up genérico e, em 'velocidade máxima', o runner fictício acelera com streaks de pista. Ao mesmo tempo o JSON troca para runconfiguration.json com foco em 'speedConfigId'.",
+        "efeitos": [
+          "legendas-voz",
+          "transicoes-v1"
+        ],
+        "assets": [
+          {
+            "descricao": "promotions.json / adplacements.json sintéticos com a regra adOffer_keys_promo",
+            "acao": "criar"
+          },
+          {
+            "descricao": "runconfiguration.json sintético com speedConfigId",
+            "acao": "criar"
+          },
+          {
+            "descricao": "Ícones de loja, anúncio e power-up desenhados em código (genéricos)",
+            "acao": "criar"
+          },
+          {
+            "descricao": "Runner fictício, clipe de aceleração (mesma cena da abertura)",
+            "acao": "criar"
+          },
+          {
+            "descricao": "Acento em cada slot",
+            "acao": "usar",
+            "caminho": "sfx_lib/sounds/button_2.wav"
+          },
+          {
+            "descricao": "Aceleração",
+            "acao": "usar",
+            "caminho": "sfx_lib/sounds/woosh.wav"
+          }
+        ],
+        "transicao": "Pull-out (transicoes-v1): o celular encolhe e vira um dos muitos aparelhos do diorama."
+      },
+      {
+        "inicio": 34,
+        "fim": 41.2,
+        "titulo": "Servidor manda o JSON pra cada jogador",
+        "fala": "E elas chegam do servidor em arquivos JSON. Então dá pra mudar tudo pra qualquer jogador, a qualquer momento.",
+        "naTela": "Diorama isométrico: um servidor genérico no alto e uma grade de celulares embaixo. A lista de arquivos fictícia (promotions.json, adplacements.json, spawnchances.json, runconfiguration.json) sai do servidor em cards que descem como pacotes. Em 'qualquer jogador' cada celular recebe uma combinação diferente e a tela dele troca de cor ou preço. Sem URL, endpoint ou credencial em lugar nenhum.",
+        "efeitos": [
+          "iso-engine",
+          "legendas-voz"
+        ],
+        "assets": [
+          {
+            "descricao": "Diorama isométrico servidor → celulares no motor iso-engine",
+            "acao": "criar"
+          },
+          {
+            "descricao": "Lista de arquivos de servidor fictícia",
+            "acao": "criar"
+          },
+          {
+            "descricao": "Pacotes chegando",
+            "acao": "usar",
+            "caminho": "sfx_lib/sounds/data_loading.wav"
+          },
+          {
+            "descricao": "Troca de tela nos celulares",
+            "acao": "usar",
+            "caminho": "sfx_lib/sounds/switch.wav"
+          }
+        ],
+        "transicao": "Zoom: a câmera mergulha num dos celulares e sai na grade de variantes."
+      },
+      {
+        "inicio": 41.2,
+        "fim": 44.6,
+        "titulo": "112 versões em teste",
+        "fala": "Segundo ele, havia 112 versões em teste,",
+        "naTela": "Grade de 112 células (14×8) que se preenche em ondas, cada uma com um rótulo de variante fictício (exp_001… exp_112) e um mini-preço diferente. Contador '112' em General Sans gigante na cor de destaque, com '*segundo [criador]' logo abaixo.",
+        "efeitos": [
+          "swiss-grid",
+          "legendas-voz"
+        ],
+        "assets": [
+          {
+            "descricao": "Grade de variantes e rótulos fictícios gerados com seed (mulberry32)",
+            "acao": "criar"
+          },
+          {
+            "descricao": "Riser curto até o 112",
+            "acao": "usar",
+            "caminho": "sfx_lib/sounds/riser_click.wav"
+          },
+          {
+            "descricao": "Batida no 112",
+            "acao": "usar",
+            "caminho": "sfx_lib/sounds/basscrack.wav"
+          }
+        ],
+        "transicao": "Uma célula da grade se expande e vira a janela do analytics."
+      },
+      {
+        "inicio": 44.6,
+        "fim": 50,
+        "titulo": "Evento ad_impression",
+        "fala": "e cada anúncio assistido é registrado com quanto rendeu e em qual versão você estava.",
+        "naTela": "O analytics.json ilustrativo ocupa o quadro. Um spotlight passa pelos campos no ritmo da fala: event_name, placement 'RewardDoubler', ad_network (nome genérico) e, em 'quanto rendeu', revenue 0.1051 com microzoom de 160%. Em 'qual versão' entra um campo 'experiment_variant: exp_047' destacado e marcado como 'representação'.",
+        "efeitos": [
+          "legendas-voz"
+        ],
+        "assets": [
+          {
+            "descricao": "analytics.json ilustrativo, com rede de anúncio genérica no lugar de marca real",
+            "acao": "criar"
+          },
+          {
+            "descricao": "Microzoom no revenue",
+            "acao": "usar",
+            "caminho": "sfx_lib/sounds/scitech.wav"
+          },
+          {
+            "descricao": "Registro do evento",
+            "acao": "usar",
+            "caminho": "sfx_lib/sounds/notification.wav"
+          }
+        ],
+        "transicao": "Corte no beat para a loja em split screen."
+      },
+      {
+        "inicio": 50,
+        "fim": 58,
+        "titulo": "Hoverboard: 300 vs 1000",
+        "fala": "Numa versão, o hoverboard custa 300 moedas ou um anúncio. Na outra, custa 1000 moedas, sem opção de anúncio.",
+        "naTela": "Split screen com a mesma loja fictícia do gancho, agora com o JSON por baixo de cada lado. Variante A: destaque em 'value: 300' e em 'alternativeCost: Ads', mais um botão 'assistir anúncio' que acende. Corte para a variante B: destaque em 'value: 1000', o botão de anúncio é riscado e some. No fim, a seta 300 → 1000 se desenha entre os lados com a etiqueta '3,3×'.",
+        "efeitos": [
+          "legendas-voz",
+          "transicoes-v1"
+        ],
+        "assets": [
+          {
+            "descricao": "products.json sintético com as variantes A e B do hoverboard_single",
+            "acao": "criar"
+          },
+          {
+            "descricao": "Loja fictícia e hoverboard genérico (reaproveitados do gancho)",
+            "acao": "criar"
+          },
+          {
+            "descricao": "Acento no 300",
+            "acao": "usar",
+            "caminho": "sfx_lib/sounds/confirm.wav"
+          },
+          {
+            "descricao": "Botão de anúncio sumindo",
+            "acao": "usar",
+            "caminho": "sfx_lib/sounds/negative_glitch_1.wav"
+          },
+          {
+            "descricao": "Batida no 1000",
+            "acao": "usar",
+            "caminho": "sfx_lib/sounds/impact_ring.wav"
+          }
+        ],
+        "transicao": "Pull-out (transicoes-v1): o split se afasta e vira dezenas de celulares."
+      },
+      {
+        "inicio": 58,
+        "fim": 62,
+        "titulo": "Não é o mesmo jogo pra todo mundo",
+        "fala": "Ou seja: o jogo não é o mesmo pra todo mundo.",
+        "naTela": "Parede de dezenas de celulares com o runner fictício, todos rodando a mesma cena, cada um com preço, velocidade e botão de anúncio diferentes (variação com seed). A câmera recua devagar. A frase 'não é o mesmo jogo pra todo mundo' cresce em tipografia grande sobre a parede, com a cor de destaque só em 'mesmo'.",
+        "efeitos": [
+          "legendas-voz",
+          "transicoes-v1"
+        ],
+        "assets": [
+          {
+            "descricao": "Instâncias do runner em grade, com parâmetros por seed",
+            "acao": "criar"
+          },
+          {
+            "descricao": "Ar grave sob a frase",
+            "acao": "usar",
+            "caminho": "sfx_lib/sounds/deep_whoosh.wav"
+          }
+        ],
+        "transicao": "Light sweep: uma faixa de luz atravessa a parede e revela o fechamento da marca."
+      },
+      {
+        "inicio": 62,
+        "fim": 66,
+        "titulo": "CTA e assinatura",
+        "fala": "Qual jogo você quer ver desmontado no próximo? Comenta aí.",
+        "naTela": "Bolha de vidro da marca no centro baixo, refratando um fragmento de JSON atrás. Por cima, a pergunta em duas linhas grandes, com a legenda palavra a palavra. Em 'Comenta aí' entra um balão de comentário vazio com cursor piscando (piscar calculado por t). Depois vem a assinatura @borelacoding · pedroborela.dev e a linha de crédito final 'análise original: @[criador]'.",
+        "efeitos": [
+          "light-sweep",
+          "glass-blob",
+          "legendas-voz"
+        ],
+        "assets": [
+          {
+            "descricao": "Logo sting de fechamento",
+            "acao": "usar",
+            "caminho": "sfx_lib/sounds/logo_sting.wav"
+          },
+          {
+            "descricao": "Fonte General Sans Medium para a assinatura",
+            "acao": "usar",
+            "caminho": "apresentacao_marca/fonts/GeneralSans-Medium.woff"
+          },
+          {
+            "descricao": "Varredura de luz",
+            "acao": "usar",
+            "caminho": "sfx_lib/sounds/gleam.wav"
+          }
+        ],
+        "transicao": "Fim. O último frame segura 0,5s na assinatura e no crédito."
+      }
+    ],
+    "precisa": [
+      {
+        "item": "Informar o criador original da engenharia reversa (nome, @ e link do vídeo)",
+        "quem": "voce",
+        "tipo": "obter",
+        "detalhe": "Ele aparece na fala, no card de crédito, nos asteriscos e na legenda do post. Sem isso não dá pra gravar a fala 2."
+      },
+      {
+        "item": "Dizer se este reel refaz o jogo-que-te-avalia/engenharia-reversa-01 ou é um vídeo novo",
+        "quem": "voce",
+        "tipo": "decidir",
+        "detalhe": "Já existe um engenharia-reversa-01.mp4 (68,3s) com narração própria. Se o tema for o mesmo, dá pra reaproveitar estrutura e assets."
+      },
+      {
+        "item": "Gravar a narração das 10 falas",
+        "quem": "voce",
+        "tipo": "gravar",
+        "detalhe": "Um arquivo contínuo em WAV, ambiente silencioso, ritmo natural de ~150 palavras/min (cerca de 66s). Fale '[criador]' já com o nome real."
+      },
+      {
+        "item": "Conferir os números públicos: ano de lançamento (2012) e a ordem de grandeza da receita anual",
+        "quem": "claude",
+        "tipo": "verificar",
+        "detalhe": "158 dados, 112 versões e '3×' ficam só atribuídos ao criador, sem verificação nossa. Hoje são cerca de 14 anos, então o texto usa 'de 2012' e não '13 anos'."
+      },
+      {
+        "item": "Escolher a cor de destaque única (amarelo, verde ou azul) dentro da paleta da marca",
+        "quem": "claude",
+        "tipo": "decidir",
+        "detalhe": "O CLAUDE.md pede uma cor só; o documento sugere três."
+      },
+      {
+        "item": "Construir o runner fictício em three.js e a loja/hoverboard genéricos",
+        "quem": "claude",
+        "tipo": "criar",
+        "detalhe": "Nenhum personagem, logo, sprite ou fonte do jogo real."
+      },
+      {
+        "item": "Construir o editor de código fictício com máscara, caixa de foco e câmera virtual",
+        "quem": "claude",
+        "tipo": "criar"
+      },
+      {
+        "item": "Escrever os arquivos sintéticos: user-stats.cs, requirements.cs, promotions.json, adplacements.json, runconfiguration.json, products.json, analytics.json",
+        "quem": "claude",
+        "tipo": "criar",
+        "detalhe": "Só com o que o documento mostra, marcados como reconstituição."
+      },
+      {
+        "item": "Montar o diorama isométrico servidor → celulares e a grade das 112 variantes",
+        "quem": "claude",
+        "tipo": "criar"
+      },
+      {
+        "item": "Sintetizar a trilha eletrônica e medir o beats.json",
+        "quem": "claude",
+        "tipo": "criar",
+        "detalhe": "Hits de SFX alinhados à grade de beats, mix final em -14 LUFS."
+      },
+      {
+        "item": "Alinhar a narração palavra a palavra (legendas-voz) e reajustar os tempos das cenas à gravação real",
+        "quem": "claude",
+        "tipo": "criar"
+      },
+      {
+        "item": "Gerar a folha de contato por beat, dar nota nos 6 critérios e corrigir até todos chegarem a 8+",
+        "quem": "claude",
+        "tipo": "verificar"
+      },
+      {
+        "item": "Render final 1080×1920, 30 fps, H.264 yuv420p, CRF 16, e registro da peça no meta.json do Estúdio",
+        "quem": "claude",
+        "tipo": "criar"
+      }
+    ],
+    "riscos": [
+      "Marca de terceiros: Subway Surfers e seus personagens, logo, hoverboards e gameplay são da SYBO. O plano não usa gameplay, logo, sprites nem fontes do jogo, tudo é fictício e feito em código. O nome do jogo só é citado.",
+      "Afirmações não verificadas: receita de US$ 60 mi/ano, 158 dados, 112 versões, registro de receita por anúncio e diferença de preço vêm da análise de outro criador. A transcrição do documento foi reconstruída das legendas e não é certificada. Tudo fica atribuído ('segundo ele', asteriscos na tela) e nada é apresentado como descoberta do Pedro.",
+      "O código mostrado é reconstituição, não extração literal. Precisa do selo 'reconstituição ilustrativa' e não pode destacar como código nada que não está no material (por exemplo, 'outros jogos instalados' entra só como texto). Nenhuma URL, endpoint ou credencial de servidor.",
+      "Crédito obrigatório: o roteiro e a estrutura derivam do vídeo de outro criador. Ele precisa ser creditado na tela (do card de crédito até 41s e no fim) e na legenda do post, com link.",
+      "O enquadramento 'quanto consegue tirar de você' pode soar como acusação à empresa. A versão em PT foi suavizada e fica atribuída à fonte. Não acrescentar juízo próprio na legenda do post.",
+      "Precisão numérica: 300 → 1000 é 3,3×, não '3×'. A tela mostra os números exatos e a fala não arredonda.",
+      "Rede de anúncios: o JSON ilustrativo do documento cita 'Unity'. Troquei por um nome genérico para não associar uma marca real a um dado ilustrativo.",
+      "Duração de ~66s, acima dos 60s. Se precisar caber em 60s, os cortes mais fáceis são o trecho do ano/receita (fala 2) e a fala 9."
+    ],
+    "perguntas": [
+      "Quem é o criador original da engenharia reversa (nome, @ e link)? Ele aparece na fala, nos créditos e na legenda do post.",
+      "Este reel substitui ou refaz o jogo-que-te-avalia/engenharia-reversa-01.mp4 (68,3s), que já existe, ou é um vídeo novo da série?"
+    ],
+    "estilo": "living-screencast",
+    "trilha": "eletronica",
+    "sfx": [
+      "cinestrike",
+      "digital_click",
+      "sub_drop",
+      "open_ui",
+      "typing_soft",
+      "select",
+      "ui_pop",
+      "button_2",
+      "woosh",
+      "data_loading",
+      "switch",
+      "riser_click",
+      "basscrack",
+      "scitech",
+      "notification",
+      "confirm",
+      "negative_glitch_1",
+      "impact_ring",
+      "deep_whoosh",
+      "gleam",
+      "logo_sting"
+    ]
+  },
+  "nome": "Reel_01_Subway_Surfers_Dossie.docx",
+  "criadoEm": "2026-10-19T02:26:05.379Z",
+  "modelo": "opus",
+  "segundos": 147,
+  "custo": 1.3316829000000001
+}
