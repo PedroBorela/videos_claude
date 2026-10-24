@@ -6,6 +6,7 @@ __pycache__/
 venv/
 .cache/
 .hyperframes/
+graphify-out/
 
 # Credenciais e configuracao privada
 .env

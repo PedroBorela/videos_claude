@@ -1,0 +1,3254 @@
+{
+  "raiz": "C:\\projetos_dev\\videos_claude",
+  "candidatos": [
+    {
+      "arquivo": "animacaozinha/out/check/row.jpg",
+      "bytes": 237012,
+      "sha256": "9153ff4b2d1ab140b43472d862bbe2d208a3294f60bc61e7badcb1828e6f646b",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "animacaozinha/out/check/still_0.30.jpg",
+      "bytes": 514256,
+      "sha256": "48c7d6ce072b2458f32475daf086f5afd33639b35fe53425f2abc76709423d50",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "animacaozinha/out/check/still_10.60.jpg",
+      "bytes": 800785,
+      "sha256": "153e13d5deb2b57f150aac9a57fb17f070f5a447f3c2b11d301563de63ff1f5b",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "animacaozinha/out/check/still_18.40.jpg",
+      "bytes": 564534,
+      "sha256": "4558858e09b5882b01138a5cae3022e3508bcb1d9085daf3ea541d5e37179dff",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "animacaozinha/out/check/still_19.70.jpg",
+      "bytes": 522551,
+      "sha256": "6537caeebf8b2caf23fc8f6aa9873780731ef533d964a162324b437f8f52d20d",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "animacaozinha/out/check/still_5.90.jpg",
+      "bytes": 540338,
+      "sha256": "57ed970cd809743609029bebf15b8b4f61c26ebbd6e947ce59597662d9ea6412",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "animacaozinha/out/check/still_6.30.jpg",
+      "bytes": 566034,
+      "sha256": "d851b973f3a72c554fcbe1b2569161e0d113ca55233accdac46dda5161ac42e6",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "animacaozinha/out/check/still_9.60.jpg",
+      "bytes": 788739,
+      "sha256": "3c8ff65bd6af4148a10437ffd895d8196f34df4c4e0dcd29162db4b0b2779b01",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/all_heads.jpg",
+      "bytes": 263730,
+      "sha256": "4e69d664341b40990b9049718b4fa6888eba075700ffe07fd15691e66d6d2d6b",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/andre_m.jpg",
+      "bytes": 27231,
+      "sha256": "139a04d2309ba2021ab0a15fe4666dc0d0ef4278f858462465a512694bb1a8de",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/andre_m_sheet.jpg",
+      "bytes": 85439,
+      "sha256": "24dd6b44997e5b86161c11bff0648d1c5cc90787587168f7a2b828aa679c3d1e",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/andre_sheet.jpg",
+      "bytes": 88571,
+      "sha256": "4ae4e36c325522b4ad0e75f79ac3dafa4a43fcc983ae531f73d899ca5e0bee62",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/c1.jpg",
+      "bytes": 35798,
+      "sha256": "ebe51dc8cc07e2bf0bd650c7344f2493433d444e3c50c00d16790729e96bd02a",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/cura_sheet.jpg",
+      "bytes": 105613,
+      "sha256": "7fb09267c89a3b78dfa804c9baf2ab46dfe7f5cb48633809ec7703a4430ff1ab",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/erp.jpg",
+      "bytes": 59587,
+      "sha256": "59005da641dfa38f106fac06276a1001e37f0844f2836f6fcfc1261cbbb27358",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/final4.jpg",
+      "bytes": 50379,
+      "sha256": "8d412ff4bb056d757912585b3fb2d27356f58932b5fcdfbb7509857e5f8680f6",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/fin_a.jpg",
+      "bytes": 39512,
+      "sha256": "041a27a45aba50d5893a1e6a5e9237a0b7d5ec6a019a7bb116e320a568a735bd",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/fin_b.jpg",
+      "bytes": 86643,
+      "sha256": "bbd101e9d5b617543327b3ae56b723dda6450f03ea0c75fd7dadce643b82d96e",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/fin_c.jpg",
+      "bytes": 82385,
+      "sha256": "8bae9f4d65ad4dbb71a521fa1009f8e1ef34ad8ec0b9f42e23dde89bfb816f2a",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/fin_d.jpg",
+      "bytes": 48577,
+      "sha256": "714ac52468c8ca355425b81eccab92bd9d26476496000dccf67dd852e1d280eb",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/flori_producao.jpg",
+      "bytes": 40817,
+      "sha256": "becfbbe2e2242432bec5af8c68684c957c1f449bf62033b2e91fc1d42452d58a",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/flori_rastreio.jpg",
+      "bytes": 25245,
+      "sha256": "6099b3378d8f699d943aeebdbd4a63aa8c251670c8f587b63e4785d195a370c6",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/k2.jpg",
+      "bytes": 55882,
+      "sha256": "c2ded6a6abfc5b857126be2dd865f50ae609ce41af7284ac0d6bcde996484e8c",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/shop_sheet.jpg",
+      "bytes": 74811,
+      "sha256": "8e0359b975d0bcf3bd1c1a5c049c2625705acbcf3d4b0f91b2dc75896b30b60a",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/spec.png",
+      "bytes": 845817,
+      "sha256": "9836d8ec681a223092ba9c95a1fe86a05b020449bdf742c0db6ea3fb42d9aabc",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/still_0.00.jpg",
+      "bytes": 80884,
+      "sha256": "275479225395022862c1b3cf8c08809cac7e7863acbc56a9cdd2b6605a469c46",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/still_0.20.jpg",
+      "bytes": 87163,
+      "sha256": "7772411309c0ddc159fc148d7d2ee35d1488adfd68f42fe4d3352b584d70dc6e",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/still_0.45.jpg",
+      "bytes": 149150,
+      "sha256": "7f479e16d41103fbf3be693e0751e52f8e5e6cf4d099b4fce9697af6e300f6a6",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/still_0.90.jpg",
+      "bytes": 128337,
+      "sha256": "1b30301007b1af0eecab2ffad0dc6a6bfed3a9f7796398ef4177e810ac763c44",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/still_1.00.jpg",
+      "bytes": 147906,
+      "sha256": "0d14c39993e4fdcc97d1b3794d185b9ce793732724b8de89a85c4514574aef21",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/still_1.40.jpg",
+      "bytes": 119884,
+      "sha256": "741cd2e84fe8b5e27acf32a835ccc05efa815a4a04866e1ef5149cc667ef8afe",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/still_10.00.jpg",
+      "bytes": 196559,
+      "sha256": "5f5362a000b2c6b4b46aa62a80c80fb1d7284f0cde5295f851ecde3e66eb71e4",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/still_10.00_b.jpg",
+      "bytes": 196559,
+      "sha256": "5f5362a000b2c6b4b46aa62a80c80fb1d7284f0cde5295f851ecde3e66eb71e4",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/still_2.00.jpg",
+      "bytes": 145151,
+      "sha256": "e1c7f475ca0e7e20e3e554dd73e56ec1d95dd5bbe7e6bc23730cdcc155d8058c",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/still_3.00.jpg",
+      "bytes": 153463,
+      "sha256": "958b95232a92ca3b95211739769581359dcc84917fd40c1c4c9ef96d14c564a0",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/still_32.40.jpg",
+      "bytes": 147001,
+      "sha256": "a92e990e5f82abdee84a556824e8ec3365debc55a515aa1b056f80b36c19c0c6",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/still_36.60.jpg",
+      "bytes": 301353,
+      "sha256": "f83c8e1345b34f1cfab889719f8fdb885b27fc7e726123f9cc8fbd5127bd7305",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/still_37.50.jpg",
+      "bytes": 350185,
+      "sha256": "51583201f9ef3fbcf5a1d4be842e662ad0209338d1d5d3f8daa0afa596006adc",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/still_4.60.jpg",
+      "bytes": 180939,
+      "sha256": "195c77d06c191d37a1717850c0502d67b5670823283f19d0b40a1ee21169fb67",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/still_43.00.jpg",
+      "bytes": 178184,
+      "sha256": "22d24a80cec63014cc526a741f9731414e94f38fc15c8f5b72d262c9702e5947",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/still_43.80.jpg",
+      "bytes": 145371,
+      "sha256": "2556caa51e4e4f529ec838a4ec102450e782ceb7ae94f2974fd6cd8e891293c7",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/still_45.90.jpg",
+      "bytes": 142674,
+      "sha256": "99bed7907e8bcb5954d37f582f36b69e23d0bb8cf92e5430294398c5bfe5fc78",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/t5.jpg",
+      "bytes": 35607,
+      "sha256": "6483c5c19947b852fe4d41d23cd4e9ef0b1a5b83ef35f44cf9883294cac4ba60",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/wave.png",
+      "bytes": 31895,
+      "sha256": "a6b3c6e5f1aaf0984602444f4850617dd98de4c702fa8af3d803f73d07a5bff0",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/heads/h00.jpg",
+      "bytes": 16336,
+      "sha256": "3981fba21b3574684c17eabe8e3c75a96d31b2930aa840b38999e51f3d0885ff",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/heads/h01.jpg",
+      "bytes": 16384,
+      "sha256": "4e90995eb347cad2be1e91144a287e3bf57d0b0dd580ec8ff68501197f3fc5cd",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/heads/h02.jpg",
+      "bytes": 16213,
+      "sha256": "f192c319bb907b7c1f73316c703d4a4d614f0168aeb9ca870e36af8aad73d646",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/heads/h03.jpg",
+      "bytes": 13623,
+      "sha256": "672c95c2039163366e5eb544684e6d8057662603741aab103a09d2b5144011ea",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/heads/h04.jpg",
+      "bytes": 19521,
+      "sha256": "355f11f1c645fb97c0f736f32a541fac958506a8722732834e6e1438361ef043",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/heads/h05.jpg",
+      "bytes": 14515,
+      "sha256": "1d073329718e6626ba07aee9c1c4c2f23bba6fd711569b71c033f916bbfc31c8",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/heads/h06.jpg",
+      "bytes": 11150,
+      "sha256": "b3164bf392261de27d16fda8687cfe7be1a9c65ea13bebb8664ef326243cb122",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/heads/h07.jpg",
+      "bytes": 13802,
+      "sha256": "69ab0b2468978558842ba4fcedeb9ad460d73bdc3e49ffde4eb81686868fd2f2",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/heads/h08.jpg",
+      "bytes": 13814,
+      "sha256": "3b1947582c4de05d264f77568bbb8e4779ee58841af76b523a73d2dd76911d39",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/heads/h09.jpg",
+      "bytes": 14492,
+      "sha256": "eba4e71d4692019246c370edc7b0c182b07c114f01ae7224cb817ccdf7caa23f",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/heads/h10.jpg",
+      "bytes": 14101,
+      "sha256": "17ebd4c6a749d54d87b9647243d424dd083bb8394cd25f0e640e0662a02164f1",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/heads/h11.jpg",
+      "bytes": 14308,
+      "sha256": "e362c4aa11021a8a5fb2f6e49b6150813c634e6218b47f68ef029483cacb7947",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/heads/h12.jpg",
+      "bytes": 20561,
+      "sha256": "424283b248ec0973b3119c6d01a6ec498e6e2b5cd5d450ac4127aed97d1b2d1f",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/heads/h13.jpg",
+      "bytes": 20561,
+      "sha256": "424283b248ec0973b3119c6d01a6ec498e6e2b5cd5d450ac4127aed97d1b2d1f",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/heads/h14.jpg",
+      "bytes": 20561,
+      "sha256": "424283b248ec0973b3119c6d01a6ec498e6e2b5cd5d450ac4127aed97d1b2d1f",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/heads/h15.jpg",
+      "bytes": 15577,
+      "sha256": "bae7e6b220b031627ded5a133efc5d0106f0a7f04d02fbcb3d0e16abe4fbf772",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/heads/h16.jpg",
+      "bytes": 15577,
+      "sha256": "bae7e6b220b031627ded5a133efc5d0106f0a7f04d02fbcb3d0e16abe4fbf772",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/heads/h17.jpg",
+      "bytes": 15577,
+      "sha256": "bae7e6b220b031627ded5a133efc5d0106f0a7f04d02fbcb3d0e16abe4fbf772",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/heads/h18.jpg",
+      "bytes": 21796,
+      "sha256": "a0587d3da3e2a7bb81406d43d2e39420e157a0ee629912d8be416ae94e90f51d",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/heads/h19.jpg",
+      "bytes": 21499,
+      "sha256": "14894967182b8c2b3b0d37adb9a15a64d3af700ccfd243be004e686f2422bba5",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/heads/h20.jpg",
+      "bytes": 20904,
+      "sha256": "dbc634cb227663387a17caa2cacf64c9ffa7aeb8ee7736cdf4bcd44cdc0c16b1",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/heads/h21.jpg",
+      "bytes": 12723,
+      "sha256": "a4184e1b8aae4fcb9a7156607d69816ef20bb9b7be70b52a81073c5bf771e74d",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/heads/h22.jpg",
+      "bytes": 12743,
+      "sha256": "0dc3352e18e38bdc20045666a6fd45edc1fcd191a96d12e4825036189bd72321",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/heads/h23.jpg",
+      "bytes": 12723,
+      "sha256": "c7baa43b8007f359433b4a69f905b86611342c4d574e569928eb2d582bda542c",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/heads/h24.jpg",
+      "bytes": 21152,
+      "sha256": "f7f2a1f0facb85477bc164c69b158821b8758296924fea10b17608f896dee2e9",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/heads/h25.jpg",
+      "bytes": 21197,
+      "sha256": "98c564e31ef9311e1f9cfb2afb0769f0b426897740b023531b9bf637b43962ec",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/heads/h26.jpg",
+      "bytes": 21167,
+      "sha256": "9c38c07a1607dc6bda92ce4b931842a1bef3f9992475cb0ad8256e7b346d19b9",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/strip/f000.jpg",
+      "bytes": 193809,
+      "sha256": "ff1670790eb11032de68b4d21aa4cc14e4a24f6a62e6200d666f09b678675f3c",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/strip/f001.jpg",
+      "bytes": 162608,
+      "sha256": "7ed2e106a508d3884bdc1e4698db8e82c05209e0ec6cf8682f03a08197222cab",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/strip/f002.jpg",
+      "bytes": 127297,
+      "sha256": "2e5e244b0f0b6dbaa56ca8f1e8a10534cca7d73ab2cc4d45f0b72a4602483b24",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/strip/f003.jpg",
+      "bytes": 129900,
+      "sha256": "c264660296a6b6ec63ce3d81de18545186f49e8b142a1b0190459c56b0013b90",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/strip/f004.jpg",
+      "bytes": 133704,
+      "sha256": "76d202708da1ccf0de1568dfe9501632555335183b64a7751f4e9b86335ff17c",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/strip/f005.jpg",
+      "bytes": 127423,
+      "sha256": "8962b9241b4b0913fa472da8c67a04051e452bb24b9453896bfabcd2a7103560",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/strip/f006.jpg",
+      "bytes": 148320,
+      "sha256": "ed0325f35997a47848a7a5264885b14a93c1add2410229e6725376bfef838f2b",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/strip/f007.jpg",
+      "bytes": 271602,
+      "sha256": "92f040fb615ab0e4bd678c19992aa6143d078843d64d3b318207523dad5462f1",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/strip/f008.jpg",
+      "bytes": 330581,
+      "sha256": "4cc937b196d81389817309352d280fa8cbeb426f86089c9479a72e52a4f83040",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/strip/f009.jpg",
+      "bytes": 342634,
+      "sha256": "3a22d0ebad060e0b3e8270878390954b228a3d66c79452a6c31256c6da1ce9de",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/strip/f010.jpg",
+      "bytes": 342146,
+      "sha256": "2c9898ddee95799e8473ddd667a6815f41bd6459978d8e4e3bcfcaa676a149e5",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/strip/f011.jpg",
+      "bytes": 339361,
+      "sha256": "634d67fbe2301c04a9edcd8bf55c0f92b847662b4e1f9598971d813bb3cd1a19",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/strip/f012.jpg",
+      "bytes": 341058,
+      "sha256": "b5a92f8f8af08a18d1708d200cd21edfa54a3a9886c626a14e22e1046eb13fdc",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "black-october/efeitos/termo-travado/out/stills.jpg",
+      "bytes": 210969,
+      "sha256": "e064a6aa4045e6b3a90e43556d5a941b5af1c39f71ff4dc0221bd187fbb27995",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "black-october/efeitos/termo-travado/out/still_0.10.png",
+      "bytes": 357277,
+      "sha256": "b5df7e1302542a5285c5dfc2cf5280fd85af0cd7e9ea20af5fa25000282a9888",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "black-october/efeitos/termo-travado/out/still_0.50.png",
+      "bytes": 735704,
+      "sha256": "8f89260072b5c18bd38b43bf5a5a94a8c4a72b5151a2558cad559f95871631ce",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "black-october/efeitos/termo-travado/out/still_1.00.png",
+      "bytes": 383455,
+      "sha256": "23d2d5730d891f09575db6b867a0416eff580f97626cf32772eb1e2c1e7ae9e4",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "black-october/efeitos/termo-travado/out/still_1.50.png",
+      "bytes": 505789,
+      "sha256": "dff03ecfc1b6ac72a5e8b4f3d9c1c3f973e7351bbd2302a460d8a94ae8af73be",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "black-october/efeitos/termo-travado/out/still_2.50.png",
+      "bytes": 219806,
+      "sha256": "6e0e9985c2964a22dae7e235126a504b91a99d236a3af2eff07e0f308a46e013",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "black-october/efeitos/termo-travado/out/still_3.40.png",
+      "bytes": 604690,
+      "sha256": "20ff771960da171e8f2a698e6ec184efd874239bf3bf64af5423f1373372e597",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "black-october-prints/qa_canaltech.png",
+      "bytes": 884381,
+      "sha256": "c7be8047065813ed56b2bf51f14872d031eb2f370f90fbf2a6fe0bd89c5c0f7c",
+      "motivo": "folha ou recorte de conferência da captura; entrega e fontes preservadas"
+    },
+    {
+      "arquivo": "black-october-prints/qa_convergencia.png",
+      "bytes": 640533,
+      "sha256": "2a279e1e3b218f8132b8df95be2f470efbc2cd1ec248e8d6a5645296e3bb7b30",
+      "motivo": "folha ou recorte de conferência da captura; entrega e fontes preservadas"
+    },
+    {
+      "arquivo": "black-october-prints/qa_jbr.png",
+      "bytes": 460004,
+      "sha256": "5e8ca586584d17b5565c20c25bb87d305956920dea3ead173f1d2e9045255f43",
+      "motivo": "folha ou recorte de conferência da captura; entrega e fontes preservadas"
+    },
+    {
+      "arquivo": "black-october-prints/qa_jbr_expandida.png",
+      "bytes": 844484,
+      "sha256": "25e6a7b7ca15105796549529b55f65ce8fd46e9d2b41ac4128f44fb16d07587a",
+      "motivo": "folha ou recorte de conferência da captura; entrega e fontes preservadas"
+    },
+    {
+      "arquivo": "black-october-prints/qa_jbr_trechos.png",
+      "bytes": 283863,
+      "sha256": "2528c94bf6f3aef3bf5a00ae0734e8a9147bd21111374bc2a78d45e4bf6e6928",
+      "motivo": "folha ou recorte de conferência da captura; entrega e fontes preservadas"
+    },
+    {
+      "arquivo": "black-october-prints/qa_recortes.jpg",
+      "bytes": 412991,
+      "sha256": "9526d12ee59a896864aba5b7541ae5d76dc57b167cf4ccbb15c64e310390f8ce",
+      "motivo": "folha ou recorte de conferência da captura; entrega e fontes preservadas"
+    },
+    {
+      "arquivo": "borela_promo/out/stills.png",
+      "bytes": 827748,
+      "sha256": "a3d0a878481118ac120aa51ef8660fa75d02aca5958eb3dfc6ba079f36f9fabf",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "borela_promo/out/still_25.50.png",
+      "bytes": 1724507,
+      "sha256": "d67de822f02ce9bf03287e78f0ddfd6116410aee2b8262d21a6f3a248d28d42d",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "buque_30s/out/buque_30s_anterior.mp4",
+      "bytes": 108315571,
+      "sha256": "98f3c42fb309fcdaf1d722efff2a8ace7c3597c0ba9108aff4aa9351570c5489",
+      "motivo": "backup anterior ao render atual"
+    },
+    {
+      "arquivo": "buque_30s/out/still_0.00.png",
+      "bytes": 2950473,
+      "sha256": "6b9b78aec5815ba421855b14eab0ce5081a7fe50d2ed9fddd0112a8c94c2c76e",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "buque_30s/out/still_0.15.png",
+      "bytes": 2964464,
+      "sha256": "256bdaa244d4e4333c60a2a0812107a8b7708f7e84ffe6033060400550a90dd8",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "buque_30s/out/still_0.20.png",
+      "bytes": 2968330,
+      "sha256": "143eae58baec1e9e16e17acce90fe9f60c8d4bf2082b54b44cf88811d8789fd9",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "buque_30s/out/still_1.00.png",
+      "bytes": 3014118,
+      "sha256": "70c074edcf92bff094a2284e4b47d6515566f75da416782b0b948b01c38e95bb",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "buque_30s/out/still_1.30.png",
+      "bytes": 2914783,
+      "sha256": "1115dc0c48b03a9098eef7fad777b6fdc85f564370acc6581b2dd94079e9e2a7",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "buque_30s/out/still_10.50.png",
+      "bytes": 3357868,
+      "sha256": "6f7bb19103ba2977deea53dfc6e53f762bfb0f94aa189bbabafa81161924ad75",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "buque_30s/out/still_12.80.png",
+      "bytes": 3257241,
+      "sha256": "92b49c194881875ecf2a5cacc44a7c8e57a245a9c62ce586583b2782a6f7a9d4",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "buque_30s/out/still_13.90.png",
+      "bytes": 3136849,
+      "sha256": "4a620b1ebe9c7e11321ce9a45034e39f8c35676c92f467745ea5a82019cafd46",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "buque_30s/out/still_14.50.png",
+      "bytes": 3057443,
+      "sha256": "087c62aa14e5fff6b03a671822d74688c5ce0573997c570a3b821f0f912b77e9",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "buque_30s/out/still_15.00.png",
+      "bytes": 3032570,
+      "sha256": "bf085b9a071674d047a7db61b0d41f4d2ae9cae3e875bbe377fe8bc59a1e2b25",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "buque_30s/out/still_15.60.png",
+      "bytes": 2920358,
+      "sha256": "94c7b1ccd0e7bd3b4b02e5a158162455ad5679b75cd22829d8e4927548df4a79",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "buque_30s/out/still_15.90.png",
+      "bytes": 3113084,
+      "sha256": "311919093a514276ec903f852945b07c56ee32d4b39b1315d24add86b3935e69",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "buque_30s/out/still_16.60.png",
+      "bytes": 3114929,
+      "sha256": "8d3552d6c4d2c454ef205e690f3666dba4682f0dea408a35b7a0060b07706e48",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "buque_30s/out/still_17.25.png",
+      "bytes": 2827263,
+      "sha256": "d1b5e36524acb1bee0e49218da502b354058a1339d7ece84b90b0a51270b5614",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "buque_30s/out/still_18.90.png",
+      "bytes": 2827771,
+      "sha256": "64aa5912505b7038820562c6907a58bb51c04dff34c630165a4c60b05ca33a55",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "buque_30s/out/still_2.20.png",
+      "bytes": 2977550,
+      "sha256": "f21b4466c29df88987150f38fb10dc6edf0160029121f1078e67f7c3c90d7d99",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "buque_30s/out/still_20.60.png",
+      "bytes": 2770220,
+      "sha256": "6a681344f9d0f2fcffb61c91cfad62a0a3a43c94eab23985781cec313789b78c",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "buque_30s/out/still_21.00.png",
+      "bytes": 2816853,
+      "sha256": "733770eb1fb1f85da92f49728cafadcba6a9bf3c6b09043101d30181fb07c575",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "buque_30s/out/still_21.40.png",
+      "bytes": 2832843,
+      "sha256": "4facaf167b71bcf19895d6840ed8e689c9dde6dacb691d1f342f43969db11383",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "buque_30s/out/still_21.50.png",
+      "bytes": 2856934,
+      "sha256": "1b42c0c723ee2a784582ea600c1ac072da3fff801f8d48874e9e57255391d273",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "buque_30s/out/still_21.60.png",
+      "bytes": 2697663,
+      "sha256": "c2744dfb73d8a50f37e63d2dc1aeab72e441d13a46c6e57ab50bedd26cf80f8f",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "buque_30s/out/still_22.00.png",
+      "bytes": 2498626,
+      "sha256": "3f16c791150013dde2e246246e0d299da1fa0880ae16529f9e2328a073d73b27",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "buque_30s/out/still_24.40.png",
+      "bytes": 2970626,
+      "sha256": "e90687b329f8e41f75c8dcc21e25c365dbc6a055f3b6b8943f45675ae10e5e8f",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "buque_30s/out/still_25.43.png",
+      "bytes": 3126999,
+      "sha256": "dd5d556cf930f782e6500c00a9955fa7dcd92d9f05373983b2c99fac9ba82868",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "buque_30s/out/still_25.47.png",
+      "bytes": 3127487,
+      "sha256": "7c08e4f7bbbe2c954644142d136dd1c9d134783c1b91138a142e94c09ce46ef9",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "buque_30s/out/still_25.50.png",
+      "bytes": 3129433,
+      "sha256": "61435dba782c68184936b7229e46f591e58555a2d37315782d15ce951a60975b",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "buque_30s/out/still_30.80.png",
+      "bytes": 2990274,
+      "sha256": "2c917ed60e325119b86b384ff36a683c817c1675c777c14ad69b102f1dd55411",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "buque_30s/out/still_31.62.png",
+      "bytes": 2816677,
+      "sha256": "aad06571a560b383567c372883be31c32357d3f99269422135f08fcd74f6353e",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "buque_30s/out/still_34.60.png",
+      "bytes": 2810654,
+      "sha256": "0279735c52915e4d414816ece9223483c8ebc80dbcf1ffa897ed856d3da17838",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "buque_30s/out/still_36.60.png",
+      "bytes": 2939906,
+      "sha256": "8bdc7fe1a1bfa7dcf97f8655784349b8b6d0c33f54e4af13ee2fca6173135db2",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "buque_30s/out/still_37.00.png",
+      "bytes": 2942843,
+      "sha256": "033cbcf99424ae09c54a945c786fa3e65c38721e6c0b4e130f6341425918a231",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "buque_30s/out/still_39.00.png",
+      "bytes": 3250573,
+      "sha256": "884dc5bfc312bb3652b4a72359c951b799bc56af92c55a38914f3fa458a958ed",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "buque_30s/out/still_39.60.png",
+      "bytes": 3294935,
+      "sha256": "41aa72c887d6c224813b9b928ac09dccf091d936e80bb5125b57c4cfa02c0deb",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "buque_30s/out/still_4.00.png",
+      "bytes": 2816153,
+      "sha256": "a243a1fc452f7bc4175edd0777426aa1c3690a64ab00bcfb50ad29323a6cc5e4",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "buque_30s/out/still_6.90.png",
+      "bytes": 2813172,
+      "sha256": "05600f02efb0bca104e27d514558053bfbf5f1b23cdfb0fb3ab8bfcc87a422b7",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "buque_30s/out/still_7.30.png",
+      "bytes": 3137345,
+      "sha256": "b025a24088b32cc88b364b36debdb07e42d3e30cb892a92c1f4201d89ec35bd2",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "centralizar_div/out/centralizar_div_anterior.mp4",
+      "bytes": 100940601,
+      "sha256": "38072788e04a8db0ca34ca434f348b4d128db1794d8230846b2eb8f0dae1f515",
+      "motivo": "backup anterior ao render atual"
+    },
+    {
+      "arquivo": "centralizar_div/out/contact_trecho.png",
+      "bytes": 409496,
+      "sha256": "1e1d1628793f86bf242e3dc2730851db577d5b27a459adc17ec9f650302b2dfc",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "centralizar_div/out/contact_trecho_fim.png",
+      "bytes": 448718,
+      "sha256": "2c4ee4858d785a6696a44bd03c1dd1ecb9e740dccf4a0cf035ef8335322bddbd",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "centralizar_div/out/contact_trecho_gancho.png",
+      "bytes": 1010010,
+      "sha256": "d26484dc77aaf8b3c61bc20dd9ccf1a71a040467190ba4c03bf193277e637e86",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "centralizar_div/out/mp4_check.jpg",
+      "bytes": 148455,
+      "sha256": "cb1df73bb116bbec419c5c6e45a47c35bb162eeba6b3dcea53ed654c4e882bba",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "centralizar_div/out/stills_cta.jpg",
+      "bytes": 70217,
+      "sha256": "ec39cfae0ab44e26bcb1fe388b9e6406b0f2def22bb135b23aadd5388486ae66",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "centralizar_div/out/stills_gancho.jpg",
+      "bytes": 104737,
+      "sha256": "0117d4292ced9b7e7e320d80841bae98ccc8c8435653cf28d43b581e56b0a7b1",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "centralizar_div/out/stills_row.jpg",
+      "bytes": 136224,
+      "sha256": "f2805490f37b84afeb7633555a21b68c2306acab70565df3d94f6053107800de",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "centralizar_div/out/still_0.50.png",
+      "bytes": 2494965,
+      "sha256": "7e5fb5a7df21b03422256c642ecf9e14e5ad1786b972128f419fa95537435812",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "centralizar_div/out/still_1.80.png",
+      "bytes": 2676391,
+      "sha256": "2f8ee70805a9354d3bc39c3c5192930d20a83427aa7434bbb465648ecdda7dc0",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "centralizar_div/out/still_11.60.png",
+      "bytes": 2122763,
+      "sha256": "10ab5ca467a0ed8650e92fcbf73c867330176a03d29a2c6b68831cae43ebd109",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "centralizar_div/out/still_14.50.png",
+      "bytes": 2121766,
+      "sha256": "ebb001aa060114df60a765ce82c5e8661d26cf460a9412e2dde89084f001c909",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "centralizar_div/out/still_18.40.png",
+      "bytes": 2737652,
+      "sha256": "301871a50599115699595855d379971caf858fffa403185ff4325888a7c51e1a",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "centralizar_div/out/still_2.95.png",
+      "bytes": 2763712,
+      "sha256": "54adbee1bb552f1da35aafff81cd33160d1a0301bc0358973ccb0ac493bb7626",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "centralizar_div/out/still_21.70.png",
+      "bytes": 1941058,
+      "sha256": "e6bdc0a225d04eed86560bec2654a64f6a0f5f36eb962f1e0d5161b8326e351e",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "centralizar_div/out/still_3.00.png",
+      "bytes": 2857994,
+      "sha256": "5f7c06700891b554e156ff14d959c96338f4623c7920bf0a27a4a1d0fb109cb2",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "centralizar_div/out/still_9.00.png",
+      "bytes": 3359218,
+      "sha256": "02cb11fd4c8e3274c028c0e7bbb2392b5299ea437569588551aba6bc013efa8c",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "dois-negocios-iguais/v1/dois-negocios-iguais_v1.mp4",
+      "bytes": 9550832,
+      "sha256": "4086d40c92859fb995c2175d6336149c73fed3d534754c43175ee5b4dcb3e4ea",
+      "motivo": "v1 reprovada e substituida pela v2, conforme README"
+    },
+    {
+      "arquivo": "dois-negocios-iguais/v1/final-check.png",
+      "bytes": 1170800,
+      "sha256": "86a6eb6a4e21cbf4ecd52ad250eb6397efe93bbc95fed96de0483d87773fa28f",
+      "motivo": "imagem de revisao da v1 substituida"
+    },
+    {
+      "arquivo": "dois-negocios-iguais/v1/v2a_comenta-site.mp4",
+      "bytes": 99529676,
+      "sha256": "72082ff73ead598b9ff02e24c4ecd2848cefa48f413cadacbb660dc032f730ec",
+      "motivo": "fechamento anterior substituido, conforme REVISAO"
+    },
+    {
+      "arquivo": "duolingo-observa/out/stills.png",
+      "bytes": 1324726,
+      "sha256": "ee1e6dbe2f982daacd51950a8f6bb84c3709a9596cb00c6fae1e5ce050697391",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/stills2.png",
+      "bytes": 1045510,
+      "sha256": "a2b7ec7865f230fc71aa11381c0333758a56420298eca8f8a66212ecae827d49",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/stills3.png",
+      "bytes": 899842,
+      "sha256": "4e3b71e38f1fb16381834a6de0ea098011327b03dc9de3507eae5b47e2a6d2dc",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/stills4.png",
+      "bytes": 858598,
+      "sha256": "0bd80381bad73b162357460c226ccf5a5d72e5fb9de92bbf0ab0b2482eca9697",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/stills5.png",
+      "bytes": 501492,
+      "sha256": "ac609a0807da3ca97ebbd72e6a290927398f271ed7298abcb2f71533b0747f9a",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/stills6.png",
+      "bytes": 416456,
+      "sha256": "9f75f239cb82c364bbff415f187f92225904c64a23a6e38d7d7ac0a13016f5dd",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_0.00.png",
+      "bytes": 1351549,
+      "sha256": "b47076eeabcb235cc84d7f495f0b4e921ad804cb45658f66b14a98f93099f7c8",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_0.05.png",
+      "bytes": 1344885,
+      "sha256": "e10c5d6c4157837d37bafe480983bc42c3db9c8c8148fc29737876deae8de10c",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_0.10.png",
+      "bytes": 1341317,
+      "sha256": "7a54fe114a18437f6c85aaed3f7e699e6bad82d2c3c24ef486b3bfe4fdebf6f4",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_0.50.png",
+      "bytes": 1333430,
+      "sha256": "aba8a8e84a69188752d25a41adcb4913675a4698b118f26025ab850b3fc332eb",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_1.00.png",
+      "bytes": 1284932,
+      "sha256": "6ecf71500c68552fff2f6b0855b1f8e93097f56795be0fa4040a278d24968a03",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_1.27.png",
+      "bytes": 1269449,
+      "sha256": "6beeeea6c824903efb6ddc624f3724f1253a5bb0888b5005538b1c176c591105",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_11.17.png",
+      "bytes": 1751558,
+      "sha256": "e304c422ab9d7d9f0bf2f300e8370fbc5b7df48c2eaa9a84fcb360cefb655093",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_11.60.png",
+      "bytes": 1508322,
+      "sha256": "6b94d5202e827121711f5a9063438869e2f571a0299f9dbb9751bb84b019303d",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_14.45.png",
+      "bytes": 315975,
+      "sha256": "736aa542816318092a91c70c6de13ca9a8445e5bd84f77920ef5cd03fb954132",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_15.15.png",
+      "bytes": 2512453,
+      "sha256": "fd5579eb81f5ab9bc5ea2963fef9ac61339217d8b89b3bb955f11e05c524ad6c",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_17.10.png",
+      "bytes": 2083570,
+      "sha256": "0324ff4e6b6a03d9386cf71bcc2c8d02c803e45535ad04e3c88f279a65cf9ce8",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_18.78.png",
+      "bytes": 255485,
+      "sha256": "82a8441e903a55cc293882f9ff89efc87745358e5a92edc993732185b16266a4",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_19.68.png",
+      "bytes": 2643305,
+      "sha256": "2b99830db5f7e3162422aa5b247ec010bbfeeb8e69eaa72f13641ca0dade874f",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_21.28.png",
+      "bytes": 1724225,
+      "sha256": "d3a66473ceec3fc263687855e422f5231e02d0174613b6b65ac1978948d9fcdc",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_23.53.png",
+      "bytes": 2057080,
+      "sha256": "87e04fcbbae8f10abd37aa6337606474c2a8bd090f1f0d56c635b964eca0a1ac",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_26.38.png",
+      "bytes": 251725,
+      "sha256": "4ceb7d2fa1212efeed1fb128ff2eb0db74350593da244154205f581d90841590",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_27.62.png",
+      "bytes": 2711399,
+      "sha256": "400ccc225f6fe9ab2ef03dd3fc2bea20a103dc2321eac499c5c4d7cb114b6e1d",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_27.90.png",
+      "bytes": 304049,
+      "sha256": "ff9054692c045934e182d57f2a9bb972ac0364a8259d48649fda82eee1ad89a6",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_28.20.png",
+      "bytes": 228581,
+      "sha256": "a1fb6c8a5eb067f80bf1ed7f7db7c54fbb512166fdc78a596fffcfe440f1a781",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_3.17.png",
+      "bytes": 2058648,
+      "sha256": "3a2540bc0c985f184e783d14ebb90f68a60089725c82883174f70424615674d0",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_30.01.png",
+      "bytes": 284526,
+      "sha256": "a52d50cd6e3d8ab8d9404bb66c61225b1fb06e75be8e9432c34baf45ba998afd",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_31.41.png",
+      "bytes": 2730969,
+      "sha256": "84e79989952918108be6d164d81a4d269ee4a2a3b04ec519f5a7809d607f9f65",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_32.50.png",
+      "bytes": 1404793,
+      "sha256": "ec49f73f3621458b0efab6a24161020f197e00c645de5b4ef9c47095b21f81a4",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_32.84.png",
+      "bytes": 1562733,
+      "sha256": "019c89e3a4c41f36e5d3e81dd63a8a4221fbd1c838d32c60522ed684c58c6ced",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_33.00.png",
+      "bytes": 1570630,
+      "sha256": "af82c2e844105ed0ad43cc75dad87a8f6f95cab72aa24f3ca8d3fd0c606307df",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_36.83.png",
+      "bytes": 284198,
+      "sha256": "f3c9c1dc2c5591aa78f471ca6f3d6c958662363c97e39d5553d4299612314106",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_38.55.png",
+      "bytes": 2587572,
+      "sha256": "139894c2b316485d9a016c17ec46280a67358cd65a47abafaff7618ee28fc076",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_39.42.png",
+      "bytes": 857185,
+      "sha256": "0ee019cf3064a45843a4577bb74250d00438edbd28601eb1faf752cb3a0ffc2f",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_39.55.png",
+      "bytes": 727791,
+      "sha256": "fd3ce39f1506f31f6b1866f422637c15a95c1783e52a4596a3ce301b70bd72b8",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_39.70.png",
+      "bytes": 731407,
+      "sha256": "a89c01d3e905da5a91fa228006a9d42b201e2a2e931cef439840576bdb839b67",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_40.20.png",
+      "bytes": 1172519,
+      "sha256": "0b00e0fa28e06242140ff6ed7d4457748189ba8dea034a7488845f9d2e3ed891",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_40.68.png",
+      "bytes": 775449,
+      "sha256": "636c2ccafd14889bd1dd870a9ccc303f8d0666ce8334dc8839f22fd228bd2b83",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_41.20.png",
+      "bytes": 1192421,
+      "sha256": "f4bfb391c5cfc2d06ad92d65d92abc6c2c33a4e9c241f2457d0888566264155e",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_42.99.png",
+      "bytes": 275004,
+      "sha256": "2c18f5efdd7571224f532df557cf344d0f8ea7cf012901006dc74a1a6958b0fc",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_44.99.png",
+      "bytes": 2690681,
+      "sha256": "d934d069274c5a693739062fd4735d0791ab4cfd80d0bf2178a00755bef8a989",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_45.55.png",
+      "bytes": 287556,
+      "sha256": "94e4c81f29678bfd3ed893a10435b55953614d3c6d0a02ee1a9f741859f46dd2",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_47.66.png",
+      "bytes": 2625287,
+      "sha256": "ddadc4f96e14e008f585eb6365bbaa89546d6b45a8ef3c8f4b708578b20b7ba0",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_48.26.png",
+      "bytes": 364941,
+      "sha256": "000e4682134a5efa8285914012318c063cd135d50aae19e5a91df3742175b9ee",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_49.90.png",
+      "bytes": 1365092,
+      "sha256": "4e2e14531536c3bdca8a6b256e83c66e001bf6d804b618580585fc1be98f3ddd",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_50.50.png",
+      "bytes": 2633436,
+      "sha256": "acf7932e22d1c653f6790ff1f8ee05b168fbe95d1308219f44b7971e0f6e12b0",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_52.05.png",
+      "bytes": 770704,
+      "sha256": "b6099ad98c5156ebb6f8cfc84fa8bcadc219c7e5428cb6f72a2084f111ba09ff",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_52.40.png",
+      "bytes": 623660,
+      "sha256": "68d7b383f370070c7bc912bc447dfb94dce327e1cc99f7c98a377b5ebb28509e",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_6.31.png",
+      "bytes": 288886,
+      "sha256": "cf80624bd535352236dddbad1d24252eb74589b614312d29e2a3e993286b4c03",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_6.64.png",
+      "bytes": 2231336,
+      "sha256": "4d98ca5452c2eca04c65ab07705a57533a44958e9e347d9c0dda3b289247a56a",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_7.95.png",
+      "bytes": 291424,
+      "sha256": "635f9259579e7cbcb39248a40efdf05ebeb1fa1da7b800bf0214c66944a58d96",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_8.15.png",
+      "bytes": 373301,
+      "sha256": "e6d583e959b8046eb73adc40173f79be194c3d8af2bc0f5367cdf8f0b756d4e9",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_8.40.png",
+      "bytes": 1848110,
+      "sha256": "88a4c46aa4309c324e3de605df5bb592672260a4724f4105324712958fcb160a",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_8.45.png",
+      "bytes": 2132417,
+      "sha256": "ff8e85d82db79d34bdf6dbd9658cbd5011822739a814af3c96324733436759b2",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_8.55.png",
+      "bytes": 2246212,
+      "sha256": "6bf6033fbf294d8549308cf3c8eac14073990d26323557aca78fef6b99fbe2a8",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_8.90.png",
+      "bytes": 2499193,
+      "sha256": "1999e0e53a1ab744b069c866fe8b83345274de47511889d7a5e0bf75ca3c50aa",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/still_9.27.png",
+      "bytes": 2366588,
+      "sha256": "ebc006bcc6acf64c3bd7a78059f909eb0a7c4d01e61bf3207063b42f725530ea",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "duolingo-observa/out/v6_master_backup.mp4",
+      "bytes": 143005108,
+      "sha256": "96ec9e856464cf606f6bb586b3db48ee3b525104cb763524384dfbdca29abb5a",
+      "motivo": "backup de master anterior"
+    },
+    {
+      "arquivo": "edicao_3051/out/still_0.30.png",
+      "bytes": 2589074,
+      "sha256": "4bce4c141ea1fdd48dcf109178b944056fa50ba8f9e07205bbebddc8433a975d",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "edicao_3051/out/still_1.00.png",
+      "bytes": 2620499,
+      "sha256": "0cab7798f76f02a69cd17b067e64f5cd6e048f2953f8e8e5865c2f20f9a1721c",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "edicao_3051/out/still_11.60.png",
+      "bytes": 2993443,
+      "sha256": "68fed34e89dfb1a7b4ab1189c63e9acf119786b4d5886305a69e848b6ef72279",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "edicao_3051/out/still_2.80.png",
+      "bytes": 2816375,
+      "sha256": "82c4d76cea8c45e00a328da5e8acc71bcc5de9518387d112f7ef73514085fdbd",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "edicao_3051/out/still_20.00.png",
+      "bytes": 2583777,
+      "sha256": "d8f9b5e9c81b186ea1af8f41c52b99e010241d6a8b2b69ca6acb38a41cc929a8",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "edicao_3051/out/still_35.30.png",
+      "bytes": 2809443,
+      "sha256": "89012781c82791f54adeef3fd89cecf362142c3b5d801985c1847e7ab7e71859",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "edicao_3051/out/still_4.60.png",
+      "bytes": 3179533,
+      "sha256": "31b3c74a790b8959cc7a7a948cba9ae0d94fb6b8fbf7131b7eb264139ff49248",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "edicao_3051/out/still_41.00.png",
+      "bytes": 2660450,
+      "sha256": "d0319057b910bcc8f2a0e584fb9230739cacebd65430ba46487690858cc6d4f5",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "edicao_3051/out/still_55.00.png",
+      "bytes": 2553011,
+      "sha256": "62833aca0c51b9e43cb1bf188f3107b7043b0c57d4f3530820c78f82605aa25c",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "edicao_3051/out/still_55.15.png",
+      "bytes": 751521,
+      "sha256": "6a74a128811cf8d1fca001815c8f5837af9315dd84c83b03790d3c0b4c4535ac",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "edicao_3051/out/still_55.40.png",
+      "bytes": 182492,
+      "sha256": "5f76afe0f34c768b8ca811b93731a965691a217ec5795c0cebaf69fc45faabb0",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "edicao_3051/out/still_56.20.png",
+      "bytes": 567472,
+      "sha256": "73cce198272e6d04604315906cd0c3db2858ae5d71f588e1a0199fd3c68ba6ef",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "edicao_3051/out/still_57.50.png",
+      "bytes": 681187,
+      "sha256": "3e7189cbbb859e3ddf0c424bf3badd583eb3b5c9753f5389a3fa38a1c5854102",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "edicao_3051/out/still_58.50.png",
+      "bytes": 914136,
+      "sha256": "3bed538b0fab3526858a68d8e49dcc92b804eb105fb0bf82cff36e0ec382d7d7",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "engenharia-reversa-02/out/check/alteracoes.jpg",
+      "bytes": 424473,
+      "sha256": "ecf2b30820f561c0fbb311084d59f1bc5462cba2207c06c14db76c3f5b3ffbb1",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "engenharia-reversa-02/out/check/alteracoes_anos.jpg",
+      "bytes": 296674,
+      "sha256": "ae285cf1c517b527b2757946316603cdcc4c72c072c8474f227b4b111f0ac469",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "engenharia-reversa-02/out/check/alteracoes_arroba.jpg",
+      "bytes": 192333,
+      "sha256": "5564fdbc341ba0ca484409ebe2d779be48ae3bcf610dcba17ea3717e15abcfaf",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "engenharia-reversa-02/out/check/alteracoes_gancho.jpg",
+      "bytes": 297870,
+      "sha256": "cec3a58f3aafde44a5f5e10352f19d1a163cd5a26a6572f5910c7c4681e2cdab",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "engenharia-reversa-02/out/check/beats.jpg",
+      "bytes": 2181431,
+      "sha256": "bb4f0787eb859761c6aeca3515430eb64a0ab03fd24266587d00dbbf09032358",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "engenharia-reversa-02/out/check/full.jpg",
+      "bytes": 505329,
+      "sha256": "f1043eb19b688888ad0fbc0dc79d2ff029fe57a035da123e933eecc377705e1e",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "engenharia-reversa-02/out/check/full2.jpg",
+      "bytes": 530157,
+      "sha256": "1b0a9ddfc0ed425a4b0599d56788d5cc11b49da980732265bf8d6d10fca7a342",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "engenharia-reversa-02/out/check/p.jpg",
+      "bytes": 80705,
+      "sha256": "b7eeba2c767d94028c5e1343eca7c2fbe2e4d8a0e46faa1846308b59130e2111",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "engenharia-reversa-02/out/check/sheet1.jpg",
+      "bytes": 1043598,
+      "sha256": "9e29637538b63f609477f55505b6eb52bc5fc1daf9a28d6ac9cbe9d10950661c",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "engenharia-reversa-02/out/check/sheet2.jpg",
+      "bytes": 781224,
+      "sha256": "49ea0b993f422eb22393fdeeeea5cdb38f2ddc1c85b4cc7a4e4d4735075406cc",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "engenharia-reversa-02/out/check/still_10.00.jpg",
+      "bytes": 667651,
+      "sha256": "dc3bd1200b0b9c33afd40a3b4ae69d253f8bf2d66de3bd0a6ed669fa0b5f9718",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "ia-salvou-internet/out/ia-salvou-internet-interrompido.mp4",
+      "bytes": 38273072,
+      "sha256": "6dfbb72dc367bd468775ebf524062b1adcc1c2bce7328016a0d96f8b384ee2ac",
+      "motivo": "render interrompido; master atual preservado"
+    },
+    {
+      "arquivo": "ia-salvou-internet/out/ia-salvou-internet_v1.mp4",
+      "bytes": 184563809,
+      "sha256": "b45b694b4d7e74ee17cd4e4e79defca7025dba6b74c151334f6e2d7ecf583c79",
+      "motivo": "render v1 substituido pelo master atual"
+    },
+    {
+      "arquivo": "ia-salvou-internet/out/still_13.50.png",
+      "bytes": 2735262,
+      "sha256": "c615bac9e32e6ec0fba8bd616696814ab5c8ef3d8d4fb9b24431876ad00bb785",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "ia-salvou-internet/out/still_21.60.png",
+      "bytes": 2553287,
+      "sha256": "fe8f15a0d3524392e42fe58940a872b5458a014dc09a79f5fb4792018493ae9b",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "ia-salvou-internet/out/still_34.50.png",
+      "bytes": 2337197,
+      "sha256": "91b495e318fe22d0fcbfe73d33a36aa07103efabd4ebcda811b6d205df76a58c",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "ia-salvou-internet/out/still_37.00.png",
+      "bytes": 2378415,
+      "sha256": "282c49582da72172edbb02defb978d7d83f6166540a4eff0cfe66dee12a1b9cb",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "ia-salvou-internet/out/still_44.00.png",
+      "bytes": 2264009,
+      "sha256": "4a34e27c30c8d1ed5f12831d903c3552bd11ecc1f343349a42a34cd2b1cf1da8",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "ia-salvou-internet/out/still_49.00.png",
+      "bytes": 2288884,
+      "sha256": "a10af9528a96e028ddd2e319ef14d04602a47e1fe67828990adc66d0e3421b03",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "ia-salvou-internet/out/still_5.60.png",
+      "bytes": 2346335,
+      "sha256": "59b4c99943d818bd7a0bb64da2c3e784d62b8e0acf04a8b26626b5e92559c899",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "ia-salvou-internet/out/still_55.90.png",
+      "bytes": 2246932,
+      "sha256": "55a62c8fab1c4d253df57a28d17377a2fd1a805863d5900e1df6337934d589e9",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "ia-salvou-internet/out/still_71.50.png",
+      "bytes": 2631555,
+      "sha256": "80a658eda27c2be7851dbe58a07d55759964ca9e919ee007807c602542a2599b",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "ia-salvou-internet/out/still_73.00.png",
+      "bytes": 2378938,
+      "sha256": "d19a0e932b795cdec8be38a5c40e2b7581262e6710b28a7a36bcdc5dbd5568d1",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "ia-salvou-internet/out/still_75.60.png",
+      "bytes": 2360212,
+      "sha256": "33030399fbf41bfc63eac29ce3fbb46a110b9b21d9e7c7cb0876bb47090d93c1",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "ia-salvou-internet/out/still_8.20.png",
+      "bytes": 2295079,
+      "sha256": "b8e1def8e498e61cfe6d574c830b675c0629d4117855471730583649861d56c4",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "ia-salvou-internet/out/still_83.60.png",
+      "bytes": 2092607,
+      "sha256": "7f6c460ded1c310b9de7d24c3cbbcad8d9f6f245ae725a46bc1fae6b0fab6b5b",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "ia-salvou-internet/out/still_87.40.png",
+      "bytes": 2650722,
+      "sha256": "554846f1e25b8da1d6a97f544d64e800e55a4465e5117644dfef6885a38199c6",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "ia-salvou-internet/out/probe/hl_check.jpg",
+      "bytes": 482490,
+      "sha256": "cf3bebfeab29bcacf4a6b6b3d7f8da8e9149a63fc6535e37ff580e4768f871ef",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "ia-salvou-internet/out/probe/keyed.jpg",
+      "bytes": 173551,
+      "sha256": "6ae107c0edebac4e78b1e1548e6c6edb8a433638d226f63d5ae96fa583c9a5df",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "ia-salvou-internet/out/probe/php2shell.jpg",
+      "bytes": 158778,
+      "sha256": "97ec65d94de02a6ea497224c54fbe44ad41c372949c07542b382ccc49b279bf3",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "ia-salvou-internet/out/probe/prints.jpg",
+      "bytes": 973026,
+      "sha256": "ebf358f7b8a5821b7eb6d311c3b4543a8cee0cd707445f9245f9c59f88409d61",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "ia-salvou-internet/out/probe/s18.jpg",
+      "bytes": 103201,
+      "sha256": "af30c95f73b54b1f3343ad169550dd8c0e4d8ca1bdfe1731a224eba2a0eaf397",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "ia-salvou-internet/out/probe/stills1.jpg",
+      "bytes": 406274,
+      "sha256": "d153bcdf46db27a1f10669be776ea91227ff9731bfb36e5a89d01303f255eae2",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "ia-salvou-internet/out/probe/stills2.jpg",
+      "bytes": 590327,
+      "sha256": "5429d6d42333bc4d69ae27c82c6ccf34cbaefe98c6de0cbfd86377b3e646fb3c",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "ia-salvou-internet/out/probe/stills3.jpg",
+      "bytes": 395493,
+      "sha256": "fbf93da964aef2a447669fb435da64239a24888e176a0d0bc58fd39ea249d5e2",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "jogo-que-te-avalia/out/check/beats1.jpg",
+      "bytes": 623375,
+      "sha256": "085745df0a488235ac68365a1ff8d7a9693d894b91d29c288049110ca380a544",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "jogo-que-te-avalia/out/check/beats2.jpg",
+      "bytes": 564726,
+      "sha256": "9193fda98d39ec2583ee78aefc28b0b0a7921b610e2ffac7cbe71b8fdc747c74",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "jogo-que-te-avalia/out/check/still_1.00.jpg",
+      "bytes": 181631,
+      "sha256": "5def714b49ea8f4e4877469582cf3c6bc231cb18f556a6742af98cebca2ee666",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "jogo-que-te-avalia/out/check/still_6.60.jpg",
+      "bytes": 247169,
+      "sha256": "0e776a374cd89fdfbe052144f805b09637857efdd3e4cda45db5bb9412e03d99",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "jogo-que-te-avalia/out/check/still_66.00.jpg",
+      "bytes": 208712,
+      "sha256": "7c21ccf38368a69a2147bdd978b9cfa0abcbe0d04ce3d7e172b7241d686c06ab",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "natureza_flores/out/still_1.95.png",
+      "bytes": 920306,
+      "sha256": "701529c558b3251fa2be989139741b770dbbc93b8fbf3d7edc38bd55a48b7ede",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "natureza_flores/out/still_12.90.png",
+      "bytes": 2242053,
+      "sha256": "7d3860c62e6753a0efc0947237627f39f968a8dbd8f07f6f4429711bd683e348",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "natureza_flores/out/still_13.60.png",
+      "bytes": 2592388,
+      "sha256": "49f78a898401fb372fd9caf83d7c863fe0775c548207bd08e96bf75586906aaa",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "natureza_flores/out/still_15.40.png",
+      "bytes": 1818187,
+      "sha256": "3c6f9b4de4beb954815a7bf48248adf9fbcf21b73506ea54c0ae2aaa920ac829",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "natureza_flores/out/still_15.60.png",
+      "bytes": 1783140,
+      "sha256": "6c585e28c9ae243efc8326cbbcc31032b927de194b24111647d848fbf481af5e",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "natureza_flores/out/still_17.90.png",
+      "bytes": 1427456,
+      "sha256": "c41e9e30736a8bde0ff16433495a3a4d44a82859c60f18db0cb6b2f6657b1431",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "natureza_flores/out/still_19.50.png",
+      "bytes": 889636,
+      "sha256": "11985854de36453cb2519c9a02e350d46579067d6e495541311ef4f25c01f6b9",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "natureza_flores/out/still_24.40.png",
+      "bytes": 1568833,
+      "sha256": "158911fd0972b019d4ffcd7e2a223823014dd358c4f34641574a947a52506979",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "natureza_flores/out/still_25.20.png",
+      "bytes": 2068914,
+      "sha256": "8a1bc727740fefa0ebf88e634344755c1a921902de5e5ab8208b153ac8809ed9",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "natureza_flores/out/still_25.40.png",
+      "bytes": 1254689,
+      "sha256": "7f863cf483384542c1b850c014c09ba8d4546eacb7b4a11b5f1c85cfe955f611",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "natureza_flores/out/still_25.55.png",
+      "bytes": 1376536,
+      "sha256": "18d7c47eed22aca3772d29cb2a15271e194eccee3552192f1d1af7923e3e326d",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "natureza_flores/out/still_26.60.png",
+      "bytes": 1201383,
+      "sha256": "dce4b055c9d266b398126eed75ef03b5906284095cbaf7700913b444e77722a1",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "natureza_flores/out/still_26.90.png",
+      "bytes": 1464435,
+      "sha256": "76d538d096c2aba1343c21eb7d4138a5e42018983838728364452efd32f602a7",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "natureza_flores/out/still_27.25.png",
+      "bytes": 1250520,
+      "sha256": "bca4fd63b7439da8ad5a6f75356ff59748969db3151f8e97fa005522378d04dd",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "natureza_flores/out/still_27.40.png",
+      "bytes": 444582,
+      "sha256": "022db20325e99de6ce503ff245533b8ee8df0145d0e4676a58efc50a03d0d26c",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "natureza_flores/out/still_27.60.png",
+      "bytes": 184495,
+      "sha256": "231689218a70c3067c0043b98a925e238ef2d36462fe807a1a1a8cc29f35009d",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "natureza_flores/out/still_4.40.png",
+      "bytes": 1636739,
+      "sha256": "637b0dd09a14291c02bd3299433392123eb85940f45f932379719f8672e1e2c6",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "natureza_flores/out/still_6.60.png",
+      "bytes": 2016279,
+      "sha256": "94a94d5bb1cf506fb094f54daf8c169afe921f0742a25c079d58ed8c0286c58b",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "natureza_flores/out/still_9.50.png",
+      "bytes": 2565830,
+      "sha256": "3e6718e15a3ed978cb582440bcc6853c08fe6ccd712cc9693a21d3c872de7405",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/stills.png",
+      "bytes": 1698092,
+      "sha256": "f685fe1d997116484cd1f757c326fec0e58652fdd00670c06c35db512fde1d08",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/crop.jpg",
+      "bytes": 3173,
+      "sha256": "8b71c27625369e04c41b3a610cda6ef5a548490f39718ec16496e8a492f0b02b",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/final_21.jpg",
+      "bytes": 98202,
+      "sha256": "c99a7f6f8f9f5315263d2f2636a7af3d39f4da59af813848bf7cd2e3d0184a74",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/still_0.30.jpg",
+      "bytes": 357113,
+      "sha256": "a2234861bfd9ba554660eed0c52d7790aacbb47b717779981ac77b593f541644",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/still_0.50.jpg",
+      "bytes": 232072,
+      "sha256": "3f8e634f68e835e053b0c6a8122b5bc26638f3b58e92c31073c30a11739ce719",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/still_11.60.jpg",
+      "bytes": 465804,
+      "sha256": "ac884266b57ce3d98ce1cb4cd0d4ea17f4aec0f4ea36a54fcf207a89b02f7702",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/still_13.20.jpg",
+      "bytes": 298695,
+      "sha256": "c7c0c29459783487fc2c73d5d93a1c85e9a30f88c95439a77f3e1b028bbc97f1",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/still_14.60.jpg",
+      "bytes": 316150,
+      "sha256": "13ba20ddceccd11fd654e3321281628ea90e02b6ab10ab4a462fec7a0bcc5cc7",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/still_15.80.jpg",
+      "bytes": 304707,
+      "sha256": "5f7a25238196eff80cb41b12963def679f09f3ba8d850e272925472c33ec9c92",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/still_16.20.jpg",
+      "bytes": 267832,
+      "sha256": "9dc02add443682a1b28dedc3dea8656d6817bc4fc748146e82b0db06c281b4cd",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/still_17.10.jpg",
+      "bytes": 283648,
+      "sha256": "caf13b3131ac7d2b7dc47c132e121936b20b49978989a87dda41d25367edc074",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/still_18.90.jpg",
+      "bytes": 324832,
+      "sha256": "58c24a43cddc86bbc069745eb0565c7065a8dcf808643afe34509bad85a13018",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/still_21.60.jpg",
+      "bytes": 249980,
+      "sha256": "9d417bd6be5b0666f0c5e9ae17e9c8c1e78e4cd79d8892bfb9401598451d155a",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/still_22.90.jpg",
+      "bytes": 431912,
+      "sha256": "19981536d39ae6cea553136e0ecef8aa787979efffeed2cf1b86f19e6d19399d",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/still_23.40.jpg",
+      "bytes": 198943,
+      "sha256": "fd3fabfd83ffb165a1906a605e12af6fd564752769f8f50882e771bfc4b8f7c2",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/still_24.20.jpg",
+      "bytes": 256371,
+      "sha256": "501a76b738a5de80f10595575c401ac1bc3cd0058fbb6285de3be1947c4cbf59",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/still_26.20.jpg",
+      "bytes": 451374,
+      "sha256": "a4dfa5ab1308a8d31e45aaba5e5005f92e959ae6fe8129cfe9dcc5f066d99530",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/still_28.50.jpg",
+      "bytes": 356036,
+      "sha256": "49eb86df28d423958bf372f53258b704af69859a3a4a2cce74c6f986484b577b",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/still_29.00.jpg",
+      "bytes": 379872,
+      "sha256": "012b0a07fb3e48ad40423060d212155e0b4a5248fa8226ea0a9b12f95707575b",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/still_3.80.jpg",
+      "bytes": 344747,
+      "sha256": "f41b410c6d0d0f4a11e70f8c5ed79ef65c4ea8b614fe996badbfb145d54d4fa5",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/still_31.00.jpg",
+      "bytes": 286295,
+      "sha256": "81f8f45bbdaa30e72145a8386f8a8303b7f3f4e5dc54255689c9a4139abdeb73",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/still_32.40.jpg",
+      "bytes": 523989,
+      "sha256": "8af1e007187ca8aeb5440169dc0cfa545ceb5d499c90f99765d3c1625f8ffcb9",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/still_35.50.jpg",
+      "bytes": 403913,
+      "sha256": "3fd90e7272cdcf486bc9164204f10fd1d3d7354a22e4acb84e6838562088cf87",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/still_37.30.jpg",
+      "bytes": 408635,
+      "sha256": "20fb063776e2eab90a91e7a1603e1a10b93d0635162ff6304a6f20bdf756c3c3",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/still_37.80.jpg",
+      "bytes": 413166,
+      "sha256": "4bc30533df393719da0c2600dd9c1f5714a3423c57d05c5c7f5d735ab910b9b8",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/still_38.00.jpg",
+      "bytes": 408580,
+      "sha256": "c699e8c7daac4dfd3bd170ced8c79db28c05985c13be23d60728ee624f072669",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/still_5.95.jpg",
+      "bytes": 327535,
+      "sha256": "538be1baf32f2936c00104712d8990b2d4bc65939a039cd672602018008a5178",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/still_8.60.jpg",
+      "bytes": 399373,
+      "sha256": "65f0c416dcb65b491666af6e584ce2481209d849b2a0ed23a0ea37f61b43353c",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/seq/s00.jpg",
+      "bytes": 344747,
+      "sha256": "f41b410c6d0d0f4a11e70f8c5ed79ef65c4ea8b614fe996badbfb145d54d4fa5",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/seq/s01.jpg",
+      "bytes": 327535,
+      "sha256": "538be1baf32f2936c00104712d8990b2d4bc65939a039cd672602018008a5178",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/seq/s02.jpg",
+      "bytes": 399373,
+      "sha256": "65f0c416dcb65b491666af6e584ce2481209d849b2a0ed23a0ea37f61b43353c",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/seq/s03.jpg",
+      "bytes": 465804,
+      "sha256": "ac884266b57ce3d98ce1cb4cd0d4ea17f4aec0f4ea36a54fcf207a89b02f7702",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/seq/s04.jpg",
+      "bytes": 286231,
+      "sha256": "0f612ee40914edbc5babe5088d46c1b54c7d7d6fa9ad70e7554ab7c21a4ae2f0",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/seq/s05.jpg",
+      "bytes": 527560,
+      "sha256": "9fd2f42ef4e65e4aa840cebe06622387acd97f28d3909e70aa8a0e96299c4520",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/seq/s06.jpg",
+      "bytes": 267832,
+      "sha256": "9dc02add443682a1b28dedc3dea8656d6817bc4fc748146e82b0db06c281b4cd",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/seq/s07.jpg",
+      "bytes": 283648,
+      "sha256": "caf13b3131ac7d2b7dc47c132e121936b20b49978989a87dda41d25367edc074",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/seq/s08.jpg",
+      "bytes": 324832,
+      "sha256": "58c24a43cddc86bbc069745eb0565c7065a8dcf808643afe34509bad85a13018",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/seq/s09.jpg",
+      "bytes": 249980,
+      "sha256": "9d417bd6be5b0666f0c5e9ae17e9c8c1e78e4cd79d8892bfb9401598451d155a",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/seq/s10.jpg",
+      "bytes": 431912,
+      "sha256": "19981536d39ae6cea553136e0ecef8aa787979efffeed2cf1b86f19e6d19399d",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/seq/s11.jpg",
+      "bytes": 256371,
+      "sha256": "501a76b738a5de80f10595575c401ac1bc3cd0058fbb6285de3be1947c4cbf59",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/seq/s12.jpg",
+      "bytes": 451374,
+      "sha256": "a4dfa5ab1308a8d31e45aaba5e5005f92e959ae6fe8129cfe9dcc5f066d99530",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/seq/s13.jpg",
+      "bytes": 379872,
+      "sha256": "012b0a07fb3e48ad40423060d212155e0b4a5248fa8226ea0a9b12f95707575b",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/seq/s14.jpg",
+      "bytes": 286295,
+      "sha256": "81f8f45bbdaa30e72145a8386f8a8303b7f3f4e5dc54255689c9a4139abdeb73",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/seq/s15.jpg",
+      "bytes": 523989,
+      "sha256": "8af1e007187ca8aeb5440169dc0cfa545ceb5d499c90f99765d3c1625f8ffcb9",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/seq/s16.jpg",
+      "bytes": 403913,
+      "sha256": "3fd90e7272cdcf486bc9164204f10fd1d3d7354a22e4acb84e6838562088cf87",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/seq/s17.jpg",
+      "bytes": 413166,
+      "sha256": "4bc30533df393719da0c2600dd9c1f5714a3423c57d05c5c7f5d735ab910b9b8",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/strip/f000.jpg",
+      "bytes": 316127,
+      "sha256": "4d41e616dd19b5a9b54e8adab7986c24c4bc5bf7b1a01c84eb51c5f3c290c22e",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/strip/f001.jpg",
+      "bytes": 306988,
+      "sha256": "70964965ce3db003daf13a28644535705618d25d8a9000e98f00e91940964a43",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/strip/f002.jpg",
+      "bytes": 272827,
+      "sha256": "1576706ad39d1db110559333c956ed4111b7a6b1d3d05633e24bb89212939252",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/strip/f003.jpg",
+      "bytes": 220719,
+      "sha256": "2ae6fe5d8bd0d0270567059f92e7c8e0196d62f023d114b8794cbe6113a87481",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/strip/f004.jpg",
+      "bytes": 101162,
+      "sha256": "622ea07368db4426b65d893a34b822e8a88780487b30da6f22c58944c238810a",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/strip/f005.jpg",
+      "bytes": 54228,
+      "sha256": "a7e6a6e5274304e981afd0a688c7b42338e412e1559abadb8736e9e26483270f",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/strip/f006.jpg",
+      "bytes": 22396,
+      "sha256": "74c6d78faf13d947ce3e03ee28ea12424afc3b8cc286f3bedfda6319b43a4820",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/strip/f007.jpg",
+      "bytes": 208796,
+      "sha256": "939cc898fc615c157dfc48c5965e681d5b44c6a94b3a04a254cdc9170f7ab5ca",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/strip/f008.jpg",
+      "bytes": 427195,
+      "sha256": "50299a393d8b132ec29b9d19ca07b0901426c0f8dbb4e23446239e6ab05d773f",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/strip/f009.jpg",
+      "bytes": 564289,
+      "sha256": "b9885e3e50cd6f24a02d7ac11ecb68c64a1046bd62627a4e93fe6999c243b4c9",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/strip/f010.jpg",
+      "bytes": 527483,
+      "sha256": "a14b89b6a14e52576b311ee18fd21baad1c30f1a05841d7b1ad66225fc9e13ef",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/strip/f011.jpg",
+      "bytes": 506871,
+      "sha256": "82d50228b9309402e1702f8839f6559776a15f2ba7b6a5cdf143c70ac03a96b0",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/strip/f012.jpg",
+      "bytes": 506121,
+      "sha256": "b81e444a6f50225a8353ae9d3778e83b5876ff690725013978a120d18272c629",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/strip/f013.jpg",
+      "bytes": 506980,
+      "sha256": "880baa068f5979289ab0ddf87b06d91107890c3ea51dfb6204e1cac8764ad1dd",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/strip/f014.jpg",
+      "bytes": 287269,
+      "sha256": "50c70f12c71fcae3327df96596619d0275e0061c33a4bfd51369dc8a65f216c8",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/strip/f015.jpg",
+      "bytes": 285610,
+      "sha256": "e6f2d9e48b2f7963f26df1b8ecf2ce00246840ec1d592e8df97acc6d205be3f7",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/strip/f016.jpg",
+      "bytes": 281936,
+      "sha256": "063fa249353c6c4c2f4d35d5aa42d0207282ed167c40a583b8b72f55a3e0563a",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/strip/f017.jpg",
+      "bytes": 279741,
+      "sha256": "31a720951f0fd430701c7a6443978735e71d469517648aae6dfd80264506ec1d",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/strip/f018.jpg",
+      "bytes": 276767,
+      "sha256": "f41b8f05c635a9822cb70edefeba6da5f41cc69c826cad38ec56378a2c334d56",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/strip/f019.jpg",
+      "bytes": 274929,
+      "sha256": "4cbe44d0d5778557158f2001f0ece589af03ad1b32d9df7b9084c395460d1421",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/strip/f020.jpg",
+      "bytes": 271357,
+      "sha256": "0695a8667ed093642fc9b45e21c6baef4c8555eeeac8ae34002fa3f7a877dd1a",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/strip/f021.jpg",
+      "bytes": 269719,
+      "sha256": "85338e1af2aad3fb0accada7767100a637151d0bc36ca0c352c40e8e40408817",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/strip/f022.jpg",
+      "bytes": 270443,
+      "sha256": "fcb8fde9b767e046c851c638f662a48fe0a6d47649d1eddcf8f29636fb212f1b",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/strip/f023.jpg",
+      "bytes": 270215,
+      "sha256": "d6dca15ca7bb4b7f974e1c4875282a8a4b5ebfcf23cb49db27d8c79bb63359a9",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/strip/f024.jpg",
+      "bytes": 268923,
+      "sha256": "a85c51722e7c840913aa875237f27a1ee759a0e1eb8d57e09b7adf8ea3113c7b",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/strip/f025.jpg",
+      "bytes": 268932,
+      "sha256": "f44c8f9c7909d47951c497518c5cae68193139d6aefab12d524f1d9905d2113c",
+      "motivo": "imagem de verificacao intermediaria; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "showreel/out/still_0.00.png",
+      "bytes": 111041,
+      "sha256": "fe45911e7d018af0b767b860beabc3e283ba13d3d7822f9ed5fcba0a2a7217fe",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "showreel/out/still_0.15.png",
+      "bytes": 77515,
+      "sha256": "614d8250cb5c17af319b6cb4f6a5e7a0f267fff08569b5e53c2627955b71db53",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "showreel/out/still_0.35.png",
+      "bytes": 46767,
+      "sha256": "8d8e03b1473d8caaeafde9a7b1129ed831d91f8cf6552d1dbbb4ffed8c2a4d50",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "showreel/out/still_1.00.png",
+      "bytes": 116619,
+      "sha256": "4e175987878545bdd79109b4dd5350355d99bbdd40cf25d965e392d482515dca",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "showreel/out/still_1.60.png",
+      "bytes": 128784,
+      "sha256": "7874dd996ec931726e08efc48a49ce2a6b8c383a912cb9e5cfe1e0f9c620d550",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "showreel/out/still_10.30.png",
+      "bytes": 161622,
+      "sha256": "516af81c4e8ca14a6598504ee8855667bce8bb21efc95d0aaea0bb31a54331b9",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "showreel/out/still_13.20.png",
+      "bytes": 82038,
+      "sha256": "3481fa94c033e245c9cf7ec43b21ecf6d45cb4db3ced4ad740237c2f8c10d65a",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "showreel/out/still_13.25.png",
+      "bytes": 81394,
+      "sha256": "7e354a9a04f8c1c30b27d0340002de9d8142e8c53d47dd84005a21538d7c5443",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "showreel/out/still_13.40.png",
+      "bytes": 125946,
+      "sha256": "c4eb7e318bc8a84a3b8fde99c717df6618eb643e8718b90ccc56b422af9a1186",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "showreel/out/still_13.45.png",
+      "bytes": 114390,
+      "sha256": "856c9806b69f9690641b398aa44a31f7f104b9de075212a6599a2db7e841bf9e",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "showreel/out/still_13.50.png",
+      "bytes": 100863,
+      "sha256": "6ae33617b6002acae75cd4dcc55270546e17087e5a519da6d7de20fcd043a798",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "showreel/out/still_13.80.png",
+      "bytes": 104336,
+      "sha256": "06ecef824066ef72b6d2f61b9b2c2d0a1768f06520e5456df0aea98e79413525",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "showreel/out/still_13.90.png",
+      "bytes": 99147,
+      "sha256": "2a356178faff2df3f5245d528cf059a5e02e9d41fe68d0902d1f981aaac7ecfb",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "showreel/out/still_14.10.png",
+      "bytes": 103574,
+      "sha256": "84b1fc41b8e3023cfa6fc5e1b5a83ae5370c786af677a90f564a925c63811de8",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "showreel/out/still_14.40.png",
+      "bytes": 109399,
+      "sha256": "1f1f6b489bef1f3c2bbec10120fc4da3a172155bb54dbb48d0b590a387902266",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "showreel/out/still_14.50.png",
+      "bytes": 107210,
+      "sha256": "d15560c062d59e74d76c568b2a2164f411abae2eb05c0ec8887a4fcc8e5fdc90",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "showreel/out/still_14.75.png",
+      "bytes": 106815,
+      "sha256": "0eb7cd2834af8e7edd64025283667c0cd0504336d6764f8c30fdb2752e41b612",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "showreel/out/still_14.98.png",
+      "bytes": 99778,
+      "sha256": "87201dd5b5c20cdb3d4718cb2b3bba93e953e381b19c7fa9b4b9c709ee61ee76",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "showreel/out/still_3.00.png",
+      "bytes": 1159850,
+      "sha256": "df21893ab2f26ff3ccba333d90d01c17c5eae7d23ce56af613c0f8a763577bad",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "showreel/out/still_8.55.png",
+      "bytes": 879309,
+      "sha256": "9a5f79090712fb1efb94e9cc42101648c797ebcc9870ccff82edcfe602cd2643",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "showreel/out/still_8.75.png",
+      "bytes": 688508,
+      "sha256": "ccbc493a968fc7491c5bed61eeaa3fe87862ecb671659e7a5114a7b3f7326436",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "showreel/out/still_9.05.png",
+      "bytes": 396313,
+      "sha256": "edcc4cb0162d6fdddd46b66eca96850ff00971f3af6562dbdfeabda9eafdf1ee",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "showreel/out/v1_antes_nota/contact.png",
+      "bytes": 1568047,
+      "sha256": "a4ae7707b1242a167863958cfb86d405d01ace22c558001a16f9726e5d895eb8",
+      "motivo": "contato da versao anterior"
+    },
+    {
+      "arquivo": "showreel/out/v1_antes_nota/showreel.mp4",
+      "bytes": 13846368,
+      "sha256": "5aa6c3aba4faef5af0ffcf5e5bfabb4b69a46751760e8ad0111eb0a5e279ea11",
+      "motivo": "versao anterior a nota; master atual preservado"
+    },
+    {
+      "arquivo": "showreel/out/v2_controles/costura.png",
+      "bytes": 182990,
+      "sha256": "65778a7acae0358eed81818e450d4c968cde67834d0b1e63378cac3c2b260194",
+      "motivo": "imagem de revisao de versao intermediaria"
+    },
+    {
+      "arquivo": "showreel/out/v2_controles/fim.png",
+      "bytes": 94511,
+      "sha256": "b05a023d09b1e9b86cb224c24012ad567cf3542f123fff325a3c164d0eb6d685",
+      "motivo": "imagem de revisao de versao intermediaria"
+    },
+    {
+      "arquivo": "showreel/out/v2_controles/final_14.6.png",
+      "bytes": 239988,
+      "sha256": "4962e183c9e004127c31d2fb3c2a62881d3b0e7b4395028f0287f79d1c543e9c",
+      "motivo": "imagem de revisao de versao intermediaria"
+    },
+    {
+      "arquivo": "skill_reel/out/stills.jpg",
+      "bytes": 142796,
+      "sha256": "16f87eb7c695972943578f29bddf0034b53deff8038b646d4697b43343b2ccd4",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "skill_reel/out/stills2.jpg",
+      "bytes": 94633,
+      "sha256": "788a0d7144a6c14181c0e730d458c12c3ec89d2770b53c0bf3fdee3594b03fe8",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "skill_reel/out/check/still_0.50.jpg",
+      "bytes": 378369,
+      "sha256": "b21572ead295edab54a37f9b66cba96fed5e8280cd8ffbc550896e0dd20101e9",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "skill_reel/out/check/still_1.20.jpg",
+      "bytes": 451943,
+      "sha256": "78063cd10a6e67a133babce770c49202f0b3607e82c9a5d0eb54c5269a8f0ff7",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "skill_reel/out/check/still_1.50.jpg",
+      "bytes": 449357,
+      "sha256": "f75170db03b7cf287b28971854614f4824781bbbd2982f5314f59e171f5c44c3",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "skill_reel/out/check/still_1.90.jpg",
+      "bytes": 475762,
+      "sha256": "eafa4cbb0feaf7896f6c6e56459585c3591b5a98c981a2daff49210af894c264",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "skill_reel/out/check/still_11.90.jpg",
+      "bytes": 491419,
+      "sha256": "9fa6adaf0c5a836e07bc6e620e77568f3493247d8d619c49bed0091b6c231c23",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "skill_reel/out/check/still_17.60.jpg",
+      "bytes": 384170,
+      "sha256": "90361b4c9996587afb5b8cb43ffc3514f48f53f3675a871b72f9d7512cb96de8",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "skill_reel/out/check/still_18.62.jpg",
+      "bytes": 377850,
+      "sha256": "3306a1098d6c9ba5b57e76595568e570fee05ae72b9b5c95ad594b36a67f6f31",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "skill_reel/out/check/still_2.50.jpg",
+      "bytes": 479331,
+      "sha256": "38542331da0edc576bd9c28720987ffdb9dc5e4629ec38e2a20a54d17748866a",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "skill_reel/out/check/still_20.20.jpg",
+      "bytes": 422218,
+      "sha256": "02199b01502242b04b9d2d1aeb55f66143ce97e6355c076cb900a5daa5421870",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "skill_reel/out/check/still_34.62.jpg",
+      "bytes": 355991,
+      "sha256": "f2a6dc2c8d44545e4ab29b8798ba5e273394ece37f287e918c1b49a2b46981ed",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "skill_reel/out/check/still_35.50.jpg",
+      "bytes": 427392,
+      "sha256": "ba38c94b92c22d0c0b76024bd4f524c0a625c42d1de67d899d10f0e57af1880d",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "skill_reel/out/check/still_36.90.jpg",
+      "bytes": 455536,
+      "sha256": "cacbdf2d2db16460bd8ec0b0a404b2b107d70e33bddefb00725848c50452674c",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "skill_reel/out/check/still_39.50.jpg",
+      "bytes": 422666,
+      "sha256": "6784bab43ed315670a036296ddd57c8664de5868522ea21fb5d027cf6a24b0ed",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "skill_reel/out/check/still_41.90.jpg",
+      "bytes": 440294,
+      "sha256": "505d06f2e85a3d7208e2430c75a6426f267f9c0b3392673fbf6ea6679ae39985",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "skill_reel/out/check/still_42.20.jpg",
+      "bytes": 442640,
+      "sha256": "9b910e7d8e50f076c59788ad14af8af84b7248c396d42dd7255760f5241a28ad",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "skill_reel/out/check/still_44.50.jpg",
+      "bytes": 486615,
+      "sha256": "f34efc0472a01505e58dde6056c9bdd2b684c9f0aba3d3b8611d52785f38cd6c",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "skill_reel/out/check/still_44.80.jpg",
+      "bytes": 486308,
+      "sha256": "48d74e3cdd6a70be442721d6a1bfcd6fe4df13bedd4bbc7f86a8b79db0f8458a",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "vj_reel/out/stills.jpg",
+      "bytes": 218062,
+      "sha256": "96ec41e0deaecfc8c55787de787c23c76c3a04117f8b468fa9f0474f8d7f61ae",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "vj_reel/out/check/still_0.80.jpg",
+      "bytes": 1148749,
+      "sha256": "1d2ba9b9837264269e2d90ab7add1f937242057c29db2b273b9b9cd28484e396",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "vj_reel/out/check/still_10.00.jpg",
+      "bytes": 999240,
+      "sha256": "b5b43162134a8ad363ff24438b6e6e5d69a47ca5604983693055c30c5480cb71",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "vj_reel/out/check/still_18.90.jpg",
+      "bytes": 1187008,
+      "sha256": "1866bc97f7833cb5c19c72db2d0d25312b2a4919d117e30fa40e4bd3dd99e807",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "vj_reel/out/check/still_23.10.jpg",
+      "bytes": 1108814,
+      "sha256": "5f083f5e51a06d477a01637a9c458bb19210892fdcf4235d31db81a2803c52c7",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "vj_reel/out/check/still_24.60.jpg",
+      "bytes": 816563,
+      "sha256": "4cad3074d0df95e383504bb4c4268f28b64d7b897753b6c31fe4500b5554ffe0",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "vj_reel/out/check/still_25.00.jpg",
+      "bytes": 1060637,
+      "sha256": "e71e0617bc3f8a3622a6386777b3dd9765338bb05e83702e8353aa9bcc6800af",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    },
+    {
+      "arquivo": "vj_reel/out/check/still_6.10.jpg",
+      "bytes": 1369475,
+      "sha256": "4f5aabe1104c20e3e8b2d0d48a588220e6ae4ceaf9f5e1d3b352bb72b3947669",
+      "motivo": "imagem avulsa de revisão; nao e entrega final nem preview referenciado"
+    }
+  ],
+  "preservados_por_dependencia": [
+    {
+      "arquivo": "apresentacao_marca/out/check/blob.jpg",
+      "motivo": "referenciado pelo catalogo ou manifest atual"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/flori_pedido.jpg",
+      "motivo": "referenciado pelo catalogo ou manifest atual"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/hook.jpg",
+      "motivo": "referenciado pelo catalogo ou manifest atual"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/keys.jpg",
+      "motivo": "referenciado pelo catalogo ou manifest atual"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/light.jpg",
+      "motivo": "referenciado pelo catalogo ou manifest atual"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/still_12.00.jpg",
+      "motivo": "citado por codigo atual",
+      "fontes": [
+        "apresentacao_marca/tests/seq.test.mjs"
+      ]
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/still_17.80.jpg",
+      "motivo": "citado por codigo atual",
+      "fontes": [
+        "apresentacao_marca/tests/determinism.test.mjs"
+      ]
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/still_19.30.jpg",
+      "motivo": "citado por codigo atual",
+      "fontes": [
+        "apresentacao_marca/tests/lightshots.test.mjs"
+      ]
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/still_25.00.jpg",
+      "motivo": "citado por codigo atual",
+      "fontes": [
+        "apresentacao_marca/tests/determinism.test.mjs"
+      ]
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/still_35.15.jpg",
+      "motivo": "citado por codigo atual",
+      "fontes": [
+        "apresentacao_marca/tests/lightshots.test.mjs"
+      ]
+    },
+    {
+      "arquivo": "borela_promo/out/still_22.80.png",
+      "motivo": "referenciado pelo catalogo ou manifest atual"
+    },
+    {
+      "arquivo": "centralizar_div/out/still_0.20.png",
+      "motivo": "referenciado pelo catalogo ou manifest atual"
+    },
+    {
+      "arquivo": "centralizar_div/out/still_15.60.png",
+      "motivo": "referenciado pelo catalogo ou manifest atual"
+    },
+    {
+      "arquivo": "centralizar_div/out/still_20.60.png",
+      "motivo": "referenciado pelo catalogo ou manifest atual"
+    },
+    {
+      "arquivo": "centralizar_div/out/still_4.50.png",
+      "motivo": "referenciado pelo catalogo ou manifest atual"
+    },
+    {
+      "arquivo": "centralizar_div/out/still_5.00.png",
+      "motivo": "referenciado pelo catalogo ou manifest atual"
+    },
+    {
+      "arquivo": "centralizar_div/out/still_6.20.png",
+      "motivo": "referenciado pelo catalogo ou manifest atual"
+    },
+    {
+      "arquivo": "centralizar_div/out/still_6.60.png",
+      "motivo": "referenciado pelo catalogo ou manifest atual"
+    },
+    {
+      "arquivo": "centralizar_div/out/still_9.95.png",
+      "motivo": "referenciado pelo catalogo ou manifest atual"
+    },
+    {
+      "arquivo": "dois-negocios-iguais/out/still_2.40.png",
+      "motivo": "referenciado pelo catalogo ou manifest atual"
+    },
+    {
+      "arquivo": "dois-negocios-iguais/out/still_4.40.png",
+      "motivo": "referenciado pelo catalogo ou manifest atual"
+    },
+    {
+      "arquivo": "dois-negocios-iguais/out/still_6.10.png",
+      "motivo": "referenciado pelo catalogo ou manifest atual"
+    },
+    {
+      "arquivo": "engenharia-reversa-02/out/check/track.jpg",
+      "motivo": "citado por codigo atual",
+      "fontes": [
+        "engenharia-reversa-02/tools/track_keys.py"
+      ]
+    },
+    {
+      "arquivo": "jogo-que-te-avalia/out/check/sheet.jpg",
+      "motivo": "citado por codigo atual",
+      "fontes": [
+        "jogo-que-te-avalia/render.mjs"
+      ]
+    },
+    {
+      "arquivo": "jogo-que-te-avalia/out/check/still_2.60.jpg",
+      "motivo": "referenciado pelo catalogo ou manifest atual"
+    },
+    {
+      "arquivo": "jogo-que-te-avalia/out/check/still_5.00.jpg",
+      "motivo": "referenciado pelo catalogo ou manifest atual"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/still_15.60.jpg",
+      "motivo": "referenciado pelo catalogo ou manifest atual"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/still_2.00.jpg",
+      "motivo": "referenciado pelo catalogo ou manifest atual"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/still_21.00.jpg",
+      "motivo": "referenciado pelo catalogo ou manifest atual"
+    },
+    {
+      "arquivo": "vj_reel/out/check/still_3.90.jpg",
+      "motivo": "referenciado pelo catalogo ou manifest atual"
+    }
+  ],
+  "catalogo_preservado": [
+    {
+      "arquivo": "acervo/efeitos/EFEITOS_VIDEO.md",
+      "bytes": 7512,
+      "sha256": "25989f2d845ee777d5cc542944a3ecaad6590dcda9649f28e9f3ad016534e844"
+    },
+    {
+      "arquivo": "acervo/efeitos/previews/chart-grow.jpg",
+      "bytes": 25638,
+      "sha256": "9111ff494694f419d1596614bcc281f610881aa71b54729b9394f3bc7e29fdf7"
+    },
+    {
+      "arquivo": "acervo/efeitos/previews/checklist.jpg",
+      "bytes": 30565,
+      "sha256": "6f96cad46fa2b311f5fa6a6824e4a1cfbf28fa5c24e189763da7a189e59699f3"
+    },
+    {
+      "arquivo": "acervo/efeitos/previews/couch-wall.jpg",
+      "bytes": 46310,
+      "sha256": "e1c6db8b001677e38310f03a5afb4c42dc49da9cee071fb56cdcd279782c5567"
+    },
+    {
+      "arquivo": "acervo/efeitos/previews/cover-story.jpg",
+      "bytes": 29546,
+      "sha256": "e2797edbd746e68af5237966fdc64b678ae35e80f8654a04bdc5a8d7981c8ed4"
+    },
+    {
+      "arquivo": "acervo/efeitos/previews/digital-zoom.jpg",
+      "bytes": 31762,
+      "sha256": "b3a9c3e1da1c8915fcd9e6f1f1e482dfbc863e05f62baca6870a9960407a9f36"
+    },
+    {
+      "arquivo": "acervo/efeitos/previews/doodle-boil.jpg",
+      "bytes": 41133,
+      "sha256": "08b77670ed239243ce0b3786bf3e9687db4f0974daec8307617579c39d0094f2"
+    },
+    {
+      "arquivo": "acervo/efeitos/previews/frame-break.jpg",
+      "bytes": 22019,
+      "sha256": "45725b9aa186116cb1d6b7f3e14091c2db79633d97ceedabc4d340e66710bd37"
+    },
+    {
+      "arquivo": "acervo/efeitos/previews/glass-type.jpg",
+      "bytes": 31094,
+      "sha256": "dbd4c5a8619cbb9971d90a89790bb4cdaf4d7c660333c3f8cc5c28535f8fb3c7"
+    },
+    {
+      "arquivo": "acervo/efeitos/previews/green-screen.jpg",
+      "bytes": 36995,
+      "sha256": "0f767d33d82b81a70c7f370ef96310d336b4ca11f963501bc1e8cdf31134f021"
+    },
+    {
+      "arquivo": "acervo/efeitos/previews/headline-wall.jpg",
+      "bytes": 35929,
+      "sha256": "16a39beffbca41150ca644292b9e0478e54f8665135e615f75a46378c3ef4f41"
+    },
+    {
+      "arquivo": "acervo/efeitos/previews/orbit.jpg",
+      "bytes": 38891,
+      "sha256": "da7db4db211db98ba1a305806a93eb01561c65433ed6c1a91a338782dda2c6cc"
+    },
+    {
+      "arquivo": "acervo/efeitos/previews/paper-cut.jpg",
+      "bytes": 41398,
+      "sha256": "6c4beead73e0aba7bd23ba94a1804fba02ae1ee96c35579c91ba49244c1d7fd5"
+    },
+    {
+      "arquivo": "acervo/efeitos/previews/phone-mockup.jpg",
+      "bytes": 32488,
+      "sha256": "1dad0a206a0ffd8778968b6fb44a88e3888bd715785742c6bbd579911f231587"
+    },
+    {
+      "arquivo": "acervo/efeitos/previews/pull-back-reveal.jpg",
+      "bytes": 29997,
+      "sha256": "45d9907501a569609f42823ca2f83179165d3627b182b096e481bf51cdae960f"
+    },
+    {
+      "arquivo": "acervo/efeitos/previews/termo-travado.jpg",
+      "bytes": 49454,
+      "sha256": "0edcde9b18e51a9c1159ce3fd74c80184b390e1b0a94ca63b2213a03948857ad"
+    },
+    {
+      "arquivo": "acervo/efeitos/previews/ui-world.jpg",
+      "bytes": 34270,
+      "sha256": "d700f2d127c53176d14cd5b785fe3aad809caf665f3f53fddceed81b35fe6b92"
+    },
+    {
+      "arquivo": "acervo/efeitos/previews/vertigo.jpg",
+      "bytes": 30475,
+      "sha256": "4ffaad9c6e788126f1e6c2727db4677c5e5b2e9964da04f9c664938689102cb5"
+    },
+    {
+      "arquivo": "acervo/efeitos/previews/zoom-through-cut.jpg",
+      "bytes": 18935,
+      "sha256": "84ac7c7c4e789fc05513f65d15de52f1d842aec1e2b9726c02bd263d440304c6"
+    },
+    {
+      "arquivo": "ak_proposta/out/ak_proposta_9x16.mp4",
+      "bytes": 7546931,
+      "sha256": "822f0bb0aa5a9ed758249845f2db267aca7bd17073fce2c8ad0758c92327d6a9"
+    },
+    {
+      "arquivo": "ak_proposta/overview_telas.jpg",
+      "bytes": 168683,
+      "sha256": "ec559d0b35bf72177192eedf25aded3dcaccb7054378a180e95368159d9a88c8"
+    },
+    {
+      "arquivo": "animacaozinha/out/animacaozinha.mp4",
+      "bytes": 314533229,
+      "sha256": "c64c389950a864dfc8cc6ead007cc0fef1c6b45a54603a3c324e20fb12ae6e6e"
+    },
+    {
+      "arquivo": "animacaozinha/out/poster.jpg",
+      "bytes": 662468,
+      "sha256": "d6a37e584f54536116f5f3d234c7c6fbaddcaf21af87c2ce10546e542c2532b6"
+    },
+    {
+      "arquivo": "aniversario/parabens_pedro_borela.mp4",
+      "bytes": 36502906,
+      "sha256": "efac5d016ced3d0ee96c22ec0a31e282603be8057703c995b5ad7d118d065778"
+    },
+    {
+      "arquivo": "api-cardapio/api-cardapio.mp4",
+      "bytes": 11206166,
+      "sha256": "9219ac6d1a366124628b31b5b32d81a78106ed877941835794a26c269b47cccb"
+    },
+    {
+      "arquivo": "api-cardapio/engine.js",
+      "bytes": 33294,
+      "sha256": "f10641dc359c09fa581cebcf42bf42a649ab38980c56e81e800fad7e899e9338"
+    },
+    {
+      "arquivo": "api-cardapio/poster.jpg",
+      "bytes": 73915,
+      "sha256": "faac404faafb8b440c48f00304f4b3068cb236ad35da44e2719cd8b78468a351"
+    },
+    {
+      "arquivo": "api-cardapio/v1/api-cardapio-v1.mp4",
+      "bytes": 2884926,
+      "sha256": "d0fb824715257684a6ff8965a6e48c72f0db4536eb767b124eb9041cb2730798"
+    },
+    {
+      "arquivo": "api-cardapio/v1/film.js",
+      "bytes": 27738,
+      "sha256": "618b7c31549069c3b8e6e1bd032a560dd01f587a1bb56c2a025da52ec3a753bf"
+    },
+    {
+      "arquivo": "api-cardapio/v1/poster-v1.jpg",
+      "bytes": 80290,
+      "sha256": "743d67e9ff95abf70a001f38199d6c0a26f2ba96a6fe0fe62aa5bedcb6f0dd8a"
+    },
+    {
+      "arquivo": "apresentacao_marca/capture/capture.mjs",
+      "bytes": 10981,
+      "sha256": "b3c2dda77a1fabf48638c478d59282bbbc65ef36e752d3f060a390b62acf08c6"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/blob.jpg",
+      "bytes": 24441,
+      "sha256": "6c639278fdc5cc11d847a809768eb2e00510eee357c8b4d970bb6dad1bf031ed"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/flori_pedido.jpg",
+      "bytes": 28997,
+      "sha256": "06ace389125441c95ae6955e76eead44a872da9b4bba8969501ac62a90e9af75"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/hook.jpg",
+      "bytes": 38026,
+      "sha256": "e5e6618aee59d5b9b74cfa489a132a10af35a9ce91a896e05d0c426022672442"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/keys.jpg",
+      "bytes": 67566,
+      "sha256": "7266532484e4c3b0be9e39dc9da2050e996883401ea24cbf5eddfd3e2003143c"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/check/light.jpg",
+      "bytes": 45878,
+      "sha256": "a89fbcbc8204562b72ea116b58788794f3a83d3772df07ab5ee10cc64e52f68e"
+    },
+    {
+      "arquivo": "apresentacao_marca/out/reel_upload.mp4",
+      "bytes": 26600835,
+      "sha256": "da280615fa2ee04de21e31457a648135bdbcf5572dc3172e6166b6c65017d1c6"
+    },
+    {
+      "arquivo": "apresentacao_marca/src/hud.js",
+      "bytes": 5928,
+      "sha256": "9bf7bd6c1a8561fce786f3075865267bab933524b11a1d85b66f134f3aa05ddb"
+    },
+    {
+      "arquivo": "apresentacao_marca/src/light.js",
+      "bytes": 3160,
+      "sha256": "84b6b311a491c8e6ad5d83e70438636c80e7bea17185309e4c4db2063b14071f"
+    },
+    {
+      "arquivo": "apresentacao_marca/src/stage.js",
+      "bytes": 11144,
+      "sha256": "a3b1ee05dc15f778a3bd7e1a17de2dd6eb920a6487c3e3453205e09136e75629"
+    },
+    {
+      "arquivo": "black-october/efeitos/termo-travado/index.html",
+      "bytes": 6032,
+      "sha256": "36f48cd41cd4c1e3282ff06ae9a0c8c4481add99592ad408e288c881c4c875c8"
+    },
+    {
+      "arquivo": "borela_promo/lib/engine.es.js",
+      "bytes": 273,
+      "sha256": "e7dc939abf68eb2890f1a3ed49f129185e04ca690dee905b05820ed27adbf209"
+    },
+    {
+      "arquivo": "borela_promo/out/borela_promo.mp4",
+      "bytes": 22711696,
+      "sha256": "c6c67bfeda43307e1827a0f4155f5c122d92791dff8bbffddeb46a8e034c4be1"
+    },
+    {
+      "arquivo": "borela_promo/out/hook.png",
+      "bytes": 721069,
+      "sha256": "83b0c435fbff98d122a676c3a3d9c3e7ecc32882ec130b7cbe7f34713f66b067"
+    },
+    {
+      "arquivo": "buque_30s/out/buque_30s.mp4",
+      "bytes": 102168975,
+      "sha256": "fbe4b603ec77186d5466a7ebafefd993775f30537be732f438800a5db8a51cdd"
+    },
+    {
+      "arquivo": "buque_30s/out/poster.png",
+      "bytes": 3240443,
+      "sha256": "96a720cff0afbae2eb87c040b5f3d1957631f09ce36bdda405445377120b739b"
+    },
+    {
+      "arquivo": "buque_3_pistas/out/contact.png",
+      "bytes": 1001656,
+      "sha256": "2d222fb32f263349bee8003fb5d36b8dcbc3f83f7c92a19b08d2d7f30c8ef2e1"
+    },
+    {
+      "arquivo": "buque_3_pistas/out/slides/01.png",
+      "bytes": 2368726,
+      "sha256": "2e935bd03d077f8b9dbb655717721f7ca8988cb20374dd69127613b0102e85f8"
+    },
+    {
+      "arquivo": "buque_pistas/assets/logo.png",
+      "bytes": 368124,
+      "sha256": "c7ea54560d0d299de08f310afd1aded1151685ae7dd9a3288bdc4d59ff8f3ba2"
+    },
+    {
+      "arquivo": "buque_pistas/assets/sym_gr.png",
+      "bytes": 289995,
+      "sha256": "6d3bcc6e3f96e74e67dab470d43f1ff2d2c2dbd36448d95c9e90bd030075a013"
+    },
+    {
+      "arquivo": "buque_pistas/assets/sym_or.png",
+      "bytes": 302275,
+      "sha256": "869163c8bf933669dbce5e74b02a5a2b5542866f78b31b2e9a3e32a3f81422f8"
+    },
+    {
+      "arquivo": "buque_pistas/out/contact.png",
+      "bytes": 3408816,
+      "sha256": "78ca44a301e3f8c0a1614de8b7d96c91365412845a1d5dc04ef7ec92cb1182d3"
+    },
+    {
+      "arquivo": "buque_pistas/out/slides/01.png",
+      "bytes": 2015913,
+      "sha256": "519744f08f458a4458386868b67dfff1269becb85c3ef7dd0d69bdd7f1ba6c74"
+    },
+    {
+      "arquivo": "centralizar_div/out/centralizar_div.mp4",
+      "bytes": 99047180,
+      "sha256": "e24ebe434b89e7ce935c382f9fe224ebe3386c2e2992019d131d45c625ca349f"
+    },
+    {
+      "arquivo": "centralizar_div/out/poster.jpg",
+      "bytes": 74347,
+      "sha256": "45e88ec1c793ceccfc1b3bfcaff6120787c050f3ee49e6cb0ae6a52583663d27"
+    },
+    {
+      "arquivo": "claude_animation_base/docs/emotions.jpg",
+      "bytes": 557572,
+      "sha256": "66a0337d8a9db6735b5fc2e5495bd1b8c9a3868d11d83d6b24add6cbfe32001d"
+    },
+    {
+      "arquivo": "claude_animation_base/src/clawd.js",
+      "bytes": 51228,
+      "sha256": "1695aec108e162081ebbe8a8f70e120ea8a18f9b1a0fab9d13bb7b04c7ba6cfb"
+    },
+    {
+      "arquivo": "destaques/out/contact.png",
+      "bytes": 514479,
+      "sha256": "cd815487de35016f7d05fe3d0541dd11b03c8bca17d3a1cb93a4a43185e57a07"
+    },
+    {
+      "arquivo": "destaques/out/perfil.png",
+      "bytes": 35314,
+      "sha256": "9606d8c353200ac5f9491a0d31a52836279b0d953eba167d12cd5bbb0a19fbb9"
+    },
+    {
+      "arquivo": "dois-negocios-iguais/out/assets-sheet.jpg",
+      "bytes": 251107,
+      "sha256": "1cbf69f3a168327d13f102ac31d529cd6c8d8d99c32f4a3d5d468c7aa13b189a"
+    },
+    {
+      "arquivo": "dois-negocios-iguais/out/dois-negocios-iguais.mp4",
+      "bytes": 101032999,
+      "sha256": "9249134940c41cf2529b5338d4a51979c646417650514537b79741f4ad864c0a"
+    },
+    {
+      "arquivo": "dois-negocios-iguais/out/poster.png",
+      "bytes": 2432805,
+      "sha256": "7826dedc134bff0eb3794ab7c2a5d1def666e92a77c502473e250d85a6d33959"
+    },
+    {
+      "arquivo": "duolingo-observa/out/duolingo-observa.mp4",
+      "bytes": 133201119,
+      "sha256": "f8812a2002adb47a23c1804dc9cafb1aace79ae1175a4cf642b44de50195a7f6"
+    },
+    {
+      "arquivo": "duolingo-observa/out/poster.png",
+      "bytes": 920461,
+      "sha256": "8f7c4e2f582f6817c7740f024f08774357d9006dff2b6a2a9a81d1e86502d2b5"
+    },
+    {
+      "arquivo": "edicao_3051/out/contact.png",
+      "bytes": 14155519,
+      "sha256": "b1542168c0ef6ae62a290c2cd977538ccf46bc23acf5a2a7176a0dbcdb8a3a0d"
+    },
+    {
+      "arquivo": "edicao_3051/out/natureza_historia.mp4",
+      "bytes": 123017304,
+      "sha256": "d3603b75555494dcee150af3c22e9d8fc6a9a17b1d2661cf5ef57299f712c6be"
+    },
+    {
+      "arquivo": "engenharia-reversa-02/engenharia-reversa-02_upload.mp4",
+      "bytes": 167801070,
+      "sha256": "18cf387356282a708f67683757ce2e94a602074b89e21c85d033db6cd3e42750"
+    },
+    {
+      "arquivo": "engenharia-reversa-02/poster.jpg",
+      "bytes": 597876,
+      "sha256": "653e741b72e522418e8df4e7cbdb69da458839863d51c3f9c9b84325cf673972"
+    },
+    {
+      "arquivo": "estudio/pedidos/2026-10-21-dois-negocios-iguais-qual-voce-chamaria/PEDIDO.md",
+      "bytes": 6178,
+      "sha256": "4296f2d2b2ea4ee91e1c8b54098b5d1d262c4f51e5a6035914a2de2dfe23e587"
+    },
+    {
+      "arquivo": "estudio/pedidos/2026-10-21-o-que-o-duolingo-observa-para-tentar-trazer-voce/PEDIDO.md",
+      "bytes": 19562,
+      "sha256": "5704e293f45187b004b992167c8379734152cae1b62690d3bf75a6c692833e30"
+    },
+    {
+      "arquivo": "estudio/pedidos/2026-10-21-um-buque-a-partir-de-3-pistas/arquivos/assets/lll.png",
+      "bytes": 74653,
+      "sha256": "1db02c8b867cfc26bd044731575d0c656bfd9936b98877101bad7ef6b9724dde"
+    },
+    {
+      "arquivo": "estudio/pedidos/2026-10-21-um-buque-a-partir-de-3-pistas/arquivos/assets/oo.jpeg",
+      "bytes": 198680,
+      "sha256": "ff55512d9d4f36bd9af92b4b3a6608d54e18ce2dc1ef151922dad4200d25fdad"
+    },
+    {
+      "arquivo": "estudio/pedidos/2026-10-21-um-buque-a-partir-de-3-pistas/arquivos/assets/pod.png",
+      "bytes": 852674,
+      "sha256": "e6640a63ca98984b5ca7e6fa75efc6657586c339e536304439e79e3e7fe3c3f4"
+    },
+    {
+      "arquivo": "estudio/pedidos/2026-10-22-como-escolher-um-buque-em-30-segundos/PEDIDO.md",
+      "bytes": 4320,
+      "sha256": "4427e7b0a0bc55d953a60b5842e6db77ba1ff5aad05b9061b7f0156261a837fe"
+    },
+    {
+      "arquivo": "estudio/pedidos/2026-10-23-a-ia-salvou-a-internet/PEDIDO.md",
+      "bytes": 12396,
+      "sha256": "69c17f0d5c7b6489f50fc42818163d407e7edb7371a91e11ee0fb8eef20086f7"
+    },
+    {
+      "arquivo": "gsap_carrossel/lib.js",
+      "bytes": 15981,
+      "sha256": "746e9f251f55c0b64b33fa8ed44bb1d6da336499afe628889309cf2194b11faa"
+    },
+    {
+      "arquivo": "gsap_carrossel/out/anim/carrossel-animado.mp4",
+      "bytes": 152586456,
+      "sha256": "204c8830e2ae6c937082eecbe889bf15eef6f1fe22fd2aeadfff21648e6b3162"
+    },
+    {
+      "arquivo": "gsap_carrossel/out/anim/slide-1.mp4",
+      "bytes": 15411639,
+      "sha256": "e710dac11a16376c555d1ffc6b86fb28fab9892bea26c058a2db7685b74419d5"
+    },
+    {
+      "arquivo": "gsap_carrossel/out/anim/slide-2.mp4",
+      "bytes": 5876259,
+      "sha256": "665a4f219b6ee9e372ca01ce97241068c2218b5545ef8228f8dd9d631952db68"
+    },
+    {
+      "arquivo": "gsap_carrossel/out/anim/slide-3.mp4",
+      "bytes": 28767109,
+      "sha256": "b033b516d69ca08160142dc8dbbd3c4cb2ea50ffe98e3a4f726a97a0428985fd"
+    },
+    {
+      "arquivo": "gsap_carrossel/out/anim/slide-4.mp4",
+      "bytes": 29702953,
+      "sha256": "cfca25065e9973b0a2f59bb58a6ec83a69f19000dcd01346627144315c89053c"
+    },
+    {
+      "arquivo": "gsap_carrossel/out/anim/slide-5.mp4",
+      "bytes": 28842245,
+      "sha256": "08a34b97a70177a8aaa339f8842ae45721aae226500850f3b9d387b31c84eda6"
+    },
+    {
+      "arquivo": "gsap_carrossel/out/anim/slide-6.mp4",
+      "bytes": 16375008,
+      "sha256": "ef233731b55e6a0ef85d7538e37a3ae095c48ec81db8cdadd982065d4a98fcf2"
+    },
+    {
+      "arquivo": "gsap_carrossel/out/anim/slide-7.mp4",
+      "bytes": 10437552,
+      "sha256": "4c020452369700b9767228ef3d59f62ad17bb5e19e144f9f707e9133479f2269"
+    },
+    {
+      "arquivo": "gsap_carrossel/out/anim/slide-8.mp4",
+      "bytes": 17182963,
+      "sha256": "8d5c1f08d6a270e3112ddb42564e140b2072e51ab5290dbb87ff32f84445423f"
+    },
+    {
+      "arquivo": "gsap_carrossel/out/slide-1.png",
+      "bytes": 1813195,
+      "sha256": "e8265f669b2a9d98154f0e887644d8561dc3ab241bdd552884902bac8b3f81d9"
+    },
+    {
+      "arquivo": "gsap_carrossel/out/slide-3.png",
+      "bytes": 1765974,
+      "sha256": "d36003b8e387048a953f89bc14c1ebcd7916e74146a6a542dbc132686c46ffd5"
+    },
+    {
+      "arquivo": "ia-salvou-internet/out/ia-salvou-internet.mp4",
+      "bytes": 193492166,
+      "sha256": "69d9524a754926be487f875c17992354831b2d713c8d0de6fb501ebcedd2f908"
+    },
+    {
+      "arquivo": "ia-salvou-internet/out/poster.png",
+      "bytes": 2633592,
+      "sha256": "be4efc88d860a387fcddac59acbc1ae883fb0fed34eda0e6911a2f2509ded1e8"
+    },
+    {
+      "arquivo": "jogo-que-te-avalia/engenharia-reversa-01_upload.mp4",
+      "bytes": 32154966,
+      "sha256": "70f3bb21ee45e7899ae73bb99eb21ea2fe88e8db51d132e49d57f7c047740150"
+    },
+    {
+      "arquivo": "jogo-que-te-avalia/out/check/still_2.60.jpg",
+      "bytes": 203653,
+      "sha256": "345d07439a955a74f8d400f2fc20609ec47671f8a0437b2a407200c0c2dfae01"
+    },
+    {
+      "arquivo": "jogo-que-te-avalia/out/check/still_5.00.jpg",
+      "bytes": 214943,
+      "sha256": "b2862f4fb18c17c6c31cdbe502a0aebc3569cb12d262dba64e3249f543fb983b"
+    },
+    {
+      "arquivo": "jogo-que-te-avalia/poster.jpg",
+      "bytes": 104875,
+      "sha256": "7c32df3f1e711e6b7508c26a2665e7292f827083f4469963eabdc13ff3c1291e"
+    },
+    {
+      "arquivo": "jogo-que-te-avalia/src/bit.js",
+      "bytes": 12854,
+      "sha256": "7a6d8878a76d241fd03c6645bf037ece3c64dfe91aa9db09e831efd814bc18d0"
+    },
+    {
+      "arquivo": "jogo-que-te-avalia/src/term.js",
+      "bytes": 5864,
+      "sha256": "b31a2204483a1c80abdb3b449172378570ef10a13fbffcb4153c805333ad9cf7"
+    },
+    {
+      "arquivo": "jogo-que-te-avalia/timing.mjs",
+      "bytes": 3171,
+      "sha256": "71262d257b2bcde35dcb229757c41246a5b1b000f47bfd45a7f77874330177b1"
+    },
+    {
+      "arquivo": "logo/out/naturezadigital/marca-final/floresta_empilhada_dois-tons.png",
+      "bytes": 3339433,
+      "sha256": "5aa4a0da1a1625c820d56d861649a56775b059b4b484efcd385b1e8a853fece3"
+    },
+    {
+      "arquivo": "logo/out/naturezadigital/marca-final/prancha.png",
+      "bytes": 435674,
+      "sha256": "bd54227531cacae3e497ecbcc39c9bba1d745824af537de5ff9ed2e16280b7f0"
+    },
+    {
+      "arquivo": "natureza_flores/assets/logo.png",
+      "bytes": 368124,
+      "sha256": "c7ea54560d0d299de08f310afd1aded1151685ae7dd9a3288bdc4d59ff8f3ba2"
+    },
+    {
+      "arquivo": "natureza_flores/assets/sym_gr.png",
+      "bytes": 289995,
+      "sha256": "6d3bcc6e3f96e74e67dab470d43f1ff2d2c2dbd36448d95c9e90bd030075a013"
+    },
+    {
+      "arquivo": "natureza_flores/assets/sym_or.png",
+      "bytes": 302275,
+      "sha256": "869163c8bf933669dbce5e74b02a5a2b5542866f78b31b2e9a3e32a3f81422f8"
+    },
+    {
+      "arquivo": "natureza_flores/out/contact.png",
+      "bytes": 9781394,
+      "sha256": "c2b642e4b945ca37635bdd64104017c5a61389b4c4c2e0234be0f4b78776ea62"
+    },
+    {
+      "arquivo": "natureza_flores/out/natureza_em_flores.mp4",
+      "bytes": 37454890,
+      "sha256": "242ab0f062b9cf30323b3eee7359b389e57620e3e68cbaa1670527111192f93b"
+    },
+    {
+      "arquivo": "neue_musik_reel/hair.html",
+      "bytes": 2385,
+      "sha256": "febb25bce3fde42f6ebbd7472d13a9cc5d74072f535349732e1094cc463560d7"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/still_15.60.jpg",
+      "bytes": 527560,
+      "sha256": "9fd2f42ef4e65e4aa840cebe06622387acd97f28d3909e70aa8a0e96299c4520"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/still_2.00.jpg",
+      "bytes": 301335,
+      "sha256": "9740229abf6ae92b905a0fe7e7a33cb72a3b76ff41b99ebe0f1954b4aef0152f"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/check/still_21.00.jpg",
+      "bytes": 248091,
+      "sha256": "bfddd5abb4c39b407829e0bd91a2011406f0294433087d2444f2ac6b56f72f7b"
+    },
+    {
+      "arquivo": "neue_musik_reel/out/reel_upload.mp4",
+      "bytes": 31481717,
+      "sha256": "d1624a477d60dfa2501e523e12312e74e22332d36f9427960316788ff06d3e3e"
+    },
+    {
+      "arquivo": "neue_musik_reel/src/engine.js",
+      "bytes": 13518,
+      "sha256": "86b492442efe695af9f613c11d94eddb7325b20577cb7219e0b6186d06405658"
+    },
+    {
+      "arquivo": "pergunta_site/v2-imagens/contact.png",
+      "bytes": 1269379,
+      "sha256": "b6b6493a03ee0095aa49b79f1e3a672994626d6bcf034af590d13e241cc0e1ee"
+    },
+    {
+      "arquivo": "pergunta_site/v2-imagens/slide-01.png",
+      "bytes": 2329276,
+      "sha256": "ca3fa4f6d4f47f74ea2cf9afbdc8b574d053f3aaf47e296f80191ddd439dd2c0"
+    },
+    {
+      "arquivo": "showreel/out/contact.png",
+      "bytes": 1568047,
+      "sha256": "a4ae7707b1242a167863958cfb86d405d01ace22c558001a16f9726e5d895eb8"
+    },
+    {
+      "arquivo": "showreel/out/showreel.mp4",
+      "bytes": 13839924,
+      "sha256": "82b0d264a2c9c4a0bf31de78d4d1801a80a6a4f9b7877d964d8ac186d5b64559"
+    },
+    {
+      "arquivo": "showreel/score.mjs",
+      "bytes": 12853,
+      "sha256": "f00bcb943b211e81b5edf509d66fa8ab90e0cfdb97fb752d1a06f6e45529ec49"
+    },
+    {
+      "arquivo": "skill_reel/out/hook.png",
+      "bytes": 1046793,
+      "sha256": "3e0cf6ed03690f905e95aa17dc80fcf836bc5b55662e0bd47ca487eac2181335"
+    },
+    {
+      "arquivo": "skill_reel/out/promo.mp4",
+      "bytes": 115383879,
+      "sha256": "568f7e0e22d450fbd4d82f6a46a25e0515f76c610206d41288a2ed17c0005db5"
+    },
+    {
+      "arquivo": "skill_reel/src/components.js",
+      "bytes": 31670,
+      "sha256": "a36af1018081450db61bd65ff91f5940b85be12f7cc43008a787964283af3e5b"
+    },
+    {
+      "arquivo": "trabalho_movimento/out/contact.png",
+      "bytes": 992575,
+      "sha256": "ea687e6618cafb8624dbee79edb760fc1905f2308f3c7004425940b74ac59daf"
+    },
+    {
+      "arquivo": "trabalho_movimento/out/slide-01.png",
+      "bytes": 3373883,
+      "sha256": "83b6763265a059f29c0096fd5ffc1b2f435f66cf6e9469a93c80d9392989c8f6"
+    },
+    {
+      "arquivo": "vj_reel/out/check/still_3.90.jpg",
+      "bytes": 1155582,
+      "sha256": "e1a20f14e7f6852d0eb55f4617dd150df53a55fb0dd1aeb8e94fff90348b616b"
+    },
+    {
+      "arquivo": "vj_reel/out/contact.png",
+      "bytes": 7300823,
+      "sha256": "ba96fe06e53675b95c52279bd505a0503dc50b38fa1acdc5302f8b9e88358132"
+    },
+    {
+      "arquivo": "vj_reel/out/vj_reel_instagram.mp4",
+      "bytes": 85377195,
+      "sha256": "11c32b8e5ed9651359e0e4405d715c88d97224640d159bc504f9735d9748f10f"
+    },
+    {
+      "arquivo": "vj_reel/src/shaders.js",
+      "bytes": 17415,
+      "sha256": "4d5149eefca7d3a3175cda46337982e8a5aaaa3fb32ddaf53da7fc0c0d564cf4"
+    },
+    {
+      "arquivo": "vj_ref/estilo-vj/reference-board.jpg",
+      "bytes": 387312,
+      "sha256": "fe6b1a9fea7be44e4b72da1bc2514d9bdccc2abf4251a99a3bc9d3aca6452f49"
+    },
+    {
+      "arquivo": "vj_ref/estilo-vj/timeline.json",
+      "bytes": 13066,
+      "sha256": "461bde5d35e42405e66c27b4e5570dcf093a6cf666e6d2acc1ea15dab8eb1b01"
+    }
+  ],
+  "politica": "Somente arquivos explicitamente antigos ou imagens de conferencia; originais, referencias, codigo, fontes e assets ativos permanecem."
+}
