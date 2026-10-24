@@ -33,6 +33,7 @@ baixados/
 *.tmp
 .DS_Store
 Thumbs.db
+.thumbnail
 
 # Historico Git de repositorios incorporados
 **/.git/

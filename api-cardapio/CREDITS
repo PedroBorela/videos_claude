@@ -1,0 +1,14 @@
+API — o cardápio · v2 (Reel 1080×1920, 24 fps, 40 s)
+
+Narração: voz de Pedro Borela (gravação própria, audio/voz.wav).
+Roteiro, direção, animação, trilha e efeitos sonoros: feitos em código neste projeto (canvas 2D + numpy), sem samples nem bancos de imagem.
+
+Terceiros:
+- Jost (Owen Earl) — SIL Open Font License 1.1 — fonts/jost-latin-*.woff2 (cópia do pacote @fontsource/jost), licença em fonts/Jost-OFL.txt
+- engine.js: motor isométrico do estilo "Isometric Infographic" da biblioteca Lemo-Opuscar, copiado sem alterações
+- v1/ (versão Swiss Motion) usava Inter (OFL), licença em fonts/Inter-OFL.txt
+- Estilos "Isometric Infographic" (v2) e "Swiss Motion Graphics" (v1) e ferramentas de render/áudio da biblioteca Lemo-Opuscar (github.com/lemomo-ai/lemo-opuscar) — usadas como ferramenta; nenhum trecho do filme demo foi reaproveitado
+- Transcrição com tempos por palavra: faster-whisper (MIT), modelo Systran/faster-whisper-small (MIT)
+- Encode: FFmpeg (LGPL/GPL)
+
+Marcas citadas na narração (Google, WhatsApp) aparecem só como palavras, sem logotipos.

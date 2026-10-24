@@ -1,0 +1,14 @@
+ENGENHARIA REVERSA #01 — Block Blast
+Narração, roteiro e direção: Pedro Borela (@pedroborela.dev)
+Fonte da investigação: @ayoships (Ayo Omolewa). O código mostrado na tela é recriado e ilustrativo; não é print do material dele.
+
+Terceiros usados no filme:
+- VT323 (fonte) — Peter Hull — SIL Open Font License 1.1 — via @fontsource/vt323 (fonts/OFL-VT323.txt)
+- Mapa-múndi: Natural Earth (domínio público) — via world-atlas (ISC, Mike Bostock) e topojson-client (ISC)
+- Motor da sala e técnica de animação do personagem: claude_animation_base (MIT, John Heibel) — src/kit/LICENSE
+- p5.js (LGPL-2.1) e p5.brush (MIT) — pintura da sala e do personagem
+- Motor de grade ASCII e pós CRT: técnica adaptada da biblioteca Lemo-Opuscar, estilo ascii-crt (MIT)
+- Danos VHS (rasgo, banda de tracking): shaders do projeto vj_reel do próprio autor
+- Bit (o narrador) é um personagem original deste filme.
+- Trilha e efeitos sonoros: sintetizados em código (audio/make_audio.py). Nenhuma amostra de terceiros.
+- Transcrição da narração: faster-whisper (MIT), modelo Whisper small (MIT)
