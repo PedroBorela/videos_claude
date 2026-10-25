@@ -28,9 +28,9 @@ metáfora do serviço (estrutura bem feita não cai). **B** é a reserva se quis
 | 2 | 1,8–7,2 s | *(sem fala)* | **Corte** pra close. O bloco sai 1 px por vez; a torre balança, um bloco do topo escorrega. O contador cai rápido até `0290`. Contador pequeno `watching: 00:05` sobe no canto da fala. Algo novo a cada ~2 s: rachadura, bloco escorrega, poeira de pixels. |
 | 3 | 7,2–13,9 s | **"Você ficou sete segundos olhando uma torre cair. Uma torre que nem existe. É só código."** | Câmera abre devagar; a torre vira wireframe por um instante e mostra as linhas de código que a desenham. O contador congela em `0029`. |
 | 4 | 13,9–16 s | **"E você ainda tá esperando ela cair."** | O cursor dá mais um puxão mínimo. Contador `0028`. |
-| 5 | 16–21,7 s | **"Agora imagina que essa torre fosse o seu site. É isso que eu faço: sites que ninguém consegue passar reto."** | **Corte**: a torre aparece dentro de um celular, no meio de um feed/navegador, com o domínio `seumarca.com.br` na barra. O dedo rola o feed e para nela. |
-| 6 | 21,7–26,4 s | *(trilha sobe, sem fala, ou)* **"E que não quebram."** | **Corte** de volta ao cursor. Ele solta o bloco; em vez de cair, a torre se reorganiza e os blocos se encaixam formando `pedroborela.dev`. O contador vira `0`. |
-| 7 | 26,4–30 s | **"Comenta SITE que eu te mando uma ideia de animação pro seu site, de graça."** | `comenta SITE` grande, `@pedroborela.dev` embaixo. A torre/logo respira de leve. |
+| 5 | 15,8–21,6 s | **"Agora imagina que essa torre fosse o seu site. É isso que eu faço: sites que ninguém consegue passar reto."** | **Corte**: a torre aparece num post dentro de um celular, com `suamarca.com.br` na barra e `tempo na página` contando. O feed rola rápido e para nela; duas tentativas de rolar adiante voltam sozinhas (ninguém passa reto). |
+| 6 | 21,6–26,4 s | **"E que não quebram."** | **Corte** de volta ao cursor. Ele solta o bloco e, em vez de a torre cair, o bloco volta pro lugar com um estalo e a torre fica reta. A câmera vai de frente pro bloco, a tag `<div>` sai e entra `pedroborela.dev`; embaixo digita `sites que ninguém passa reto`. |
+| 7 | 26,4–30 s | **"Se o seu tá balançando, o link tá na bio."** | `O seu site tá balançando?` grande; uma torre pequena balança no canto. Entra `LINK NA BIO` e o botão `pedroborela.dev`; o cursor clica nele e a torre para de balançar na hora. |
 
 **Texto corrido (pra gravar):**
 
@@ -38,9 +38,9 @@ metáfora do serviço (estrutura bem feita não cai). **B** é a reserva se quis
 > E você ainda tá esperando ela cair.
 > Agora imagina que essa torre fosse o seu site. É isso que eu faço: sites que ninguém consegue passar reto.
 > E que não quebram.
-> Comenta SITE que eu te mando uma ideia de animação pro seu site, de graça.
+> Se o seu tá balançando, o link tá na bio.
 
-São cerca de 50 palavras, perto das 49 do original. Fala só a partir de 7,2 s.
+São cerca de 45 palavras, perto das 49 do original. Fala só a partir de 7,2 s.
 
 ### Se usar a versão B (carregamento em 99%)
 Troque as falas 3, 4 e 6:
@@ -53,11 +53,11 @@ Troque as falas 3, 4 e 6:
 - Poucos cortes (3), um plano longo que muda por dentro (balanço, close, wireframe).
 - A revelação "isso não existe" como prova do que você vende.
 - O "você ainda tá esperando" falado enquanto a pessoa ainda espera.
-- CTA de uma palavra, dizendo exatamente o que a pessoa recebe.
+- CTA de baixo atrito: em vez de pedir comentário, o clique no link resolve o problema que o vídeo mostrou (a torre para de balançar).
 
 ## Legenda (pronta)
 > Você esperou essa torre cair. Ela nem existe: é código.
-> Atenção é o que faz alguém ficar no seu site. Comenta SITE que eu te mando uma ideia de animação pro seu, de graça.
+> Atenção é o que faz alguém ficar no seu site. Se o seu tá balançando, o link tá na bio.
 > #webdesign #threejs #creativecoding #desenvolvimentoweb
 
 ## Visual e som
@@ -67,5 +67,12 @@ Troque as falas 3, 4 e 6:
   segurando a tensão; no bloco 6 um "encaixe" seco no beat em vez do desabamento.
 
 ## Antes de postar
-- [ ] Resposta automática para "SITE".
-- [ ] Decidir quanto tempo leva preparar a "ideia grátis", pra não prometer o que não dá pra entregar na fila.
+- [ ] Link na bio apontando pra pedroborela.dev (ou pra página de contato).
+
+## Produção (filme pronto em código)
+- `node audio.mjs` → trilha e efeitos sintetizados no grid de 125 BPM (`beats.json`), -14 LUFS → `out/mix.wav`.
+  Se existir `voice/vo.wav` (sua narração já alinhada ao tempo do filme), ela entra na mixagem e a música abaixa sob a voz.
+- `node render.mjs` → `out/torre-de-tags.mp4` (1080×1920, 30 fps, H.264 yuv420p, CRF 16). `--sheet` gera a folha de contato,
+  `--from=21.6 --to=26.4` renderiza só um trecho.
+- Textos, cores, contagem e o início de cada legenda ficam em `estudio.json`. Depois de gravar a voz, acerte os `falaNInicio`.
+- Os cortes caem nas batidas: 1,92 s · 7,2 s · 15,84 s · 21,6 s · 26,4 s.

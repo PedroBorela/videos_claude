@@ -1,0 +1,193 @@
+{
+  "w": 1080,
+  "h": 1920,
+  "fps": 30,
+  "dur": 30,
+  "pagina": "index.html",
+  "audio": "out/mix.wav",
+  "seletor": "#film",
+  "controles": {
+    "corFundo": {
+      "tipo": "cor",
+      "rotulo": "Cor de fundo",
+      "valor": "#0E0E10",
+      "trecho": "filme todo"
+    },
+    "corTinta": {
+      "tipo": "cor",
+      "rotulo": "Cor do texto",
+      "valor": "#D6D9E9",
+      "trecho": "filme todo"
+    },
+    "corDestaque": {
+      "tipo": "cor",
+      "rotulo": "Cor de destaque (bloco puxado, palavras marcadas)",
+      "valor": "#22C55E",
+      "trecho": "filme todo"
+    },
+    "rotuloContagem": {
+      "tipo": "texto",
+      "rotulo": "Contagem · rótulo",
+      "valor": "MS ATÉ O LAYOUT QUEBRAR",
+      "trecho": "0–15,8 s"
+    },
+    "contagemInicial": {
+      "tipo": "numero",
+      "rotulo": "Contagem · número inicial",
+      "valor": 2400,
+      "trecho": "0–7,2 s"
+    },
+    "contagemCongela": {
+      "tipo": "numero",
+      "rotulo": "Contagem · onde congela na revelação",
+      "valor": 29,
+      "trecho": "7,2–15,8 s"
+    },
+    "tagPuxada": {
+      "tipo": "texto",
+      "rotulo": "Tag do bloco puxado",
+      "valor": "<div>",
+      "trecho": "0–23 s"
+    },
+    "fala1": {
+      "tipo": "texto",
+      "rotulo": "Legenda 1 (*palavra* = destaque)",
+      "valor": "Você ficou *sete segundos* olhando uma torre cair.",
+      "trecho": "7,2–9,6 s"
+    },
+    "fala1Inicio": {
+      "tipo": "numero",
+      "rotulo": "Legenda 1 · início (s), acerte pela sua voz",
+      "valor": 7.2,
+      "trecho": "7,2–9,6 s",
+      "passo": 0.01
+    },
+    "fala2": {
+      "tipo": "texto",
+      "rotulo": "Legenda 2 (*palavra* = destaque)",
+      "valor": "Uma torre que *nem existe.*",
+      "trecho": "9,6–11,2 s"
+    },
+    "fala2Inicio": {
+      "tipo": "numero",
+      "rotulo": "Legenda 2 · início (s), acerte pela sua voz",
+      "valor": 9.6,
+      "trecho": "9,6–11,2 s",
+      "passo": 0.01
+    },
+    "fala3": {
+      "tipo": "texto",
+      "rotulo": "Legenda 3 (*palavra* = destaque)",
+      "valor": "É só *código.*",
+      "trecho": "11,2–13,9 s"
+    },
+    "fala3Inicio": {
+      "tipo": "numero",
+      "rotulo": "Legenda 3 · início (s), acerte pela sua voz",
+      "valor": 11.2,
+      "trecho": "11,2–13,9 s",
+      "passo": 0.01
+    },
+    "fala4": {
+      "tipo": "texto",
+      "rotulo": "Legenda 4 (*palavra* = destaque)",
+      "valor": "E você ainda tá *esperando* ela cair.",
+      "trecho": "13,9–15,8 s"
+    },
+    "fala4Inicio": {
+      "tipo": "numero",
+      "rotulo": "Legenda 4 · início (s), acerte pela sua voz",
+      "valor": 13.92,
+      "trecho": "13,9–15,8 s",
+      "passo": 0.01
+    },
+    "fala5": {
+      "tipo": "texto",
+      "rotulo": "Legenda 5 (*palavra* = destaque)",
+      "valor": "Agora imagina que essa torre fosse *o seu site.*",
+      "trecho": "15,9–18,4 s"
+    },
+    "fala5Inicio": {
+      "tipo": "numero",
+      "rotulo": "Legenda 5 · início (s), acerte pela sua voz",
+      "valor": 15.9,
+      "trecho": "15,9–18,4 s",
+      "passo": 0.01
+    },
+    "fala6": {
+      "tipo": "texto",
+      "rotulo": "Legenda 6 (*palavra* = destaque)",
+      "valor": "É isso que eu faço: sites que ninguém consegue *passar reto.*",
+      "trecho": "18,4–21,6 s"
+    },
+    "fala6Inicio": {
+      "tipo": "numero",
+      "rotulo": "Legenda 6 · início (s), acerte pela sua voz",
+      "valor": 18.4,
+      "trecho": "18,4–21,6 s",
+      "passo": 0.01
+    },
+    "fala7": {
+      "tipo": "texto",
+      "rotulo": "Legenda 7 (*palavra* = destaque)",
+      "valor": "E que *não quebram.*",
+      "trecho": "22,1–24 s"
+    },
+    "fala7Inicio": {
+      "tipo": "numero",
+      "rotulo": "Legenda 7 · início (s), acerte pela sua voz",
+      "valor": 22.1,
+      "trecho": "22,1–24 s",
+      "passo": 0.01
+    },
+    "legendas": {
+      "tipo": "booleano",
+      "rotulo": "Legendas na tela",
+      "valor": true,
+      "trecho": "filme todo"
+    },
+    "legendaY": {
+      "tipo": "numero",
+      "rotulo": "Altura da legenda (px a partir do topo)",
+      "valor": 1500,
+      "trecho": "filme todo",
+      "passo": 10
+    },
+    "legendaTamanho": {
+      "tipo": "numero",
+      "rotulo": "Tamanho da legenda (px)",
+      "valor": 68,
+      "trecho": "filme todo"
+    },
+    "urlCliente": {
+      "tipo": "texto",
+      "rotulo": "Feed · endereço no navegador",
+      "valor": "suamarca.com.br",
+      "trecho": "15,8–21,6 s"
+    },
+    "marca": {
+      "tipo": "texto",
+      "rotulo": "Marca (bloco e botão final)",
+      "valor": "pedroborela.dev",
+      "trecho": "23–30 s"
+    },
+    "assinatura": {
+      "tipo": "texto",
+      "rotulo": "Assinatura digitada",
+      "valor": "sites que ninguém passa reto",
+      "trecho": "24,2–26,4 s"
+    },
+    "ctaTitulo": {
+      "tipo": "texto",
+      "rotulo": "CTA · título (| quebra linha, *linha* = destaque)",
+      "valor": "O seu site tá|*balançando?*",
+      "trecho": "26,4–30 s"
+    },
+    "ctaLinha": {
+      "tipo": "texto",
+      "rotulo": "CTA · linha acima do botão",
+      "valor": "LINK NA BIO",
+      "trecho": "27,6–30 s"
+    }
+  }
+}
