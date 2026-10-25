@@ -137,6 +137,11 @@ sweep(B(17), 0.96, 280, 2400, 0.04); sweep(B(27.5), B(29) - B(27.5), 2400, 280, 
 { let i = 0; const code = ['// a torre inteira:', 'for (let n = 0; n < 14; n++)', '  for (let i = 0; i < 3; i++)', '    bloco(n, i);', 'puxar(bloco(4, 2), t);'];
   let ch = 0; for (const s of code) { for (let c = 0; c < s.length; c += 2) key(B(18) + (ch + c) / 34, 0.045, i++); ch += s.length + 3; } }
 bell(B(23.5), 0.05); tick(B(23.5), 0.1, 3000);
+// measuring overlay: the ruler ticks out level by level, then each gauge clicks in
+for (let k = 0; k <= 14; k++) detent(B(18.5) + 0.7 * (1 - Math.cbrt(1 - k / 14)), k % 5 === 0 ? 0.13 : 0.08, 1.15, -0.3);
+roll(B(20), B(20) + 0.45, (t) => 40 * speed(t, B(20), B(20) + 0.45, ocub) / 3, 0.09, 1.05, 0.2);
+detent(B(21.5), 0.14, 0.9); tick(B(21.5) + 0.05, 0.06, 2600);
+for (let i = 0; i < 3; i++) key(B(22.5) + i * 0.22, 0.06, i);
 for (let k = 16; k < 29; k += 2) pulse(B(k), 0.25);
 // 13.92: the tug again
 creak(B(29), 0.9, 0.14, 96); roll(B(29) + 0.15, B(29) + 0.4, (t) => 45 * speed(t, B(29) + 0.15, B(29) + 0.4, ocub) / 3, 0.11); detent(B(29) + 0.2, 0.14);

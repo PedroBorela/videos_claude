@@ -51,6 +51,7 @@ const T = {
   cut1: B(4), slip: B(9), rev: B(15), wireIn: B(17), code: B(18), only: B(23.5), wireOut: B(27.5), mir: B(29),
   feed: B(33), stop: B(36.5), try1: B(41), try2: B(43), sig: B(45), letGo: B(45.5), snap: B(46), face: B(47), word: B(48.5), tag: B(50.5),
   cta: B(55), pill: B(57.5), click: B(60), end: DUR,
+  ruler: B(18.5), dim: B(20), gauge: B(21.5), read: B(22.5),
 };
 const C0 = cn_('contagemInicial', 2400), CFREEZE = cn_('contagemCongela', 29);
 const PULL_LV = 4, PULL_I = 2, LV = 14;
@@ -155,7 +156,9 @@ function onFace(c, q, w, h, fn) {
 function drawTower(c, cam, t, opts = {}) {
   const boxes = towerBoxes(t);
   const depth = (b) => { const d = sub3(local(b, 0, 0, 0), cam.pos); return Math.hypot(d[0], d[1], d[2]); };
-  boxes.sort((a, b) => (a.lv - b.lv) || (depth(b) - depth(a)));
+  // layers are slabs: paint the ones vertically farthest from the camera first (below it bottom-up, above it top-down)
+  const ly = (b) => Math.abs(b.lv * 0.6 + 0.3 - cam.pos[1]);
+  boxes.sort((a, b) => (a.lv !== b.lv ? ly(b) - ly(a) : depth(b) - depth(a)));
   const wireY = opts.wireY; // screen y: below it, wireframe
   for (const b of boxes) {
     const sh = b.pulled ? SH.pulled : opts.dim ? SH.dim(opts.dim) : SH.block;
@@ -343,7 +346,7 @@ function towerCam(t) {
   if (t < T.feed) {
     const u = E.inOutCubic(ramp(t, T.rev - 0.45, T.rev + 0.55)), m = E.inOutCubic(ramp(t, T.mir - 0.2, T.mir + 1.2));
     return camera({ tg: [0.5 + hx, lerp(4.3, 4.2, u), lerp(0.3, 0, u)], yaw: lerp(0.6, 0.86, ramp(t, T.rev, T.mir)), pitch: lerp(0.17, 0.22, u),
-      dist: lerp(lerp(7.4, 18, u), 16, m), fl: 1600, cx: lerp(520, 660, u), cy: lerp(1320, 1075, u) - 30 * m });
+      dist: lerp(lerp(7.4, 21, u), 16, m), fl: 1600, cx: lerp(520, 640, u), cy: lerp(1320, 1130, u) - 85 * m });
   }
   // signature: close on the block, then frontal push into its face
   const u = E.inOutCubic(ramp(t, T.face, T.face + 1.25)), o = E.inOutCubic(ramp(t, B(51.5), B(54.5)));
@@ -361,6 +364,7 @@ function sceneTower(c, t) {
   }
   const dim = t >= T.sig ? 0.75 * E.inOutCubic(ramp(t, T.word, T.word + 0.6)) : 0;
   const boxes = drawTower(c, cam, t, { wireY, dim, label: t >= T.sig ? sigLabel(t, dim) : null });
+  if (wireY !== undefined) { c.save(); c.beginPath(); c.rect(0, wireY, W, H); c.clip(); measures(c, cam, t); c.restore(); }
   if (wireY !== undefined && wireY < 1590 && wireY > 530) { c.fillStyle = AC; c.fillRect(0, wireY - 1.5, W, 3); }
   dust(c, cam, t);
   // cursor grips the pulled block's outer end
@@ -372,6 +376,67 @@ function sceneTower(c, t) {
     if (t < T.sig || away < 1) cursor(c, grip[0] - 6 + away * 260 + tug * 10, grip[1] - 10 + away * 380, 1.9, t < T.letGo ? 1 : 0);
   }
   return cam;
+}
+
+// ---------- measuring overlay in the wireframe (ruler, dimension, lean gauge, readouts) ----------
+function tagText(c, s, x, y, col = AC, px = 24, align = 'left') {
+  ufont(c, px); const w = c.measureText(s).width, X = align === 'right' ? x - w : align === 'center' ? x - w / 2 : x;
+  c.fillStyle = BG; c.fillRect(X - 6, y - px * 0.9, w + 12, px * 1.25);
+  c.fillStyle = col; c.fillText(s, X, y);
+}
+function measures(c, cam, t) {
+  c.lineWidth = 2; c.strokeStyle = INK; c.lineCap = 'butt';
+  const seg = (a, b) => { c.beginPath(); c.moveTo(a[0], a[1]); c.lineTo(b[0], b[1]); c.stroke(); };
+  // 1. vertical ruler along the front-left edge, grows from the base, a tick per level
+  if (t >= T.ruler) {
+    const g = E.outCubic(ramp(t, T.ruler, T.ruler + 0.7)), top = LV * 0.6 * g;
+    const at = (y) => cam.proj([-2.1, y, 1.5]);
+    c.strokeStyle = alpha(INK, 0.9); seg(at(0), at(top));
+    for (let k = 0; k <= LV; k++) {
+      const y = k * 0.6; if (y > top + 1e-6) break;
+      const p = at(y), len = k % 5 === 0 ? 30 : 16;
+      seg([p[0] - len, p[1]], [p[0], p[1]]);
+      if (k % 5 === 0) tagText(c, String(k * 60), p[0] - len - 8, p[1] + 8, alpha(INK, 0.8), 22, 'right');
+    }
+    if (g >= 1) { const p = at(LV * 0.6); tagText(c, 'h 840px · 14 níveis', p[0] - 30, p[1] - 22, AC, 24); }
+  }
+  // 2. dimension line on the pulled block: how far it is out
+  if (t >= T.dim) {
+    const g = E.outCubic(ramp(t, T.dim, T.dim + 0.45)), pull = pullAt(t), y = PULL_LV * 0.6 + 0.9, z = 1.5;
+    const a = cam.proj([1.5, y, z]), b = cam.proj([1.5 + pull * g, y, z]);
+    c.strokeStyle = AC; seg(a, b);
+    for (const p of [a, b]) seg([p[0], p[1] - 14], [p[0], p[1] + 14]);
+    seg(a, cam.proj([1.5, y - 0.6, z])); seg(b, cam.proj([1.5 + pull * g, y - 0.6, z]));
+    if (g >= 1) tagText(c, `Δx ${(pull * 100).toFixed(0)}px · ${Math.round(pull / 3 * 100)}% fora`, (a[0] + b[0]) / 2, a[1] - 22, AC, 24, 'center');
+  }
+  // 3. lean gauge on top: plumb line, leaning line (×8 so it reads), arc and live angle
+  if (t >= T.gauge) {
+    const g = E.outBack(ramp(t, T.gauge, T.gauge + 0.4), 1.2), lean = leanAt(t)[0];
+    const o = cam.proj([0, LV * 0.6 + 0.15, 0]), R = 105 * g, ang = clamp(-lean * 8, -0.6, 0.6);
+    c.save(); c.setLineDash([8, 8]); c.strokeStyle = alpha(INK, 0.6); seg(o, [o[0], o[1] - R]); c.restore();
+    c.strokeStyle = AC; seg(o, [o[0] + Math.sin(ang) * R, o[1] - Math.cos(ang) * R]);
+    c.beginPath(); c.arc(o[0], o[1], R * 0.6, -Math.PI / 2, -Math.PI / 2 + ang, ang < 0); c.stroke();
+    if (g > 0.9) tagText(c, `θ ${(Math.abs(lean) * 180 / Math.PI).toFixed(2)}°`, o[0] + 26, o[1] - R * 0.7, AC, 26);
+  }
+  // 4. readouts, right column, one row at a time
+  if (t >= T.read) {
+    const pull = pullAt(t), stab = clamp(1 - pull / 2.6, 0.05, 1);
+    const rows = [['NÓS', '42'], ['FPS', String(FPS)], ['ESTABILIDADE', null]];
+    rows.forEach(([k, v], i) => {
+      const ta = T.read + i * 0.22; if (t < ta) return;
+      const y = 580 + i * 50;
+      tagText(c, k, 760, y, alpha(INK, 0.7), 24);
+      if (v) tagText(c, v, 1010, y, INK, 24, 'right');
+      else {
+        // 10-segment bar; the last lit one blinks on the beat
+        const lit = Math.round(stab * 10), blink = Math.floor((t - B(0)) / (P / 2)) % 2 === 0;
+        for (let s = 0; s < 10; s++) {
+          c.fillStyle = s < lit - 1 || (s === lit - 1 && blink) ? (s < 3 ? AC : INK) : alpha(INK, 0.15);
+          c.fillRect(760 + s * 25, y + 14, 19, 22);
+        }
+      }
+    });
+  }
 }
 
 function sigLabel(t, dim) {
