@@ -89,6 +89,24 @@ const boing = (t0, g = 0.12) => { let ph = 0; add(sfx, t0, 0.35, (tt) => { ph +=
 const bell = (t0, g = 0.08) => [1, 1.5, 2.01, 3].forEach((r, j) => add(sfx, t0, 1.8, (tt) => Math.sin(TAU * 880 * r * tt) * Math.exp(-tt * (3 + j * 1.5)), { g: g / (j + 1), pan: (j % 2 ? 0.3 : -0.3), rev: 0.5 }));
 const mclick = (t0, g = 0.25) => { tick(t0, g, 3200); tick(t0 + 0.07, g * 0.7, 2600); };
 const key = (t0, g = 0.05, i = 0) => tick(t0, g, 1500 + (i % 5) * 180, (i % 3 - 1) * 0.3);
+// gear / lens zoom ring: one metallic detent click; roll() fires them at a rate that follows the motion
+let det = 0;
+const detent = (t0, g, tone = 1, pan = 0) => {
+  const r = mulberry32(9000 + det++), p = tone * (0.97 + 0.06 * r()), gg = g * (0.75 + 0.5 * r()), f = svf();
+  add(sfx, t0, 0.035, (tt, k, n) => {
+    const e = Math.exp(-tt * 420);
+    return (f(n, 3600 * p, 0.12)[1] * 1.6 + 0.5 * Math.sin(TAU * 2150 * p * tt) + 0.35 * Math.sin(TAU * 4720 * p * tt) + 0.2 * Math.sin(TAU * 6300 * p * tt)) * e
+      + 0.25 * Math.sin(TAU * 190 * tt) * Math.exp(-tt * 120);
+  }, { g: gg, pan: pan + (r() - 0.5) * 0.15 });
+};
+// rate(t) in clicks per second; integrated so the spacing glides with the motion
+const roll = (t0, t1, rate, g = 0.1, tone = 1, pan = 0) => {
+  let ph = 0;
+  for (let t = t0; t < t1; t += 1 / 2000) { ph += rate(t) / 2000; if (ph >= 1) { ph -= 1; detent(t, g, tone, pan); } }
+};
+// speed of an ease between a and b (0..1 normalized to its peak)
+const speed = (t, a, b, ez) => { if (t < a || t > b) return 0; const h = 1e-3, u0 = (t - a) / (b - a); return Math.abs(ez(Math.min(1, u0 + h)) - ez(Math.max(0, u0 - h))) / (2 * h); };
+const ioc = (u) => (u < 0.5 ? 4 * u * u * u : 1 - Math.pow(-2 * u + 2, 3) / 2), ocub = (u) => 1 - Math.pow(1 - u, 3), oexp = (u) => (u >= 1 ? 1 : 1 - Math.pow(2, -10 * u));
 
 // ---------- 0–7.2 s: the wait ----------
 // drone rises under everything until the reveal cuts it
@@ -97,18 +115,23 @@ const key = (t0, g = 0.05, i = 0) => tick(t0, g, 1500 + (i % 5) * 180, (i % 3 - 
   for (let h = 1; h <= 8; h++) s += (Math.sin(TAU * 55 * h * tt) + Math.sin(TAU * 55.4 * h * tt + h)) / h;
   return f(s * 0.3, 180 + 1400 * u * u, 0.6)[0] * (0.3 + 0.7 * u);
 }, { g: 0.12 }); }
+// the counter rolls like a zoom ring: a slow ratchet between pulls, a fast burst on every jerk of the block
+roll(0, B(15), (t) => {
+  let v = 0; for (let k = 0; k < 15; k++) v = Math.max(v, speed(t, B(k), B(k) + 0.24, ocub) / 3);
+  return 7 + 6 * (t / B(15)) + 55 * v;
+}, 0.11);
 for (let k = 0; k < 15; k++) {
-  tick(B(k), 0.1 + k * 0.006, 2100);
-  if (k >= 8) tick(B(k + 0.5), 0.07, 1800);
-  scrape(B(k) + 0.01, 0.24, 0.16 + k * 0.008);
+  scrape(B(k) + 0.01, 0.24, 0.05 + k * 0.003);
   if (k >= 4) pulse(B(k), 0.35 + k * 0.03);
 }
 creak(B(2.4), 0.9, 0.1, 100); creak(B(6.3), 1.1, 0.12, 92); creak(B(11.2), 1.3, 0.15, 86);
-knock(B(9), 0.35, 1.3, 0.2); scrape(B(9), 0.32, 0.1, 1100);
+knock(B(9), 0.35, 1.3, 0.2);
 swell(B(13), B(15) - B(13), 0.16);
 
 // ---------- 7.2–15.84 s: reveal + code ----------
 boom(B(15), 0.9); knock(B(15), 0.25, 0.7);
+roll(B(15), B(15) + 0.6, (t) => 70 * speed(t, B(15), B(15) + 0.6, oexp) / 6.93, 0.1, 1.1);
+roll(B(15) - 0.45, B(15) + 0.55, (t) => 40 * speed(t, B(15) - 0.45, B(15) + 0.55, ioc) / 1.5, 0.07, 0.85, -0.2);
 pad(B(15) + 0.05, [57, 60, 64], B(33) - B(15), 0.035);
 sweep(B(17), 0.96, 280, 2400, 0.04); sweep(B(27.5), B(29) - B(27.5), 2400, 280, 0.035);
 { let i = 0; const code = ['// a torre inteira:', 'for (let n = 0; n < 14; n++)', '  for (let i = 0; i < 3; i++)', '    bloco(n, i);', 'puxar(bloco(4, 2), t);'];
@@ -116,7 +139,8 @@ sweep(B(17), 0.96, 280, 2400, 0.04); sweep(B(27.5), B(29) - B(27.5), 2400, 280, 
 bell(B(23.5), 0.05); tick(B(23.5), 0.1, 3000);
 for (let k = 16; k < 29; k += 2) pulse(B(k), 0.25);
 // 13.92: the tug again
-creak(B(29), 0.9, 0.14, 96); scrape(B(29) + 0.15, 0.25, 0.2); tick(B(29) + 0.2, 0.12, 2100);
+creak(B(29), 0.9, 0.14, 96); roll(B(29) + 0.15, B(29) + 0.4, (t) => 45 * speed(t, B(29) + 0.15, B(29) + 0.4, ocub) / 3, 0.11); detent(B(29) + 0.2, 0.14);
+roll(B(29) - 0.2, B(29) + 1.2, (t) => 26 * speed(t, B(29) - 0.2, B(29) + 1.2, ioc) / 1.5, 0.06, 0.85, -0.2);
 
 // ---------- 15.84–21.6 s: in the feed ----------
 const PROG = [45, 41, 36, 43]; // A F C G (bass roots)
@@ -130,7 +154,9 @@ const groove = (b0, b1, { clapOn = true, hats = true } = {}) => {
   }
 };
 groove(33, 45);
-whoosh(B(33) - 0.05, B(36.5) - B(33), 0.2); knock(B(36.5), 0.25, 0.8); kick(B(36.5), 0.4);
+whoosh(B(33) - 0.05, B(36.5) - B(33), 0.1);
+roll(B(33), B(36.5), (t) => 4 + 60 * Math.pow(1 - (t - B(33)) / (B(36.5) - B(33)), 2.2), 0.07, 0.9, 0.15);
+for (const b of [41, 43]) roll(B(b), B(b) + 0.28, (t) => 40 * speed(t, B(b), B(b) + 0.28, ocub) / 3, 0.07, 0.9, 0.15); knock(B(36.5), 0.25, 0.8); kick(B(36.5), 0.4);
 boing(B(41) + 0.28, 0.12); boing(B(43) + 0.28, 0.16);
 for (let k = 0; k < 15; k++) key(B(33) + 0.4 + k / 14, 0.03, k);
 
@@ -138,7 +164,9 @@ for (let k = 0; k < 15; k++) key(B(33) + 0.4 + k / 14, 0.03, k);
 creak(B(45), 0.5, 0.1, 110);
 knock(B(46), 0.6, 0.9, 0.1); knock(B(46) + 0.09, 0.4, 1.15, -0.1); boom(B(46), 0.35);
 knock(B(46.5) + 0.24, 0.25, 1.4, 0.3);
-whoosh(B(47), 1.25, 0.12);
+whoosh(B(47), 1.25, 0.06);
+roll(B(47), B(47) + 1.25, (t) => 6 + 42 * speed(t, B(47), B(47) + 1.25, ioc) / 1.5, 0.1);
+roll(B(51.5), B(54.5), (t) => 3 + 30 * speed(t, B(51.5), B(54.5), ioc) / 1.5, 0.07, 0.85);
 bell(B(48.5), 0.09); pad(B(48.5), [57, 64, 67, 72], B(55) - B(48.5), 0.03);
 groove(48, 55, { clapOn: true });
 { const s = 'sites que ninguém passa reto'; for (let c = 0; c < s.length; c += 2) key(B(50.5) + c / 26, 0.04, c); }

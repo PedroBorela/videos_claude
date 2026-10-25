@@ -70,7 +70,7 @@ Troque as falas 3, 4 e 6:
 - [ ] Link na bio apontando pra pedroborela.dev (ou pra página de contato).
 
 ## Produção (filme pronto em código)
-- `node audio.mjs` → trilha e efeitos sintetizados no grid de 125 BPM (`beats.json`), -14 LUFS → `out/mix.wav`.
+- `node audio.mjs` → trilha e efeitos sintetizados (a contagem e os movimentos de câmera soam como o anel de zoom de uma lente: cliques de catraca na velocidade do movimento) no grid de 125 BPM (`beats.json`), -14 LUFS → `out/mix.wav`.
   Se existir `voice/vo.wav` (sua narração já alinhada ao tempo do filme), ela entra na mixagem e a música abaixa sob a voz.
 - `node render.mjs` → `out/torre-de-tags.mp4` (1080×1920, 30 fps, H.264 yuv420p, CRF 16). `--sheet` gera a folha de contato,
   `--from=21.6 --to=26.4` renderiza só um trecho.
