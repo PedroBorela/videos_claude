@@ -126,6 +126,8 @@ for (let k = 0; k < 15; k++) {
 }
 creak(B(2.4), 0.9, 0.1, 100); creak(B(6.3), 1.1, 0.12, 92); creak(B(11.2), 1.3, 0.15, 86);
 knock(B(9), 0.35, 1.3, 0.2);
+// near-falls (film.js leanAt): the top tips back over the middle block with a long creak, hangs, and drops home with a clack
+for (const [t0, g] of [[B(10), 0.16], [B(13.5), 0.2], [B(29) + 0.2, 0.16]]) { creak(t0, 0.9, g, 78); knock(t0 + 0.9, g * 2.2, 0.8, -0.1); knock(t0 + 1.0, g * 1.2, 1.05, 0.1); }
 swell(B(13), B(15) - B(13), 0.16);
 
 // ---------- 7.2–15.84 s: reveal + code ----------

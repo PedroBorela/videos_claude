@@ -16,11 +16,6 @@ const TAU = Math.PI * 2;
 const rgb = (h) => { const n = parseInt(String(h).replace('#', '').padEnd(6, '0').slice(0, 6), 16); return [(n >> 16) & 255, (n >> 8) & 255, n & 255]; };
 const mix = (a, b, u) => { const x = rgb(a), y = rgb(b); return `rgb(${x.map((v, i) => Math.round(v + (y[i] - v) * u)).join(',')})`; };
 const alpha = (h, a) => `rgba(${rgb(h).join(',')},${a})`;
-const SH = {
-  block: { top: mix(BG, INK, 0.2), x: mix(BG, INK, 0.12), z: mix(BG, INK, 0.08), o: mix(BG, INK, 0.05) },
-  pulled: { top: mix(AC, '#FFFFFF', 0.2), x: AC, z: mix(AC, '#000000', 0.18), o: mix(AC, '#000000', 0.35) },
-  dim: (u) => ({ top: mix(BG, INK, 0.2 * (1 - u)), x: mix(BG, INK, 0.12 * (1 - u)), z: mix(BG, INK, 0.08 * (1 - u)), o: mix(BG, INK, 0.05 * (1 - u)) }),
-};
 
 // ---------- math ----------
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
@@ -75,16 +70,20 @@ const PULL_MAX = pullAt(T.sig - 0.01);
 function leanAt(t) {
   if (t >= T.cta) {
     // the viewer's tower: sways until the click fixes it
-    const a = 0.02 * E.outCubic(ramp(t, T.cta, T.cta + 1.5));
+    const a = 0.035 * E.outCubic(ramp(t, T.cta, T.cta + 1.2));
     const d = t - T.click;
-    if (d >= 0) return [0.03 * Math.exp(-d * 9) * Math.sin(TAU * 3 * d) * 0.4, 0];
-    return [a * Math.sin(TAU * 0.9 * (t - T.cta)), a * 0.4 * wob(t, 9)];
+    if (d >= 0) return [0.012 * Math.exp(-d * 9) * Math.sin(TAU * 3 * d), -0.02 * Math.exp(-d * 8) * Math.cos(TAU * 3 * d)];
+    return [a * 0.35 * Math.sin(TAU * 0.9 * (t - T.cta)), -a * (0.6 + 0.4 * Math.sin(TAU * 0.9 * (t - T.cta) + 1))];
   }
-  const p = Math.min(pullAt(t), PULL_MAX) / 2.2;
-  let z = -0.022 * p * p + (0.004 + 0.012 * p) * wob(t * 1.3, 3);
-  let x = (0.003 + 0.006 * p) * wob(t * 1.1, 6);
-  for (let k = 0; k <= 14; k++) { const d = t - B(k) - 0.2; if (d > 0) z += 0.006 * (0.5 + p) * Math.exp(-d * 6) * Math.sin(TAU * 2.6 * d); }
+  const p = Math.min(pullAt(t), PULL_MAX) / PULL_MAX;
+  // sideways: small; front/back: the rock over the middle block, growing with the pull
+  let z = -0.012 * p * p + (0.004 + 0.01 * p) * wob(t * 1.3, 3);
+  let x = -(0.012 + 0.05 * p * p) * (0.55 + 0.45 * Math.sin(TAU * 0.85 * t + 0.6)) - 0.008 * p * wob(t * 1.7, 6);
+  for (let k = 0; k <= 14; k++) { const d = t - B(k) - 0.18; if (d > 0) { z += 0.006 * (0.5 + p) * Math.exp(-d * 6) * Math.sin(TAU * 2.6 * d); x -= 0.018 * (0.3 + p) * Math.exp(-d * 4.5) * Math.abs(Math.sin(TAU * 1.6 * d)); } }
+  // two near-falls: it tips far back, hangs, and drops home
+  for (const [ta, a] of [[B(10), 0.085], [B(13.5), 0.12], [T.mir + 0.2, 0.09]]) { const d = t - ta; if (d > 0 && d < 1.6) x -= a * Math.sin(Math.PI * Math.min(1, d / 0.9)) * (d < 0.9 ? 1 : Math.exp(-(d - 0.9) * 8) * Math.cos(TAU * 3 * (d - 0.9))); }
   { const d = t - T.slip; if (d > 0) z += 0.014 * Math.exp(-d * 4) * Math.sin(TAU * 2 * d); }
+  x = Math.min(x, 0.004);
   if (t >= T.snap) {
     const d = t - T.snap, k = Math.exp(-d * 7);
     return [(z * k) + 0.012 * k * Math.sin(TAU * 4 * d), x * k];
@@ -97,8 +96,10 @@ function slipAt(t) {
 }
 
 // blocks already pulled out before the film starts (level, index): the tower is mid-game, close to falling.
+// One per level at most, like a real game. On the pulled level the back edge is gone, so once the <div> (front edge)
+// comes out everything above balances on the middle block alone and rocks back and forth around it.
 // They slide back in (from behind the tower) when the block snaps home (signature) and when the viewer clicks the link (CTA).
-const MISSING = [[1, 2], [2, 1], [3, 0], [4, 1], [5, 2], [6, 0], [7, 1], [8, 2], [9, 1], [10, 2], [11, 2]];
+const MISSING = [[1, 2], [2, 1], [3, 0], [4, 0], [5, 2], [6, 0], [7, 1], [8, 2], [9, 1], [10, 2], [11, 2]];
 const MISS_AT = new Map(MISSING.map(([lv, i], k) => [lv * 3 + i, k]));
 function fillAt(t, k) {
   if (t >= T.cta) return E.outBack(ramp(t, T.click + 0.05 + k * 0.035, T.click + 0.35 + k * 0.035), 1.2);
@@ -156,14 +157,172 @@ function faceCorners(b, ax, s) {
   return s > 0 ? [local(b, 1, 1, 1), local(b, 1, 1, -1), local(b, 1, -1, -1), local(b, 1, -1, 1)] : [local(b, -1, 1, -1), local(b, -1, 1, 1), local(b, -1, -1, 1), local(b, -1, -1, -1)];
 }
 
+// ---------- procedural wood (seeded value noise, built once) ----------
+const hash2 = (x, y, s) => { let h = Math.imul(x | 0, 374761393) + Math.imul(y | 0, 668265263) + Math.imul(s, 2246822519); h = Math.imul(h ^ (h >>> 13), 1274126177); return ((h ^ (h >>> 16)) >>> 0) / 4294967296; };
+function vnoise(x, y, s) {
+  const xi = Math.floor(x), yi = Math.floor(y), xf = x - xi, yf = y - yi, u = xf * xf * (3 - 2 * xf), v = yf * yf * (3 - 2 * yf);
+  const a = hash2(xi, yi, s), b = hash2(xi + 1, yi, s), c = hash2(xi, yi + 1, s), d = hash2(xi + 1, yi + 1, s);
+  return a + (b - a) * u + (c - a) * v + (a - b - c + d) * u * v;
+}
+const fbm = (x, y, s) => vnoise(x, y, s) * 0.5 + vnoise(x * 2.03, y * 2.03, s + 1) * 0.25 + vnoise(x * 4.1, y * 4.1, s + 2) * 0.125 + vnoise(x * 8.3, y * 8.3, s + 3) * 0.0625;
+const TEX = {};
+function makeTex(w, h, fn) {
+  const k = document.createElement('canvas'); k.width = w; k.height = h;
+  const g = k.getContext('2d'), im = g.createImageData(w, h), d = im.data;
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { const [r, gg, b] = fn(x, y), i = (y * w + x) * 4; d[i] = r; d[i + 1] = gg; d[i + 2] = b; d[i + 3] = 255; }
+  g.putImageData(im, 0, 0);
+  return k;
+}
+const mixc = (a, b, u) => [a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u, a[2] + (b[2] - a[2]) * u];
+function buildTextures() {
+  const L = [226, 192, 146], D = [184, 140, 94];
+  // long grain (beech Jenga stock): near-straight fine lines along x, gentle warp, pores and long streaks
+  TEX.side = makeTex(1024, 160, (x, y) => {
+    const g = y * 0.11 + 0.9 * fbm(x * 0.0018, y * 0.015, 11);
+    const line = Math.pow(Math.abs(Math.sin(g * Math.PI)), 8);
+    const streak = fbm(x * 0.004, y * 0.35, 31);
+    const pore = vnoise(x * 1.3, y * 0.5, 21) > 0.82 ? 1 : 0;
+    const c = mixc(L, D, 0.3 * line + 0.35 * streak + 0.12 * pore + 0.2 * fbm(x * 0.003, y * 0.01, 41));
+    return c.map((v) => v * (0.96 + 0.06 * vnoise(x * 0.03, y * 0.8, 51)));
+  });
+  // end grain: partial rings around an off-face pith
+  TEX.end = makeTex(160, 100, (x, y) => {
+    const r = Math.hypot(x + 70, y - 260) * 0.16 + 0.6 * fbm(x * 0.04, y * 0.04, 61);
+    const line = Math.pow(Math.abs(Math.sin(r * Math.PI)), 6);
+    return mixc([206, 170, 122], [160, 118, 74], 0.4 * line + 0.35 * fbm(x * 0.15, y * 0.15, 71));
+  });
+  // film grain tiles (half-res, chosen by frame)
+  TEX.grain = [0, 1, 2].map((s) => makeTex(540, 960, (x, y) => { const v = 128 + (hash2(x, y, 900 + s) - 0.5) * 120; return [v, v, v]; }));
+}
+// light from upper right-front
+const LIGHT = norm3([0.55, 0.8, 0.3]);
+
 // labels drawn on long side faces; fn(c, w, h) paints into a w×h face-space rect
+// Two triangles, each with its own affine map, so strong perspective leaves no uncovered corner.
 function onFace(c, q, w, h, fn) {
-  const [p0, p1, , p3] = q;
-  c.save();
-  c.beginPath(); q.forEach((p, k) => (k ? c.lineTo(p[0], p[1]) : c.moveTo(p[0], p[1]))); c.closePath(); c.clip();
+  const [p0, p1, p2, p3] = q;
+  const tri = (a, b, d) => {
+    // clip to the triangle grown ~0.8 px so the two halves meet without a seam
+    const cx = (a[0] + b[0] + d[0]) / 3, cy = (a[1] + b[1] + d[1]) / 3;
+    const g = (p) => { const dx = p[0] - cx, dy = p[1] - cy, l = Math.hypot(dx, dy) || 1; return [p[0] + dx / l * 0.8, p[1] + dy / l * 0.8]; };
+    c.beginPath(); [a, b, d].map(g).forEach((p, k) => (k ? c.lineTo(p[0], p[1]) : c.moveTo(p[0], p[1]))); c.closePath(); c.clip();
+  };
+  c.save(); tri(p0, p1, p3);
   c.transform((p1[0] - p0[0]) / w, (p1[1] - p0[1]) / w, (p3[0] - p0[0]) / h, (p3[1] - p0[1]) / h, p0[0], p0[1]);
-  fn(c, w, h);
+  fn(c, w, h); c.restore();
+  c.save(); tri(p2, p3, p1);
+  c.transform((p2[0] - p3[0]) / w, (p2[1] - p3[1]) / w, (p2[0] - p1[0]) / h, (p2[1] - p1[1]) / h, p3[0] + p1[0] - p2[0], p3[1] + p1[1] - p2[1]);
+  fn(c, w, h); c.restore();
+}
+
+// one textured, lit face of a block. The texture goes on in two triangles (opaque, so their overlap is harmless);
+// every translucent layer goes on once over the whole quad, so no seam shows.
+function onFace1(c, q, w, h, fn) {
+  const [p0, p1, , p3] = q;
+  c.save(); c.beginPath(); q.forEach((p, k) => (k ? c.lineTo(p[0], p[1]) : c.moveTo(p[0], p[1]))); c.closePath(); c.clip();
+  c.transform((p1[0] - p0[0]) / w, (p1[1] - p0[1]) / w, (p3[0] - p0[0]) / h, (p3[1] - p0[1]) / h, p0[0], p0[1]);
+  fn(c, w, h); c.restore();
+}
+function woodFace(c, b, ax, s, q, nOut, dim) {
+  const long = (ax === 'z' && b.along === 'x') || (ax === 'x' && b.along === 'z'), end = !long && ax !== 'y';
+  const ox = rnd(300 + b.n) * 700, oy = rnd(400 + b.n) * 90;
+  const w = end || (ax === 'y' && b.along === 'z') ? 94 : 300, h = ax === 'y' ? (b.along === 'z' ? 300 : 94) : 58;
+  onFace(c, q, w, h, (k) => {
+    if (end) k.drawImage(TEX.end, (rnd(500 + b.n) * 60) | 0, 0, 94, 58, 0, 0, w, h);
+    else if (ax === 'y' && b.along === 'z') { k.save(); k.translate(w, 0); k.rotate(Math.PI / 2); k.drawImage(TEX.side, ox, oy, 300, 64, 0, 0, h, w); k.restore(); }
+    else k.drawImage(TEX.side, ox, oy, 300, ax === 'y' ? 70 : 44, 0, 0, w, h);
+  });
+  const quad = () => { c.beginPath(); q.forEach((p, k) => (k ? c.lineTo(p[0], p[1]) : c.moveTo(p[0], p[1]))); c.closePath(); };
+  c.save(); quad(); c.clip();
+  if (b.pulled) { c.globalCompositeOperation = 'multiply'; c.fillStyle = AC; c.fill(); c.globalCompositeOperation = 'screen'; c.fillStyle = alpha(AC, 0.18); c.fill(); c.globalCompositeOperation = 'source-over'; }
+  // lambert + ambient
+  const lit = 0.38 + 0.8 * Math.max(0, dot3(nOut, LIGHT));
+  c.fillStyle = lit < 1 ? `rgba(12,6,2,${(1 - lit).toFixed(3)})` : `rgba(255,236,205,${((lit - 1) * 0.6).toFixed(3)})`; c.fill();
   c.restore();
+  // contact shadow where the layers touch + a worn highlight on the top edge (face space, single pass)
+  if (long) onFace1(c, q, 300, 58, (k, fw, fh) => {
+    const gr = k.createLinearGradient(0, 0, 0, fh);
+    gr.addColorStop(0, 'rgba(0,0,0,0.28)'); gr.addColorStop(0.18, 'rgba(0,0,0,0)'); gr.addColorStop(0.75, 'rgba(0,0,0,0)'); gr.addColorStop(1, 'rgba(0,0,0,0.42)');
+    k.fillStyle = gr; k.fillRect(0, 0, fw, fh);
+    k.fillStyle = 'rgba(255,235,200,0.16)'; k.fillRect(0, 0, fw, 1.6);
+  });
+  if (dim) { c.save(); quad(); c.fillStyle = alpha(BG, dim); c.fill(); c.restore(); }
+}
+
+// the room: dark wall with a warm pool of light, a walnut table, the tower's shadow. view = [x, y, w, h] on screen.
+function drawStage(c, cam, t, view = [0, 0, W, H], wire = false) {
+  const [vx, vy, vw, vh] = view;
+  c.save(); c.beginPath(); c.rect(vx, vy, vw, vh); c.clip();
+  const top = cam.proj([0, LV * 0.6 + 1.5, -3]), base = cam.proj([0, 0, 0]);
+  c.fillStyle = wire ? BG : '#0B0A09'; c.fillRect(vx, vy, vw, vh);
+  if (!wire) {
+    const R = Math.max(vw, vh) * 0.75, gr = c.createRadialGradient(top[0], (top[1] + base[1]) / 2, 0, top[0], (top[1] + base[1]) / 2, R);
+    gr.addColorStop(0, 'rgba(70,52,38,0.55)'); gr.addColorStop(0.45, 'rgba(36,27,21,0.35)'); gr.addColorStop(1, 'rgba(0,0,0,0)');
+    c.fillStyle = gr; c.fillRect(vx, vy, vw, vh);
+  }
+  // table plane (y = 0), clipped against the near plane in camera space
+  const S = 16, poly = clipNear(cam, [[-S, 0, -S], [S, 0, -S], [S, 0, S], [-S, 0, S]]);
+  if (poly.length > 2) {
+    const path = () => { c.beginPath(); poly.forEach((p, k) => (k ? c.lineTo(p[0], p[1]) : c.moveTo(p[0], p[1]))); c.closePath(); };
+    path(); c.fillStyle = wire ? BG : '#2A1B12'; c.fill();
+    c.save(); path(); c.clip();
+    // planks run along z: seams + grain streaks, all in perspective
+    const line = (a, b2, col, lw) => { const s2 = clipNearSeg(cam, a, b2); if (!s2) return; c.strokeStyle = col; c.lineWidth = lw; c.beginPath(); c.moveTo(s2[0][0], s2[0][1]); c.lineTo(s2[1][0], s2[1][1]); c.stroke(); };
+    if (wire) {
+      for (let k = -S; k <= S; k += 1) { line([k, 0, -S], [k, 0, S], alpha(AC, k % 4 === 0 ? 0.22 : 0.08), 1.5); line([-S, 0, k], [S, 0, k], alpha(AC, k % 4 === 0 ? 0.22 : 0.08), 1.5); }
+    } else {
+      for (let px = -S; px < S; px += 1.35) {
+        const pk = Math.round(px * 10);
+        for (let j = 0; j < 9; j++) {
+          const x = px + 0.06 + rnd(pk * 31 + j) * 1.23, a = 0.05 + 0.12 * rnd(pk * 17 + j);
+          line([x, 0, -S], [x + (rnd(pk + j * 7) - 0.5) * 0.3, 0, S], rnd(pk * 5 + j) > 0.5 ? `rgba(90,60,38,${a})` : `rgba(10,5,2,${a + 0.05})`, 1 + rnd(pk * 3 + j) * 2.5);
+        }
+        line([px, 0, -S], [px, 0, S], 'rgba(0,0,0,0.65)', 2.5);
+      }
+      // light pool on the table, falling off into the dark
+      const g2 = c.createRadialGradient(base[0], base[1], 0, base[0], base[1], vw * 0.9);
+      g2.addColorStop(0, 'rgba(255,214,160,0.16)'); g2.addColorStop(0.5, 'rgba(0,0,0,0.25)'); g2.addColorStop(1, 'rgba(0,0,0,0.85)');
+      c.fillStyle = g2; c.fillRect(vx, vy, vw, vh);
+      // tower shadow, thrown away from the light (soft) + tight contact shadow
+      const sh = (dx, dz, sp) => clipNear(cam, [[-1.5 - sp + dx, 0, -1.5 - sp + dz], [1.5 + sp + dx, 0, -1.5 - sp + dz], [1.5 + sp + dx, 0, 1.5 + sp + dz], [-1.5 - sp + dx, 0, 1.5 + sp + dz]]);
+      c.filter = 'blur(26px)'; c.fillStyle = 'rgba(0,0,0,0.75)';
+      let sp2 = sh(-1.6, -0.9, 0.5); c.beginPath(); sp2.forEach((p, k) => (k ? c.lineTo(p[0], p[1]) : c.moveTo(p[0], p[1]))); c.closePath(); c.fill();
+      c.filter = 'blur(6px)'; c.fillStyle = 'rgba(0,0,0,0.85)';
+      sp2 = sh(0, 0, 0.05); c.beginPath(); sp2.forEach((p, k) => (k ? c.lineTo(p[0], p[1]) : c.moveTo(p[0], p[1]))); c.closePath(); c.fill();
+      c.filter = 'none';
+    }
+    c.restore();
+    // the table's far edge melts into the wall
+    if (!wire) {
+      const hz = cam.proj([0, 0, -S]);
+      const g3 = c.createLinearGradient(0, hz[1] - 40, 0, hz[1] + 220);
+      g3.addColorStop(0, 'rgba(11,10,9,1)'); g3.addColorStop(1, 'rgba(11,10,9,0)');
+      c.fillStyle = g3; c.fillRect(vx, hz[1] - 40, vw, 260);
+    }
+  }
+  c.restore();
+}
+function camSpace(cam, p) { const v = sub3(p, cam.pos); return [dot3(v, cam.r), dot3(v, cam.u), dot3(v, cam.f)]; }
+const projCS = (cam, v) => [cam.cx + cam.fl * v[0] / v[2], cam.cy - cam.fl * v[1] / v[2]];
+function clipNear(cam, pts, zn = 0.3) {
+  const v = pts.map((p) => camSpace(cam, p)), out = [];
+  for (let i = 0; i < v.length; i++) {
+    const a = v[i], b = v[(i + 1) % v.length], ia = a[2] > zn, ib = b[2] > zn;
+    if (ia) out.push(a);
+    if (ia !== ib) { const u = (zn - a[2]) / (b[2] - a[2]); out.push([a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u, zn]); }
+  }
+  return out.map((p) => projCS(cam, p));
+}
+function clipNearSeg(cam, a, b, zn = 0.3) {
+  let A = camSpace(cam, a), Bv = camSpace(cam, b);
+  if (A[2] <= zn && Bv[2] <= zn) return null;
+  if (A[2] < zn) { const u = (zn - A[2]) / (Bv[2] - A[2]); A = A.map((x, i) => x + (Bv[i] - x) * u); }
+  if (Bv[2] < zn) { const u = (zn - Bv[2]) / (A[2] - Bv[2]); Bv = Bv.map((x, i) => x + (A[i] - x) * u); }
+  return [projCS(cam, A), projCS(cam, Bv)];
+}
+function grain(c, t, a = 0.06) {
+  c.save(); c.globalAlpha = a; c.globalCompositeOperation = 'overlay'; c.imageSmoothingEnabled = false;
+  c.drawImage(TEX.grain[Math.floor(t * FPS) % 3], 0, 0, W, H); c.restore();
 }
 
 // opts: wire (0..1 per screen y via fn), label(b) override, scan
@@ -175,7 +334,6 @@ function drawTower(c, cam, t, opts = {}) {
   boxes.sort((a, b) => (a.lv !== b.lv ? ly(b) - ly(a) : depth(b) - depth(a)));
   const wireY = opts.wireY; // screen y: below it, wireframe
   for (const b of boxes) {
-    const sh = b.pulled ? SH.pulled : opts.dim ? SH.dim(opts.dim) : SH.block;
     for (const [ax, s] of FACES) {
       const q3 = faceCorners(b, ax, s);
       const ctr = q3.reduce((a, p) => [a[0] + p[0] / 4, a[1] + p[1] / 4, a[2] + p[2] / 4], [0, 0, 0]);
@@ -186,11 +344,11 @@ function drawTower(c, cam, t, opts = {}) {
       if (q.some((p) => p[2] <= 0.1)) continue;
       const path = () => { c.beginPath(); q.forEach((p, k) => (k ? c.lineTo(p[0], p[1]) : c.moveTo(p[0], p[1]))); c.closePath(); };
       const solid = () => {
-        path(); c.fillStyle = ax === 'y' ? (s > 0 ? sh.top : sh.o) : ax === 'x' ? (s > 0 ? sh.x : sh.o) : (s > 0 ? sh.z : sh.o); c.fill();
-        c.lineWidth = Math.max(1.5, cam.fl / depth(b) * 0.03); c.strokeStyle = BG; c.lineJoin = 'round'; c.stroke();
+        woodFace(c, b, ax, s, q, [-nrm[0], -nrm[1], -nrm[2]], b.pulled ? 0 : opts.dim || 0);
+        path(); c.lineWidth = Math.max(1, cam.fl / depth(b) * 0.012); c.strokeStyle = 'rgba(20,10,4,0.6)'; c.lineJoin = 'round'; c.stroke();
         const long = (ax === 'z' && b.along === 'x') || (ax === 'x' && b.along === 'z');
         const px = Math.hypot(q[1][0] - q[0][0], q[1][1] - q[0][1]);
-        if (long && px > 60) onFace(c, q, 300, 58, (k, w, h) => (opts.label ? opts.label(k, b, w, h) : defaultLabel(k, b, w, h)));
+        if (long && px > 60) onFace1(c, q, 300, 58, (k, w, h) => (opts.label ? opts.label(k, b, w, h) : defaultLabel(k, b, w, h)));
       };
       const wire = () => { path(); c.lineWidth = b.pulled ? 3 : 2; c.strokeStyle = b.pulled ? AC : alpha(AC, 0.55); c.stroke(); };
       if (wireY === undefined) solid();
@@ -204,7 +362,8 @@ function drawTower(c, cam, t, opts = {}) {
 }
 function defaultLabel(c, b, w, h) {
   ufont(c, 26);
-  c.fillStyle = b.pulled ? BG : alpha(INK, 0.5);
+  // stamped into the wood
+  c.fillStyle = b.pulled ? 'rgba(4,28,12,0.75)' : 'rgba(58,32,14,0.62)';
   c.textBaseline = 'middle';
   c.fillText(b.tag, 18, h / 2 + 1);
   c.textBaseline = 'alphabetic';
@@ -297,11 +456,13 @@ function counter(c, t) {
     spaced(c, s, 1000 - w, 230, 3);
   }
   dfont(c, px);
+  c.save(); c.shadowColor = 'rgba(0,0,0,0.7)'; c.shadowBlur = 40; c.shadowOffsetY = 6;
   c.fillStyle = countAt(t) < 500 && t < T.rev ? AC : INK;
   const v = String(countAt(t)).padStart(4, '0');
   // tabular: fixed cell per digit so the number does not jitter
   const cell = px * 0.62;
   for (let k = 0; k < 4; k++) { const ch = v[k], w = c.measureText(ch).width; c.fillText(ch, 74 + k * cell + (cell - w) / 2, y); }
+  c.restore();
 }
 
 // ---------- code panel (the tower is code) ----------
@@ -339,7 +500,7 @@ function dust(c, cam, t) {
       const x0 = 1.5 + 0.05, y0 = PULL_LV * 0.6 + 0.1 + rnd(s) * 0.4, z0 = 0.55 + rnd(s + 1) * 0.4;
       const p = cam.proj([x0 + (0.2 + rnd(s + 2) * 0.5) * d, y0 + 0.6 * d - 4.9 * d * d, z0 + (rnd(s + 3) - 0.3) * 0.4 * d]);
       const sz = (3 + rnd(s + 4) * 5) * (1 - d / 0.9);
-      c.fillStyle = alpha(INK, 0.6);
+      c.fillStyle = 'rgba(232,204,160,0.75)';
       c.fillRect(p[0] - sz / 2, p[1] - sz / 2, sz, sz);
     }
   }
@@ -355,7 +516,7 @@ function towerCam(t) {
   if (t < T.rev) {
     const u = ramp(t, T.cut1, T.rev);
     const j = Math.exp(-Math.max(0, t - T.slip) * 6) * (t > T.slip ? 1 : 0) * Math.sin(TAU * 5 * (t - T.slip));
-    return camera({ tg: [0.8 + hx + 0.08 * j, lerp(4.6, 4.0, u) + hy + 0.06 * j, 0.3], yaw: lerp(0.38, 0.72, E.inOutSine(u)), pitch: lerp(0.24, 0.12, u), dist: lerp(10, 7.4, E.inOutSine(u)), fl: 1600, cx: 520, cy: lerp(1240, 1360, u) });
+    return camera({ tg: [0.8 + hx + 0.08 * j, lerp(4.6, 4.0, u) + hy + 0.06 * j, 0.3], yaw: lerp(0.38, 0.72, E.inOutSine(u)), pitch: lerp(0.24, 0.12, u), dist: lerp(10.4, 8.2, E.inOutSine(u)), fl: 1600, cx: 520, cy: lerp(1330, 1460, u) });
   }
   if (t < T.feed) {
     const u = E.inOutCubic(ramp(t, T.rev - 0.45, T.rev + 0.55)), m = E.inOutCubic(ramp(t, T.mir - 0.2, T.mir + 1.2));
@@ -376,7 +537,9 @@ function sceneTower(c, t) {
     const up = E.inOutCubic(ramp(t, T.wireIn, T.wireIn + 0.96)), down = E.inOutCubic(ramp(t, T.wireOut, T.mir));
     wireY = lerp(lerp(1600, 520, up), 1600, down);
   }
-  const dim = t >= T.sig ? 0.75 * E.inOutCubic(ramp(t, T.word, T.word + 0.6)) : 0;
+  if (wireY === undefined) drawStage(c, cam, t);
+  else { drawStage(c, cam, t, [0, 0, W, wireY]); drawStage(c, cam, t, [0, wireY, W, H - wireY], true); }
+  const dim = t >= T.sig ? 0.5 * E.inOutCubic(ramp(t, T.word, T.word + 0.6)) : 0;
   const boxes = drawTower(c, cam, t, { wireY, dim, label: t >= T.sig ? sigLabel(t, dim) : null });
   if (wireY !== undefined) { c.save(); c.beginPath(); c.rect(0, wireY, W, H); c.clip(); measures(c, cam, t); c.restore(); }
   if (wireY !== undefined && wireY < 1590 && wireY > 530) { c.fillStyle = AC; c.fillRect(0, wireY - 1.5, W, 3); }
@@ -518,6 +681,7 @@ function towerPost(c, t, x, y, w, h) {
   c.fillStyle = BG; c.fillRect(x, y, w, h);
   c.save(); c.beginPath(); c.rect(x, y, w, h); c.clip();
   const cam = camera({ tg: [0.3, 4.2, 0], yaw: 0.62 + 0.25 * ramp(t, T.feed, T.sig), pitch: 0.2, dist: 17, fl: 1050, cx: x + w / 2, cy: y + h / 2 + 40 });
+  drawStage(c, cam, t, [x, y, w, h]);
   drawTower(c, cam, t, {});
   const pb = towerBoxes(t).find((b) => b.pulled), g = cam.proj(local(pb, 1, 0.1, 0.5));
   cursor(c, g[0] - 3, g[1] - 4, 1.2, 1);
@@ -552,6 +716,7 @@ function sigText(c, t) {
 function sceneCta(c, t) {
   // the viewer's tower, small, swaying
   const cam = camera({ tg: [0, 4.2, 0], yaw: 0.62 + 0.15 * ramp(t, T.cta, DUR), pitch: 0.2, dist: 15, fl: 1600, cx: 760, cy: 1440 });
+  drawStage(c, cam, t);
   drawTower(c, cam, t, {});
   const lines = String(cv_('ctaTitulo', 'O seu site tá|*balançando?*')).split('|');
   dfont(c, 128);
@@ -601,11 +766,12 @@ function render(t) {
     else sigText(c, t);
   } else if (t < T.sig) sceneFeed(c, t);
   else sceneCta(c, t);
+  grain(c, t);
   if (cv_('legendas', true) !== false) captions(c, t);
 }
 
 window.seek = (t) => render(t);
-window.ready = document.fonts.load('600 40px Disp').then(() => document.fonts.load('500 40px UIF')).then(() => document.fonts.ready).then(() => render(0));
+window.ready = document.fonts.load('600 40px Disp').then(() => document.fonts.load('500 40px UIF')).then(() => document.fonts.ready).then(() => { buildTextures(); render(0); });
 window.DUR = DUR; window.FPS = FPS;
 
 // preview: /?play, click to start
