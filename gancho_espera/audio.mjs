@@ -168,6 +168,8 @@ for (let k = 0; k < 15; k++) key(B(33) + 0.4 + k / 14, 0.03, k);
 // ---------- 21.6–26.4 s: signature ----------
 creak(B(45), 0.5, 0.1, 110);
 knock(B(46), 0.6, 0.9, 0.1); knock(B(46) + 0.09, 0.4, 1.15, -0.1); boom(B(46), 0.35);
+// the 11 missing blocks slide back in, one detent + small knock each (film.js MISSING / fillAt)
+for (let k = 0; k < 11; k++) { const t = B(46) + 0.3 + k * 0.06 + 0.3; detent(t, 0.09, 1 + k * 0.02); knock(t, 0.12, 1.2 + k * 0.03, (k % 2 ? 0.3 : -0.3)); }
 knock(B(46.5) + 0.24, 0.25, 1.4, 0.3);
 whoosh(B(47), 1.25, 0.06);
 roll(B(47), B(47) + 1.25, (t) => 6 + 42 * speed(t, B(47), B(47) + 1.25, ioc) / 1.5, 0.1);
@@ -180,6 +182,7 @@ groove(48, 55, { clapOn: true });
 groove(55, 60);
 creak(B(55.5), 1.4, 0.08, 98); creak(B(58), 1.2, 0.09, 104);
 mclick(B(60), 0.3); knock(B(60), 0.5, 1.1); kick(B(60), 0.9); boom(B(60), 0.3);
+for (let k = 0; k < 11; k++) { const t = B(60) + 0.05 + k * 0.035 + 0.25; detent(t, 0.08, 1 + k * 0.02); knock(t, 0.09, 1.3 + k * 0.03, (k % 2 ? 0.3 : -0.3)); }
 pad(B(60), [57, 60, 64, 69], DUR - B(60), 0.04);
 
 // ---------- reverb (Schroeder) on the send ----------

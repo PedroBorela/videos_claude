@@ -96,6 +96,15 @@ function slipAt(t) {
   return t >= T.snap + 0.24 ? out * (1 - E.outBack(ramp(t, T.snap + 0.24, T.snap + 0.5), 1.4)) : out;
 }
 
+// blocks already pulled out before the film starts (level, index): the tower is mid-game, close to falling.
+// They slide back in (from behind the tower) when the block snaps home (signature) and when the viewer clicks the link (CTA).
+const MISSING = [[1, 2], [2, 1], [3, 0], [4, 1], [5, 2], [6, 0], [7, 1], [8, 2], [9, 1], [10, 2], [11, 2]];
+const MISS_AT = new Map(MISSING.map(([lv, i], k) => [lv * 3 + i, k]));
+function fillAt(t, k) {
+  if (t >= T.cta) return E.outBack(ramp(t, T.click + 0.05 + k * 0.035, T.click + 0.35 + k * 0.035), 1.2);
+  return E.outBack(ramp(t, T.snap + 0.3 + k * 0.06, T.snap + 0.65 + k * 0.06), 1.2);
+}
+const blocksLeft = (t) => LV * 3 - MISSING.filter((_, k) => fillAt(t, k) < 1).length;
 function towerBoxes(t) {
   const boxes = [], pull = pullAt(t), [lz, lx] = leanAt(t), slip = slipAt(t), pivotY = (PULL_LV + 1) * 0.6;
   for (let lv = 0; lv < LV; lv++) for (let i = 0; i < 3; i++) {
@@ -105,6 +114,11 @@ function towerBoxes(t) {
     if (along === 'x') { b.c = [jit, b.c[1], j]; b.h = [1.5, 0.29, 0.47]; } else { b.c = [j, b.c[1], jit]; b.h = [0.47, 0.29, 1.5]; }
     if (b.pulled) { b.c[0] += pull; b.tag = PULL_TAG; }
     if (lv === LV - 1 && i === 2) b.c[2] += slip;
+    if (MISS_AT.has(n)) {
+      const f = fillAt(t, MISS_AT.get(n));
+      if (f <= 0) continue;
+      if (along === 'x') b.c[0] -= (1 - f) * 5; else b.c[2] -= (1 - f) * 5;
+    }
     b.rot = lv > PULL_LV ? { z: lz, x: lx, py: pivotY } : null;
     boxes.push(b);
   }
@@ -421,7 +435,7 @@ function measures(c, cam, t) {
   // 4. readouts, right column, one row at a time
   if (t >= T.read) {
     const pull = pullAt(t), stab = clamp(1 - pull / 2.6, 0.05, 1);
-    const rows = [['NÓS', '42'], ['FPS', String(FPS)], ['ESTABILIDADE', null]];
+    const rows = [['NÓS', String(blocksLeft(t))], ['FPS', String(FPS)], ['ESTABILIDADE', null]];
     rows.forEach(([k, v], i) => {
       const ta = T.read + i * 0.22; if (t < ta) return;
       const y = 580 + i * 50;
