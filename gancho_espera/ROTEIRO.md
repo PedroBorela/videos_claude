@@ -56,9 +56,15 @@ Troque as falas 3, 4 e 6:
 - CTA de baixo atrito: em vez de pedir comentário, o clique no link resolve o problema que o vídeo mostrou (a torre para de balançar).
 
 ## Legenda (pronta)
-> Você esperou essa torre cair. Ela nem existe: é código.
-> Atenção é o que faz alguém ficar no seu site. Se o seu tá balançando, o link tá na bio.
-> #webdesign #threejs #creativecoding #desenvolvimentoweb
+> Você ficou esperando essa torre cair, né? 👀
+>
+> Ela não existe. Cada bloco, cada balanço e cada estalo foi escrito em código.
+>
+> É o mesmo efeito que um site bem feito precisa ter: prender a atenção nos primeiros segundos, antes do dedo rolar pro próximo post.
+>
+> Se o seu site tá balançando, o link tá na bio 👉 pedroborela.dev
+>
+> #webdesign #desenvolvimentoweb #criacaodesites #sitesprofissionais #creativecoding #motiondesign #javascript #frontend #programacao #jenga
 
 ## Visual e som
 - Fundo #0E0E10, texto #D6D9E9, General Sans + mono nas tags, verde #22C55E como único acento (mesmo padrão da série).
