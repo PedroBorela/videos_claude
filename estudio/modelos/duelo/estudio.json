@@ -1,0 +1,123 @@
+{
+  "w": 1080,
+  "h": 1920,
+  "fps": 30,
+  "dur": 19.5,
+  "pagina": "index.html",
+  "audio": "audio/mix.wav",
+  "seletor": "",
+  "controles": {
+    "gancho": {
+      "tipo": "texto",
+      "rotulo": "Gancho",
+      "valor": "O que te contaram sobre site está errado",
+      "trecho": "abertura"
+    },
+    "rotuloA": {
+      "tipo": "texto",
+      "rotulo": "Etiqueta da afirmação",
+      "valor": "MITO",
+      "trecho": "o filme todo"
+    },
+    "rotuloB": {
+      "tipo": "texto",
+      "rotulo": "Etiqueta da resposta",
+      "valor": "VERDADE",
+      "trecho": "o filme todo"
+    },
+    "d1A": {
+      "tipo": "texto",
+      "rotulo": "Par 1 · afirmação",
+      "valor": "Site bonito vende sozinho",
+      "trecho": "par 1"
+    },
+    "d1B": {
+      "tipo": "texto",
+      "rotulo": "Par 1 · resposta",
+      "valor": "Quem vende é a oferta clara no primeiro rolar de tela",
+      "trecho": "par 1"
+    },
+    "d2A": {
+      "tipo": "texto",
+      "rotulo": "Par 2 · afirmação (vazio = não existe)",
+      "valor": "Quanto mais página, melhor",
+      "trecho": "par 2"
+    },
+    "d2B": {
+      "tipo": "texto",
+      "rotulo": "Par 2 · resposta",
+      "valor": "Três páginas que respondem dúvidas ganham de trinta que enrolam",
+      "trecho": "par 2"
+    },
+    "d3A": {
+      "tipo": "texto",
+      "rotulo": "Par 3 · afirmação (vazio = não existe)",
+      "valor": "Animação é enfeite",
+      "trecho": "par 3"
+    },
+    "d3B": {
+      "tipo": "texto",
+      "rotulo": "Par 3 · resposta",
+      "valor": "Movimento certo mostra onde clicar e o que mudou",
+      "trecho": "par 3"
+    },
+    "fecho": {
+      "tipo": "texto",
+      "rotulo": "Fecho · chamada",
+      "valor": "Manda para quem vai fazer um site",
+      "trecho": "fim"
+    },
+    "arroba": {
+      "tipo": "texto",
+      "rotulo": "Fecho · perfil",
+      "valor": "@seuperfil",
+      "trecho": "fim"
+    },
+    "cor": {
+      "tipo": "cor",
+      "rotulo": "Cor de destaque",
+      "valor": "#8fc27a",
+      "trecho": "o filme todo"
+    },
+    "fundo": {
+      "tipo": "cor",
+      "rotulo": "Cor de fundo",
+      "valor": "#0d0f0e",
+      "trecho": "o filme todo"
+    },
+    "bpm": {
+      "tipo": "escolha",
+      "rotulo": "Andamento da trilha (BPM)",
+      "valor": "120",
+      "opcoes": [
+        "100",
+        "110",
+        "120",
+        "128",
+        "140"
+      ],
+      "trecho": "o filme todo"
+    },
+    "segGancho": {
+      "tipo": "numero",
+      "rotulo": "Gancho · segundos",
+      "valor": 3,
+      "passo": 0.5,
+      "trecho": "muda a duração"
+    },
+    "segPar": {
+      "tipo": "numero",
+      "rotulo": "Cada par · segundos",
+      "valor": 4.5,
+      "passo": 0.5,
+      "trecho": "muda a duração"
+    },
+    "segFecho": {
+      "tipo": "numero",
+      "rotulo": "Fecho · segundos",
+      "valor": 3,
+      "passo": 0.5,
+      "trecho": "muda a duração"
+    }
+  }
+}

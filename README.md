@@ -11,6 +11,25 @@ Código, documentos e roteiros dos projetos de animação e das ferramentas loca
 - `claude_animation_base/`: arquivos locais da base de animação, originalmente de [JohnHeibel/ClaudeAnimationBase](https://github.com/JohnHeibel/ClaudeAnimationBase). Seu histórico Git separado permanece intacto no computador; os arquivos são incluídos neste repositório.
 - `CLAUDE.md`: convenções de produção do estúdio.
 
+## Estúdio
+
+O Estúdio é o aplicativo local que planeja, cria, monta e renderiza os vídeos.
+
+```bash
+npm start
+```
+
+Abre numa janela própria (Chrome, Edge ou Chromium em modo aplicativo) em `http://127.0.0.1:4321`. No Windows também dá para usar `estudio/abrir-estudio.cmd`; no macOS e Linux, `estudio/abrir-estudio.sh`. Pelo navegador, o botão de instalar da barra de endereço põe o Estúdio como aplicativo no sistema.
+
+O servidor não tem dependências. `npm install` só é preciso para renderizar filmes em código pelo Ensaio (instala o `puppeteer-core`); o `ffmpeg` precisa estar no PATH ou em algum `node_modules/ffmpeg-static`.
+
+- **Planejamento**: estratégia de cada ambiente (público, pilares, funil, metas), campanhas com fases e a rotina semanal. As vagas da semana saem da rotina e se preenchem com as peças agendadas.
+- **Montagem**: editor de vídeo manual. Clipes em sequência, corte, divisão, texto e imagem por cima, trilha de áudio e exportação em MP4.
+- **Modelos**: filmes prontos em código (`estudio/modelos/`). Textos, cores e tempos se trocam por formulário no Ensaio.
+- **Roteiro, Pedir para a IA, Ensaio**: o fluxo com IA que já existia.
+
+Testes: `npm test`.
+
 ## Uso
 
 Cada projeto tem sua própria estrutura. Nas pastas com `package.json`, instale as dependências com `npm install` e consulte o README e o renderizador local antes de executar. Muitos projetos usam Node.js e Puppeteer; scripts Python podem exigir dependências próprias.
