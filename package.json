@@ -1,0 +1,14 @@
+{
+  "name": "estudio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Estúdio: planejar, criar, montar e renderizar vídeos e reels.",
+  "type": "module",
+  "bin": { "estudio": "estudio/app.mjs" },
+  "scripts": {
+    "start": "node estudio/app.mjs",
+    "servidor": "node estudio/server.mjs",
+    "test": "node --test --test-concurrency=1 \"estudio/test/*.test.mjs\""
+  },
+  "engines": { "node": ">=20" }
+}

@@ -19,6 +19,7 @@ import * as Recriar from './recriar.mjs';
 import * as Assistente from './assistente.mjs';
 import { jobClaude } from './claude.mjs';
 import { buscar, baixar, config, salvarConfig } from './banco.mjs';
+import { comandoAbrir } from './sistema.mjs';
 import { paraLixeira, restaurar, excluirDeVez, listarLixeira } from './lixeira.mjs';
 import { receberArquivo, listarArquivos, listarFrames, beatsDe, lerEdicao, salvarEdicao, exportarNotas, lerEdicaoImg, salvarEdicaoImg, salvarImagemEditada, exportar, job, criarPedido, extrairTexto } from './oficina.mjs';
 
@@ -100,6 +101,7 @@ const MIME = {
   mp4: 'video/mp4', mov: 'video/quicktime', webm: 'video/webm',
   png: 'image/png', jpg: 'image/jpeg', jpeg: 'image/jpeg', webp: 'image/webp', gif: 'image/gif', svg: 'image/svg+xml',
   wav: 'audio/wav', mp3: 'audio/mpeg', ogg: 'audio/ogg', m4a: 'audio/mp4', flac: 'audio/flac',
+  webmanifest: 'application/manifest+json; charset=utf-8',
   pdf: 'application/pdf', woff: 'font/woff', woff2: 'font/woff2', ttf: 'font/ttf', otf: 'font/otf',
 };
 
@@ -147,6 +149,7 @@ const server = http.createServer(async (req, res) => {
   const url = new URL(req.url, 'http://x');
   const p = decodeURIComponent(url.pathname);
   try {
+    if (p === '/api/saude') return json(res, 200, { ok: true, app: 'estudio' });
     if (p === '/api/catalogo') return json(res, 200, scan());
 
     if (p.startsWith('/api/peca/') && req.method === 'PUT') {
@@ -369,7 +372,10 @@ const server = http.createServer(async (req, res) => {
       const abs = caminho && (path.isAbsolute(caminho) ? path.resolve(caminho) : resolver(caminho));
       if (!abs || !fs.existsSync(abs)) return json(res, 404, { ok: false });
       const pasta = fs.statSync(abs).isDirectory();
-      spawn('explorer.exe', [pasta ? abs : `/select,"${abs}"`], { windowsVerbatimArguments: !pasta, detached: true, stdio: 'ignore' }).unref();
+      // Windows e macOS sabem revelar o arquivo na pasta; nos outros, abre a pasta que o contém
+      if (process.platform === 'win32') spawn('explorer.exe', [pasta ? abs : `/select,"${abs}"`], { windowsVerbatimArguments: !pasta, detached: true, stdio: 'ignore' }).unref();
+      else if (process.platform === 'darwin') spawn('open', pasta ? [abs] : ['-R', abs], { detached: true, stdio: 'ignore' }).unref();
+      else { const [c, a] = comandoAbrir(pasta ? abs : path.dirname(abs)); spawn(c, a, { detached: true, stdio: 'ignore' }).on('error', () => {}).unref(); }
       return json(res, 200, { ok: true });
     }
 
@@ -399,5 +405,5 @@ setInterval(manterInstagram, 12 * 3600e3).unref();
 
 server.listen(PORT, '127.0.0.1', () => {
   console.log(`Estúdio no ar: http://127.0.0.1:${PORT}`);
-  if (process.argv.includes('--abrir')) spawn('cmd', ['/c', 'start', '', `http://127.0.0.1:${PORT}`], { detached: true, stdio: 'ignore' }).unref();
+  if (process.argv.includes('--abrir')) { const [c, a] = comandoAbrir(`http://127.0.0.1:${PORT}`); spawn(c, a, { detached: true, stdio: 'ignore' }).on('error', () => {}).unref(); }
 });

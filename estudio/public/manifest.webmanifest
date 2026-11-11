@@ -1,0 +1,20 @@
+{
+  "name": "Estúdio",
+  "short_name": "Estúdio",
+  "description": "Planejar, criar, montar e renderizar vídeos e reels.",
+  "lang": "pt-BR",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0d0f0e",
+  "theme_color": "#0d0f0e",
+  "icons": [
+    { "src": "icone.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icone-mascara.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Nova montagem", "url": "/#/montagem" },
+    { "name": "Planejamento", "url": "/#/planejamento" },
+    { "name": "Criar com IA", "url": "/#/criar" }
+  ]
+}
