@@ -17,6 +17,7 @@ import * as Codex from './codex.mjs';
 import * as Video from './videoia.mjs';
 import * as Recriar from './recriar.mjs';
 import * as Assistente from './assistente.mjs';
+import * as Plano from './planejamento.mjs';
 import { jobClaude } from './claude.mjs';
 import { buscar, baixar, config, salvarConfig } from './banco.mjs';
 import { comandoAbrir } from './sistema.mjs';
@@ -28,6 +29,7 @@ const PORT = Number(process.env.PORT) || 4321;
 const DADOS = process.env.ESTUDIO_DADOS || null;
 const DIR_ROT = DADOS ? path.join(DADOS, 'roteiros') : undefined;
 const DIR_AN = DADOS ? path.join(DADOS, 'analytics') : undefined;
+const ARQ_PLANO = DADOS ? path.join(DADOS, 'planejamento.json') : undefined;
 const META = { arquivo: process.env.ESTUDIO_META || undefined };
 const REF = { arquivo: process.env.ESTUDIO_APIFY || undefined, dir: DADOS ? path.join(DADOS, 'referencias') : undefined };
 const jobsRef = new Map();
@@ -94,7 +96,7 @@ function falhou(res, e) {
   console.error(e); return json(res, 500, { erro: m });
 }
 const PUBLIC = path.join(import.meta.dirname, 'public');
-const EDITAVEIS = ['status', 'agendado', 'publicado', 'link', 'notas', 'titulo', 'marca', 'tipo', 'serie', 'ambiente'];
+const EDITAVEIS = ['status', 'agendado', 'publicado', 'link', 'notas', 'titulo', 'marca', 'tipo', 'serie', 'ambiente', 'campanha', 'pilar'];
 const MIME = {
   html: 'text/html; charset=utf-8', js: 'text/javascript; charset=utf-8', css: 'text/css; charset=utf-8',
   json: 'application/json; charset=utf-8', md: 'text/plain; charset=utf-8', srt: 'text/plain; charset=utf-8', txt: 'text/plain; charset=utf-8',
@@ -219,6 +221,22 @@ const server = http.createServer(async (req, res) => {
         if (!acao && req.method === 'PUT') { const b = await corpo(req, 2e6); return json(res, 200, Rot.salvarRoteiro({ ...Rot.lerRoteiro(id, DIR_ROT), ...b, id }, DIR_ROT)); }
         if (acao === 'etapa' && req.method === 'POST') { const b = await corpo(req, 2e6); return json(res, 200, Rot.rodarEtapa(id, b.etapa, { pedido: b.pedido, alvo: b.alvo }, { modelo: b.modelo, dir: DIR_ROT, dirRef: REF_RAIZ })); }
         return json(res, 404, { erro: 'rota de roteiro desconhecida' });
+      } catch (e) { return falhou(res, e); }
+    }
+
+    // ── Planejamento: estratégia, campanhas e rotina semanal ──
+    if (p === '/api/plano' || p.startsWith('/api/plano/')) {
+      try {
+        const r = p.slice('/api/plano/'.length), m = req.method, q = url.searchParams;
+        if (p === '/api/plano' && m === 'GET') return json(res, 200, Plano.visao({ ambiente: q.get('amb'), de: q.get('de'), semanas: q.get('semanas'), pecas: scan().pecas }, ARQ_PLANO));
+        if (r === 'base') return json(res, 200, Plano.base(ARQ_PLANO));
+        if (r.startsWith('estrategia/') && m === 'PUT') return json(res, 200, Plano.salvarEstrategia(r.slice(11), await corpo(req), ARQ_PLANO));
+        if (r.startsWith('rotina/') && m === 'PUT') return json(res, 200, Plano.salvarRotina(r.slice(7), await corpo(req), ARQ_PLANO));
+        if (r === 'vaga' && m === 'PUT') return json(res, 200, Plano.marcarVaga(await corpo(req), ARQ_PLANO));
+        if (r === 'campanhas' && m === 'POST') return json(res, 200, Plano.criarCampanha(await corpo(req), ARQ_PLANO));
+        if (r.startsWith('campanhas/') && m === 'PUT') return json(res, 200, Plano.atualizarCampanha(r.slice(10), await corpo(req), ARQ_PLANO));
+        if (r.startsWith('campanhas/') && m === 'DELETE') return json(res, 200, Plano.excluirCampanha(r.slice(10), ARQ_PLANO));
+        return json(res, 404, { erro: 'rota de planejamento desconhecida' });
       } catch (e) { return falhou(res, e); }
     }
 

@@ -46,6 +46,9 @@ const ICON = {
   referencias: '<circle cx="7" cy="7" r="4.5"/><path d="M10.4 10.4l3.6 3.6"/><path d="M5 7.5l1.4 1.4L9 6"/>',
   analytics: '<path d="M2.5 13.5h11"/><path d="M4 11V8M7 11V4.5M10 11V6.5M13 11V3"/>',
   pedido: '<path d="M3 2.5h10v11H3z"/><path d="M5.5 6h5M5.5 8.5h5M5.5 11h3"/>',
+  plano: '<rect x="2.5" y="3" width="11" height="10.5" rx="1"/><path d="M2.5 6.5h11M5.5 1.8v2.4M10.5 1.8v2.4"/><path d="m5.3 10 1.5 1.5 3.4-3.4"/>',
+  montagem: '<rect x="1.5" y="4" width="5" height="8" rx=".8"/><rect x="7.5" y="4" width="3" height="8" rx=".8"/><rect x="11.5" y="4" width="3" height="8" rx=".8"/><path d="M9 1.5v13"/>',
+  modelo: '<rect x="2" y="2" width="12" height="12" rx="1.2"/><path d="M2 6h12M6 6v8"/>',
   lixeira: '<path d="M2.5 4.5h11M6 4.5V3h4v1.5M4 4.5l.8 9h6.4l.8-9M6.8 7v4.5M9.2 7v4.5"/>',
 };
 const ico = (n) => `<svg class="ico" viewBox="0 0 16 16">${ICON[n] || ICON.todas}</svg>`;
@@ -136,6 +139,7 @@ async function carregar() {
   V = Object.fromEntries(C.assets.map((a) => [a.path, Math.round(a.mtime || 0)]));
   C.lixeira = await fetch('/api/lixeira').then((x) => x.json()).catch(() => []);
   byId = Object.fromEntries(C.pecas.map((p) => [p.id, p]));
+  await window.Plano?.atualizarBase();
   if (S.amb == null) {
     const foco = Object.entries(C.ambientes).find(([, a]) => a.foco)?.[0] || '';
     S.amb = lembrar('amb', foco);
@@ -254,8 +258,16 @@ function rail() {
   const contaAmb = (id) => C.pecas.filter((p) => (id ? p.ambiente === id : true) && p.tipo !== 'kit' && p.tipo !== 'pasta').length;
   $('#rail').innerHTML = `
     <div class="brand"><div class="brand-mark"><i></i></div><div><b>ESTÚDIO</b><small>videos_claude</small></div></div>
-    <a class="btn primary criar" href="#/criar" data-go="criar">${ico('criar')}Criar${novos ? `<em>${novos}</em>` : ''}</a>
-    ${nav('roteiros', 'Criar roteiro', 'roteiro')}
+    ${nav('painel', 'Painel', 'painel')}
+    ${nav('planejamento', 'Planejamento', 'plano')}
+    ${nav('cronograma', 'Cronograma', 'cronograma')}
+    <h6>Criar</h6>
+    ${nav('montagem', 'Montagem', 'montagem', C.pecas.filter((p) => p.montagem && noAmb(p)).length || null)}
+    ${nav('modelos', 'Modelos', 'modelo')}
+    ${nav('roteiros', 'Roteiro', 'roteiro')}
+    ${nav('criar', 'Pedir para a IA', 'criar', novos || null)}
+    ${nav('ensaio', 'Ensaio e render', 'timeline')}
+    <h6>Pesquisar</h6>
     ${nav('analytics', 'Analytics', 'analytics')}
     ${nav('referencias', 'Referências', 'referencias')}
     ${nav('videoia', 'Analisar vídeo', 'timeline')}
@@ -265,9 +277,6 @@ function rail() {
       <button class="amb ${!S.amb ? 'on' : ''}" data-amb=""><i style="--c:var(--text)"></i><span>Todos</span><em>${contaAmb('')}</em></button>
       ${ambientes().map(([id, a]) => `<button class="amb ${S.amb === id ? 'on' : ''}" data-amb="${esc(id)}" title="${esc(a.sub || '')}"><i style="--c:${esc(a.cor || 'var(--dim)')}"></i><span>${esc(a.nome)}</span>${a.foco ? '<b title="Foco atual">★</b>' : ''}<em>${contaAmb(id) || ''}</em></button>`).join('')}
     </div>
-    ${nav('painel', 'Painel', 'painel')}
-    ${nav('cronograma', 'Cronograma', 'cronograma')}
-    ${nav('ensaio', 'Ensaio e render', 'timeline')}
     <h6>Peças</h6>
     ${nav('pecas', 'Todas', 'todas', conta('todas'), 'todas')}
     ${nav('pecas', 'Reels', 'reel', conta('reel'), 'reel')}
@@ -288,7 +297,7 @@ function rail() {
   `;
 }
 
-const VISTA_NOME = { painel: 'Painel', cronograma: 'Cronograma', pecas: 'Peças', skills: 'Habilidades', libs: 'Bibliotecas', efeitos: 'Efeitos', estilos: 'Estilos', sons: 'Sons', assets: 'Assets', lixeira: 'Lixeira', criar: 'Criar', roteiros: 'Criar roteiro', analytics: 'Analytics', referencias: 'Referências', videoia: 'Analisar vídeo', pedidos: 'Pedidos enviados', ensaio: 'Ensaio e render', cenas: 'Cenas', editor: 'Timeline', imagem: 'Editar imagem', docs: 'Como funciona' };
+const VISTA_NOME = { painel: 'Painel', cronograma: 'Cronograma', pecas: 'Peças', skills: 'Habilidades', libs: 'Bibliotecas', efeitos: 'Efeitos', estilos: 'Estilos', sons: 'Sons', assets: 'Assets', lixeira: 'Lixeira', criar: 'Pedir para a IA', roteiros: 'Roteiro', analytics: 'Analytics', referencias: 'Referências', videoia: 'Analisar vídeo', pedidos: 'Pedidos enviados', planejamento: 'Planejamento', montagem: 'Montagem', modelos: 'Modelos', ensaio: 'Ensaio e render', cenas: 'Cenas', editor: 'Timeline', imagem: 'Editar imagem', docs: 'Como funciona' };
 // os níveis acima da tela atual: [rótulo, href, id da peça para já deixar selecionada]
 function trilha() {
   const v = S.view, p = S.param, raiz = ['Estúdio', '#/painel'];
@@ -298,7 +307,8 @@ function trilha() {
   if (v === 'pecas') return S.tipo && S.tipo !== 'todas' ? [raiz, ['Peças', '#/pecas/todas']] : [raiz];
   if (v === 'cenas' || v === 'editor' || v === 'imagem') return comPeca(p);
   if (v === 'ensaio' && p) return [raiz, ['Ensaio e render', '#/ensaio']];
-  if (p && ['roteiros', 'analytics', 'referencias', 'videoia', 'pedidos', 'docs', 'criar'].includes(v)) return [raiz, [VISTA_NOME[v], '#/' + v]];
+  if (v === 'planejamento' && p.startsWith('campanha:')) return [raiz, ['Planejamento', '#/planejamento'], ['Campanhas', '#/planejamento/campanhas']];
+  if (p && ['roteiros', 'analytics', 'referencias', 'videoia', 'pedidos', 'docs', 'criar', 'montagem'].includes(v)) return [raiz, [VISTA_NOME[v], '#/' + v]];
   return [raiz];
 }
 function topo(titulo, sub) {
@@ -426,7 +436,9 @@ function vPainel() {
           <span style="min-width:0"><b>${esc(p.titulo)}</b><small>${esc(p.formato || '')} · ${esc((p.efeitos || []).length)} efeitos · ${new Date(p.criadoEm).toLocaleDateString('pt-BR')}</small></span>
           <span class="btns"><button class="btn sm" data-go="pedidos" data-pre="${esc(p.slug)}">Abrir</button><button class="x lixo" data-excluir="estudio/pedidos/${esc(p.slug)}" data-titulo="Excluir o pedido “${esc(p.titulo)}”?" title="Excluir pedido">${ico('lixeira')}</button></span>
         </div>`).join('')}</div>` : ''}
-      <div class="sec" ${pedidos.length ? '' : 'style="margin-top:0"'}><h2>Esperando você</h2><p>${voce.length}</p></div>
+      <div class="sec" ${pedidos.length ? '' : 'style="margin-top:0"'}><h2>Esta semana</h2><p>vagas da rotina</p><span class="grow"></span><button class="btn sm" data-go="planejamento">Planejamento</button></div>
+      <div id="plPainel"></div>
+      <div class="sec"><h2>Esperando você</h2><p>${voce.length}</p></div>
       ${linhasPecas(voce, (p) => esc(p.descricao).slice(0, 90))}
       <div class="sec"><h2>Próximas publicações</h2><p>${prox.length}</p><span class="grow"></span><button class="btn sm" data-go="cronograma">Agendar</button></div>
       ${prox.length ? linhasPecas(prox, (p) => `${fData(p.agendado)} · ${esc(TIPO_1[p.tipo])}`) : `<div class="empty">Nada agendado. ${fila.length} peças prontas esperando data no cronograma.</div>`}
@@ -839,6 +851,7 @@ function inspPeca(p) {
       <label><span class="lbl">Tipo</span><select data-salvar="${esc(p.id)}" data-campo="tipo">${Object.keys(TIPO_1).map((t) => `<option value="${t}" ${p.tipo === t ? 'selected' : ''}>${TIPO_1[t]}</option>`).join('')}</select></label>
       <label><span class="lbl">Agendado para</span><input type="date" value="${esc(p.agendado)}" data-salvar="${esc(p.id)}" data-campo="agendado"></label>
       <label><span class="lbl">Publicado em</span><input type="date" value="${esc(p.publicado)}" data-salvar="${esc(p.id)}" data-campo="publicado"></label>
+      ${window.Plano?.camposPeca(p) || ''}
       <label><span class="lbl">Link do post</span><input type="url" placeholder="https://instagram.com/p/…" value="${esc(p.link)}" data-salvar="${esc(p.id)}" data-campo="link"></label>
       <label class="full"><span class="lbl">Notas</span><textarea data-salvar="${esc(p.id)}" data-campo="notas" placeholder="legenda, hashtags, ideias…">${esc(p.notas)}</textarea></label>
     </div>
@@ -1032,12 +1045,18 @@ function renderMain() {
   if (S.view === 'cenas') { window.Editor?.desmontar?.(); window.Cenas?.montar($('#main'), S.param); return; }
   if (S.view === 'videoia') { window.Editor?.desmontar?.(); window.VideoIA?.montar($('#main'), S.param); return; }
   if (S.view === 'docs') { window.Editor?.desmontar?.(); window.Docs?.montar($('#main'), S.param); return; }
+  if (S.view !== 'montagem') window.Montagem?.desmontar?.();
+  document.body.classList.toggle('modo-montagem', S.view === 'montagem' && !!S.param);
+  if (S.view === 'planejamento') { window.Editor?.desmontar?.(); window.Plano?.montar($('#main'), S.param); return; }
+  if (S.view === 'montagem') { window.Editor?.desmontar?.(); window.Montagem?.montar($('#main'), S.param); return; }
+  if (S.view === 'modelos') { window.Editor?.desmontar?.(); window.Modelos?.montar($('#main'), S.param); return; }
   if (S.view === 'pedidos') { window.Editor?.desmontar?.(); window.Pedidos?.montar($('#main'), S.param); return; }
   if (S.view === 'editor') { window.Editor?.montar($('#main'), S.param); return; }
   if (S.view === 'criar') { window.Criador?.montar($('#main'), S.param); return; }
   window.Editor?.desmontar?.();
   const sx = $('#gantt')?.scrollLeft;
   $('#main').innerHTML = (VISTAS[S.view] || vPainel)();
+  if ($('#plPainel')) window.Plano?.blocoPainel($('#plPainel'));
   const g = $('#gantt');
   if (g) {
     if (sx != null) g.scrollLeft = sx;
