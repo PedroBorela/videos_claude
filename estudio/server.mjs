@@ -19,6 +19,7 @@ import * as Recriar from './recriar.mjs';
 import * as Assistente from './assistente.mjs';
 import * as Plano from './planejamento.mjs';
 import * as Mont from './montagem.mjs';
+import * as Modelos from './modelos.mjs';
 import { jobClaude } from './claude.mjs';
 import { buscar, baixar, config, salvarConfig } from './banco.mjs';
 import { comandoAbrir } from './sistema.mjs';
@@ -182,7 +183,13 @@ const server = http.createServer(async (req, res) => {
       const q = url.searchParams, projeto = q.get('projeto'), dica = { fps: q.get('fps'), dur: q.get('dur') };
       return json(res, 200, { ...Ensaio.estado(projeto, dica), porta: await Ensaio.hospedar(projeto) });
     }
-    if (p === '/api/ensaio/config' && req.method === 'PUT') { const b = await corpo(req); return json(res, 200, Ensaio.salvarConfig(b.projeto, b.config || {})); }
+    if (p === '/api/ensaio/config' && req.method === 'PUT') {
+      const b = await corpo(req);
+      Ensaio.salvarConfig(b.projeto, b.config || {});
+      // filme feito de modelo: os tempos são controles, então a duração e a trilha acompanham
+      try { Modelos.sincronizar(b.projeto); } catch (e) { console.warn(`[modelos] ${b.projeto}: ${e.message}`); }
+      return json(res, 200, Ensaio.config(b.projeto));
+    }
     if (p === '/api/ensaio/render' && req.method === 'POST') { const b = await corpo(req); return json(res, 200, Ensaio.iniciar(b.projeto, b)); }
     if (p.startsWith('/api/ensaio/job/')) { const j = Ensaio.job(p.slice(16)); return json(res, 200, j ? { ...j, proc: undefined } : { estado: 'sumiu' }); }
     if (p.startsWith('/api/ensaio/cancelar/')) { const j = Ensaio.cancelar(p.slice(21)); return json(res, 200, { ok: !!j }); }
@@ -226,6 +233,22 @@ const server = http.createServer(async (req, res) => {
         if (acao === 'etapa' && req.method === 'POST') { const b = await corpo(req, 2e6); return json(res, 200, Rot.rodarEtapa(id, b.etapa, { pedido: b.pedido, alvo: b.alvo }, { modelo: b.modelo, dir: DIR_ROT, dirRef: REF_RAIZ })); }
         return json(res, 404, { erro: 'rota de roteiro desconhecida' });
       } catch (e) { return falhou(res, e); }
+    }
+
+    // ── Modelos: filmes prontos em código, editáveis por formulário ──
+    if (p === '/api/modelos' || p.startsWith('/api/modelos/')) {
+      try {
+        if (p === '/api/modelos' && req.method === 'GET') return json(res, 200, Modelos.listar());
+        const [, , , id, acao] = p.split('/');
+        if (acao === 'usar' && req.method === 'POST') return json(res, 200, Modelos.usar(id, await corpo(req), DADOS ? { raiz: MONT.raiz, metaArquivo: null } : {}));
+        return json(res, 404, { erro: 'rota de modelos desconhecida' });
+      } catch (e) { return falhou(res, e); }
+    }
+    if (p.startsWith('/modelo/')) {
+      const [, , id, ...resto] = p.split('/');
+      const abs = Modelos.arquivo(id, resto.join('/') || 'index.html');
+      if (!abs) { res.writeHead(404).end(); return; }
+      return enviarArquivo(req, res, abs);
     }
 
     // ── Montagem: o editor de vídeo manual ──

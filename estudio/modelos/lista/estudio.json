@@ -1,0 +1,30 @@
+{
+  "w": 1080,
+  "h": 1920,
+  "fps": 30,
+  "dur": 16.5,
+  "pagina": "index.html",
+  "audio": "audio/mix.wav",
+  "seletor": "",
+  "controles": {
+    "gancho": { "tipo": "texto", "rotulo": "Gancho (a última linha ganha o marca-texto)", "valor": "3 erros que deixam seu reel com cara de amador", "trecho": "abertura" },
+    "p1Titulo": { "tipo": "texto", "rotulo": "Ponto 1 · título", "valor": "Texto pequeno demais", "trecho": "ponto 1" },
+    "p1Texto": { "tipo": "texto", "rotulo": "Ponto 1 · explicação", "valor": "Se não dá para ler no celular com o braço esticado, ninguém lê.", "trecho": "ponto 1" },
+    "p2Titulo": { "tipo": "texto", "rotulo": "Ponto 2 · título", "valor": "Tudo aparece igual", "trecho": "ponto 2" },
+    "p2Texto": { "tipo": "texto", "rotulo": "Ponto 2 · explicação", "valor": "Quando cada elemento entra com o mesmo fade, nada parece importante.", "trecho": "ponto 2" },
+    "p3Titulo": { "tipo": "texto", "rotulo": "Ponto 3 · título", "valor": "Corte fora da batida", "trecho": "ponto 3" },
+    "p3Texto": { "tipo": "texto", "rotulo": "Ponto 3 · explicação", "valor": "O olho perdoa quase tudo. O ouvido não perdoa um corte atrasado.", "trecho": "ponto 3" },
+    "p4Titulo": { "tipo": "texto", "rotulo": "Ponto 4 · título (vazio = não existe)", "valor": "", "trecho": "ponto 4" },
+    "p4Texto": { "tipo": "texto", "rotulo": "Ponto 4 · explicação", "valor": "", "trecho": "ponto 4" },
+    "p5Titulo": { "tipo": "texto", "rotulo": "Ponto 5 · título (vazio = não existe)", "valor": "", "trecho": "ponto 5" },
+    "p5Texto": { "tipo": "texto", "rotulo": "Ponto 5 · explicação", "valor": "", "trecho": "ponto 5" },
+    "fecho": { "tipo": "texto", "rotulo": "Fecho · chamada", "valor": "Salva para o próximo vídeo", "trecho": "fim" },
+    "arroba": { "tipo": "texto", "rotulo": "Fecho · perfil", "valor": "@seuperfil", "trecho": "fim" },
+    "cor": { "tipo": "cor", "rotulo": "Cor de destaque", "valor": "#8fc27a", "trecho": "o filme todo" },
+    "fundo": { "tipo": "cor", "rotulo": "Cor de fundo", "valor": "#0d0f0e", "trecho": "o filme todo" },
+    "segGancho": { "tipo": "numero", "rotulo": "Gancho · segundos", "valor": 3, "passo": 0.5, "trecho": "muda a duração" },
+    "segPonto": { "tipo": "numero", "rotulo": "Cada ponto · segundos", "valor": 3.5, "passo": 0.5, "trecho": "muda a duração" },
+    "segFecho": { "tipo": "numero", "rotulo": "Fecho · segundos", "valor": 3, "passo": 0.5, "trecho": "muda a duração" },
+    "bpm": { "tipo": "escolha", "rotulo": "Andamento da trilha (BPM)", "valor": "120", "opcoes": ["100", "110", "120", "128", "140"], "trecho": "o filme todo" }
+  }
+}

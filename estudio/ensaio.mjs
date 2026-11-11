@@ -12,6 +12,7 @@ import { spawn } from 'node:child_process';
 import { createRequire } from 'node:module';
 import { pathToFileURL } from 'node:url';
 import { ROOT } from './scan.mjs';
+import { navegadores } from './sistema.mjs';
 
 const PONTE = path.join(import.meta.dirname, 'public', 'ponte.js');
 const BLOCO_S = 2;
@@ -128,15 +129,17 @@ export const job = (id) => jobs.get(id) || null;
 let fila = Promise.resolve();   // um render por vez (o Chrome headless é pesado)
 
 function puppeteerDe(projeto) {
-  const tentativas = [path.join(ROOT, projeto), ...fs.readdirSync(ROOT).map((x) => path.join(ROOT, x))];
+  const tentativas = [path.join(ROOT, projeto), ROOT, ...fs.readdirSync(ROOT).map((x) => path.join(ROOT, x))];
   for (const d of tentativas) {
     try { return createRequire(path.join(d, 'package.json')).resolve('puppeteer-core'); } catch { /* tenta o próximo */ }
   }
-  throw new Error('puppeteer-core não encontrado em nenhum projeto');
+  throw new Error('puppeteer-core não encontrado: rode `npm install` na pasta do Estúdio');
 }
-const CHROMES = ['C:/Program Files/Google/Chrome/Application/chrome.exe', 'C:/Program Files (x86)/Google/Chrome/Application/chrome.exe', process.env.CHROME].filter(Boolean);
+// CHROME no ambiente tem a palavra final; depois, os navegadores que o sistema costuma ter
+const CHROMES = [process.env.CHROME, 'C:/Program Files/Google/Chrome/Application/chrome.exe', 'C:/Program Files (x86)/Google/Chrome/Application/chrome.exe', ...navegadores()].filter(Boolean);
 function ffmpegExe() {
-  for (const x of fs.readdirSync(ROOT)) { const p = path.join(ROOT, x, 'node_modules', 'ffmpeg-static', 'ffmpeg.exe'); if (fs.existsSync(p)) return p; }
+  const exe = process.platform === 'win32' ? 'ffmpeg.exe' : 'ffmpeg';
+  for (const x of fs.readdirSync(ROOT)) { const p = path.join(ROOT, x, 'node_modules', 'ffmpeg-static', exe); if (fs.existsSync(p)) return p; }
   return 'ffmpeg';
 }
 const rodar = (args, j) => new Promise((ok, falha) => {
@@ -209,7 +212,7 @@ async function abrirTrabalhador(j, c) {
   if (!exe) throw new Error('Chrome não encontrado');
   const porta = await hospedar(j.projeto);
   const browser = await puppeteer.launch({ executablePath: exe, headless: true, protocolTimeout: 0,
-    args: ['--hide-scrollbars', '--force-color-profile=srgb', '--font-render-hinting=none', '--use-angle=d3d11', '--enable-gpu-rasterization', '--ignore-gpu-blocklist', '--disable-background-timer-throttling', '--disable-renderer-backgrounding', '--disable-backgrounding-occluded-windows'] });
+    args: ['--hide-scrollbars', '--force-color-profile=srgb', '--font-render-hinting=none', ...(process.platform === 'win32' ? ['--use-angle=d3d11', '--enable-gpu-rasterization', '--ignore-gpu-blocklist'] : ['--no-sandbox']), '--disable-background-timer-throttling', '--disable-renderer-backgrounding', '--disable-backgrounding-occluded-windows'] });
   (j.navegadores ||= new Set()).add(browser);
   const fechar = async () => { j.navegadores.delete(browser); await browser.close().catch(() => {}); };
   try {
