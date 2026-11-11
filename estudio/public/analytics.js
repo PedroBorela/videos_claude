@@ -13,7 +13,11 @@ window.Analytics = (() => {
   const TX = [['envioSalvo', 'Salvo+envio / alcance'], ['seguidor', 'Seguidor / alcance'], ['comentario', 'Coment. / alcance']];
   const FORM = [['reel', 'Reel'], ['carrossel', 'Carrossel'], ['imagem', 'Imagem'], ['story', 'Story']];
   const OBJ = { saves: 'salvamentos', shares: 'compartilhamentos', comments: 'comentários', follows: 'seguidores' };
+  // cada ambiente tem a sua conta do Instagram: em "Todos", vale a do ambiente em foco
+  const ambConta = () => (S.amb && S.amb !== 'kit' && C?.ambientes?.[S.amb] ? S.amb : Object.entries(C?.ambientes || {}).find(([k, a]) => a.foco && k !== 'kit')?.[0] || '');
+  let contas = [];
   const api = async (rota, metodo = 'GET', corpo, bruto = false) => {
+    if (/^\/api\/(analytics|meta)\//.test(rota)) rota += (rota.includes('?') ? '&' : '?') + 'amb=' + encodeURIComponent(ambConta());
     const r = await fetch(rota, { method: metodo, headers: corpo && !bruto ? { 'Content-Type': 'application/json' } : {}, body: corpo == null ? undefined : bruto ? corpo : JSON.stringify(corpo) });
     const j = await r.json().catch(() => ({}));
     if (!r.ok) throw new Error(j.erro || `erro ${r.status}`);
@@ -25,7 +29,7 @@ window.Analytics = (() => {
   const peca = (pasta) => C.pecas.find((p) => p.pasta === pasta);
 
   async function carregar() {
-    try { dados = await api('/api/analytics/resumo'); analises = await api('/api/analytics/analises'); meta = await api('/api/meta/status').catch(() => ({ conectado: false })); } catch (e) { dados = null; throw e; }
+    try { dados = await api('/api/analytics/resumo'); analises = await api('/api/analytics/analises'); meta = await api('/api/meta/status').catch(() => ({ conectado: false })); contas = await api('/api/meta/contas').catch(() => []); } catch (e) { dados = null; throw e; }
     window.Analytics.posts = dados.posts;
     window.Analytics.conta = (await api('/api/analytics/conta').catch(() => [])).at(-1) || null;
     window.Analytics.ocultos = (await api('/api/analytics/ocultos').catch(() => [])).length;
@@ -33,7 +37,7 @@ window.Analytics = (() => {
 
   async function montar(r, param) {
     root = r;
-    topo('Analytics', 'Instagram @pedroborela.dev · pela API da Meta, com gráficos por vídeo');
+    topo('Analytics', 'Instagram · uma conta por ambiente, pela API da Meta');
     root.innerHTML = '<div class="empty"><i class="gira"></i> carregando…</div>';
     try { await carregar(); } catch (e) { root.innerHTML = `<div class="empty">${esc(e.message)}</div>`; return; }
     postAberto = param?.startsWith('post:') ? param.slice(5) : null;
@@ -48,6 +52,7 @@ window.Analytics = (() => {
     const y = root.querySelector('.an')?.scrollTop;
     const R = dados.resumo, faltam = Math.max(0, dados.minimo - R.n);
     root.innerHTML = `<div class="an">
+      ${faixaContas()}
       ${instagram()}
       <div class="an-cards">
         ${card('Seguidores', n0(R.seguidores), R.variacaoSeguidores != null ? `${R.variacaoSeguidores >= 0 ? '+' : ''}${n0(R.variacaoSeguidores)} no período` : meta.conectado ? 'pela API · a variação aparece com o tempo' : 'mande um print do resumo da conta')}
@@ -77,6 +82,13 @@ window.Analytics = (() => {
     </div>`;
     if (y != null) root.querySelector('.an').scrollTop = y;
   }
+  // as contas de todos os ambientes: clicar troca de conta (e de ambiente)
+  function faixaContas() {
+    if (contas.length < 2) return '';
+    const atual = ambConta();
+    return `<nav class="an-contas" aria-label="Contas do Instagram">${contas.map((c) => `<button class="${c.amb === atual ? 'on' : ''}" data-amb="${esc(c.amb)}" style="--c:${esc(c.cor || 'var(--dim)')}">
+      <i></i><b>${esc(c.nome)}</b><small>${c.conectado ? `@${esc(c.username)}${c.seguidores != null ? ' · ' + n0(c.seguidores) : ''}` : c.posts ? `${c.posts} post${c.posts > 1 ? 's' : ''} · sem API` : 'não conectada'}</small></button>`).join('')}</nav>`;
+  }
   function instagram() {
     if (meta.conectado) {
       const quando = meta.ultimaSync ? new Date(meta.ultimaSync).toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }) : 'nunca';
@@ -89,13 +101,13 @@ window.Analytics = (() => {
       </div>`;
     }
     return `<div class="an-ig">
-      <div class="an-ig-t"><b>Conectar o Instagram</b><small>Com a conta conectada, alcance, salvamentos, compartilhamentos e seguidores de cada post entram sozinhos (e atualizam a cada 12 h). Os prints continuam valendo para o que a API não dá.</small></div>
+      <div class="an-ig-t"><b>Conectar o Instagram de ${esc(C.ambientes[ambConta()]?.nome || 'este ambiente')}</b><small>Com a conta conectada, alcance, salvamentos, compartilhamentos e seguidores de cada post entram sozinhos (e atualizam a cada 12 h). Os prints continuam valendo para o que a API não dá.</small></div>
       <div class="btns"><button class="btn sm ${guiaAberto ? 'ghost' : 'primary'}" data-an="guia">${guiaAberto ? 'Fechar o passo a passo' : 'Conectar'}</button></div>
       ${guiaAberto ? `<ol class="an-guia">
         <li>Abra <a href="https://developers.facebook.com/apps/" target="_blank" rel="noopener">developers.facebook.com/apps</a> e entre com o Facebook ligado à sua conta do Instagram.</li>
         <li><b>Criar app</b> → caso de uso <b>“Gerenciar mensagens e conteúdo no Instagram”</b> (ou tipo <b>Empresa</b>) → dê um nome (ex.: Estúdio) → criar.</li>
         <li>No menu do app: <b>Instagram</b> → <b>Configuração da API com login do Instagram</b> (API setup with Instagram business login).</li>
-        <li>Em <b>Gerar tokens de acesso</b>, clique em <b>Adicionar conta</b> e entre com <b>@pedroborela.dev</b>. Se pedir, em <b>Funções do app → Testadores do Instagram</b> adicione a conta e aceite o convite no Instagram (Configurações → Apps e sites → Convites de testador).</li>
+        <li>Em <b>Gerar tokens de acesso</b>, clique em <b>Adicionar conta</b> e entre com <b>a conta do Instagram deste ambiente</b> (cada ambiente guarda o seu próprio token). Se pedir, em <b>Funções do app → Testadores do Instagram</b> adicione a conta e aceite o convite no Instagram (Configurações → Apps e sites → Convites de testador).</li>
         <li>Ao lado da conta, clique em <b>Gerar token</b>, autorize as permissões (incluindo <b>insights</b>) e copie o token.</li>
         <li>Cole aqui. Ele fica só neste computador (fora das pastas do Estúdio) e o Estúdio renova antes dos 60 dias.</li>
       </ol>
@@ -501,7 +513,7 @@ window.Analytics = (() => {
   }, true);
 
   // posts carregados cedo para o inspetor das peças mostrar "Desempenho no Instagram"
-  fetch('/api/analytics/resumo').then((r) => r.json()).then((j) => { window.Analytics.posts = j.posts || []; }).catch(() => {});
+  fetch('/api/analytics/resumo?amb=' + encodeURIComponent((typeof S !== 'undefined' && S.amb && S.amb !== 'kit' ? S.amb : ''))).then((r) => r.json()).then((j) => { window.Analytics.posts = j.posts || []; }).catch(() => {});
 
   return { montar, posts: [] };
 })();

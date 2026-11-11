@@ -174,7 +174,7 @@ async function baixarYoutube(url, pasta) {
 }
 
 // de onde vem o vídeo: link de reel (se for post da conta, pela Meta), post da conta pelo mediaId, vídeo do YouTube, ou arquivo do Estúdio
-async function resolverFonte({ url, mediaId, arquivo }) {
+async function resolverFonte({ url, mediaId, arquivo, conta = {} }) {
   if (arquivo) {
     const abs = path.resolve(ROOT, String(arquivo));
     if (!abs.startsWith(ROOT + path.sep) || !/\.(mp4|mov|webm|m4v)$/i.test(abs) || !fs.existsSync(abs)) throw new Error('vídeo do Estúdio inválido');
@@ -182,9 +182,9 @@ async function resolverFonte({ url, mediaId, arquivo }) {
     return { id: `local-${base}-${crypto.createHash('sha1').update(abs).digest('hex').slice(0, 6)}`, tipo: 'estudio', arquivo: rel(abs), titulo: path.basename(abs) };
   }
   if (url && idYoutube(url)) return infoYoutube(url);
-  const meu = listarPosts().find((p) => (mediaId && p.mediaId === String(mediaId)) || (url && p.url && Ref.codigoReel(p.url) === Ref.codigoReel(url)));
+  const meu = listarPosts(conta.dir).find((p) => (mediaId && p.mediaId === String(mediaId)) || (url && p.url && Ref.codigoReel(p.url) === Ref.codigoReel(url)));
   if (meu?.mediaId) {
-    const m = await Meta.midiaDoPost(meu.mediaId);
+    const m = await Meta.midiaDoPost(meu.mediaId, conta.arquivo ? { arquivo: conta.arquivo } : {});
     return { id: Ref.codigoReel(m.url || meu.url), tipo: 'meu', videoUrl: m.videoUrl, url: m.url || meu.url, titulo: (meu.legenda || m.legenda || '').split('\n')[0].slice(0, 90), legenda: m.legenda || meu.legenda, data: m.data || meu.data, views: meu.metricas?.visualizacoes ?? null, curtidas: meu.metricas?.curtidas ?? null, comentarios: meu.metricas?.comentarios ?? null, dono: 'pedroborela.dev' };
   }
   if (!url) throw new Error('cole o link de um reel');
@@ -192,7 +192,7 @@ async function resolverFonte({ url, mediaId, arquivo }) {
   return { id: v.codigo, tipo: 'referencia', videoUrl: v.videoUrl, audioUrl: v.audioUrl, url: v.url, titulo: v.gancho || `@${v.dono}`, legenda: v.legenda, data: v.data, views: v.views, curtidas: v.curtidas, comentarios: v.comentarios, dono: v.dono, musica: v.musica };
 }
 
-export function analisarVideo({ url, mediaId, arquivo, modelo = 'gpt-6-sol', whisper = 'small', projeto = null, dir = DIR } = {}) {
+export function analisarVideo({ url, mediaId, arquivo, modelo = 'gpt-6-sol', whisper = 'small', projeto = null, dir = DIR, conta = {} } = {}) {
   const id = crypto.randomBytes(6).toString('hex');
   const j = { id, estado: 'rodando', inicio: Date.now(), etapa: 'fonte', msg: 'Achando o vídeo…', analise: null, erro: '' };
   jobs.set(id, j);
@@ -204,7 +204,7 @@ export function analisarVideo({ url, mediaId, arquivo, modelo = 'gpt-6-sol', whi
     let guardada = codigo && fs.existsSync(path.join(dir, codigo, 'video.mp4')) ? lerJson(path.join(dir, codigo, 'fonte.json')) : null;
     // reel baixado sem som (antes de juntarmos o audioUrl): busca de novo em vez de reaproveitar
     if (guardada?.tipo === 'referencia' && !(await temAudio(path.join(dir, codigo, 'video.mp4')))) guardada = null;
-    const fonte = guardada || await resolverFonte({ url, mediaId, arquivo });
+    const fonte = guardada || await resolverFonte({ url, mediaId, arquivo, conta });
     const pasta = path.join(dir, fonte.id);
     const video = fonte.arquivo ? path.join(ROOT, fonte.arquivo) : path.join(pasta, 'video.mp4');
     if (!fonte.arquivo && !guardada) {

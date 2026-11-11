@@ -207,7 +207,7 @@ export async function sincronizar({ arquivo = ARQUIVO, dir, fetchFn = fetch, lim
       extras, historico, comentarios,
       id: antigo?.id || idDe(data, m.id), mediaId: m.id, fonte: 'api', data, formato: tipoDe(m), url: m.permalink || antigo?.url || '',
       legenda: m.caption || antigo?.legenda || '', duracaoSeg: antigo?.duracaoSeg ?? null, metricas,
-      prints: antigo?.prints || [], peca: antigo?.peca || null, roteiro: antigo?.roteiro || null, app: antigo?.app || null,
+      prints: antigo?.prints || [], analiseVideo: antigo?.analiseVideo || null, peca: antigo?.peca || null, roteiro: antigo?.roteiro || null, app: antigo?.app || null,
     }, ...(dir ? [dir] : []));
     feitos++;
   }

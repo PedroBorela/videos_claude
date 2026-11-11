@@ -46,6 +46,7 @@ const ICON = {
   referencias: '<circle cx="7" cy="7" r="4.5"/><path d="M10.4 10.4l3.6 3.6"/><path d="M5 7.5l1.4 1.4L9 6"/>',
   analytics: '<path d="M2.5 13.5h11"/><path d="M4 11V8M7 11V4.5M10 11V6.5M13 11V3"/>',
   pedido: '<path d="M3 2.5h10v11H3z"/><path d="M5.5 6h5M5.5 8.5h5M5.5 11h3"/>',
+  diagnostico: '<path d="M2 12.5 5.5 8l2.5 2.5L13.5 4"/><path d="M10.5 4h3v3"/><path d="M2 14.5h12"/>',
   plano: '<rect x="2.5" y="3" width="11" height="10.5" rx="1"/><path d="M2.5 6.5h11M5.5 1.8v2.4M10.5 1.8v2.4"/><path d="m5.3 10 1.5 1.5 3.4-3.4"/>',
   montagem: '<rect x="1.5" y="4" width="5" height="8" rx=".8"/><rect x="7.5" y="4" width="3" height="8" rx=".8"/><rect x="11.5" y="4" width="3" height="8" rx=".8"/><path d="M9 1.5v13"/>',
   modelo: '<rect x="2" y="2" width="12" height="12" rx="1.2"/><path d="M2 6h12M6 6v8"/>',
@@ -269,6 +270,7 @@ function rail() {
     ${nav('ensaio', 'Ensaio e render', 'timeline')}
     <h6>Pesquisar</h6>
     ${nav('analytics', 'Analytics', 'analytics')}
+    ${nav('diagnostico', 'Diagnóstico', 'diagnostico')}
     ${nav('referencias', 'Referências', 'referencias')}
     ${nav('videoia', 'Analisar vídeo', 'timeline')}
     ${nav('pedidos', 'Pedidos enviados', 'pedido', C.pedidos.length || null)}
@@ -297,7 +299,7 @@ function rail() {
   `;
 }
 
-const VISTA_NOME = { painel: 'Painel', cronograma: 'Cronograma', pecas: 'Peças', skills: 'Habilidades', libs: 'Bibliotecas', efeitos: 'Efeitos', estilos: 'Estilos', sons: 'Sons', assets: 'Assets', lixeira: 'Lixeira', criar: 'Pedir para a IA', roteiros: 'Roteiro', analytics: 'Analytics', referencias: 'Referências', videoia: 'Analisar vídeo', pedidos: 'Pedidos enviados', planejamento: 'Planejamento', montagem: 'Montagem', modelos: 'Modelos', ensaio: 'Ensaio e render', cenas: 'Cenas', editor: 'Timeline', imagem: 'Editar imagem', docs: 'Como funciona' };
+const VISTA_NOME = { painel: 'Painel', cronograma: 'Cronograma', pecas: 'Peças', skills: 'Habilidades', libs: 'Bibliotecas', efeitos: 'Efeitos', estilos: 'Estilos', sons: 'Sons', assets: 'Assets', lixeira: 'Lixeira', criar: 'Pedir para a IA', roteiros: 'Roteiro', analytics: 'Analytics', referencias: 'Referências', videoia: 'Analisar vídeo', pedidos: 'Pedidos enviados', planejamento: 'Planejamento', diagnostico: 'Diagnóstico', montagem: 'Montagem', modelos: 'Modelos', ensaio: 'Ensaio e render', cenas: 'Cenas', editor: 'Timeline', imagem: 'Editar imagem', docs: 'Como funciona' };
 // os níveis acima da tela atual: [rótulo, href, id da peça para já deixar selecionada]
 function trilha() {
   const v = S.view, p = S.param, raiz = ['Estúdio', '#/painel'];
@@ -1047,6 +1049,7 @@ function renderMain() {
   if (S.view === 'docs') { window.Editor?.desmontar?.(); window.Docs?.montar($('#main'), S.param); return; }
   if (S.view !== 'montagem') window.Montagem?.desmontar?.();
   document.body.classList.toggle('modo-montagem', S.view === 'montagem' && !!S.param && S.param !== 'nova');
+  if (S.view === 'diagnostico') { window.Editor?.desmontar?.(); window.Diagnostico?.montar($('#main'), S.param); return; }
   if (S.view === 'planejamento') { window.Editor?.desmontar?.(); window.Plano?.montar($('#main'), S.param); return; }
   if (S.view === 'montagem') { window.Editor?.desmontar?.(); window.Montagem?.montar($('#main'), S.param); return; }
   if (S.view === 'modelos') { window.Editor?.desmontar?.(); window.Modelos?.montar($('#main'), S.param); return; }

@@ -4,6 +4,7 @@
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
+import os from 'node:os';
 import { spawn } from 'node:child_process';
 import { scan, readMeta, META_FILE, ROOT, OPUSCAR } from './scan.mjs';
 import { analisar, jobIA } from './ia.mjs';
@@ -20,6 +21,7 @@ import * as Assistente from './assistente.mjs';
 import * as Plano from './planejamento.mjs';
 import * as Mont from './montagem.mjs';
 import * as Modelos from './modelos.mjs';
+import * as Diag from './diagnostico.mjs';
 import { jobClaude } from './claude.mjs';
 import { buscar, baixar, config, salvarConfig } from './banco.mjs';
 import { comandoAbrir } from './sistema.mjs';
@@ -66,15 +68,28 @@ function buscarRef(b, dirRef) {
     .catch((e) => Object.assign(j, { estado: 'erro', erro: e.message }));
   return j;
 }
+// ── uma conta do Instagram por ambiente ──
+// A conta do ambiente em foco continua onde sempre esteve (~/.estudio/instagram.json e estudio/analytics/);
+// cada outro ambiente tem o seu token em ~/.estudio/instagram/<ambiente>.json e os seus dados em
+// estudio/analytics/_contas/<ambiente>/. Assim nada do que já existe muda de lugar.
+const RAIZ_AN = DIR_AN || path.join(import.meta.dirname, 'analytics');
+const TOKEN_PADRAO = process.env.ESTUDIO_META || path.join(os.homedir(), '.estudio', 'instagram.json');
+const ambPadrao = () => { const A = readMeta().ambientes || {}; return Object.entries(A).find(([k, a]) => a.foco && k !== 'kit')?.[0] || ambientesRef()[0] || 'geral'; };
+function conta(amb) {
+  const padrao = ambPadrao(), id = ambientesRef().includes(amb) ? amb : padrao;
+  if (id === padrao) return { amb: id, padrao: true, arquivo: META.arquivo, dir: DIR_AN };
+  return { amb: id, padrao: false, arquivo: path.join(path.dirname(TOKEN_PADRAO), process.env.ESTUDIO_META ? `instagram-${id}.json` : path.join('instagram', `${id}.json`)), dir: path.join(RAIZ_AN, '_contas', id) };
+}
+const contas = () => { const A = readMeta().ambientes || {}; return ambientesRef().map((id) => { const K = conta(id); return { amb: id, nome: A[id]?.nome || id, cor: A[id]?.cor || '', padrao: K.padrao, ...Meta.status(K), posts: An.listarPosts(K.dir).length }; }); };
 const jobsMeta = new Map();
 // sincroniza em segundo plano, com progresso (cada post são 1 a 8 pedidos à API)
-function sincronizarMeta() {
-  if (!Meta.status(META).conectado) throw new Error('Instagram não conectado: conecte a conta (inválido)');
-  const corrente = [...jobsMeta.values()].find((j) => j.estado === 'rodando');
+function sincronizarMeta(K = conta()) {
+  if (!Meta.status(K).conectado) throw new Error('Instagram não conectado: conecte a conta (inválido)');
+  const corrente = [...jobsMeta.values()].find((j) => j.estado === 'rodando' && j.amb === K.amb);
   if (corrente) return corrente;
-  const j = { id: Date.now().toString(36), estado: 'rodando', feitos: 0, total: 0, inicio: Date.now() };
+  const j = { id: Date.now().toString(36) + Math.random().toString(36).slice(2, 5), amb: K.amb, estado: 'rodando', feitos: 0, total: 0, inicio: Date.now() };
   jobsMeta.set(j.id, j);
-  Meta.sincronizar({ ...META, dir: DIR_AN, progresso: (f, t) => { j.feitos = f; j.total = t; } })
+  Meta.sincronizar({ arquivo: K.arquivo, dir: K.dir, progresso: (f, t) => { j.feitos = f; j.total = t; } })
     .then((r) => Object.assign(j, { estado: 'pronto', ...r, segundos: Math.round((Date.now() - j.inicio) / 1000) }))
     .catch((e) => Object.assign(j, { estado: 'erro', erro: e.message }));
   return j;
@@ -235,6 +250,19 @@ const server = http.createServer(async (req, res) => {
       } catch (e) { return falhou(res, e); }
     }
 
+    // ── Diagnóstico: estrutura do vídeo × números, por conta ──
+    if (p === '/api/diagnostico' || p.startsWith('/api/diagnostico/')) {
+      try {
+        const m = req.method, K = conta(url.searchParams.get('amb')), o = { dir: K.dir, dirVideo: DADOS ? path.join(DADOS, 'videoia') : undefined };
+        if (p === '/api/diagnostico' && m === 'GET') return json(res, 200, { ...Diag.visao(o), conta: { amb: K.amb, ...Meta.status(K) } });
+        if (p === '/api/diagnostico' && m === 'POST') { const b = await corpo(req); return json(res, 200, Diag.diagnosticar({ ...o, modelo: b.modelo, perfil: Meta.status(K).username || '', projeto: K.amb })); }
+        // vídeo de fora: o arquivo fica em estudio/videoia/_envios/ e o post nasce com os números digitados
+        if (p === '/api/diagnostico/video' && m === 'POST') { const abs = Diag.guardarVideo(url.searchParams.get('nome'), await bruto(req, 600e6), o.dirVideo); return json(res, 200, { arquivo: path.relative(ROOT, abs).split(path.sep).join('/') }); }
+        if (p === '/api/diagnostico/post' && m === 'POST') { const b = await corpo(req); return json(res, 200, An.salvarPost({ fonte: 'manual', formato: 'reel', data: b.data, url: b.url || '', legenda: b.legenda || '', duracaoSeg: b.duracaoSeg, metricas: b.metricas || {}, analiseVideo: b.analiseVideo || null }, K.dir)); }
+        return json(res, 404, { erro: 'rota de diagnóstico desconhecida' });
+      } catch (e) { return falhou(res, e); }
+    }
+
     // ── Modelos: filmes prontos em código, editáveis por formulário ──
     if (p === '/api/modelos' || p.startsWith('/api/modelos/')) {
       try {
@@ -295,10 +323,10 @@ const server = http.createServer(async (req, res) => {
         // só a lista das análises (o painel de referências do roteiro não precisa do resto)
         if (p === '/api/videoia' && req.method === 'GET' && url.searchParams.get('so') === 'analises') return json(res, 200, Video.listarAnalisesVideo(undefined, { refRaiz: REF_RAIZ }));
         if (p === '/api/videoia' && req.method === 'GET') {
-          const meus = An.listarPosts().filter((x) => x.mediaId && x.formato === 'reel').slice(0, 30).map((x) => ({ mediaId: x.mediaId, url: x.url, data: x.data, legenda: String(x.legenda || '').split(String.fromCharCode(10))[0].slice(0, 90), views: x.metricas?.visualizacoes ?? null }));
+          const meus = An.listarPosts(conta(url.searchParams.get('amb')).dir).filter((x) => x.mediaId && x.formato === 'reel').slice(0, 30).map((x) => ({ mediaId: x.mediaId, url: x.url, data: x.data, legenda: String(x.legenda || '').split(String.fromCharCode(10))[0].slice(0, 90), views: x.metricas?.visualizacoes ?? null }));
           return json(res, 200, { analises: Video.listarAnalisesVideo(undefined, { refRaiz: REF_RAIZ }), banco: Video.bancoGanchos(undefined, REF_RAIZ), refs: Video.reelsDasReferencias(undefined, refDir(url.searchParams.get('amb'))), carrosseis: Video.carrosseisDasReferencias(undefined, refDir(url.searchParams.get('amb'))), roteiros: Rot.listarRoteiros(), meus, apify: Ref.status().conectado, codex: Codex.status() });
         }
-        if (p === '/api/videoia' && req.method === 'POST') { const b = await corpo(req); if (b.formato === 'carrossel') return json(res, 200, Video.analisarCarrossel({ url: b.url, modelo: b.modelo, projeto: path.basename(refDir(b.amb)), refDir: refDir(b.amb) })); return json(res, 200, Video.analisarVideo({ url: b.url, mediaId: b.mediaId, arquivo: b.arquivo, modelo: b.modelo, whisper: b.whisper, projeto: path.basename(refDir(b.amb)) })); }
+        if (p === '/api/videoia' && req.method === 'POST') { const b = await corpo(req); if (b.formato === 'carrossel') return json(res, 200, Video.analisarCarrossel({ url: b.url, modelo: b.modelo, projeto: path.basename(refDir(b.amb)), refDir: refDir(b.amb) })); return json(res, 200, Video.analisarVideo({ url: b.url, mediaId: b.mediaId, arquivo: b.arquivo, modelo: b.modelo, whisper: b.whisper, projeto: path.basename(refDir(b.amb)), conta: conta(b.amb) })); }
         if (p.startsWith('/api/videoia/job/')) return json(res, 200, Video.jobVideo(p.slice(17)) || { estado: 'sumiu' });
         const [, , , id, acao, rid] = p.split('/');
         if (!acao && req.method === 'GET') return json(res, 200, Video.lerAnaliseVideo(decodeURIComponent(id)));
@@ -394,11 +422,12 @@ const server = http.createServer(async (req, res) => {
     // ── Instagram (API da Meta) ──
     if (p.startsWith('/api/meta/')) {
       try {
-        const r = p.slice('/api/meta/'.length), m = req.method;
-        if (r === 'status') return json(res, 200, Meta.status(META));
-        if (r === 'conectar' && m === 'POST') return json(res, 200, await Meta.conectar((await corpo(req)).token, META));
-        if (r === 'desconectar' && m === 'POST') return json(res, 200, Meta.desconectar(META));
-        if (r === 'sincronizar' && m === 'POST') return json(res, 200, sincronizarMeta());
+        const r = p.slice('/api/meta/'.length), m = req.method, K = conta(url.searchParams.get('amb'));
+        if (r === 'contas') return json(res, 200, contas());
+        if (r === 'status') return json(res, 200, { ...Meta.status(K), amb: K.amb });
+        if (r === 'conectar' && m === 'POST') return json(res, 200, await Meta.conectar((await corpo(req)).token, K));
+        if (r === 'desconectar' && m === 'POST') return json(res, 200, Meta.desconectar(K));
+        if (r === 'sincronizar' && m === 'POST') return json(res, 200, sincronizarMeta(K));
         if (r.startsWith('job/')) return json(res, 200, jobsMeta.get(r.slice(4)) || { estado: 'sumiu' });
         return json(res, 404, { erro: 'rota da Meta desconhecida' });
       } catch (e) { return e.code ? json(res, 400, { erro: 'Instagram: ' + e.message }) : falhou(res, e); }   // erro da API da Meta (token, permissão…)
@@ -407,24 +436,24 @@ const server = http.createServer(async (req, res) => {
     // ── Analytics ──
     if (p.startsWith('/api/analytics/')) {
       try {
-        const r = p.slice('/api/analytics/'.length), m = req.method;
-        if (r === 'print' && m === 'POST') return json(res, 200, { arquivo: An.salvarPrint(url.searchParams.get('nome') || 'print.png', await bruto(req, 25e6), DIR_AN) });
+        const r = p.slice('/api/analytics/'.length), m = req.method, K = conta(url.searchParams.get('amb')), DA = K.dir;
+        if (r === 'print' && m === 'POST') return json(res, 200, { arquivo: An.salvarPrint(url.searchParams.get('nome') || 'print.png', await bruto(req, 25e6), DA) });
         if (r === 'ler' && m === 'POST') { const b = await corpo(req); return json(res, 200, An.lerPrints(b.arquivos, { modelo: b.modelo })); }
         if (r === 'ler-app' && m === 'POST') { const b = await corpo(req); return json(res, 200, An.lerPrintsApp(b.arquivos, { modelo: b.modelo })); }
-        if (r.startsWith('app/') && m === 'PUT') return json(res, 200, An.salvarApp(r.slice(4), await corpo(req, 2e6), DIR_AN));
+        if (r.startsWith('app/') && m === 'PUT') return json(res, 200, An.salvarApp(r.slice(4), await corpo(req, 2e6), DA));
         if (r === 'csv' && m === 'POST') return json(res, 200, An.importarCsv(String(await bruto(req, 10e6))));
-        if (r === 'posts' && m === 'GET') return json(res, 200, An.listarPosts(DIR_AN));
-        if (r === 'posts' && m === 'POST') return json(res, 200, An.salvarPost(await corpo(req), DIR_AN));
-        if (r.startsWith('posts/') && m === 'PUT') return json(res, 200, An.atualizarPost(r.slice(6), await corpo(req), DIR_AN));
-        if (r.startsWith('posts/') && m === 'DELETE') return json(res, 200, An.excluirPost(r.slice(6), DIR_AN));
-        if (r === 'ocultos' && m === 'GET') return json(res, 200, An.listarOcultos(DIR_AN));
-        if (r === 'ocultos' && m === 'DELETE') return json(res, 200, An.restaurarOcultos(DIR_AN));
-        if (r === 'conta' && m === 'GET') return json(res, 200, An.listarConta(DIR_AN));
-        if (r === 'conta' && m === 'POST') return json(res, 200, An.salvarConta(await corpo(req), DIR_AN));
-        if (r === 'resumo') { const ps = An.listarPosts(DIR_AN), cs = An.listarConta(DIR_AN); return json(res, 200, { resumo: An.resumo(ps, cs), posts: An.comTaxas(ps, cs), minimo: An.MINIMO, serie: An.listarSerieConta(DIR_AN) }); }
-        if (r === 'analisar' && m === 'POST') { const b = await corpo(req); return json(res, 200, An.analisar({ modelo: b.modelo, dir: DIR_AN, pecaInfo })); }
-        if (r === 'analises') return json(res, 200, An.listarAnalises(DIR_AN));
-        if (r.startsWith('analises/')) return json(res, 200, An.lerAnalise(r.slice(9), DIR_AN));
+        if (r === 'posts' && m === 'GET') return json(res, 200, An.listarPosts(DA));
+        if (r === 'posts' && m === 'POST') return json(res, 200, An.salvarPost(await corpo(req), DA));
+        if (r.startsWith('posts/') && m === 'PUT') return json(res, 200, An.atualizarPost(r.slice(6), await corpo(req), DA));
+        if (r.startsWith('posts/') && m === 'DELETE') return json(res, 200, An.excluirPost(r.slice(6), DA));
+        if (r === 'ocultos' && m === 'GET') return json(res, 200, An.listarOcultos(DA));
+        if (r === 'ocultos' && m === 'DELETE') return json(res, 200, An.restaurarOcultos(DA));
+        if (r === 'conta' && m === 'GET') return json(res, 200, An.listarConta(DA));
+        if (r === 'conta' && m === 'POST') return json(res, 200, An.salvarConta(await corpo(req), DA));
+        if (r === 'resumo') { const ps = An.listarPosts(DA), cs = An.listarConta(DA); return json(res, 200, { resumo: An.resumo(ps, cs), posts: An.comTaxas(ps, cs), minimo: An.MINIMO, serie: An.listarSerieConta(DA) }); }
+        if (r === 'analisar' && m === 'POST') { const b = await corpo(req); return json(res, 200, An.analisar({ modelo: b.modelo, dir: DA, pecaInfo, perfil: Meta.status(K).username || '', projeto: K.amb })); }
+        if (r === 'analises') return json(res, 200, An.listarAnalises(DA));
+        if (r.startsWith('analises/')) return json(res, 200, An.lerAnalise(r.slice(9), DA));
         return json(res, 404, { erro: 'rota de analytics desconhecida' });
       } catch (e) { return falhou(res, e); }
     }
@@ -458,9 +487,13 @@ const server = http.createServer(async (req, res) => {
 
 // token do Instagram: renova antes de vencer e sincroniza ao subir e a cada 12 h (só se estiver conectado)
 function manterInstagram() {
-  if (DADOS || !Meta.status(META).conectado) return;
-  Meta.renovarSePreciso(META).catch((e) => console.error('Instagram: renovação do token falhou —', e.message));
-  try { sincronizarMeta(); } catch { /* sem conexão */ }
+  if (DADOS) return;
+  for (const id of ambientesRef()) {
+    const K = conta(id);
+    if (!Meta.status(K).conectado) continue;
+    Meta.renovarSePreciso(K).catch((e) => console.error(`Instagram (${id}): renovação do token falhou —`, e.message));
+    try { sincronizarMeta(K); } catch { /* sem conexão */ }
+  }
 }
 setTimeout(manterInstagram, 5000);
 setInterval(manterInstagram, 12 * 3600e3).unref();

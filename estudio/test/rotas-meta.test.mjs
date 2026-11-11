@@ -5,7 +5,8 @@ import { subir } from './servidor.mjs';
 const S = await subir(4397);
 test.after(() => S.parar());
 
-test('status sem conexão', async () => assert.deepEqual((await S.api('/api/meta/status')).corpo, { conectado: false }));
+// o status agora diz de que ambiente é a conta (uma conta por ambiente); sem ?amb vale a do ambiente em foco
+test('status sem conexão', async () => assert.deepEqual((await S.api('/api/meta/status')).corpo, { conectado: false, amb: 'pedroborela' }));
 test('conectar com token vazio → 400', async () => assert.equal((await S.api('/api/meta/conectar', 'POST', { token: '' })).status, 400));
 test('sincronizar sem conexão → 400 com a explicação', async () => {
   const r = await S.api('/api/meta/sincronizar', 'POST', {});

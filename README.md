@@ -13,7 +13,7 @@ Código, documentos e roteiros dos projetos de animação e das ferramentas loca
 
 ## Estúdio
 
-O Estúdio é o aplicativo local que planeja, cria, monta e renderiza os vídeos.
+O Estúdio é o aplicativo local que planeja, cria, monta e renderiza os vídeos. Passo a passo de instalação: [COMO-RODAR.md](COMO-RODAR.md).
 
 ```bash
 npm start
@@ -26,6 +26,7 @@ O servidor não tem dependências. `npm install` só é preciso para renderizar 
 - **Planejamento**: estratégia de cada ambiente (público, pilares, funil, metas), campanhas com fases e a rotina semanal. As vagas da semana saem da rotina e se preenchem com as peças agendadas.
 - **Montagem**: editor de vídeo manual. Clipes em sequência, corte, divisão, texto e imagem por cima, trilha de áudio e exportação em MP4.
 - **Modelos**: filmes prontos em código (`estudio/modelos/`). Textos, cores e tempos se trocam por formulário no Ensaio.
+- **Analytics e Diagnóstico**: uma conta do Instagram por ambiente. O Diagnóstico cruza a estrutura de cada vídeo com os números dele (inclusive de vídeos feitos fora do Estúdio) e aponta o que segura e onde a retenção cai.
 - **Roteiro, Pedir para a IA, Ensaio**: o fluxo com IA que já existia.
 
 Testes: `npm test`.

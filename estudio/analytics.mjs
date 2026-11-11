@@ -89,6 +89,7 @@ export function salvarPost(p, dir = DIR) {
     legenda: p.legenda ? String(p.legenda).slice(0, 3000) : '', duracaoSeg: numero(p.duracaoSeg), url: p.url || '',
     metricas: normalizarMetricas(p.metricas), prints: Array.isArray(p.prints) ? p.prints : [],
     peca: p.peca || null, roteiro: p.roteiro || null, mediaId: p.mediaId || null, coletadoEm: new Date().toISOString(),
+    analiseVideo: p.analiseVideo ? String(p.analiseVideo).slice(0, 60) : null,   // a análise de estrutura (Analisar vídeo) deste post
     extras: p.extras && typeof p.extras === 'object' ? p.extras : null,
     historico: Array.isArray(p.historico) ? p.historico.slice(-120) : [],
     app: p.app && typeof p.app === 'object' ? p.app : null,
@@ -107,6 +108,9 @@ export function atualizarPost(id, campos = {}, dir = DIR) {
   if ('peca' in campos) p.peca = campos.peca || null;
   if ('roteiro' in campos) p.roteiro = campos.roteiro || null;
   if ('duracaoSeg' in campos) p.duracaoSeg = numero(campos.duracaoSeg);
+  if ('analiseVideo' in campos) p.analiseVideo = campos.analiseVideo ? String(campos.analiseVideo).slice(0, 60) : null;
+  // vídeo de fora, sem API: todos os números são digitados
+  if (p.fonte === 'manual' && campos.metricas && typeof campos.metricas === 'object') p.metricas = { ...p.metricas, ...normalizarMetricas({ ...p.metricas, ...campos.metricas }) };
   // o que a API não entrega para reels (seguidores ganhos, visitas ao perfil): o Pedro completa olhando o app
   for (const k of ['seguidoresGanhos', 'visitasPerfil']) if (k in campos) p.metricas[k] = numero(campos[k]);
   fs.writeFileSync(f, JSON.stringify(p, null, 2));
@@ -289,11 +293,13 @@ const SCHEMA_ANALISE = {
 };
 const carimbo = () => { const d = new Date(), z = (n) => String(n).padStart(2, '0'); return `${d.getFullYear()}-${z(d.getMonth() + 1)}-${z(d.getDate())}-${z(d.getHours())}${z(d.getMinutes())}`; };
 
-export function analisar({ modelo = 'opus', rodar = rodarClaude, dir = DIR, pecaInfo = () => null } = {}) {
+export function analisar({ modelo = 'opus', rodar = rodarClaude, dir = DIR, pecaInfo = () => null, perfil = '', projeto = '' } = {}) {
   const posts = listarPosts(dir), contas = listarConta(dir);
   if (posts.length < MINIMO) throw new Error(`precisa de pelo menos ${MINIMO} posts para analisar (faltam ${MINIMO - posts.length})`);
   const tabela = comTaxas(posts, contas).map((p) => ({ id: p.id, data: p.data, formato: p.formato, duracaoSeg: p.duracaoSeg, metricas: p.metricas, taxas: p.taxas, legenda: p.legenda?.slice(0, 300) || '', peca: p.peca ? pecaInfo(p.peca) : null }));
-  const prompt = `Você analisa o Instagram do Pedro Borela (@pedroborela.dev). Responda só com o JSON do esquema, em PT-BR.
+  // a conta do Pedro segue a voz dele; a de um cliente é analisada como a conta do cliente
+  const dono = !perfil || /pedroborela/i.test(perfil) ? 'do Pedro Borela (@pedroborela.dev)' : `da conta @${perfil}${projeto ? ` (projeto ${projeto})` : ''}, um cliente do Pedro Borela`;
+  const prompt = `Você analisa o Instagram ${dono}. Responda só com o JSON do esquema, em PT-BR.
 
 ${regrasVoz()}
 
