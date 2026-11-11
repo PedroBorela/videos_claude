@@ -18,6 +18,7 @@ import * as Video from './videoia.mjs';
 import * as Recriar from './recriar.mjs';
 import * as Assistente from './assistente.mjs';
 import * as Plano from './planejamento.mjs';
+import * as Mont from './montagem.mjs';
 import { jobClaude } from './claude.mjs';
 import { buscar, baixar, config, salvarConfig } from './banco.mjs';
 import { comandoAbrir } from './sistema.mjs';
@@ -30,6 +31,9 @@ const DADOS = process.env.ESTUDIO_DADOS || null;
 const DIR_ROT = DADOS ? path.join(DADOS, 'roteiros') : undefined;
 const DIR_AN = DADOS ? path.join(DADOS, 'analytics') : undefined;
 const ARQ_PLANO = DADOS ? path.join(DADOS, 'planejamento.json') : undefined;
+// nos testes as montagens vão para a pasta temporária e não mexem no catálogo
+const MONT = DADOS ? { raiz: path.join(DADOS, 'montagens'), metaArquivo: null } : {};
+if (DADOS) fs.mkdirSync(MONT.raiz, { recursive: true });
 const META = { arquivo: process.env.ESTUDIO_META || undefined };
 const REF = { arquivo: process.env.ESTUDIO_APIFY || undefined, dir: DADOS ? path.join(DADOS, 'referencias') : undefined };
 const jobsRef = new Map();
@@ -221,6 +225,23 @@ const server = http.createServer(async (req, res) => {
         if (!acao && req.method === 'PUT') { const b = await corpo(req, 2e6); return json(res, 200, Rot.salvarRoteiro({ ...Rot.lerRoteiro(id, DIR_ROT), ...b, id }, DIR_ROT)); }
         if (acao === 'etapa' && req.method === 'POST') { const b = await corpo(req, 2e6); return json(res, 200, Rot.rodarEtapa(id, b.etapa, { pedido: b.pedido, alvo: b.alvo }, { modelo: b.modelo, dir: DIR_ROT, dirRef: REF_RAIZ })); }
         return json(res, 404, { erro: 'rota de roteiro desconhecida' });
+      } catch (e) { return falhou(res, e); }
+    }
+
+    // ── Montagem: o editor de vídeo manual ──
+    if (p === '/api/montagem' || p.startsWith('/api/montagem/') || p === '/api/sonda') {
+      try {
+        const m = req.method;
+        if (p === '/api/sonda') { const abs = resolver(url.searchParams.get('arquivo') || ''); if (!abs) throw new Error('arquivo inválido'); return json(res, 200, await Mont.sondar(abs)); }
+        if (p === '/api/montagem' && m === 'GET') return json(res, 200, Mont.listar(MONT));
+        if (p === '/api/montagem' && m === 'POST') return json(res, 200, Mont.criar(await corpo(req), MONT));
+        const [, , , id, acao, extra] = p.split('/');
+        if (id === 'job' && acao && extra === 'cancelar' && m === 'POST') return json(res, 200, Mont.cancelar(acao));
+        if (id === 'job' && acao) return json(res, 200, Mont.job(acao) || { estado: 'sumiu' });
+        if (!acao && m === 'GET') return json(res, 200, Mont.ler(id, MONT));
+        if (!acao && m === 'PUT') return json(res, 200, Mont.salvar(id, await corpo(req, 5e6), MONT));
+        if (acao === 'exportar' && m === 'POST') return json(res, 200, await Mont.exportar(id, await corpo(req, 400e6), MONT));
+        return json(res, 404, { erro: 'rota de montagem desconhecida' });
       } catch (e) { return falhou(res, e); }
     }
 

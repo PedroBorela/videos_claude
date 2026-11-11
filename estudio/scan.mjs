@@ -347,7 +347,7 @@ export function scan() {
       titulo: m.titulo || id, tipo: m.tipo || 'pasta', marca: m.marca || '—', serie: m.serie || '',
       status: m.status || 'producao', formato: m.formato || '', descricao: m.descricao || '',
       agendado: m.agendado || '', publicado: m.publicado || '', link: m.link || '', notas: m.notas || '',
-      ambiente: m.ambiente || '', campanha: m.campanha || '', pilar: m.pilar || '', usa: m.usa || {}, relacionados: m.relacionados || [],
+      montagem: fs.existsSync(path.join(ROOT, id, 'montagem.json')), ambiente: m.ambiente || '', campanha: m.campanha || '', pilar: m.pilar || '', usa: m.usa || {}, relacionados: m.relacionados || [],
       principal, capa, dur: pv?.dur || null, w: pv?.w, h: pv?.h, fps: pv?.fps || null,
       ...s,
     };

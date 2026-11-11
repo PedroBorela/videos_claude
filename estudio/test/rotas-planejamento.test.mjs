@@ -31,3 +31,17 @@ test('entradas ruins viram 400', async () => {
   assert.equal((await S.api('/api/plano/campanhas/nao-existe', 'PUT', { nome: 'Y' })).status, 400);
   assert.equal((await S.api('/api/plano/rotina/pedroborela', 'PUT', { vagas: [{ dia: 9, formato: 'reel' }] })).status, 400);
 });
+
+test('montagem pela API: cria, salva, lê e lista', async () => {
+  const c = await S.api('/api/montagem', 'POST', { titulo: 'Teste de rota', formato: '4:5' });
+  assert.equal(c.status, 200);
+  assert.ok(fs.existsSync(path.join(S.dados, 'montagens', c.corpo.id, 'montagem.json')));
+  const u = await S.api('/api/montagem/' + c.corpo.id, 'PUT', { formato: '4:5', clipes: [{ tipo: 'cor', cor: '#ff0000', dur: 2 }], lixo: 1 });
+  assert.equal(u.corpo.clipes.length, 1);
+  assert.equal(u.corpo.lixo, undefined);
+  assert.equal((await S.api('/api/montagem/' + c.corpo.id)).corpo.h, 1350);
+  assert.equal((await S.api('/api/montagem')).corpo[0].dur, 2);
+  assert.equal((await S.api('/api/montagem', 'POST', { titulo: '' })).status, 400);
+  assert.equal((await S.api('/api/montagem/nao_existe')).status, 400);
+  assert.equal((await S.api('/api/montagem/job/abc')).corpo.estado, 'sumiu');
+});

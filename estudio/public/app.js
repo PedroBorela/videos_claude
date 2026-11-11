@@ -308,7 +308,7 @@ function trilha() {
   if (v === 'cenas' || v === 'editor' || v === 'imagem') return comPeca(p);
   if (v === 'ensaio' && p) return [raiz, ['Ensaio e render', '#/ensaio']];
   if (v === 'planejamento' && p.startsWith('campanha:')) return [raiz, ['Planejamento', '#/planejamento'], ['Campanhas', '#/planejamento/campanhas']];
-  if (p && ['roteiros', 'analytics', 'referencias', 'videoia', 'pedidos', 'docs', 'criar', 'montagem'].includes(v)) return [raiz, [VISTA_NOME[v], '#/' + v]];
+  if (p && ['roteiros', 'analytics', 'referencias', 'videoia', 'pedidos', 'docs', 'criar', 'montagem'].includes(v) && p !== 'nova') return [raiz, [VISTA_NOME[v], '#/' + v]];
   return [raiz];
 }
 function topo(titulo, sub) {
@@ -1046,7 +1046,7 @@ function renderMain() {
   if (S.view === 'videoia') { window.Editor?.desmontar?.(); window.VideoIA?.montar($('#main'), S.param); return; }
   if (S.view === 'docs') { window.Editor?.desmontar?.(); window.Docs?.montar($('#main'), S.param); return; }
   if (S.view !== 'montagem') window.Montagem?.desmontar?.();
-  document.body.classList.toggle('modo-montagem', S.view === 'montagem' && !!S.param);
+  document.body.classList.toggle('modo-montagem', S.view === 'montagem' && !!S.param && S.param !== 'nova');
   if (S.view === 'planejamento') { window.Editor?.desmontar?.(); window.Plano?.montar($('#main'), S.param); return; }
   if (S.view === 'montagem') { window.Editor?.desmontar?.(); window.Montagem?.montar($('#main'), S.param); return; }
   if (S.view === 'modelos') { window.Editor?.desmontar?.(); window.Modelos?.montar($('#main'), S.param); return; }
