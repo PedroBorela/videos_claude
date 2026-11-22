@@ -1,0 +1,467 @@
+{
+ "w": 1080,
+ "h": 1920,
+ "fps": 30,
+ "dur": 120.983,
+ "pagina": "index.html",
+ "audio": "out/mix.wav",
+ "seletor": "#film",
+ "controles": {
+  "gancho": {
+   "tipo": "texto",
+   "valor": "Ela parou o remédio|e parou o yoga.",
+   "rotulo": "Gancho · título de abertura (| quebra linha)",
+   "trecho": "0–3 s"
+  },
+  "carimbo_1": {
+   "tipo": "texto",
+   "valor": "COMPLETAMENTE",
+   "rotulo": "Carimbo 1 (gancho e cena do errado)",
+   "trecho": "0–2 s, 37–44 s"
+  },
+  "carimbo_2": {
+   "tipo": "texto",
+   "valor": "ERRADO",
+   "rotulo": "Carimbo 2 (gancho e cena do errado)",
+   "trecho": "0–2 s, 37–44 s"
+  },
+  "aula_kicker": {
+   "tipo": "texto",
+   "valor": "Aula de yoga · hoje",
+   "rotulo": "Aula · linha pequena",
+   "trecho": "7–12 s"
+  },
+  "local": {
+   "tipo": "texto",
+   "valor": "Bairro|Lajinha",
+   "rotulo": "Aula · local (| quebra linha)",
+   "trecho": "7–12 s"
+  },
+  "pessoas": {
+   "tipo": "numero",
+   "valor": 20,
+   "rotulo": "Aula · número de pessoas",
+   "trecho": "7–12 s"
+  },
+  "aluna_tag": {
+   "tipo": "texto",
+   "valor": "a aluna",
+   "rotulo": "Etiqueta da aluna",
+   "trecho": "11–17 s"
+  },
+  "fala_1": {
+   "tipo": "texto",
+   "valor": "parei de vir",
+   "rotulo": "O que ela disse · item 1",
+   "trecho": "16–25 s"
+  },
+  "fala_2": {
+   "tipo": "texto",
+   "valor": "crise de ansiedade",
+   "rotulo": "O que ela disse · item 2",
+   "trecho": "16–25 s"
+  },
+  "fala_3": {
+   "tipo": "texto",
+   "valor": "muita dor",
+   "rotulo": "O que ela disse · item 3",
+   "trecho": "16–25 s"
+  },
+  "fala_4": {
+   "tipo": "texto",
+   "valor": "toda travada",
+   "rotulo": "O que ela disse · item 4",
+   "trecho": "16–25 s"
+  },
+  "fala_5": {
+   "tipo": "texto",
+   "valor": "parei o remédio",
+   "rotulo": "O que ela disse · item 5",
+   "trecho": "16–25 s"
+  },
+  "opa": {
+   "tipo": "texto",
+   "valor": "OPA",
+   "rotulo": "Carimbo do opa",
+   "trecho": "24–27 s"
+  },
+  "fita": {
+   "tipo": "texto",
+   "valor": "VOLTA A FITA",
+   "rotulo": "Volta a fita",
+   "trecho": "24–27 s"
+  },
+  "como": {
+   "tipo": "texto",
+   "valor": "COMO É|QUE É?!",
+   "rotulo": "Como é que é (| quebra linha)",
+   "trecho": "26–28 s"
+  },
+  "grafico_kicker": {
+   "tipo": "texto",
+   "valor": "como ela estava",
+   "rotulo": "Gráfico · título",
+   "trecho": "27–38 s"
+  },
+  "grafico_1": {
+   "tipo": "texto",
+   "valor": "vindo ao yoga",
+   "rotulo": "Gráfico · rótulo 1",
+   "trecho": "27–38 s"
+  },
+  "grafico_2": {
+   "tipo": "texto",
+   "valor": "muita dor",
+   "rotulo": "Gráfico · rótulo 2",
+   "trecho": "27–38 s"
+  },
+  "grafico_3": {
+   "tipo": "texto",
+   "valor": "mais travada",
+   "rotulo": "Gráfico · rótulo 3",
+   "trecho": "27–38 s"
+  },
+  "grafico_4": {
+   "tipo": "texto",
+   "valor": "crise de ansiedade",
+   "rotulo": "Gráfico · rótulo 4",
+   "trecho": "27–38 s"
+  },
+  "grafico_5": {
+   "tipo": "texto",
+   "valor": "parou o remédio",
+   "rotulo": "Gráfico · rótulo 5",
+   "trecho": "27–38 s"
+  },
+  "grafico_6": {
+   "tipo": "texto",
+   "valor": "parou o yoga",
+   "rotulo": "Gráfico · rótulo 6",
+   "trecho": "27–38 s"
+  },
+  "dado_kicker": {
+   "tipo": "texto",
+   "valor": "dado · Organização Mundial da Saúde",
+   "rotulo": "Dado · linha pequena",
+   "trecho": "43–52 s"
+  },
+  "dado_numero": {
+   "tipo": "texto",
+   "valor": "9,3%",
+   "rotulo": "Dado · número",
+   "trecho": "43–52 s"
+  },
+  "dado_texto": {
+   "tipo": "texto",
+   "valor": "dos brasileiros têm transtorno de ansiedade.<br>A maior taxa do mundo.",
+   "rotulo": "Dado · frase",
+   "trecho": "43–52 s"
+  },
+  "dado_fonte": {
+   "tipo": "texto",
+   "valor": "Fonte: OMS, relatório de 2017",
+   "rotulo": "Dado · fonte",
+   "trecho": "43–52 s"
+  },
+  "pilula_1": {
+   "tipo": "texto",
+   "valor": "ansiedade",
+   "rotulo": "Pílula 1",
+   "trecho": "43–52 s"
+  },
+  "pilula_2": {
+   "tipo": "texto",
+   "valor": "depressão",
+   "rotulo": "Pílula 2",
+   "trecho": "43–52 s"
+  },
+  "pilula_3": {
+   "tipo": "texto",
+   "valor": "psicológico",
+   "rotulo": "Pílula 3",
+   "trecho": "43–52 s"
+  },
+  "veneno": {
+   "tipo": "texto",
+   "valor": "VENENO?",
+   "rotulo": "Rótulo do frasco",
+   "trecho": "51–60 s"
+  },
+  "balao_1": {
+   "tipo": "texto",
+   "valor": "Não tem que tomar remédio, não!",
+   "rotulo": "Balão 1",
+   "trecho": "51–60 s"
+  },
+  "balao_2": {
+   "tipo": "texto",
+   "valor": "Pelo amor de Deus!",
+   "rotulo": "Balão 2",
+   "trecho": "51–60 s"
+  },
+  "balao_3": {
+   "tipo": "texto",
+   "valor": "Eu? Tomar remédio? Nunca!",
+   "rotulo": "Balão 3",
+   "trecho": "51–60 s"
+  },
+  "ofendido": {
+   "tipo": "texto",
+   "valor": "e ainda se ofende",
+   "rotulo": "Etiqueta ofendido",
+   "trecho": "51–60 s"
+  },
+  "mito": {
+   "tipo": "texto",
+   "valor": "MITO",
+   "rotulo": "Carimbo final da parte 1",
+   "trecho": "51–60 s"
+  },
+  "questao": {
+   "tipo": "texto",
+   "valor": "O QUE FAZER?",
+   "rotulo": "Pergunta",
+   "trecho": "59–63 s"
+  },
+  "plano_kicker": {
+   "tipo": "texto",
+   "valor": "o plano",
+   "rotulo": "Plano · título",
+   "trecho": "62–79 s"
+  },
+  "plano_1": {
+   "tipo": "texto",
+   "valor": "remédio",
+   "rotulo": "Plano · nó 1",
+   "trecho": "62–79 s, 110–114 s"
+  },
+  "plano_2": {
+   "tipo": "texto",
+   "valor": "yoga",
+   "rotulo": "Plano · nó 2",
+   "trecho": "62–79 s, 110–114 s"
+  },
+  "plano_3": {
+   "tipo": "texto",
+   "valor": "terapia",
+   "rotulo": "Plano · nó 3",
+   "trecho": "62–79 s, 110–114 s"
+  },
+  "plano_nota": {
+   "tipo": "texto",
+   "valor": "sem parar por|conta própria",
+   "rotulo": "Plano · nota do remédio",
+   "trecho": "62–79 s"
+  },
+  "plano_nao": {
+   "tipo": "texto",
+   "valor": "“não tô fazendo”",
+   "rotulo": "Plano · fala da aluna",
+   "trecho": "62–79 s"
+  },
+  "juntos": {
+   "tipo": "texto",
+   "valor": "juntos",
+   "rotulo": "Plano · centro do tripé",
+   "trecho": "62–79 s"
+  },
+  "crise_1": {
+   "tipo": "texto",
+   "valor": "em crise",
+   "rotulo": "Crise · palavra 1",
+   "trecho": "78–86 s"
+  },
+  "crise_2": {
+   "tipo": "texto",
+   "valor": "travada",
+   "rotulo": "Crise · palavra 2",
+   "trecho": "78–86 s"
+  },
+  "crise_3": {
+   "tipo": "texto",
+   "valor": "cheia de dor",
+   "rotulo": "Crise · palavra 3",
+   "trecho": "78–86 s"
+  },
+  "crise_4": {
+   "tipo": "texto",
+   "valor": "chorando",
+   "rotulo": "Crise · palavra 4",
+   "trecho": "78–86 s"
+  },
+  "crise_5": {
+   "tipo": "texto",
+   "valor": "sem parar",
+   "rotulo": "Crise · palavra 5",
+   "trecho": "78–86 s"
+  },
+  "receita_paciente": {
+   "tipo": "texto",
+   "valor": "Paciente: em crise, travada, com dor",
+   "rotulo": "Receita · paciente",
+   "trecho": "85–91 s"
+  },
+  "receita": {
+   "tipo": "texto",
+   "valor": "YOGA",
+   "rotulo": "Receita · prescrição",
+   "trecho": "85–91 s"
+  },
+  "urgente": {
+   "tipo": "texto",
+   "valor": "URGENTE",
+   "rotulo": "Receita · carimbo",
+   "trecho": "85–91 s"
+  },
+  "extravasar": {
+   "tipo": "texto",
+   "valor": "EXTRAVASAR",
+   "rotulo": "Palavra que transborda",
+   "trecho": "85–91 s"
+  },
+  "carga_kicker": {
+   "tipo": "texto",
+   "valor": "botar pra fora",
+   "rotulo": "Carga · título",
+   "trecho": "90–97 s"
+  },
+  "carga_1": {
+   "tipo": "texto",
+   "valor": "EMOCIONAL",
+   "rotulo": "Carga · bloco 1",
+   "trecho": "90–97 s"
+  },
+  "carga_2": {
+   "tipo": "texto",
+   "valor": "MENTAL",
+   "rotulo": "Carga · bloco 2",
+   "trecho": "90–97 s"
+  },
+  "carga_3": {
+   "tipo": "texto",
+   "valor": "CORPORAL",
+   "rotulo": "Carga · bloco 3",
+   "trecho": "90–97 s"
+  },
+  "carga_leve": {
+   "tipo": "texto",
+   "valor": "leveza",
+   "rotulo": "Carga · depois de tirar",
+   "trecho": "90–97 s"
+  },
+  "presa": {
+   "tipo": "texto",
+   "valor": "emoção presa",
+   "rotulo": "Nó · frase",
+   "trecho": "96–103 s"
+  },
+  "sessao_kicker": {
+   "tipo": "texto",
+   "valor": "no psicólogo",
+   "rotulo": "Sessão · título",
+   "trecho": "102–111 s"
+  },
+  "sessao_barra": {
+   "tipo": "texto",
+   "valor": "aproveitamento da sessão",
+   "rotulo": "Sessão · rótulo da barra",
+   "trecho": "102–111 s"
+  },
+  "sessao_pct": {
+   "tipo": "numero",
+   "valor": 15,
+   "rotulo": "Sessão · porcentagem da barra",
+   "trecho": "102–111 s"
+  },
+  "resumo": {
+   "tipo": "texto",
+   "valor": "Remédio, yoga e terapia.|Um não substitui o outro.",
+   "rotulo": "Resumo (| quebra linha)",
+   "trecho": "110–114 s"
+  },
+  "duracao_resumo": {
+   "tipo": "numero",
+   "valor": 3.6,
+   "rotulo": "Duração do resumo (s)",
+   "trecho": "110–114 s"
+  },
+  "marca_nome": {
+   "tipo": "texto",
+   "valor": "Natureza|em Cura",
+   "rotulo": "Marca · nome (| quebra linha)",
+   "trecho": "113–121 s"
+  },
+  "marca_sub": {
+   "tipo": "texto",
+   "valor": "Yoga & terapias complementares",
+   "rotulo": "Marca · subtítulo",
+   "trecho": "113–121 s"
+  },
+  "cta": {
+   "tipo": "texto",
+   "valor": "Venha praticar com a gente",
+   "rotulo": "Marca · chamada",
+   "trecho": "113–121 s"
+  },
+  "contato": {
+   "tipo": "texto",
+   "valor": "",
+   "rotulo": "Marca · @ ou telefone (vazio = não aparece)",
+   "trecho": "113–121 s"
+  },
+  "aviso": {
+   "tipo": "texto",
+   "valor": "Conteúdo informativo. Não interrompa nenhum tratamento sem orientação médica.",
+   "rotulo": "Marca · aviso no rodapé",
+   "trecho": "113–121 s"
+  },
+  "duracao_marca": {
+   "tipo": "numero",
+   "valor": 7,
+   "rotulo": "Duração do final da marca (s)",
+   "trecho": "113–121 s"
+  },
+  "legendas": {
+   "tipo": "booleano",
+   "valor": true,
+   "rotulo": "Legendas na tela",
+   "trecho": "filme todo"
+  },
+  "tamanho_legenda": {
+   "tipo": "numero",
+   "valor": 70,
+   "rotulo": "Tamanho da legenda (px)",
+   "trecho": "filme todo"
+  },
+  "destaques": {
+   "tipo": "texto",
+   "valor": "remedio,ansiedade,dor,travada,errado,veneno,yoga,urgente,extravasar,carga,psicologico,crise,presa,proveitosa,depressao,chorando,fita,ofendido,tratamento",
+   "rotulo": "Palavras da legenda em itálico (vírgula, sem acento)",
+   "trecho": "filme todo"
+  },
+  "cor_destaque": {
+   "tipo": "cor",
+   "valor": "#F2A03D",
+   "rotulo": "Cor de destaque (açafrão)",
+   "trecho": "filme todo"
+  },
+  "cor_papel": {
+   "tipo": "cor",
+   "valor": "#F1E8D8",
+   "rotulo": "Cor do papel (painéis claros)",
+   "trecho": "filme todo"
+  },
+  "cor_tinta": {
+   "tipo": "cor",
+   "valor": "#14261D",
+   "rotulo": "Cor da tinta (textos)",
+   "trecho": "filme todo"
+  },
+  "cor_floresta": {
+   "tipo": "cor",
+   "valor": "#0F2219",
+   "rotulo": "Verde floresta (painéis escuros)",
+   "trecho": "filme todo"
+  }
+ }
+}
