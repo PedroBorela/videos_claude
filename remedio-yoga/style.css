@@ -1,0 +1,35 @@
+@font-face { font-family: 'Fraunces'; font-weight: 900; font-style: normal; src: url(node_modules/@fontsource/fraunces/files/fraunces-latin-900-normal.woff2) format('woff2'); }
+@font-face { font-family: 'Fraunces'; font-weight: 900; font-style: italic; src: url(node_modules/@fontsource/fraunces/files/fraunces-latin-900-italic.woff2) format('woff2'); }
+@font-face { font-family: 'Fraunces'; font-weight: 700; font-style: normal; src: url(node_modules/@fontsource/fraunces/files/fraunces-latin-700-normal.woff2) format('woff2'); }
+@font-face { font-family: 'Inter Tight'; font-weight: 600; src: url(node_modules/@fontsource/inter-tight/files/inter-tight-latin-600-normal.woff2) format('woff2'); }
+@font-face { font-family: 'Inter Tight'; font-weight: 700; src: url(node_modules/@fontsource/inter-tight/files/inter-tight-latin-700-normal.woff2) format('woff2'); }
+@font-face { font-family: 'Inter Tight'; font-weight: 800; src: url(node_modules/@fontsource/inter-tight/files/inter-tight-latin-800-normal.woff2) format('woff2'); }
+@font-face { font-family: 'Inter Tight'; font-weight: 900; src: url(node_modules/@fontsource/inter-tight/files/inter-tight-latin-900-normal.woff2) format('woff2'); }
+
+:root { --papel: #F1E8D8; --tinta: #14261D; --floresta: #0F2219; --destaque: #F2A03D; --creme: #FFF8EC; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #000; overflow: hidden; }
+#film { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: var(--floresta); font-family: 'Inter Tight', sans-serif; color: var(--tinta); }
+#film > * { position: absolute; left: 0; top: 0; }
+#spk { width: 1080px; height: 1920px; }
+.panel { width: 1080px; height: 960px; overflow: hidden; background: var(--papel); }
+.panel.escuro { background: var(--floresta); color: var(--creme); }
+.panel.cheio { height: 1920px; }
+.ov { width: 1080px; height: 1920px; pointer-events: none; }
+.grain { position: absolute; inset: 0; opacity: .07; mix-blend-mode: multiply; pointer-events: none; }
+.escuro .grain { mix-blend-mode: screen; opacity: .05; }
+.abs { position: absolute; left: 0; top: 0; }
+.disp { font-family: 'Fraunces', serif; font-weight: 900; line-height: .92; letter-spacing: -.01em; }
+.it { font-style: italic; }
+.kick { font-family: 'Inter Tight'; font-weight: 800; font-size: 38px; letter-spacing: .14em; text-transform: uppercase; }
+.chip { display: inline-block; padding: .06em .22em .1em; white-space: nowrap; }
+.mask { overflow: hidden; display: block; padding-bottom: .14em; margin-bottom: -.14em; }
+.mask > * { display: block; }
+svg { overflow: visible; }
+
+#cap { width: 1080px; display: flex; justify-content: center; pointer-events: none; }
+#cap .g { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 .26em; max-width: 960px; font-weight: 900; color: var(--creme); line-height: 1.04; text-align: center;
+  -webkit-text-stroke: .2em var(--tinta); paint-order: stroke fill; letter-spacing: -.005em; }
+#cap .w { display: inline-block; }
+#cap .w.on { color: var(--destaque); }
+#cap .w.k { font-family: 'Fraunces'; font-style: italic; font-size: 1.12em; }
