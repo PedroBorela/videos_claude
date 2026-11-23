@@ -1,12 +1,12 @@
 {
   "versao": 1,
   "video": "natureza_cura_s1/out/natureza_s1.mp4",
-  "dur": 48,
-  "resumo": "Reel apresentativo da semana 1 da Natureza em Cura: vira o ditado “água parada dá dengue” em “corpo parado dá dor”, mostra a corrente que leva da falta de movimento à dor e ao isolamento, traz o dado de Holt-Lunstad (2010), ensina o mínimo do dia e fecha no espaço e na marca, com chamada para comentar.",
+  "dur": 73.12,
+  "resumo": "Reel apresentativo da semana 1 da Natureza em Cura: vira o ditado “água parada dá dengue” em “corpo parado dá dor”, mostra a corrente que leva da falta de movimento à dor e ao isolamento, traz o dado de Holt-Lunstad (2010), ensina o mínimo do dia e fecha no espaço e na marca, com chamada para comentar. Com narração gravada; cada cena está ancorada na fala.",
   "cenas": [
     {
       "inicio": 0.0,
-      "fim": 4.0,
+      "fim": 5.6,
       "titulo": "Gancho: o ditado virado",
       "oQueFaz": "Abre com “ÁGUA PARADA DÁ DENGUE.” sobre uma poça, com gota e mosquito. Em 1,3 s ÁGUA cai na poça, CORPO sobe, PARADA rola para PARADO e DENGUE é esmagada por um DOR verde enorme.",
       "como": "sHook: letras caindo com gravidade, contador na última letra, carimbo com outBack, íris roxa abrindo a partir do DOR e tremor de tela. DOR lateja nas batidas 4 e 5.",
@@ -16,12 +16,12 @@
         "íris",
         "tremor"
       ],
-      "som": "Gota, zumbido do mosquito acompanhando o voo, carimbo, aspiração reversa até o boom e batimento cardíaco no DOR.",
-      "quadro": 2.0
+      "som": "Gota, zumbido do mosquito acompanhando o voo, carimbo, aspiração reversa até o boom e batimento cardíaco no DOR. A música abaixa sob a narração.",
+      "quadro": 2.8
     },
     {
-      "inicio": 4.0,
-      "fim": 13.33,
+      "inicio": 5.6,
+      "fim": 17.3,
       "titulo": "A corrente no corpo",
       "oQueFaz": "Cinco elos de corrente caem e balançam, um por frase: você fica PARADO, o sangue NÃO CIRCULA, a musculatura ENCURTA, a articulação TRAVA, e aí chega a DOR. A câmera recua e mostra a corrente inteira.",
       "como": "sChain: elos em pêndulo amortecido, conectores entrelaçados, ícones animados (gota pingando, mola encurtando, cadeado fechando, raio).",
@@ -30,12 +30,12 @@
         "câmera seguindo",
         "zoom de revelação"
       ],
-      "som": "Tilintar de metal a cada elo, sobre o groove.",
-      "quadro": 8.7
+      "som": "Tilintar de metal a cada elo, sobre o groove. A música abaixa sob a narração.",
+      "quadro": 11.4
     },
     {
-      "inicio": 13.33,
-      "fim": 21.33,
+      "inicio": 17.3,
+      "fim": 28.62,
       "titulo": "Pra fora do corpo",
       "oQueFaz": "Três anéis em volta de uma pessoa (sair, conversar, aprender) se rompem um a um; depois implodem e sobra a pessoa sozinha: É SOFRIMENTO.",
       "como": "sRings: anéis desenhados, tracejado crescente na quebra, rótulo riscado, implosão com inExpo.",
@@ -44,12 +44,12 @@
         "tracejado",
         "implosão"
       ],
-      "som": "Queda de altura a cada anel, aspiração até o impacto, batimento no silêncio.",
-      "quadro": 17.3
+      "som": "Queda de altura a cada anel, aspiração até o impacto, batimento no silêncio. A música abaixa sob a narração.",
+      "quadro": 23.0
     },
     {
-      "inicio": 21.33,
-      "fim": 29.33,
+      "inicio": 28.62,
+      "fim": 39.6,
       "titulo": "O que a pesquisa mostra",
       "oQueFaz": "Tarja verde; ISOLAMENTO SOCIAL; 15 cigarros surgem um a um com contador; fonte Holt-Lunstad 2010. Os cigarros viram 15 pessoas em roda, ligadas por linhas: VÍNCULO NÃO É LUXO. É SAÚDE.",
       "como": "sData: contagem, morph de cigarro em pessoa, rede desenhada progressivamente.",
@@ -58,12 +58,12 @@
         "morph",
         "rede"
       ],
-      "som": "Tique a cada cigarro com altura subindo; arpejo de kalimba conectando a roda.",
-      "quadro": 25.3
+      "som": "Tique a cada cigarro com altura subindo; arpejo de kalimba conectando a roda. A música abaixa sob a narração.",
+      "quadro": 34.1
     },
     {
-      "inicio": 29.33,
-      "fim": 38.0,
+      "inicio": 39.6,
+      "fim": 53.92,
       "titulo": "O mínimo de hoje",
       "oQueFaz": "Pincelada roxa com o título e quatro itens com ícone animado: relógio, setas nas quatro direções, círculo de respiração, copo enchendo. Fecha com tarja verde: de hora em hora, não de mês em mês.",
       "como": "sMin: entrada por máscara lateral, ícones com animação própria.",
@@ -72,12 +72,12 @@
         "lista em sequência",
         "ícones animados"
       ],
-      "som": "Tique-taque, quatro passadas, respiração, borbulhas de água.",
-      "quadro": 33.7
+      "som": "Tique-taque, quatro passadas, respiração, borbulhas de água. A música abaixa sob a narração.",
+      "quadro": 46.8
     },
     {
-      "inicio": 38.0,
-      "fim": 41.33,
+      "inicio": 53.92,
+      "fim": 57.32,
       "titulo": "Água que corre",
       "oQueFaz": "ÁGUA QUE CORRE NÃO CRIA LARVA. sobre ondas que correm; uma folha passa levada pela correnteza; a água sobe e cobre a tela.",
       "como": "sWater: três camadas de onda, velocidade acelerando.",
@@ -85,12 +85,12 @@
         "ondas",
         "folha boiando"
       ],
-      "som": "Correnteza filtrada e melodia de kalimba.",
-      "quadro": 39.7
+      "som": "Correnteza filtrada e melodia de kalimba. A música abaixa sob a narração.",
+      "quadro": 55.6
     },
     {
-      "inicio": 41.33,
-      "fim": 48.0,
+      "inicio": 57.32,
+      "fim": 73.12,
       "titulo": "O espaço e a marca",
       "oQueFaz": "Fotos do estúdio entram como cartões; pílulas: movimenta o corpo, treina a respiração, senta em círculo. Íris em forma de pétala abre para a lótus vetorizada desabrochando, nome, subtítulo, manuscrito e a chamada para comentar.",
       "como": "sSpace + sBrand: cartões com outBack e zoom lento, lótus em camadas (folhas, pétalas, figura).",
@@ -100,8 +100,8 @@
         "lótus desabrochando",
         "manuscrito revelado"
       ],
-      "som": "Papel, pops, taça tibetana no desabrochar, rabisco de caneta no manuscrito.",
-      "quadro": 44.7
+      "som": "Papel, pops, taça tibetana no desabrochar, rabisco de caneta no manuscrito. A música abaixa sob a narração.",
+      "quadro": 65.2
     }
   ]
 }

@@ -1,5 +1,5 @@
 // Natureza em Cura · Reel da semana 1 — "Água parada dá dengue, corpo parado dá dor"
-// node render.mjs                  → trilha, batidas, loudness, render completo 48 s → out/natureza_s1.mp4
+// node render.mjs                  → trilha (com a narração), batidas, loudness, render completo → out/natureza_s1.mp4
 // node render.mjs --sheet          → folha de contato, um quadro por batida → out/contact.png
 // node render.mjs --stills=1.2,3.4 → quadros em resolução cheia → out/still_<t>.png
 // node render.mjs --range=12-20    → só esse trecho → out/trecho_12-20.mp4
@@ -12,7 +12,7 @@ import { spawn, spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import puppeteer from 'puppeteer-core';
 import ffmpegStatic from 'ffmpeg-static';
-import { synth, writeWav, readWavMono, DUR } from './score.mjs';
+import { synth, writeWav, DUR, BEATS } from './score.mjs';
 import { measureBeats } from './beats.mjs';
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
@@ -33,8 +33,9 @@ fs.mkdirSync(OUT, { recursive: true });
 function audio() {
   console.time('trilha');
   const raw = path.join(OUT, 'score_raw.wav');
-  writeWav(raw, synth());
-  const beats = measureBeats(readWavMono(raw));
+  const { mix, grid } = synth();
+  writeWav(raw, mix);
+  const beats = measureBeats(grid, { count: BEATS });
   fs.writeFileSync(path.join(ROOT, 'beats.json'), JSON.stringify(beats, null, 2));
   console.log(`batidas: ${beats.bpm} BPM, offset ${beats.offset}s, ${beats.matched} onsets, resíduo ${beats.residualRmsMs}ms`);
   // loudnorm em duas passadas: -14 LUFS, -1 dBTP
@@ -57,6 +58,9 @@ function serve() {
   const types = { '.html': 'text/html', '.js': 'text/javascript', '.ttf': 'font/ttf', '.woff2': 'font/woff2', '.wav': 'audio/wav', '.json': 'application/json', '.webp': 'image/webp', '.png': 'image/png', '.jpg': 'image/jpeg' };
   const srv = http.createServer((req, res) => {
     const u = decodeURIComponent(new URL(req.url, 'http://x').pathname);
+    if (u === '/tempo.js') {
+      res.writeHead(200, { 'content-type': 'text/javascript' }); return res.end(`window.TEMPO = ${fs.readFileSync(path.join(ROOT, 'tempo.json'), 'utf8')};\n`);
+    }
     if (u === '/beats.js') {
       const b = fs.existsSync(path.join(ROOT, 'beats.json')) ? fs.readFileSync(path.join(ROOT, 'beats.json'), 'utf8') : 'null';
       res.writeHead(200, { 'content-type': 'text/javascript' }); return res.end(`window.BEATS = ${b};\n`);
@@ -124,7 +128,7 @@ async function encode(pg, t0, t1, file, withAudio = true) {
       const t = Math.min(DUR - 1 / FPS, beats.beats[i] + off * beats.period);
       fs.writeFileSync(path.join(dir, `b${String(i).padStart(2, '0')}.png`), await shot(pg, t));
     }
-    spawnSync(ffmpeg, ['-hide_banner', '-y', '-i', path.join(dir, 'b%02d.png'), '-vf', 'scale=270:480,tile=12x6:padding=6:color=0x808080', '-frames:v', '1', path.join(OUT, 'contact.png')]);
+    spawnSync(ffmpeg, ['-hide_banner', '-y', '-i', path.join(dir, 'b%02d.png'), '-vf', `scale=216:384,tile=14x${Math.ceil(beats.beats.length / 14)}:padding=4:color=0x808080`, '-frames:v', '1', path.join(OUT, 'contact.png')]);
     console.log('folha de contato → out/contact.png');
   } else if (arg('stills')) {
     for (const t of String(arg('stills')).split(',').map(Number)) fs.writeFileSync(path.join(OUT, `still_${t.toFixed(2)}.png`), await shot(pg, t));

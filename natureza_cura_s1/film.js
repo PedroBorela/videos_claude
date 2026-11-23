@@ -3,7 +3,8 @@
 // Sem transições CSS, timers ou estado entre quadros. Ruído só com semente (mulberry32).
 (() => {
 'use strict';
-const W = 1080, H = 1920, DUR = 48;
+const TEMPO = window.TEMPO || { dur: 48, ancoras: [[0, 0], [72, 48]] };
+const W = 1080, H = 1920, DUR = TEMPO.dur;
 // Controles do Estúdio (estudio.json → window.CONTROLES). Sem controle, vale o padrão do código.
 const CTRL = window.CONTROLES || {};
 const cv_ = (k, d) => (CTRL[k] === undefined || CTRL[k] === null || CTRL[k] === '' ? d : String(CTRL[k]));
@@ -26,7 +27,19 @@ const LAV_BG = '#EFE5FC';
 
 const BEATS = window.BEATS || { offset: 0, period: 60 / 90 };
 const P = BEATS.period;
-const B = (i) => BEATS.offset + i * P;
+// B(d): "batida de projeto" d → segundos. tempo.json ancora as batidas de projeto na narração;
+// o resultado é encaixado na grade medida (1/8 de batida), a mesma que score.mjs usa para os efeitos.
+const B = (d) => {
+  const anc = TEMPO.ancoras; let t;
+  if (d <= anc[0][0]) t = anc[0][1] + (d - anc[0][0]) * P;
+  else if (d >= anc[anc.length - 1][0]) t = anc[anc.length - 1][1] + (d - anc[anc.length - 1][0]) * P;
+  else for (let k = 0; k < anc.length - 1; k++) {
+    const [d0, t0] = anc[k], [d1, t1] = anc[k + 1];
+    if (d >= d0 && d <= d1) { t = t0 + ((d - d0) / (d1 - d0)) * (t1 - t0); break; }
+  }
+  const g = P / 8;
+  return BEATS.offset + Math.round((t - BEATS.offset) / g) * g;
+};
 const TAU = Math.PI * 2;
 
 const cv = document.getElementById('c');
@@ -435,6 +448,7 @@ function sHook(c, t) {
 // =====================================================================
 const CH = {
   pilula: cv_('correntePilula', 'ninguém acorda com dor do nada'),
+  abertura: lista_('correnteAbertura', ['NINGUÉM ACORDA', 'COM DOR DO NADA.']),
   sujeitos: lista_('correnteSujeitos', ['você fica', 'o sangue', 'a musculatura', 'a articulação', 'e aí chega a']),
   verbos: lista_('correnteVerbos', ['PARADO', 'NÃO CIRCULA', 'ENCURTA', 'TRAVA', 'DOR']),
   fecho: cv_('correnteFecho', 'É UMA CORRENTE.'),
@@ -443,7 +457,9 @@ const CH_ICON = ['cadeira', 'gota', 'mola', 'cadeado', 'raio'];
 const LX = 200, Y0 = 640, DY = 270;
 function chainWorld(c, t) {
   const n = CH.verbos.length;
-  pill(c, CH.pilula, 90, 340, { t0: B(5.75), px: 44 });
+  // a frase falada entra grande; quando a corrente começa, vira a pílula do topo
+  CH.abertura.forEach((s, j) => rise(c, s, 90, 860 + j * 120, 'd', Math.min(...CH.abertura.map((x) => fitPx(x, 'd', 880, 110))), j ? ROXO : INK, B(5.75) + j * 0.12, { stag: 0.02, out: B(7) - 0.32 + j * 0.05 }));
+  pill(c, CH.pilula, 90, 340, { t0: B(7) - 0.1, px: 44 });
   const T0 = (i) => B(7 + 2 * i);
   const ringAng = (i) => {
     const d = t - T0(i); if (d < 0) return null;
@@ -563,7 +579,7 @@ function sRings(c, t) {
   }
   // desfecho
   rise(c, RG.final1, 90, 300, 'u', 46, MUTED, B(29.4), { w: 600 });
-  rise(c, RG.final2, 540, 1370, 'd', fitPx(RG.final2, 'd', 900, 130), ROXO_D, B(29.1), { align: 'center', stag: 0.035, dur: 0.45 });
+  rise(c, RG.final2, 540, 1370, 'd', fitPx(RG.final2, 'd', 900, 130), ROXO_D, B(30.5), { align: 'center', stag: 0.035, dur: 0.45 });
 }
 
 // =====================================================================
@@ -654,7 +670,7 @@ function sData(c, t) {
     // fonte, digitada
     if (t > B(38.5)) {
       const k = Math.floor(clamp((t - B(38.5)) * 70, 0, DD.fonte.length));
-      c.save(); c.translate(ox * 1.2, 0); c.font = FONT.u(30, 500); c.fillStyle = LAV; c.fillText(DD.fonte.slice(0, k), 90, 1510); c.restore();
+      c.save(); c.font = FONT.u(30, 500); c.fillStyle = LAV; c.fillText(DD.fonte.slice(0, k), 90, 1540); c.restore();
     }
   }
   rise(c, DD.conc1, 540, 1250, 'd', fitPx(DD.conc1, 'd', 900, 92), '#FFFFFF', B(41), { align: 'center', stag: 0.02 });

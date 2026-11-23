@@ -1,11 +1,29 @@
 // Trilha + SFX da semana 1 da Natureza em Cura, sintetizados em código. Determinístico (ruído com semente).
-// 90 BPM, Ré maior. 72 batidas = 48 s. Os hits seguem o mesmo mapa de batidas que o filme usa.
+// 90 BPM, Ré maior. A música corre na grade fixa; os efeitos caem nas "batidas de projeto" B(d),
+// que tempo.json ancora na narração (voz/voz_edit.wav) e que são encaixadas na grade de 1/8 de batida.
+// O filme usa o mesmo mapa, então imagem, efeito e fala batem juntos.
 import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
-export const SR = 48000, BPM = 90, BEATS = 72, DUR = 48;
+const HERE = path.dirname(fileURLToPath(import.meta.url));
+const TEMPO = JSON.parse(fs.readFileSync(path.join(HERE, 'tempo.json'), 'utf8'));
+export const SR = 48000, BPM = 90, DUR = TEMPO.dur;
 const BEAT = 60 / BPM, TAU = Math.PI * 2;
-const B = (i) => i * BEAT;
+export const BEATS = Math.floor(DUR / BEAT);
 const N = Math.ceil(SR * DUR);
+// batida de projeto → segundos (interpolação entre âncoras, encaixada em 1/8 de batida)
+export function warp(d, anc = TEMPO.ancoras, grid = BEAT / 8, offset = 0) {
+  let t;
+  if (d <= anc[0][0]) t = anc[0][1] + (d - anc[0][0]) * BEAT;
+  else if (d >= anc[anc.length - 1][0]) t = anc[anc.length - 1][1] + (d - anc[anc.length - 1][0]) * BEAT;
+  else for (let k = 0; k < anc.length - 1; k++) {
+    const [d0, t0] = anc[k], [d1, t1] = anc[k + 1];
+    if (d >= d0 && d <= d1) { t = t0 + ((d - d0) / (d1 - d0)) * (t1 - t0); break; }
+  }
+  return offset + Math.round((t - offset) / grid) * grid;
+}
+const B = (d) => warp(d);
 
 function mulberry32(a) {
   return function () {
@@ -36,6 +54,7 @@ const PENTA = [62, 64, 66, 69, 71, 74, 76, 78, 81]; // Ré pentatônica maior
 export function synth() {
   const fx = [new Float32Array(N), new Float32Array(N)];
   const mus = [new Float32Array(N), new Float32Array(N)];
+  const drm = [new Float32Array(N), new Float32Array(N)];
   const send = new Float32Array(N);
   const kicks = [];
   let seed = 1;
@@ -58,18 +77,18 @@ export function synth() {
   // ---------- instrumentos ----------
   const kick = (t0, g = 0.8) => {
     kicks.push([t0, g]); let ph = 0;
-    add(fx, t0, 0.5, (tt, k, n) => {
+    add(drm, t0, 0.5, (tt, k, n) => {
       ph += (TAU * (46 + 90 * Math.exp(-tt * 34))) / SR;
       return Math.sin(ph) * Math.exp(-tt * 8) * Math.min(1, k / 24) + n * Math.exp(-tt * 500) * 0.12;
     }, { g });
   };
   const rim = (t0, g = 0.16, pan = 0.15) => {
     const f = svf();
-    add(fx, t0, 0.12, (tt, k, n) => (f(n, 2200, 0.5)[1] * 1.6 + Math.sin(TAU * 520 * tt) * 0.5) * Math.exp(-tt * 55), { g, pan, rev: 0.25 });
+    add(drm, t0, 0.12, (tt, k, n) => (f(n, 2200, 0.5)[1] * 1.6 + Math.sin(TAU * 520 * tt) * 0.5) * Math.exp(-tt * 55), { g, pan, rev: 0.25 });
   };
   const shaker = (t0, g = 0.05, pan = -0.25) => {
     const f = svf();
-    add(fx, t0, 0.09, (tt, k, n) => f(n, 7000, 0.8)[2] * Math.min(1, tt * 120) * Math.exp(-tt * 45), { g, pan });
+    add(drm, t0, 0.09, (tt, k, n) => f(n, 7000, 0.8)[2] * Math.min(1, tt * 120) * Math.exp(-tt * 45), { g, pan });
   };
   const bass = (t0, m, len, g = 0.26) => {
     const f = svf(), fr = note(m); let ph = 0;
@@ -212,17 +231,33 @@ export function synth() {
   pop(B(5.75), 600, 0.09);
 
   // compassos 1½–4 · corrente
-  const groove = (b0, b1, { full = true, hatG = 0.045 } = {}) => {
-    for (let i = b0; i < b1; i++) {
-      kick(B(i), i % 4 === 0 ? 0.75 : 0.5);
-      if (i % 2 === 1) rim(B(i), 0.13);
-      shaker(B(i + 0.5), hatG); if (full) { shaker(B(i + 0.25), hatG * 0.5, 0.25); shaker(B(i + 0.75), hatG * 0.5, 0.25); }
-      const bar = BARS[Math.floor(i / 4)];
-      if (i % 2 === 0) bass(B(i), ROOT[bar], BEAT * 1.6);
+  // grade real: batida k em k·BEAT; acordes num ciclo por compasso real
+  const CICLO = ['D', 'Bm', 'G', 'A'];
+  const chordAt = (k) => CICLO[Math.floor(k / 4) % 4];
+  const realRange = (d0, d1) => { const a = Math.ceil(B(d0) / BEAT - 1e-6), b = Math.ceil(B(d1) / BEAT - 1e-6); return [a, b]; };
+  const groove = (d0, d1, { full = true, hatG = 0.045 } = {}) => {
+    const [a, b] = realRange(d0, d1);
+    for (let k = a; k < b; k++) {
+      const t = k * BEAT;
+      kick(t, k % 4 === 0 ? 0.75 : 0.5);
+      if (k % 2 === 1) rim(t, 0.13);
+      shaker(t + BEAT / 2, hatG); if (full) { shaker(t + BEAT / 4, hatG * 0.5, 0.25); shaker(t + 3 * BEAT / 4, hatG * 0.5, 0.25); }
+      if (k % 2 === 0) bass(t, ROOT[chordAt(k)], BEAT * 1.6);
     }
   };
+  const padBed = (d0, d1, g = 0.035, cut = 1100, fixo = null) => {
+    const [a, b] = realRange(d0, d1);
+    for (let k = a - (a % 4); k < b; k += 4) {
+      const t0 = Math.max(k, a) * BEAT, t1 = Math.min(k + 4, b) * BEAT;
+      if (t1 - t0 > 0.3) pad(t0, fixo || chordAt(k), t1 - t0 + 0.4, g, cut);
+    }
+  };
+  const kalBed = (d0, d1, g = 0.045) => {
+    const [a, b] = realRange(d0, d1);
+    for (let k = a - (a % 4); k < b; k += 4) [0, 1.5, 2.5, 3].forEach((o, j) => { const kk = k + o; if (kk >= a && kk < b) kal(kk * BEAT, PENTA[(Math.floor(k / 4) + j * 2) % 7 + 1], g, j % 2 ? 0.3 : -0.3); });
+  };
   groove(6, 20);
-  pad(B(6), 'D', B(8) - B(6)); for (let bar = 2; bar < 5; bar++) pad(B(bar * 4), BARS[bar], BEAT * 4);
+  padBed(6, 20);
   [7, 9, 11, 13, 15].forEach((b, j) => { clink(B(b), 0.17, -0.2 + j * 0.1); clink(B(b) + 0.07, 0.08, 0.2, 1.07); kal(B(b), PENTA[j + 1], 0.07); });
   // corrente estica
   clink(B(17), 0.15, -0.3, 0.95); clink(B(17) + 0.05, 0.13, 0.3, 1.04); clink(B(17) + 0.11, 0.1, 0, 0.9); thump(B(17), 0.4);
@@ -233,7 +268,7 @@ export function synth() {
 
   // compassos 5–7 · anéis: pra fora do corpo
   groove(20, 28, { full: false, hatG: 0.035 });
-  for (let bar = 5; bar < 8; bar++) pad(B(bar * 4), BARS[bar], BEAT * 4, 0.04);
+  padBed(20, 29, 0.04); padBed(29, 32, 0.045, 900, 'Bm');
   [21, 21.5, 22].forEach((b, j) => kal(B(b), [69, 74, 78][j], 0.08, -0.3 + j * 0.3));
   [[23, 440], [25, 370], [27, 300]].forEach(([b, f]) => { bwomp(B(b), f, 0.2); tick(B(b), 1400, 0.06); });
   swell(B(28), B(29), 0.22);
@@ -243,7 +278,7 @@ export function synth() {
 
   // compassos 8–10 · dado
   groove(32, 40, { full: false, hatG: 0.03 });
-  for (let bar = 8; bar < 11; bar++) pad(B(bar * 4), BARS[bar], BEAT * 4, 0.04, 900);
+  padBed(32, 44, 0.04, 900);
   whoosh(B(32) + 0.25, 0.3, 0.15, 800, 3000); // tarja verde
   pop(B(32.6), 420, 0.12);
   for (let j = 0; j < 15; j++) tick(B(34 + j * 0.25), 1500 + j * 85, 0.07, (j % 5 - 2) * 0.2);
@@ -251,14 +286,13 @@ export function synth() {
   tick(B(38.5), 2600, 0.05);
   // cigarros viram roda de gente: arpejo conectando
   whoosh(B(40), 0.4, 0.14, 2500, 600);
-  for (let j = 0; j < 12; j++) kal(B(40.5) + j * BEAT / 4, PENTA[j % 9], 0.06, j % 2 ? 0.35 : -0.35);
+  for (let j = 0; j < 12; j++) kal(B(40.5 + j * (42 - 40.5) / 12), PENTA[j % 9], 0.06, j % 2 ? 0.35 : -0.35);
   groove(40, 44, { full: true });
   kal(B(42), 74, 0.11); kal(B(42), 78, 0.08); boom(B(42), 0.35);
 
   // compassos 11–14 · o mínimo de hoje
   groove(44, 57, { full: true, hatG: 0.05 });
-  for (let bar = 11; bar < 15; bar++) pad(B(bar * 4), BARS[bar], BEAT * 4, 0.035);
-  for (let bar = 11; bar < 14; bar++) [0, 1.5, 2.5, 3].forEach((o, j) => kal(B(bar * 4 + o), PENTA[(bar + j * 2) % 7 + 1], 0.045, j % 2 ? 0.3 : -0.3));
+  padBed(44, 57, 0.035); kalBed(44, 55);
   whoosh(B(44) + 0.3, 0.4, 0.14, 500, 2500); scribble(B(44), B(44.6), 0.05); // pincelada
   [45.5, 48, 50.5, 53].forEach((b) => { whoosh(B(b), 0.25, 0.1, 1500, 4000, 0.3); pop(B(b) + 0.12, 600, 0.1); });
   for (let j = 0; j < 8; j++) tick(B(45.5) + 0.25 + j * 0.12, 2400, 0.06, 0.2); // relógio
@@ -269,7 +303,7 @@ export function synth() {
   whoosh(B(57), 0.5, 0.15, 300, 1200);
   river(B(57), B(62) - B(57), 0.08);
   groove(57, 62, { full: false, hatG: 0.03 });
-  pad(B(56), 'A', BEAT * 4, 0.035); pad(B(60), 'D', BEAT * 2, 0.035);
+  padBed(57, 62, 0.035);
   [57.5, 58, 58.5, 59.5, 60].forEach((b, j) => kal(B(b), [74, 71, 69, 66, 69][j], 0.06, 0.2));
   whoosh(B(62), 0.6, 0.22, 300, 3500);
 
@@ -277,12 +311,12 @@ export function synth() {
   groove(62, 66, { full: true, hatG: 0.04 });
   paper(B(62) + 0.1, 0.16, -0.3); paper(B(63) + 0.1, 0.14, 0.3);
   [64, 64.5, 65].forEach((b, j) => pop(B(b), 520 + j * 90, 0.1));
-  pad(B(64), 'G', BEAT * 2, 0.03);
+  padBed(62, 66, 0.03);
   whoosh(B(66), 0.35, 0.16, 3000, 600);
   bowl(B(66), 196, 0.22); kick(B(66), 0.6);
   pad(B(66), 'D', DUR - B(66), 0.04, 1300);
   [66.25, 66.5, 66.75, 67].forEach((b, j) => kal(B(b), [62, 66, 69, 74][j], 0.05));
-  for (let i = 67; i < 70; i++) { kick(B(i), 0.35); shaker(B(i + 0.5), 0.03); }
+  { const [a, b] = realRange(67, 70.5); for (let k = a; k < b; k++) { kick(k * BEAT, 0.35); shaker(k * BEAT + BEAT / 2, 0.03); } }
   scribble(B(68.5), B(70), 0.05);
   pop(B(70), 640, 0.12); pop(B(70.5), 760, 0.08);
   kal(B(70), 74, 0.07); kal(B(70.5), 78, 0.06); kal(B(71), 81, 0.05);
@@ -294,14 +328,46 @@ export function synth() {
     for (let k = 0; k < 0.28 * SR && i0 + k < N; k++) duck[i0 + k] = Math.min(duck[i0 + k], 1 - 0.45 * kg * Math.exp(-k / SR / 0.1));
   }
   const rev = reverb(send);
+  // grade para medir as batidas: só a música, sem voz
+  const grid = new Float32Array(N);
+  for (let i = 0; i < N; i++) grid[i] = (drm[0][i] + drm[1][i] + mus[0][i] + mus[1][i]) / 2;
+  // narração: a música abaixa sob a voz (seguidor de envelope), os efeitos abaixam menos
+  const voz = vozEditada(N);
+  const env = new Float32Array(N);
+  { let e = 0; const at = Math.exp(-1 / (0.015 * SR)), rl = Math.exp(-1 / (0.35 * SR));
+    for (let i = 0; i < N; i++) { const a = Math.abs(voz[i]); e = a > e ? at * e + (1 - at) * a : rl * e + (1 - rl) * a; env[i] = e; } }
+  let vr = 0, nv = 0; for (let i = 0; i < N; i++) if (env[i] > 0.02) { vr += voz[i] * voz[i]; nv++; }
+  vr = Math.sqrt(vr / Math.max(1, nv));
+  let br = 0; for (let i = 0; i < N; i++) { const b = (drm[0][i] + mus[0][i] + drm[1][i] + mus[1][i]) / 2; br += b * b; }
+  br = Math.sqrt(br / N);
+  const bedG = vr > 0 ? (vr * 0.42) / br : 1; // cama 7,5 dB abaixo da voz antes de abaixar
+  const fxG = bedG * 1.15;
   const L = new Float32Array(N), R = new Float32Array(N);
   for (let i = 0; i < N; i++) {
     const fade = Math.min(1, (N - i) / (SR * 1.2));
-    const l = (fx[0][i] + mus[0][i] * duck[i] + rev[0][i] * 0.34) * fade;
-    const r = (fx[1][i] + mus[1][i] * duck[i] + rev[1][i] * 0.34) * fade;
+    const fala = Math.min(1, env[i] / (vr * 0.6 || 1));
+    const dB = 1 - 0.5 * fala, dF = 1 - 0.3 * fala;
+    const l = ((drm[0][i] + mus[0][i] * duck[i] + rev[0][i] * 0.34) * bedG * dB + fx[0][i] * fxG * dF) * fade + voz[i];
+    const r = ((drm[1][i] + mus[1][i] * duck[i] + rev[1][i] * 0.34) * bedG * dB + fx[1][i] * fxG * dF) * fade + voz[i];
     L[i] = Math.tanh(l * 1.1) / 1.1; R[i] = Math.tanh(r * 1.1) / 1.1;
   }
-  return [L, R];
+  return { mix: [L, R], grid };
+}
+
+function vozEditada(N) {
+  const f = path.join(HERE, 'voz', 'voz_edit.wav'), out = new Float32Array(N);
+  if (!fs.existsSync(f)) return out;
+  const b = fs.readFileSync(f);
+  let p = 12, data = null, bits = 16, ch = 1;
+  while (p < b.length - 8) {
+    const id = b.toString('ascii', p, p + 4), len = b.readUInt32LE(p + 4);
+    if (id === 'fmt ') { ch = b.readUInt16LE(p + 10); bits = b.readUInt16LE(p + 22); }
+    if (id === 'data') { data = [p + 8, len]; break; }
+    p += 8 + len + (len & 1);
+  }
+  const [o, len] = data, step = (bits / 8) * ch;
+  for (let i = 0; i < Math.min(N, len / step); i++) out[i] = bits === 16 ? b.readInt16LE(o + i * step) / 32768 : b.readFloatLE(o + i * step);
+  return out;
 }
 
 // Reverb estilo Schroeder/Freeverb, dois canais descorrelacionados.
