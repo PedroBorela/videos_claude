@@ -1,0 +1,338 @@
+{
+  "w": 1080,
+  "h": 1920,
+  "fps": 60,
+  "dur": 48,
+  "pagina": "index.html",
+  "audio": "out/score.wav",
+  "seletor": "",
+  "controles": {
+    "gancho1": {
+      "tipo": "texto",
+      "rotulo": "Gancho · palavra que cai na poça",
+      "valor": "ÁGUA",
+      "trecho": "0,0–2,0 s"
+    },
+    "gancho2": {
+      "tipo": "texto",
+      "rotulo": "Gancho · linha 2 (a última letra rola)",
+      "valor": "PARADA",
+      "trecho": "0,0–2,0 s"
+    },
+    "gancho3": {
+      "tipo": "texto",
+      "rotulo": "Gancho · linha 3",
+      "valor": "DÁ",
+      "trecho": "0,7–4,0 s"
+    },
+    "gancho4": {
+      "tipo": "texto",
+      "rotulo": "Gancho · palavra esmagada",
+      "valor": "DENGUE.",
+      "trecho": "0,7–2,0 s"
+    },
+    "gancho5": {
+      "tipo": "texto",
+      "rotulo": "Gancho · palavra que sobe",
+      "valor": "CORPO",
+      "trecho": "1,3–4,0 s"
+    },
+    "gancho6": {
+      "tipo": "texto",
+      "rotulo": "Gancho · linha 2 nova (mesmo começo da antiga)",
+      "valor": "PARADO",
+      "trecho": "1,3–4,0 s"
+    },
+    "gancho7": {
+      "tipo": "texto",
+      "rotulo": "Gancho · palavra em verde",
+      "valor": "DOR.",
+      "trecho": "2,0–4,0 s"
+    },
+    "ganchoPilula": {
+      "tipo": "texto",
+      "rotulo": "Gancho · pílula",
+      "valor": "a segunda parte do ditado ninguém fala",
+      "trecho": "3,0–4,0 s"
+    },
+    "correntePilula": {
+      "tipo": "texto",
+      "rotulo": "Corrente · pílula do topo",
+      "valor": "ninguém acorda com dor do nada",
+      "trecho": "4,0–13,3 s"
+    },
+    "correnteSujeitos": {
+      "tipo": "texto",
+      "rotulo": "Corrente · linha pequena de cada elo (separe com |)",
+      "valor": "você fica|o sangue|a musculatura|a articulação|e aí chega a",
+      "trecho": "4,7–13,3 s"
+    },
+    "correnteVerbos": {
+      "tipo": "texto",
+      "rotulo": "Corrente · palavra grande de cada elo (separe com |)",
+      "valor": "PARADO|NÃO CIRCULA|ENCURTA|TRAVA|DOR",
+      "trecho": "4,7–13,3 s"
+    },
+    "correnteFecho": {
+      "tipo": "texto",
+      "rotulo": "Corrente · frase do zoom",
+      "valor": "É UMA CORRENTE.",
+      "trecho": "11,7–13,3 s"
+    },
+    "aneisTopo1": {
+      "tipo": "texto",
+      "rotulo": "Anéis · abertura, linha pequena",
+      "valor": "e a corrente continua",
+      "trecho": "13,3–15,3 s"
+    },
+    "aneisTopo2": {
+      "tipo": "texto",
+      "rotulo": "Anéis · abertura, linha grande",
+      "valor": "PRA FORA DO CORPO.",
+      "trecho": "13,3–15,3 s"
+    },
+    "aneisRotulos": {
+      "tipo": "texto",
+      "rotulo": "Anéis · rótulos, de fora para dentro",
+      "valor": "sair|conversar|aprender",
+      "trecho": "14,0–19,3 s"
+    },
+    "aneisAntes": {
+      "tipo": "texto",
+      "rotulo": "Anéis · linha pequena de cada quebra",
+      "valor": "quem para de mexer|quem para de sair|quem para de conversar",
+      "trecho": "15,3–19,3 s"
+    },
+    "aneisFrases": {
+      "tipo": "texto",
+      "rotulo": "Anéis · frase grande de cada quebra",
+      "valor": "PARA DE SAIR.|PARA DE CONVERSAR.|PARA DE APRENDER.",
+      "trecho": "15,3–19,3 s"
+    },
+    "aneisFinal1": {
+      "tipo": "texto",
+      "rotulo": "Anéis · desfecho, linha pequena",
+      "valor": "aí o que chega já não é só dor.",
+      "trecho": "19,3–21,3 s"
+    },
+    "aneisFinal2": {
+      "tipo": "texto",
+      "rotulo": "Anéis · desfecho, palavra grande",
+      "valor": "É SOFRIMENTO.",
+      "trecho": "19,3–21,3 s"
+    },
+    "dadoTarja": {
+      "tipo": "texto",
+      "rotulo": "Dado · tarja verde",
+      "valor": "O QUE A PESQUISA MOSTRA",
+      "trecho": "21,3–29,3 s"
+    },
+    "dadoTitulo": {
+      "tipo": "texto",
+      "rotulo": "Dado · título",
+      "valor": "ISOLAMENTO SOCIAL",
+      "trecho": "21,7–26,7 s"
+    },
+    "dadoSub": {
+      "tipo": "texto",
+      "rotulo": "Dado · subtítulo",
+      "valor": "tem risco de mortalidade comparável a",
+      "trecho": "22,0–26,7 s"
+    },
+    "dadoNumero": {
+      "tipo": "numero",
+      "rotulo": "Dado · quantidade de cigarros (1–15; a trilha tem 15 tiques)",
+      "valor": 15,
+      "passo": 1,
+      "trecho": "22,7–26,7 s"
+    },
+    "dadoUnidade1": {
+      "tipo": "texto",
+      "rotulo": "Dado · unidade, linha 1",
+      "valor": "cigarros",
+      "trecho": "25,2–26,7 s"
+    },
+    "dadoUnidade2": {
+      "tipo": "texto",
+      "rotulo": "Dado · unidade, linha 2",
+      "valor": "por dia",
+      "trecho": "25,3–26,7 s"
+    },
+    "dadoFonte": {
+      "tipo": "texto",
+      "rotulo": "Dado · fonte",
+      "valor": "Holt-Lunstad, Smith & Layton, 2010 · PLoS Medicine",
+      "trecho": "25,7–26,7 s"
+    },
+    "dadoConclusao1": {
+      "tipo": "texto",
+      "rotulo": "Dado · conclusão 1",
+      "valor": "VÍNCULO NÃO É LUXO.",
+      "trecho": "27,3–29,3 s"
+    },
+    "dadoConclusao2": {
+      "tipo": "texto",
+      "rotulo": "Dado · conclusão 2 (verde)",
+      "valor": "É SAÚDE.",
+      "trecho": "28,0–29,3 s"
+    },
+    "minimoTitulo": {
+      "tipo": "texto",
+      "rotulo": "Mínimo · título na pincelada",
+      "valor": "O MÍNIMO DE HOJE",
+      "trecho": "29,3–38,0 s"
+    },
+    "minimoItens": {
+      "tipo": "texto",
+      "rotulo": "Mínimo · itens (separe com |)",
+      "valor": "DE HORA EM HORA|3 ALONGAMENTOS|5 RESPIRAÇÕES|UM COPO D’ÁGUA",
+      "trecho": "30,3–38,0 s"
+    },
+    "minimoDetalhes": {
+      "tipo": "texto",
+      "rotulo": "Mínimo · detalhe de cada item (separe com |)",
+      "valor": "levanta da cadeira|direita, esquerda, frente e trás|fundas, com a coluna esticada|de meia em meia hora",
+      "trecho": "30,3–38,0 s"
+    },
+    "minimoTarja": {
+      "tipo": "texto",
+      "rotulo": "Mínimo · tarja verde",
+      "valor": "DE HORA EM HORA, NÃO DE MÊS EM MÊS",
+      "trecho": "36,7–38,0 s"
+    },
+    "aguaLinha1": {
+      "tipo": "texto",
+      "rotulo": "Água · linha 1",
+      "valor": "ÁGUA QUE CORRE",
+      "trecho": "38,0–41,3 s"
+    },
+    "aguaLinha2": {
+      "tipo": "texto",
+      "rotulo": "Água · linha 2 (verde)",
+      "valor": "NÃO CRIA LARVA.",
+      "trecho": "38,7–41,3 s"
+    },
+    "aguaExtra": {
+      "tipo": "texto",
+      "rotulo": "Água · linha pequena",
+      "valor": "com o corpo é igual.",
+      "trecho": "40,0–41,3 s"
+    },
+    "espacoTopo": {
+      "tipo": "texto",
+      "rotulo": "Espaço · frase do topo",
+      "valor": "na Natureza em Cura, a gente",
+      "trecho": "41,3–44,0 s"
+    },
+    "espacoPilulas": {
+      "tipo": "texto",
+      "rotulo": "Espaço · pílulas (separe com |)",
+      "valor": "movimenta o corpo|treina a respiração|senta em círculo",
+      "trecho": "42,7–44,0 s"
+    },
+    "marca1": {
+      "tipo": "texto",
+      "rotulo": "Marca · nome, linha 1",
+      "valor": "Natureza",
+      "trecho": "44,7–48,0 s"
+    },
+    "marca2": {
+      "tipo": "texto",
+      "rotulo": "Marca · nome, linha 2",
+      "valor": "em Cura",
+      "trecho": "44,9–48,0 s"
+    },
+    "marcaSub": {
+      "tipo": "texto",
+      "rotulo": "Marca · subtítulo",
+      "valor": "Centro de Cuidado e Cultura",
+      "trecho": "45,1–48,0 s"
+    },
+    "manuscrito": {
+      "tipo": "texto",
+      "rotulo": "Marca · manuscrito",
+      "valor": "Desperte sua natureza em cura",
+      "trecho": "45,7–48,0 s"
+    },
+    "cta1": {
+      "tipo": "texto",
+      "rotulo": "Chamada · linha 1",
+      "valor": "Comenta aqui:",
+      "trecho": "46,7–48,0 s"
+    },
+    "cta2": {
+      "tipo": "texto",
+      "rotulo": "Chamada · linha 2",
+      "valor": "quantas horas você ficou sentado ontem?",
+      "trecho": "46,7–48,0 s"
+    },
+    "arroba": {
+      "tipo": "texto",
+      "rotulo": "Chamada · arroba",
+      "valor": "@naturezaemcura",
+      "trecho": "47,0–48,0 s"
+    },
+    "corRoxo": {
+      "tipo": "cor",
+      "rotulo": "Cor · roxo (parede do estúdio)",
+      "valor": "#6A23B5",
+      "trecho": "0–48 s"
+    },
+    "corRoxoLogo": {
+      "tipo": "cor",
+      "rotulo": "Cor · roxo da logo",
+      "valor": "#AC62EA",
+      "trecho": "0–48 s"
+    },
+    "corLavanda": {
+      "tipo": "cor",
+      "rotulo": "Cor · lavanda (pílulas)",
+      "valor": "#E6D6FB",
+      "trecho": "0–48 s"
+    },
+    "corVerde": {
+      "tipo": "cor",
+      "rotulo": "Cor · verde folha (destaque)",
+      "valor": "#9DCD5A",
+      "trecho": "0–48 s"
+    },
+    "corFundo": {
+      "tipo": "cor",
+      "rotulo": "Cor · fundo claro",
+      "valor": "#FBF8FF",
+      "trecho": "0–48 s"
+    },
+    "corTinta": {
+      "tipo": "cor",
+      "rotulo": "Cor · texto escuro",
+      "valor": "#2B1248",
+      "trecho": "0–48 s"
+    },
+    "tremorDor": {
+      "tipo": "numero",
+      "rotulo": "Gancho · tremor da tela quando DOR bate (px)",
+      "valor": 22,
+      "passo": 2,
+      "trecho": "2,0–2,7 s"
+    },
+    "zoomFotos": {
+      "tipo": "numero",
+      "rotulo": "Espaço · zoom lento dentro das fotos (0 = parado)",
+      "valor": 0.1,
+      "passo": 0.02,
+      "trecho": "41,3–44,0 s"
+    },
+    "mostrarMosquito": {
+      "tipo": "booleano",
+      "rotulo": "Gancho · mostrar o mosquito",
+      "valor": true,
+      "trecho": "0,0–2,3 s"
+    },
+    "mostrarFotos": {
+      "tipo": "booleano",
+      "rotulo": "Espaço · usar as fotos do estúdio (fotos/*.webp)",
+      "valor": true,
+      "trecho": "41,3–44,0 s"
+    }
+  }
+}
