@@ -46,3 +46,16 @@ test('brainstorm: ordena pelo potencial, prende o formato e o potencial e grava 
   assert.equal(salvo.brainstorms.length, 1);
   assert.equal(salvo.brainstorms[0].projeto, 'naturezaflores');
 });
+
+test('ambientes com voz própria: Natureza em Cura e Natureza Psi falam com o tom e os limites deles', () => {
+  const nc = vozDoProjeto('naturezaemcura'), np = vozDoProjeto('naturezapsi');
+  assert.match(nc.quem, /Natureza em Cura/);
+  assert.match(nc.fala, /professor/);
+  assert.match(nc.regras, /nenhuma promessa de cura/);
+  assert.match(nc.regras, /indígena/);
+  assert.match(nc.regras, /#AC62EA/);
+  assert.match(np.quem, /Allan Borela/);
+  assert.match(np.regras, /CVV 188/);
+  assert.match(np.regras, /sem roxo, lótus, folha ou mandala/);
+  for (const v of [nc, np]) { assert.doesNotMatch(v.regras, /VOZ DO PEDRO/); assert.match(v.regras, /nunca "comenta PALAVRA/); assert.equal(v.proprio, false); }
+});

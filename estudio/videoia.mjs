@@ -15,6 +15,7 @@ import * as Meta from './meta.mjs';
 import { listarPosts, listarAnalises } from './analytics.mjs';
 import { regrasVoz } from './skillsig.mjs';
 import { salvarRoteiro } from './roteiros.mjs';
+import { vozDoProjeto } from './voz.mjs';
 
 const DIR = path.join(import.meta.dirname, 'videoia');
 const ID_OK = /^[A-Za-z0-9_-]{2,60}$/;
@@ -597,16 +598,8 @@ export const SCHEMA_BRAINSTORM = {
   },
 };
 
-// para quem é o conteúdo: a voz do Pedro na marca dele; nos clientes, o público e o tom do cliente
-export function vozDoProjeto(projeto) {
-  const a = readMeta().ambientes?.[projeto] || {};
-  const regras = regrasVoz();
-  if (!projeto || projeto === 'pedroborela') return { quem: `o Pedro Borela (${a.nome || 'pedroborela.dev'}: ${a.sub || 'motion design feito em código'})`, regras };
-  return {
-    quem: `o cliente ${a.nome || projeto} (${a.sub || 'cliente do Pedro'}); o Pedro produz o conteúdo, mas o post é da marca do cliente e fala com o público dele`,
-    regras: regras.replace(/=== VOZ DO PEDRO ===[\s\S]*$/, '') + '=== VOZ DO PROJETO ===\nPT-BR, no tom da marca do cliente: próximo, direto, sem jargão de programação e sem falar do Pedro. Nada de promessas falsas. CTA variado e pelo objetivo (salvar, mandar para alguém, comentar uma opinião, chamar no direct para encomendar/orçar, link na bio); sem automação de direct: nunca "comenta PALAVRA que eu te mando".',
-  };
-}
+// para quem é o conteúdo: vem de voz.mjs (o Pedro na marca dele; nos clientes, o tom do cliente)
+export { vozDoProjeto } from './voz.mjs';
 function publicoDoProjeto(refDir) {
   const c = Ref.listarAnalisesComentarios(...(refDir ? [refDir] : []))[0];
   if (!c) return '';

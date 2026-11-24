@@ -141,6 +141,9 @@ async function encode(pg, t0, t1, file, withAudio = true) {
     console.time('render');
     await encode(pg, 0, DUR, path.join(OUT, 'natureza_s1.mp4'));
     console.log('\nvídeo → out/natureza_s1.mp4');
+    // capa do card no Estúdio: o fechamento com a lótus e a chamada
+    await pg.evaluate((t) => window.seek(t), DUR - 1);
+    fs.writeFileSync(path.join(ROOT, 'poster.jpg'), await pg.screenshot({ type: 'jpeg', quality: 90 }));
     console.timeEnd('render');
   }
   await browser.close();

@@ -31,7 +31,7 @@ window.Criador = (() => {
 
   function padrao() {
     return {
-      titulo: '', ambiente: S.amb || '', tipo: 'reel', formato: '9:16', duracao: 30, duracaoLivre: true, brief: '', paleta: '',
+      titulo: '', ambiente: S.amb || '', tipo: 'reel', formato: '9:16', duracao: 30, duracaoLivre: true, brief: '', paleta: C.ambientes?.[S.amb]?.paleta || '',
       estilo: '', efeitos: [], trilha: 'eletronica', sons: [], voz: 'vou-gravar', assets: [], web: [], roteiro: null, wpm: 150,
       entrega: 'video', slides: [],
     };
@@ -536,6 +536,11 @@ window.Criador = (() => {
     main.querySelectorAll('.cr-step').forEach((sec) => espiao.observe(sec));
   }
   let espiao = null;
+  // trocar o ambiente traz as cores da marca, a menos que o Pedro tenha escrito outras
+  function paletaDoAmbiente() {
+    const daMarca = Object.values(C.ambientes).map((a) => a.paleta).filter(Boolean);
+    if (!K.paleta.trim() || daMarca.includes(K.paleta)) K.paleta = C.ambientes[K.ambiente]?.paleta || '';
+  }
 
   function linhaAnexo(a, comTipo = false) {
     const i = a.id;
@@ -1221,7 +1226,7 @@ window.Criador = (() => {
     if (el.matches('[data-cr-rot-slides]') && el.value) return puxarSlides(el.value);
     if (el.dataset.qdRefs != null) { K.qdRefs = el.checked; guardarK(); return; }
     if (el.dataset.som) { K.sons = el.checked ? [...K.sons, el.dataset.som] : K.sons.filter((x) => x !== el.dataset.som); guardarK(); el.closest('.sfx').classList.toggle('on', el.checked); }
-    else if (el.dataset.k && el.tagName === 'SELECT') { guardarK(); redesenhar(); }
+    else if (el.dataset.k && el.tagName === 'SELECT') { if (el.dataset.k === 'ambiente') paletaDoAmbiente(); guardarK(); redesenhar(); }
     else if (el.dataset.k === 'wpm') redesenhar();
     else if (el.dataset.tipoArq) { const a = arquivos.find((x) => x.id === el.dataset.tipoArq); if (a) { a.tipo = el.value; if (a.arquivo) { (K.arqMeta ||= {})[a.arquivo] = { ...(K.arqMeta[a.arquivo] || {}), tipo: a.tipo }; guardarK(); } } }
     else if (el.dataset.feito) { K.plano.plano.precisa[+el.dataset.feito].feito = el.checked; guardarK(); el.closest('.pl-chk').classList.toggle('ok', el.checked); }

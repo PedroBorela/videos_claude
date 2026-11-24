@@ -1031,6 +1031,26 @@
         ]
       },
       "notas": "Sem trilha (pedido). prep.py → prep_assets.py → tools/destaques.py (OCR dos prints em estudio/videoia/Dezqp2BhUou/prints_materias, fontes em FONTES_E_PRINTS.md) → timing.mjs → audio.mjs → render.mjs. Controles no estudio.json. A gravação de terminal PHP2Shell do pedido NÃO é usada (mostra um ataque real). v2: prints estáticos (só o marcador anda), cartão final cabendo na tela."
+    },
+    "natureza_cura_s1": {
+      "titulo": "Água parada dá dengue, corpo parado dá dor",
+      "tipo": "reel",
+      "marca": "@naturezaemcura",
+      "serie": "Onda 1 · semana 1",
+      "status": "pronto",
+      "formato": "9:16",
+      "principal": "natureza_cura_s1/out/natureza_s1.mp4",
+      "descricao": "Reel apresentativo narrado pelo professor: o ditado virado, a corrente que vai do corpo parado à dor e ao isolamento, o dado de Holt-Lunstad (2010), o mínimo do dia e o fechamento no espaço com a lótus desabrochando.",
+      "usa": {
+        "libs": [
+          "puppeteer-core",
+          "ffmpeg-static",
+          "@fontsource/nunito",
+          "@fontsource/inter",
+          "@fontsource/courgette"
+        ]
+      },
+      "ambiente": "naturezaemcura"
     }
   },
   "skills": {
@@ -1575,6 +1595,60 @@
       "sub": "vídeos pessoais",
       "cor": "#c08ad6",
       "ordem": 5
+    },
+    "naturezaemcura": {
+      "nome": "Natureza em Cura",
+      "sub": "cliente · centro de cuidado e cultura em Manhuaçu · @naturezaemcura",
+      "cor": "#ac62ea",
+      "ordem": 6,
+      "instagram": "naturezaemcura",
+      "marca": "estudio/marcas/naturezaemcura.md",
+      "paleta": "roxo #6A23B5 (parede do estúdio) e #AC62EA (logo), lavanda #E6D6FB, verde folha #9DCD5A só no destaque, azul lótus #8388F1, off-white #FBF8FF; títulos em Nunito Black, logotipo em DejaVu Sans Bold, manuscrito em cursiva \"Desperte sua natureza em cura\"; pílulas lavanda, tarja verde só para dado e mínimo praticável, pincelada roxa atrás do título, divisor com florzinha de lótus",
+      "voz": {
+        "quem": "a Natureza em Cura (@naturezaemcura), centro de cuidado e cultura em Manhuaçu: aulas de yoga, meditação, sessões e curso de reiki, encontros terapêuticos, palestras e aulas particulares, desde 2018. O Pedro produz o conteúdo; quem fala é o professor do centro, para gente da região",
+        "fala": "o professor do centro",
+        "tom": [
+          "direto, quente, com pé no chão, sem misticismo e sem tom de coach; fala com uma pessoa, não com uma plateia",
+          "ditado popular, analogia do dia a dia e pergunta com cumplicidade (\"concorda comigo?\"); nada de frase de efeito vazia",
+          "identidade entra por consequência, nunca por apresentação institucional",
+          "legenda: primeira linha segura o dedo (cena, pergunta que cutuca, frase curta ou dado), nunca \"você sabia que\"; parágrafos de 1 a 3 linhas com um emoji pequeno no começo; 120 a 220 palavras (post: 90 a 140); 8 a 12 hashtags misturando amplo e local",
+          "semana em três camadas sobre o mesmo tema: carrossel ensina a tese, post do feed desdobra por outro ângulo (nunca resume o carrossel), reels é o professor na câmera"
+        ],
+        "limites": [
+          "nenhuma promessa de cura, nenhum diagnóstico e nenhuma orientação clínica individual por comentário ou direct",
+          "se o tema encostar em sofrimento mais profundo, dizer com naturalidade que não substitui acompanhamento profissional; prática soma, não substitui tratamento",
+          "nunca corpo como resultado estético, nem antes e depois",
+          "nada de figura humana estilizada representando indígena nem grafismo atribuído a povo específico; ancestralidade vira floresta, território, objeto e textura",
+          "dado científico sempre com a fonte (autor, ano) e conferido antes de publicar"
+        ],
+        "cta": "uma chamada só, clara e específica: comentar uma resposta concreta, salvar, marcar alguém ou chamar no WhatsApp (33) 98438-5658"
+      }
+    },
+    "naturezapsi": {
+      "nome": "Natureza Psi",
+      "sub": "cliente · Allan Borela, psicólogo clínico (CRP-04/75966) · @allanborela.naturezapsi",
+      "cor": "#7f9bb8",
+      "ordem": 7,
+      "instagram": "allanborela.naturezapsi",
+      "marca": "estudio/marcas/naturezapsi.md",
+      "paleta": "clínica e sóbria, nada espiritual: azul-ardósia escuro #2C3E50, verde-técnico #2F8F6F só para dado e aviso de segurança, muito branco #FFFFFF, cinza-claro #E6EAEE de apoio; texto em Open Sans/Nunito; faixa sólida atrás do título, divisor de linha fina com ponto, ícones em círculo cinza-azulado, moldura fina só na capa e no fechamento, manuscrito \"Descomplicando a saúde mental\"; sem roxo, lótus, folha ou mandala",
+      "voz": {
+        "quem": "o Allan Borela (@allanborela.naturezapsi), psicólogo clínico em Manhuaçu-MG e online, pós-graduado em Terapia de Aceitação e Compromisso (ACT); atende adolescentes, adultos, idosos e grupos e faz palestras e treinamentos. O Pedro produz o conteúdo; quem fala é o Allan",
+        "fala": "o Allan",
+        "tom": [
+          "clínico e sóbrio, direto e quente, sem misticismo, sem linguagem espiritual e sem tom de coach ou motivacional",
+          "descomplica a saúde mental com analogia do dia a dia e base em evidência; descreve a situação real da pessoa antes de oferecer qualquer saída",
+          "legenda: primeira linha segura o dedo (cena, pergunta que cutuca, frase curta ou dado), nunca \"você sabia que\"; parágrafos de 1 a 3 linhas com um emoji pequeno no começo; 120 a 220 palavras (post: 90 a 140); 8 a 12 hashtags misturando amplo e local",
+          "no máximo três slides de sete com foto do Allan (capa, prova de campo, fechamento); o resto é texto, ícone, gráfico ou ambiente"
+        ],
+        "limites": [
+          "nenhuma promessa de cura, nenhum diagnóstico e nenhuma orientação clínica individual por comentário ou direct",
+          "se o tema encostar em sofrimento mais profundo, dizer com naturalidade que o conteúdo não substitui acompanhamento profissional; em risco, indicar o CVV 188",
+          "respeitar o Código de Ética do psicólogo: sem antes e depois, sem depoimento de paciente, sem caso identificável (caso composto e genérico), sem promessa de resultado",
+          "dado científico sempre com a fonte (autor, ano) e conferido antes de publicar"
+        ],
+        "cta": "uma chamada só, clara e específica: salvar, mandar para alguém, comentar uma opinião ou chamar no direct ou WhatsApp (33) 98438-5658 para agendar"
+      }
     },
     "kit": {
       "nome": "Kit compartilhado",

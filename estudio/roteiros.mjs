@@ -4,7 +4,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { rodarClaude } from './claude.mjs';
-import { trecho, regrasVoz } from './skillsig.mjs';
+import { trecho } from './skillsig.mjs';
+import { vozDoProjeto } from './voz.mjs';
 import { rankingComentarios, repeticoesComentarios } from './apify.mjs';
 
 const DIR_REF = path.join(import.meta.dirname, 'referencias');
@@ -251,9 +252,11 @@ const TAREFA_SLIDES = {
 export function promptEtapa(etapa, r, extra = {}, { dirRef = DIR_REF, dirVideo = DIR_VIDEO } = {}) {
   const refs = contextoReferencias(r, dirRef, dirVideo);
   if (etapa === 'referencias' && !refs) throw new Error('escolha ao menos uma referência (análise, comentários, reels ou análise de vídeo/carrossel) para analisar');
-  const voz = regrasVoz();
+  const V = vozDoProjeto(r.ambiente || 'pedroborela');
   const pedido = extra.pedido ? dado('PEDIDO DO PEDRO', extra.pedido) : '';
-  const cab = `Você é o roteirista do Pedro Borela (@pedroborela.dev, dev full-stack que faz motion em código). Responda só com o JSON do esquema.\n\n${voz}`;
+  const cab = V.proprio
+    ? `Você é o roteirista do Pedro Borela (@pedroborela.dev, dev full-stack que faz motion em código). Responda só com o JSON do esquema.\n\n${V.regras}`
+    : `Você é o roteirista que escreve para ${V.quem}. O Pedro produz e faz os pedidos, mas o conteúdo é da marca: onde as tarefas abaixo dizem "o Pedro diz" ou "tom do Pedro", leia "${V.fala} diz" e "tom da marca". Responda só com o JSON do esquema.\n\n${V.regras}`;
   const corpo = {
     briefing: `Tarefa: antes de escrever, descubra o que falta para um bom roteiro de Instagram sobre o assunto abaixo.
 Pergunte SÓ o que não dá para deduzir: ${r.briefing?.formato ? `(o formato já está decidido: ${r.briefing.formato}; NÃO pergunte o formato) ` : 'formato (reel, carrossel, imagem, story), '} objetivo (saves, shares, comments, follows), pilar (educativo, história, engajamento, promoção), público, duração em segundos (reel).
@@ -343,7 +346,8 @@ export function rodarEtapa(id, etapa, extra = {}, { modelo = 'sonnet', dir = DIR
 }
 
 export function planejarSemana({ tema = '', publico = '', pilares = '40% educativo, 30% história, 20% engajamento, 10% promoção', cadencia = '4 a 5 posts no feed + stories diários', ambiente = 'pedroborela' } = {}, { modelo = 'sonnet', dir = DIR, rodar = rodarClaude } = {}) {
-  const prompt = `Você é o estrategista de conteúdo do Pedro Borela (@pedroborela.dev). Responda só com o JSON do esquema.\n\n${regrasVoz()}\n\n` +
+  const V = vozDoProjeto(ambiente);
+  const prompt = `Você é o estrategista de conteúdo ${V.proprio ? 'do Pedro Borela (@pedroborela.dev)' : `que planeja para ${V.quem}`}. Responda só com o JSON do esquema.\n\n${V.regras}\n\n` +
     `Tarefa: monte o plano da semana seguindo ig-content-planner: um item por dia de post (formato, pilar, fórmula IG1..IG10, ângulo de 1 linha, objetivo, horário), a meta de salvamentos + compartilhamentos e o balance check da skill.\n\n${trecho('semana')}\n\n` +
     dado('PEDIDO DO PEDRO', JSON.stringify({ tema, publico, pilares, cadencia }));
   return rodar({
