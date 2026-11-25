@@ -4,7 +4,7 @@ Centro de Cuidado e Cultura em Manhuaçu, desde 2018. Instagram: **@naturezaemcu
 
 Aulas de yoga, meditação, sessões e curso de reiki, encontros terapêuticos, palestras e aulas particulares.
 
-**Quem fala:** o Allan Borela, psicólogo e empreendedor à frente do centro, na primeira pessoa. O olhar de psicólogo aparece no cuidado com as palavras, não em jargão clínico.
+**Quem fala:** o Allan Borela, terapeuta holístico e professor de yoga, ou a Thaís Aguiar, professora de yoga e terapeuta holística, na primeira pessoa. Aqui nenhum dos dois fala como psicólogo: psicologia é a Natureza Psi, separada. Sem CRP, sem "clínica", sem cerimônias com medicina no feed.
 
 No Estúdio este é o ambiente **Natureza em Cura** (`naturezaemcura` em `estudio/meta.json`). A voz e a paleta de lá entram sozinhas nos Roteiros, no brainstorm, no Assistente e no Criar.
 
@@ -90,7 +90,7 @@ Legenda de verdade, bem escrita, com recursos literários, e não texto de vende
 
 - **Carrossel** ensina a tese, do gancho ao mínimo praticável. É o conteúdo que se salva.
 - **Post do feed** desdobra por outro ângulo (aplicação, público, ferramenta, checagem, crédito). Nunca resume o carrossel.
-- **Reels** é o Allan na câmera: um com cena de campo, caso composto e pesquisa; outro curto e prático.
+- **Reels** é o Allan ou a Thaís na câmera: um com cena de campo, caso composto e pesquisa; outro curto e prático.
 
 Regra de ouro: antes de gerar qualquer arte, leia o texto do slide em voz alta. Se travar na boca, corrija ali mesmo.
 

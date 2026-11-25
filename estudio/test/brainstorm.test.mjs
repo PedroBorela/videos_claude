@@ -50,8 +50,10 @@ test('brainstorm: ordena pelo potencial, prende o formato e o potencial e grava 
 test('ambientes com voz própria: Natureza em Cura e Natureza Psi falam com o tom e os limites deles', () => {
   const nc = vozDoProjeto('naturezaemcura'), np = vozDoProjeto('naturezapsi');
   assert.match(nc.quem, /Natureza em Cura/);
-  assert.match(nc.fala, /Allan/);
-  assert.match(nc.quem, /Allan Borela, psicólogo e empreendedor/);
+  assert.match(nc.fala, /Allan ou a Thaís/);
+  assert.match(nc.quem, /nenhum dos dois fala como psicólogo/);
+  assert.match(nc.regras, /nunca usar o título de psicólogo/);
+  assert.match(np.quem, /Thaís Aguiar, psicóloga/);
   assert.match(nc.regras, /nenhuma promessa de cura/);
   assert.match(nc.regras, /indígena/);
   assert.match(nc.regras, /#AC62EA/);

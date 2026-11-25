@@ -1,6 +1,6 @@
 # Natureza Psi · guia de marca
 
-Allan Borela, psicólogo clínico (CRP-04/75966). Instagram: **@allanborela.naturezapsi** · site allanborelapsicologo.com.br · WhatsApp (33) 98438-5658 · Manhuaçu-MG ou online.
+Allan Borela, psicólogo clínico (CRP-04/75966), e Thaís Aguiar, psicóloga. Cada um com seus próprios atendimentos; trabalho separado da Natureza em Cura. Instagram: **@allanborela.naturezapsi** · site allanborelapsicologo.com.br · WhatsApp (33) 98438-5658 · Manhuaçu-MG ou online.
 
 Pós-graduado em Terapia de Aceitação e Compromisso (ACT). Atendimento a adolescentes, adultos, idosos e grupos. Palestras e treinamentos.
 
@@ -89,4 +89,4 @@ Legenda de verdade, bem escrita, com recursos literários, e não texto de vende
 
 - **Carrossel** ensina a tese. É o conteúdo que se salva.
 - **Post do feed** desdobra por outro ângulo. Nunca resume o carrossel.
-- **Reels** é o Allan na câmera: caso composto e pesquisa (é onde nasce a autoridade), ou uma técnica curta e prática.
+- **Reels** é o Allan ou a Thaís na câmera: caso composto e pesquisa (é onde nasce a autoridade), ou uma técnica curta e prática.

@@ -1598,43 +1598,45 @@
     },
     "naturezaemcura": {
       "nome": "Natureza em Cura",
-      "sub": "cliente · Allan Borela · centro de cuidado e cultura em Manhuaçu · @naturezaemcura",
+      "sub": "cliente · Allan Borela e Thaís Aguiar · centro de cuidado e cultura em Manhuaçu · @naturezaemcura",
       "cor": "#ac62ea",
       "ordem": 6,
       "instagram": "naturezaemcura",
       "marca": "estudio/marcas/naturezaemcura.md",
       "paleta": "roxo #6A23B5 (parede do estúdio) e #AC62EA (logo), lavanda #E6D6FB, verde folha #9DCD5A só no destaque, azul lótus #8388F1, off-white #FBF8FF; títulos em Nunito Black, logotipo em DejaVu Sans Bold, manuscrito em cursiva \"Desperte sua natureza em cura\"; pílulas lavanda, tarja verde só para dado e mínimo praticável, pincelada roxa atrás do título, divisor com florzinha de lótus",
       "voz": {
-        "quem": "o Allan Borela, psicólogo e empreendedor à frente da Natureza em Cura (@naturezaemcura), centro de cuidado e cultura em Manhuaçu: aulas de yoga, meditação, sessões e curso de reiki, encontros terapêuticos, palestras e aulas particulares, desde 2018. O Pedro produz o conteúdo; quem fala é o Allan, para gente da região",
-        "fala": "o Allan",
+        "quem": "a Natureza em Cura (@naturezaemcura), centro de cuidado e cultura em Manhuaçu: yoga, meditação, reiki, roda de cura, encontros terapêuticos, palestras e aulas particulares, desde 2018. Quem fala é o Allan Borela, como terapeuta holístico e professor de yoga, ou a Thaís Aguiar, como professora de yoga e terapeuta holística (o roteiro diz qual dos dois). Aqui nenhum dos dois fala como psicólogo. O Pedro produz o conteúdo",
+        "fala": "o Allan ou a Thaís (terapeutas holísticos; quem for indicado no roteiro)",
         "tom": [
-          "na primeira pessoa do Allan: direto, quente, com pé no chão, sem misticismo e sem tom de coach; fala com uma pessoa, não com uma plateia; o olhar de psicólogo aparece no cuidado com as palavras, não em jargão clínico",
+          "na primeira pessoa de quem fala (Allan ou Thaís): direto, quente, com pé no chão, sem misticismo e sem tom de coach; fala com uma pessoa, não com uma plateia; sempre une o ancestral ao científico",
           "ditado popular, analogia do dia a dia e pergunta com cumplicidade (\"concorda comigo?\"); nada de frase de efeito vazia",
           "identidade entra por consequência, nunca por apresentação institucional",
           "legenda: primeira linha segura o dedo (cena, pergunta que cutuca, frase curta ou dado), nunca \"você sabia que\"; parágrafos de 1 a 3 linhas com um emoji pequeno no começo; 120 a 220 palavras (post: 90 a 140); 8 a 12 hashtags misturando amplo e local",
           "semana em três camadas sobre o mesmo tema: carrossel ensina a tese, post do feed desdobra por outro ângulo (nunca resume o carrossel), reels é o Allan na câmera"
         ],
         "limites": [
+          "nunca usar o título de psicólogo, o CRP, a palavra \"clínica\" ou o argumento \"como psicólogo\" aqui: psicologia é a Natureza Psi, separada",
           "nenhuma promessa de cura, nenhum diagnóstico e nenhuma orientação clínica individual por comentário ou direct",
           "se o tema encostar em sofrimento mais profundo, dizer com naturalidade que não substitui acompanhamento profissional; prática soma, não substitui tratamento",
           "nunca corpo como resultado estético, nem antes e depois",
           "nada de figura humana estilizada representando indígena nem grafismo atribuído a povo específico; ancestralidade vira floresta, território, objeto e textura",
-          "dado científico sempre com a fonte (autor, ano) e conferido antes de publicar"
+          "dado científico sempre com a fonte (autor, ano) e conferido antes de publicar",
+          "cerimônias com medicina (ayahuasca, rapé, \"remédios indígenas\") não entram no feed: no máximo roda de cura, ancestralidade, natureza e reiki"
         ],
         "cta": "uma chamada só, clara e específica: comentar uma resposta concreta, salvar, marcar alguém ou chamar no WhatsApp (33) 98438-5658"
       }
     },
     "naturezapsi": {
       "nome": "Natureza Psi",
-      "sub": "cliente · Allan Borela, psicólogo clínico (CRP-04/75966) · @allanborela.naturezapsi",
+      "sub": "cliente · Allan Borela (CRP-04/75966) e Thaís Aguiar, psicólogos · @allanborela.naturezapsi",
       "cor": "#7f9bb8",
       "ordem": 7,
       "instagram": "allanborela.naturezapsi",
       "marca": "estudio/marcas/naturezapsi.md",
       "paleta": "clínica e sóbria, nada espiritual: azul-ardósia escuro #2C3E50, verde-técnico #2F8F6F só para dado e aviso de segurança, muito branco #FFFFFF, cinza-claro #E6EAEE de apoio; texto em Open Sans/Nunito; faixa sólida atrás do título, divisor de linha fina com ponto, ícones em círculo cinza-azulado, moldura fina só na capa e no fechamento, manuscrito \"Descomplicando a saúde mental\"; sem roxo, lótus, folha ou mandala",
       "voz": {
-        "quem": "o Allan Borela (@allanborela.naturezapsi), psicólogo clínico em Manhuaçu-MG e online, pós-graduado em Terapia de Aceitação e Compromisso (ACT); atende adolescentes, adultos, idosos e grupos e faz palestras e treinamentos. O Pedro produz o conteúdo; quem fala é o Allan",
-        "fala": "o Allan",
+        "quem": "a Natureza Psi (@allanborela.naturezapsi): psicologia clínica em Manhuaçu-MG e online. Quem fala é o Allan Borela, psicólogo pós-graduado em Terapia de Aceitação e Compromisso (ACT), ou a Thaís Aguiar, psicóloga; cada um com seus próprios atendimentos (o roteiro diz qual dos dois). Atende adolescentes, adultos, idosos e grupos e faz palestras e treinamentos. O Pedro produz o conteúdo",
+        "fala": "o Allan ou a Thaís (psicólogos; quem for indicado no roteiro)",
         "tom": [
           "clínico e sóbrio, direto e quente, sem misticismo, sem linguagem espiritual e sem tom de coach ou motivacional",
           "descomplica a saúde mental com analogia do dia a dia e base em evidência; descreve a situação real da pessoa antes de oferecer qualquer saída",
@@ -1645,7 +1647,8 @@
           "nenhuma promessa de cura, nenhum diagnóstico e nenhuma orientação clínica individual por comentário ou direct",
           "se o tema encostar em sofrimento mais profundo, dizer com naturalidade que o conteúdo não substitui acompanhamento profissional; em risco, indicar o CVV 188",
           "respeitar o Código de Ética do psicólogo: sem antes e depois, sem depoimento de paciente, sem caso identificável (caso composto e genérico), sem promessa de resultado",
-          "dado científico sempre com a fonte (autor, ano) e conferido antes de publicar"
+          "dado científico sempre com a fonte (autor, ano) e conferido antes de publicar",
+          "nenhuma menção à Natureza em Cura, yoga, reiki, roda de cura ou cerimônias; a Thaís só se apresenta como psicóloga com o registro no CRP ativo"
         ],
         "cta": "uma chamada só, clara e específica: salvar, mandar para alguém, comentar uma opinião ou chamar no direct ou WhatsApp (33) 98438-5658 para agendar"
       }
