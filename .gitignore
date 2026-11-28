@@ -72,3 +72,6 @@ black-october-prints/*_rects.json
 !black-october/**/*.woff2
 !black-october/**/*.ttf
 !black-october-prints/entrega/*.png
+
+# Mentoria: material pessoal (base estratégica completa, biografia) fica só no computador
+.claude/skills/mentoria-natureza/privado/
