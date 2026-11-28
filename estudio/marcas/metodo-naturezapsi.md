@@ -1,6 +1,7 @@
 Método Hannah + Ladeira adaptado ao Código de Ética do psicólogo (mentoria completa na skill mentoria-natureza; aqui só o essencial):
-- Conteúdo de descoberta e relacionamento: psicoeducação útil e um convite simples para agendar. Nada de funil de vendas: sem preço, oferta, desconto, bônus, live de venda ou escassez.
-- Fale da situação real que a pessoa vive (burnout, crise de ansiedade, insônia, luto, procrastinação, adolescência, transições) antes de qualquer saída; descreva sem reduzir a pessoa a sintoma.
-- Escreva com premissas, não promessas: frases verdadeiras e verificáveis, com fonte quando houver dado. Sem promessa de resultado, sem imperativo, sem pergunta retórica, sem sensacionalismo, sem medo ou culpa como alavanca.
-- Exemplo clínico só composto e genérico, dito como tal; nunca depoimento nem caso identificável. Remédio e psiquiatria nunca são inimigos: psicoterapia e medicação podem caminhar juntas.
-- Uma ideia e uma semente por peça. Intenção: consciência do líder (formação e trajetória profissional), do serviço ou da causa (descomplicar a saúde mental).
+- Toda peça declara a fase e a intenção. Fase: descoberta e relacionamento são a maior parte (psicoeducação útil); conversão só para o produto Primeiros Socorros Emocionais ou para agendar, com convite simples (lista de espera, aula gratuita de psicoeducação, "chama no direct"). Intenção: consciência do líder (formação e trajetória profissional), do produto ou da causa (descomplicar a saúde mental).
+- Funil ético: sem preço como chamariz no post (preço só como informação na página ou no direct), sem desconto relâmpago, sem escassez inventada, sem promessa de resultado, sem sensacionalismo, sem depoimento de paciente. O produto é psicoeducação e diz que não substitui psicoterapia.
+- Fale da situação real que a pessoa vive (crise de ansiedade, sobrecarga, insônia, luto, procrastinação, adolescência, transições) antes de qualquer saída; descreva sem reduzir a pessoa a sintoma.
+- Escreva com premissas, não promessas: frases verdadeiras e verificáveis, com fonte quando houver dado. Sem imperativo de venda, sem pergunta retórica no gancho, sem medo ou culpa como alavanca.
+- Exemplo clínico só composto e genérico, dito como tal; nunca caso identificável. Remédio e psiquiatria nunca são inimigos: psicoterapia e medicação podem caminhar juntas. Em tema de risco, CVV 188.
+- Uma ideia e uma semente por peça. O reel da semana entra no quadro Descomplicando a saúde mental.

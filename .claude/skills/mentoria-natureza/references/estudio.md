@@ -21,7 +21,8 @@ A tela "Como funciona" do próprio Estúdio explica cada tela em detalhe.
 
 - Ao abrir um roteiro novo, escolha o **ambiente certo** e escreva no assunto quem fala ("na voz da Thaís") e a fase ("descoberta, sem CTA de venda"). A IA do Estúdio respeita isso.
 - Um assunto bem escrito para o Estúdio tem: o tema, a urgência oculta, quem fala, a fase da mandala, a intenção (líder, produto, movimento) e a semente. Exemplo: "Respirar para dormir: por que a cabeça acelera na hora de deitar. Na voz do Allan. Descoberta, sem pedir compra. Intenção: produto. Semente: o ritual de 15 minutos."
-- Na semana em três camadas (regra do ambiente Natureza em Cura): carrossel ensina a tese, post do feed desdobra por outro ângulo, reel é o Allan ou a Thaís na câmera. Planeje as três com a mesma fase.
+- **Planejar a semana** (em Criar roteiro) já abre com o público, os pilares e a cadência de cada perfil (1 carrossel + 1 post + 1 reel no quadro), lidos de `ambientes.<id>.semana` em `estudio/meta.json`. Cada peça vira um rascunho de roteiro.
+- Carrossel ensina a tese, post do feed desdobra por outro ângulo, reel é a Thaís ou o Allan na câmera, no quadro. Na Natureza Psi, o reel é o *Descomplicando a saúde mental*; na Natureza em Cura, o *PICS com ciência*.
 - Peças de venda (convite da aula gratuita, mensagens do desafio, página, vídeo de vendas) ainda não têm gerador próprio no Estúdio. O mentor escreve aqui e, quando a peça vira vídeo ou arte, leva pelo **Criar**.
 - Para analisar resultado: Analytics dá os números; o mentor cruza com a fase e a intenção marcadas no caderno e diz o que repetir.
 

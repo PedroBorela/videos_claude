@@ -1,15 +1,20 @@
 # Plano da semana
 
-**Ambiente:** · **Campanha em curso (Narrativa Temporária):** · **Tema da semana:** · **Semente da semana:**
+**Perfil:** Natureza em Cura | Natureza Psi · **Semana de:** · **Campanha em curso:** · **Produto de destino:** Yoga Essencial | Primeiros Socorros Emocionais
+**Tema da semana (uma urgência oculta):** · **Semente da semana:**
 
-| Dia | Formato | Quem fala | Tema / urgência | Fase | Intenção | Gancho | CTA |
+| Peça | Quem fala | Ângulo | Fase | Intenção | Gancho / capa (premissa) | Premissas | CTA |
 |---|---|---|---|---|---|---|---|
-| Seg | Carrossel (ensina a tese) | | | | | | |
-| Qua | Reel (na câmera) | | | | | | |
-| Sex | Post do feed (outro ângulo) | | | | | | |
-| Stories diários | bastidores, enquete, caixinha | | | | | | |
+| Reel no quadro (*PICS com ciência* ou *Descomplicando a saúde mental*) | | o episódio | descoberta | | | | |
+| Carrossel (ensina a tese) | | | relacionamento | | | | |
+| Post do feed (outro ângulo: história, frase, dado, bastidor) | | | relacionamento ou conversão | | | | |
+| Stories (dias de aula, bastidor, enquete, caixinha, convite) | | | | | | | |
 
-**Equilíbrio desejado no mês** (ajuste à etapa): maioria descoberta e relacionamento; conversão quando houver aula gratuita ou turma; remarketing só com inscrições abertas. Intenções alternando líder, produto e movimento. Na Natureza Psi, só descoberta e relacionamento.
+**As três perguntas, para cada peça:** quem fala, para quem e o que movimenta (Hannah)? Que fase e qual produto (Ladeira)? Quais premissas (Light Copy)?
 
-**Indicadores que controlamos:** posts publicados, stories, convites enviados.
-**Indicadores que medimos:** alcance, salvamentos, compartilhamentos, mensagens, inscrições.
+**Equilíbrio do mês:** maioria descoberta e relacionamento; conversão quando houver lista, aula ou turma; remarketing só com inscrições abertas. Intenções alternando líder, produto e movimento. Uma história do líder por mês.
+
+**Para o YouTube:** o que desta semana foi gravado na horizontal ou em bruto?
+
+**Indicadores que controlamos:** peças publicadas, stories, convites enviados.
+**Indicadores que medimos:** alcance, salvamentos, compartilhamentos, mensagens, pessoas na lista, inscrições.

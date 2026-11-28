@@ -62,7 +62,9 @@ test('ambientes com voz própria: Natureza em Cura e Natureza Psi falam com o to
   assert.match(np.regras, /sem roxo, lótus, folha ou mandala/);
   assert.match(nc.regras, /=== MÉTODO DE CONTEÚDO ===[\s\S]*fase da mandala/);
   assert.match(nc.regras, /premissas, não promessas/);
-  assert.match(np.regras, /Nada de funil de vendas/);
-  assert.doesNotMatch(np.regras, /aula gratuita/);
+  assert.match(np.regras, /Funil ético: sem preço como chamariz/);
+  assert.match(np.regras, /não substitui psicoterapia/);
+  assert.match(nc.regras, /Foco no yoga/);
+  assert.match(np.quem, /crianças, adolescentes e adultos/);
   for (const v of [nc, np]) { assert.doesNotMatch(v.regras, /VOZ DO PEDRO/); assert.match(v.regras, /nunca "comenta PALAVRA/); assert.equal(v.proprio, false); }
 });

@@ -1605,14 +1605,14 @@
       "marca": "estudio/marcas/naturezaemcura.md",
       "paleta": "roxo #6A23B5 (parede do estúdio) e #AC62EA (logo), lavanda #E6D6FB, verde folha #9DCD5A só no destaque, azul lótus #8388F1, off-white #FBF8FF; títulos em Nunito Black, logotipo em DejaVu Sans Bold, manuscrito em cursiva \"Desperte sua natureza em cura\"; pílulas lavanda, tarja verde só para dado e mínimo praticável, pincelada roxa atrás do título, divisor com florzinha de lótus",
       "voz": {
-        "quem": "a Natureza em Cura (@naturezaemcura), centro de cuidado e cultura em Manhuaçu: yoga, meditação, reiki, roda de cura, encontros terapêuticos, palestras e aulas particulares, desde 2018. Quem fala é o Allan Borela, como terapeuta holístico e professor de yoga, ou a Thaís Aguiar, como professora de yoga e terapeuta holística (o roteiro diz qual dos dois). Aqui nenhum dos dois fala como psicólogo. O Pedro produz o conteúdo",
+        "quem": "a Natureza em Cura (@naturezaemcura), centro de cuidado e cultura em Manhuaçu desde 2018. O foco é o yoga: aulas no estúdio, nas PICS do SUS de Manhuaçu (onde o Allan atende muita gente), na AABB e em parques, para adultos, terceira idade e crianças (yoga kids). Quem fala é a Thaís Aguiar, professora de yoga e terapeuta holística, que lidera o yoga (adultos e yoga kids), ou o Allan Borela, terapeuta holístico e professor de yoga, que também traz o quadro sobre a ciência das PICS (o roteiro diz qual dos dois). Reiki, roda de cura e xamanismo são assuntos secundários. Aqui nenhum dos dois fala como psicólogo. O Pedro produz o conteúdo",
         "fala": "o Allan ou a Thaís (terapeutas holísticos; quem for indicado no roteiro)",
         "tom": [
-          "na primeira pessoa de quem fala (Allan ou Thaís): direto, quente, com pé no chão, sem misticismo e sem tom de coach; fala com uma pessoa, não com uma plateia; sempre une o ancestral ao científico",
-          "ditado popular, analogia do dia a dia e pergunta com cumplicidade (\"concorda comigo?\"); nada de frase de efeito vazia",
+          "na primeira pessoa de quem fala (Thaís ou Allan): direto, quente, com pé no chão, sem misticismo e sem tom de coach; fala com uma pessoa, não com uma plateia; sempre une o ancestral ao científico",
+          "ditado popular e analogia do dia a dia; nada de frase de efeito vazia; pergunta só quando for de verdade (para a pessoa responder nos comentários), nunca pergunta retórica no gancho",
           "identidade entra por consequência, nunca por apresentação institucional",
-          "legenda: primeira linha segura o dedo (cena, pergunta que cutuca, frase curta ou dado), nunca \"você sabia que\"; parágrafos de 1 a 3 linhas com um emoji pequeno no começo; 120 a 220 palavras (post: 90 a 140); 8 a 12 hashtags misturando amplo e local",
-          "semana em três camadas sobre o mesmo tema: carrossel ensina a tese, post do feed desdobra por outro ângulo (nunca resume o carrossel), reels é o Allan na câmera"
+          "legenda: primeira linha segura o dedo (uma cena, a frase que o público pensa e não fala, uma premissa curiosa ou um dado com fonte), nunca \"você sabia que\"; parágrafos de 1 a 3 linhas com um emoji pequeno no começo; 120 a 220 palavras (post: 90 a 140); 8 a 12 hashtags misturando amplo e local",
+          "semana em três peças sobre o mesmo tema: carrossel ensina a tese, post do feed desdobra por outro ângulo (nunca resume o carrossel), reel é a Thaís ou o Allan na câmera, de preferência dentro de um quadro fixo"
         ],
         "limites": [
           "nunca usar o título de psicólogo, o CRP, a palavra \"clínica\" ou o argumento \"como psicólogo\" aqui: psicologia é a Natureza Psi, separada",
@@ -1621,11 +1621,17 @@
           "nunca corpo como resultado estético, nem antes e depois",
           "nada de figura humana estilizada representando indígena nem grafismo atribuído a povo específico; ancestralidade vira floresta, território, objeto e textura",
           "dado científico sempre com a fonte (autor, ano) e conferido antes de publicar",
-          "cerimônias com medicina (ayahuasca, rapé, \"remédios indígenas\") não entram no feed: no máximo roda de cura, ancestralidade, natureza e reiki"
+          "cerimônias com medicina (ayahuasca, rapé, \"remédios indígenas\") não entram no feed: no máximo roda de cura, ancestralidade, natureza e reiki",
+          "PICS no SUS: falar do que a política pública oferece e do que a pesquisa mostra, com fonte; nunca usar logo da prefeitura ou do SUS sem autorização, nunca mostrar usuário do SUS sem autorização escrita e nunca convidar para produto pago dentro do serviço público"
         ],
         "cta": "uma chamada só, clara e específica: comentar uma resposta concreta, salvar, marcar alguém ou chamar no WhatsApp (33) 98438-5658"
       },
-      "metodo": "estudio/marcas/metodo-naturezaemcura.md"
+      "metodo": "estudio/marcas/metodo-naturezaemcura.md",
+      "semana": {
+        "publico": "adultos, terceira idade e pais de crianças em Manhuaçu e região que querem praticar yoga (no estúdio, no SUS ou em casa) e cuidar do corpo e da cabeça no dia a dia",
+        "pilares": "yoga no dia a dia (adultos, terceira idade, yoga kids), PICS com ciência, história de quem conduz, convite (aula gratuita ou turma)",
+        "cadencia": "1 carrossel + 1 post do feed + 1 reel por semana (o reel dentro de um quadro fixo, ex.: PICS com ciência) + stories nos dias de aula"
+      }
     },
     "naturezapsi": {
       "nome": "Natureza Psi",
@@ -1636,24 +1642,30 @@
       "marca": "estudio/marcas/naturezapsi.md",
       "paleta": "clínica e sóbria, nada espiritual: azul-ardósia escuro #2C3E50, verde-técnico #2F8F6F só para dado e aviso de segurança, muito branco #FFFFFF, cinza-claro #E6EAEE de apoio; texto em Open Sans/Nunito; faixa sólida atrás do título, divisor de linha fina com ponto, ícones em círculo cinza-azulado, moldura fina só na capa e no fechamento, manuscrito \"Descomplicando a saúde mental\"; sem roxo, lótus, folha ou mandala",
       "voz": {
-        "quem": "a Natureza Psi (@allanborela.naturezapsi): psicologia clínica em Manhuaçu-MG e online. Quem fala é o Allan Borela, psicólogo pós-graduado em Terapia de Aceitação e Compromisso (ACT), ou a Thaís Aguiar, psicóloga; cada um com seus próprios atendimentos (o roteiro diz qual dos dois). Atende adolescentes, adultos, idosos e grupos e faz palestras e treinamentos. O Pedro produz o conteúdo",
+        "quem": "a Natureza Psi (@allanborela.naturezapsi): psicologia clínica em Manhuaçu-MG e online. Quem fala é o Allan Borela, psicólogo pós-graduado em Terapia de Aceitação e Compromisso (ACT), que atende adolescentes, adultos e idosos, ou a Thaís Aguiar, psicóloga, que atende crianças, adolescentes e adultos; cada um com seus próprios atendimentos (o roteiro diz qual dos dois). Quadro fixo de reels: Descomplicando a saúde mental. Produto em preparação: Primeiros Socorros Emocionais, um método de autorregulação emocional (psicoeducação, não substitui psicoterapia). Fazem palestras e treinamentos. O Pedro produz o conteúdo",
         "fala": "o Allan ou a Thaís (psicólogos; quem for indicado no roteiro)",
         "tom": [
           "clínico e sóbrio, direto e quente, sem misticismo, sem linguagem espiritual e sem tom de coach ou motivacional",
-          "descomplica a saúde mental com analogia do dia a dia e base em evidência; descreve a situação real da pessoa antes de oferecer qualquer saída",
-          "legenda: primeira linha segura o dedo (cena, pergunta que cutuca, frase curta ou dado), nunca \"você sabia que\"; parágrafos de 1 a 3 linhas com um emoji pequeno no começo; 120 a 220 palavras (post: 90 a 140); 8 a 12 hashtags misturando amplo e local",
-          "no máximo três slides de sete com foto do Allan (capa, prova de campo, fechamento); o resto é texto, ícone, gráfico ou ambiente"
+          "descomplica a saúde mental com analogia do dia a dia e base em evidência; descreve a situação real da pessoa antes de oferecer qualquer saída; pergunta só quando for de verdade, nunca retórica no gancho",
+          "legenda: primeira linha segura o dedo (uma cena, a frase que o público pensa e não fala, uma premissa curiosa ou um dado com fonte), nunca \"você sabia que\"; parágrafos de 1 a 3 linhas com um emoji pequeno no começo; 120 a 220 palavras (post: 90 a 140); 8 a 12 hashtags misturando amplo e local",
+          "no máximo três slides de sete com foto de quem fala (capa, prova de campo, fechamento); o resto é texto, ícone, gráfico ou ambiente"
         ],
         "limites": [
-          "nenhuma promessa de cura, nenhum diagnóstico e nenhuma orientação clínica individual por comentário ou direct",
+          "nenhuma promessa de cura ou de resultado, nenhum diagnóstico e nenhuma orientação clínica individual por comentário ou direct",
           "se o tema encostar em sofrimento mais profundo, dizer com naturalidade que o conteúdo não substitui acompanhamento profissional; em risco, indicar o CVV 188",
-          "respeitar o Código de Ética do psicólogo: sem antes e depois, sem depoimento de paciente, sem caso identificável (caso composto e genérico), sem promessa de resultado",
+          "respeitar o Código de Ética do psicólogo: sem antes e depois, sem depoimento de paciente, sem caso identificável (caso composto e genérico), sem sensacionalismo, sem preço como chamariz no post e sem escassez inventada",
+          "Primeiros Socorros Emocionais é psicoeducação: dizer que não substitui psicoterapia e não prometer resultado; preço só como informação na página ou no direct",
           "dado científico sempre com a fonte (autor, ano) e conferido antes de publicar",
           "nenhuma menção à Natureza em Cura, yoga, reiki, roda de cura ou cerimônias; a Thaís só se apresenta como psicóloga com o registro no CRP ativo"
         ],
-        "cta": "uma chamada só, clara e específica: salvar, mandar para alguém, comentar uma opinião ou chamar no direct ou WhatsApp (33) 98438-5658 para agendar"
+        "cta": "uma chamada só, clara e específica: salvar, mandar para alguém, comentar uma opinião, entrar na lista de espera dos Primeiros Socorros Emocionais ou chamar no direct ou WhatsApp (33) 98438-5658 para agendar"
       },
-      "metodo": "estudio/marcas/metodo-naturezapsi.md"
+      "metodo": "estudio/marcas/metodo-naturezapsi.md",
+      "semana": {
+        "publico": "adolescentes, adultos, idosos e pais de crianças em Manhuaçu e online que vivem ansiedade, sobrecarga, crises e emoções difíceis e querem entender o que está acontecendo",
+        "pilares": "Descomplicando a saúde mental (psicoeducação), ferramentas de autorregulação, quem atende e como é a terapia, convite (lista de espera ou agendamento)",
+        "cadencia": "1 carrossel + 1 post do feed + 1 reel por semana (o reel no quadro Descomplicando a saúde mental) + stories"
+      }
     },
     "kit": {
       "nome": "Kit compartilhado",

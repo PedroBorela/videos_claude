@@ -3,8 +3,8 @@
 Preencha antes de começar:
 - **Tema da aula gratuita** (uma urgência oculta): ex. "Respiração para dormir melhor"
 - **Quem conduz:** Allan | Thaís | os dois
-- **Produto da oferta:** ex. Yoga Essencial, turma com início em __/__
-- **Bônus reais:** ex. 10 Técnicas de Primeiros Socorros Emocionais, uma prática presencial no parque
+- **Produto da oferta:** ex. Yoga Essencial (yoga em casa, no dia a dia), turma com início em __/__
+- **Bônus reais:** ex. uma prática presencial no parque, um guia de bolso com a prática de 15 minutos (nada da Natureza Psi: portas separadas)
 - **Garantia:**
 - **Preço e pagamento:**
 - **Vagas reais:**

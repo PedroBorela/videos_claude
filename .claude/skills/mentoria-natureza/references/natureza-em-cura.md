@@ -1,102 +1,106 @@
-# Natureza em Cura (@naturezaemcura)
+# Natureza em Cura (@naturezaemcura) · design de marketing
 
-Centro de cuidado e cultura em Manhuaçu-MG, desde 2018. Portas 2 (yoga e meditação) e 3 (terapias complementares e movimento). Ambiente `naturezaemcura` no Estúdio; voz, limites e paleta em `estudio/meta.json` e guia visual em `estudio/marcas/naturezaemcura.md`.
+Centro de cuidado e cultura em Manhuaçu-MG, desde 2018. Ambiente `naturezaemcura` no Estúdio; voz, limites e paleta em `estudio/meta.json` e guia visual em `estudio/marcas/naturezaemcura.md`.
 
-**Quem fala**: Allan Borela, terapeuta holístico e professor de yoga, ou Thaís Aguiar, professora de yoga e terapeuta holística. Aqui nenhum dos dois fala como psicólogo. A Thaís tem voz e identidade próprias: não é "a parceira do Allan" nos textos dela.
+**Foco (decisão de novembro de 2026)**: o **yoga**. Yoga nas PICS do SUS de Manhuaçu (onde o Allan atende muita gente), no estúdio, na AABB e em parques; para adultos, terceira idade e, principalmente, **yoga kids com a Thaís**, que lidera o yoga. Reiki, roda de cura e xamanismo ficam como assuntos secundários; cerimônias com medicina fora do feed.
 
-**Métodos que entram**: Hannah inteira e Ladeira inteiro (produto, oferta, funil, desafio, anúncios, páginas), com as adaptações do filtro ético, principalmente urgência só natural.
+**Métodos**: Hannah inteira e Ladeira inteiro, com urgência só natural.
 
-## Público (Pesquisa de Empatia, condensada)
+---
 
-Desejos: são existenciais, não de consumo. Três famílias: identidade e propósito (sair do automático, voltar a confiar em si, cuidar do corpo com carinho), conexão e pertencimento (uma tribo, ser guiado por quem viveu, espaço seguro, espiritualidade sem culpa), equilíbrio e leveza (paz que dura, rotina estável sem depender de motivação, práticas que respeitam a ciência).
+## 1. Quem fala (O Líder)
 
-Medos: existenciais (se decepcionar de novo, a cura doer, viver sem descobrir quem é), sociais (parecer esotérico, fraco, ridículo; espiritualidade fake), práticos (não ter tempo, não sustentar, gastar e não funcionar, não conseguir silenciar a mente).
+**Thaís Aguiar**, professora de yoga e terapeuta holística: rosto do yoga (adultos, terceira idade, yoga kids). A carta O Líder dela ainda não está escrita: antes de criar histórias para ela, pergunte ou proponha preencher no caderno (formação, como chegou ao yoga, por que crianças, o que vê nas aulas, palavras-âncora).
 
-Objeções: identidade ("não é pra mim, sou agitado", "coisa de gente rica"), histórico ("já tentei meditar", "não sou constante"), relacional ("minha família não apoia", "vergonha de roda"), e a estratégica: "já faço terapia" (resposta: as práticas não são psicoterapia e podem coexistir com ela).
+**Allan Borela**, terapeuta holístico e professor de yoga: rosto do quadro *PICS com ciência* e do movimento. Aqui ninguém fala como psicólogo.
 
-O que ouve ao redor: "isso é placebo", "você precisa de produtividade, não de espiritualidade", "isso não é pra homem", "se fosse bom já tinha nos hospitais". Nomear essas falas com gentileza valida e abre caminho.
+Números de prova do Allan: 5 anos e meio de aulas, mais de 5 mil pessoas, cerca de 100 por semana, mais de um ano de aulas gratuitas na AABB, aulas em parques, atendimento nas PICS do SUS de Manhuaçu, trabalho em 9 locais da Prefeitura no estágio.
 
-**O que pensa × o que fala** (exemplos da base; abrir post com o lado "pensa"):
-- Pensa: "Sinto que meu corpo pede uma pausa, mas sempre deixo pra depois." Fala: "Tô cansada, mas agora não dá."
-- Pensa: "Eu começo e paro, começo e desisto. Me sinto um fracasso até nisso." Fala: "Essas coisas são pra quem tem disciplina."
-- Pensa: "Eu medito, respiro, rezo... mas continuo sufocando." Fala: "Meditação é bom pra quem tem tempo."
-- Pensa: "Ninguém vê o quanto eu tô no limite." Fala: "Se eu abrir a boca, desabo."
-
-O que acende: ver alguém simples como ela mudar com práticas acessíveis; o "eu consigo" depois de uma respiração; ouvir que o que sente tem nome; pequenos resultados visíveis (dormir melhor, menos ansiedade); prática que não exige dinheiro, só presença.
-
-O que afasta (da base): discurso bonito sem profundidade, iluminação encenada, espiritualidade sem embasamento, preço alto sem entrega clara, técnica complexa sem contexto, vitimismo, promessa rápida, estética impessoal, **pressa, urgência e FOMO**.
-
-**Ponto A**: no automático, sufocado pela ansiedade sem ferramenta prática, desconectado do corpo e da natureza, já tentou várias coisas, com vergonha de precisar de ajuda, se culpando por não manter constância.
-**Ponto B**: inteireza, não perfeição. Ferramentas práticas, corpo mais leve, rotina simples e sagrada, pertencimento. "Não é sobre virar outra pessoa. É sobre voltar a ser quem você sempre foi."
-**Jornada em três movimentos**: consciência do problema → consciência da solução (yoga não é alongamento, meditação não é esvaziar a mente) → consciência da transformação (gradual, possível, real). Serve para reel, carrossel, página e live.
-
-## O Líder (o que pode ir a público)
-
-Números de prova: 5 anos e meio de aulas, mais de 5 mil pessoas, cerca de 100 por semana, mais de um ano de aulas gratuitas na AABB, aulas em parques, trabalho em 9 locais da Prefeitura no estágio.
-
-Histórias que o Allan listou como títulos para contar (uma por mês, registrar no caderno):
-- Como abriu o próprio estúdio na pandemia com um empréstimo pequeno, depois de perder os alunos.
-- Por que parou de beber depois de 10 anos, e o que mudou.
+Histórias que o Allan listou como títulos para contar em público (uma por mês; registrar no caderno):
+- Abriu o próprio estúdio na pandemia, com um empréstimo pequeno, depois de perder os alunos.
 - Começou com 1 a 3 alunos; hoje atende mais de 100.
+- Por que parou de beber depois de 10 anos.
 - Foi gago e tinha língua presa; hoje conduz aulas e palestras.
-- A viagem de moto até Guarapari.
-- O 3 e o 7 na vida dele.
-- O que a avó ensinou que a faculdade não ensinou.
-- O dia em que entendeu que não estava deprimido, estava desconectado.
-- Por que dá aula gratuita na AABB e o que acontece com quem aparece.
 - Meditou todos os dias por um ano inteiro.
+- A viagem de moto até Guarapari; o 3 e o 7 na vida dele.
+- O que a avó ensinou que a faculdade não ensinou.
+- Por que dá aula gratuita e o que acontece com quem aparece.
+Detalhes mais íntimos só se estiverem em `privado/` e com o Allan confirmando.
 
-Detalhes mais íntimos (família, relacionamentos, experiências com medicinas) só se estiverem em `privado/` e com o Allan confirmando.
+Voz: companheiros que estiveram no mesmo buraco, não gurus. Quentes, diretos, com humor, unindo ancestral e científico. Frase-síntese do Allan: "Eu não vim pra te ensinar sobre cura porque li sobre ela. Vim porque precisei dela."
 
-Palavras-âncora de como quer ser visto: mentor e professor, disciplinado, aventureiro, real e espiritual, criativo, amante da natureza, promotor de eventos.
+## 2. Para quem (Pesquisa de Empatia)
 
-Voz: o companheiro que esteve no mesmo buraco, não o guru. Quente, direto, com humor, sempre unindo ancestral e científico, vulnerável sem vitimismo, generoso ao ensinar. Frase-síntese: "Eu não vim pra te ensinar sobre cura porque li sobre ela. Vim porque precisei dela."
+**Baldes de público (Ladeira), do mais qualificado ao mais distante**:
+1. Quem já pratica ou já praticou com eles (alunos, AABB, SUS, parque) e quer continuar em casa.
+2. Pais de crianças agitadas, ansiosas ou com muita tela (yoga kids).
+3. Terceira idade e seus filhos (equilíbrio, dor, solidão, movimento).
+4. Adultos sedentários e estressados que "sabem que deviam se mexer".
+5. Curiosos sobre PICS e práticas naturais com pé no chão.
 
-A Thaís: o banco de histórias dela ainda não está escrito. Quando o texto for dela, pergunte ou proponha preencher a carta O Líder da Thaís no caderno.
+**Desejos** (existenciais, não de consumo): sair do automático, cuidar do corpo com carinho, pertencer a um grupo que acolhe, uma rotina estável sem depender de motivação, práticas que respeitam a ciência.
 
-## O Movimento
+**Medos**: se decepcionar de novo, não ter tempo, não sustentar, parecer esotérico, se sentir ridículo começando, gastar e não funcionar.
 
-Mudança proposta: de um mundo que trata mente, corpo e espírito separados para um que integra ciência moderna e sabedoria ancestral. De pessoas funcionando para pessoas vivendo; de estética para substância.
+**Objeções**: "não sou flexível", "sou agitado demais", "não tenho tempo", "já tentei e larguei", "isso é coisa de gente rica", "meu problema é físico", "minha família acha bobagem".
 
-Inimigo comum (sempre sistema, nunca pessoa ou tratamento): a cultura da produtividade que trata gente como máquina, a normose, o imediatismo e o alívio rápido, a espiritualidade de palco, a vergonha de sentir, a falta de educação emocional, o preconceito contra práticas ancestrais. Da lista da base, **não usar** "o sistema de saúde que trata o sintoma" nem "a indústria que lucra com o sofrimento" de um jeito que soe contra medicina ou remédio.
+**O que pensa × o que fala** (abrir post com o lado "pensa"):
+- Pensa: "Meu corpo pede uma pausa, mas sempre deixo pra depois." Fala: "Tô cansada, mas agora não dá."
+- Pensa: "Começo e paro, começo e desisto." Fala: "Essas coisas são pra quem tem disciplina."
+- Pensa: "Meu filho não para um segundo e eu não sei mais o que fazer." Fala: "Criança é assim mesmo."
+- Pensa: "Tenho medo de cair e virar um peso." Fala: "Na minha idade é normal doer."
 
-Comunidade: "curadores de si mesmos", "místicos com pés no chão", "almas em processo", "guerreiros da presença".
+**O que acende**: ver alguém simples como ela praticar; o "eu consigo" depois de uma respiração; pequenos resultados (dormir melhor, menos dor, criança mais calma); prática que não exige dinheiro, só presença.
 
-Rituais que podem aparecer: alongamento e respiração ao acordar, meditação antes de dormir, diário de gratidão, ritual "vou me cuidar" de 15 minutos, caminhada com música, yoga como ritual. (O rapé e as medicinas, não.)
+**O que afasta**: discurso bonito sem profundidade, iluminação encenada, espiritualidade sem embasamento, técnica complexa sem contexto, promessa rápida, corpo perfeito em praia, pressa e FOMO.
 
-Bordão candidato: "Desperte sua natureza em cura". Outras frases do movimento: "O caminho é por dentro", "A cura é um ato de coragem", "Quem se diverte não desiste", "A cura não é mágica, é prática".
+**Ponto A → Ponto B**: no automático, corpo parado e cabeça cheia → uma prática curta que cabe no dia, corpo mais leve, pertencimento. "Não é sobre virar outra pessoa. É sobre voltar a ser quem você sempre foi."
 
-## Produto e esteira
+## 3. O que movimenta (O Movimento)
 
-| Degrau | Produto | Papel |
+Mudança proposta: o yoga e as práticas integrativas como **tecnologia de saúde ao alcance de todo mundo**, não como modismo de quem tem tempo e dinheiro. O fato de estarem no SUS é a prova viva disso.
+
+Inimigo comum (sempre cultura ou sistema): a cultura da produtividade que trata gente como máquina, o imediatismo, o sedentarismo normalizado, a espiritualidade de palco, a ideia de que cuidar de si é luxo. Nunca remédio, medicina ou tratamento.
+
+Comunidade: "curadores de si mesmos", "místicos com pés no chão", "guerreiros da presença". Rituais que aparecem no feed: respiração ao acordar, prática curta em casa, meditação antes de dormir, o ritual "vou me cuidar" de 15 minutos.
+
+Bordão candidato (testar 30 dias, um só): "Desperte sua natureza em cura". Frases do movimento: "O caminho é por dentro", "A cura não é mágica, é prática", "Quem se diverte não desiste".
+
+## 4. O que oferece (O Produto)
+
+**Mecanismo**: o essencial do yoga, organizado em passos que não se pulam, numa prática curta que cabe no dia, conduzida por quem atende gente real todos os dias (do SUS ao parque). Eficiência emocional e prática. O nome "Clínica Ancestral do Cuidado" está suspenso (ver ética).
+
+**Produtos** (fluxo de venda completo em `ladeira-vtsd.md`):
+| Degrau | Produto | Quem conduz |
 |---|---|---|
-| Entrada gratuita | Aulas na AABB, no parque, aula gratuita online | Descoberta e demonstração |
-| Entrada paga | 10 Técnicas de Primeiros Socorros Emocionais | Prova de valor; também serve de bônus ou entregável de alívio imediato |
-| Intermediário | Autocontrole e Equilíbrio Emocional na Prática | Regulação para quem já experimentou |
-| Completo | Yoga Essencial: 3 meses, 8 passos do Ashtanga | Candidato natural à primeira oferta do desafio |
-| Premium | Mentoria Natureza em Cura | Acompanhamento longo |
-| Recorrentes | Aulas regulares, meditação, reiki (sessões e curso), roda de cura, excursões, B2B (yoga corporativo) | |
+| Entrada gratuita | Aulas no SUS (serviço público, sem venda), AABB, parque, aula gratuita online | Allan e Thaís |
+| Produto digital | **Yoga Essencial**: yoga em casa, no dia a dia; o essencial do yoga para a vida | Thaís, com o Allan |
+| Serviço | Turmas presenciais de adultos e terceira idade | Thaís e Allan |
+| Serviço | **Yoga Kids** (turmas presenciais, aula experimental gratuita) | Thaís |
+| Secundário | Reiki (sessões e curso), roda de cura, excursões, yoga corporativo | Allan |
 
-Mecanismo: integração responsável entre prática corporal, prática contemplativa e conhecimento científico, conduzida por quem vive o que ensina. Pilares da base: Reconhecer (corpo e presença), Desmistificar (o ancestral com linguagem clara), Integrar (rotina possível). Eficiência emocional (menos estresse). O nome "Clínica Ancestral do Cuidado" está suspenso (ver ética); ao sugerir nome novo, evitar "clínica", "terapia" no sentido clínico e "cura" como promessa.
+Os Primeiros Socorros Emocionais agora são produto da Natureza Psi e não entram aqui (portas separadas).
 
-Slogan da base que funciona: "A ciência ancestral vive em você. A moderna te ajuda a lembrar."
+**Títulos virais** (um por mês): por que yoga não é só alongamento chique pra gente rica; o que ninguém te conta sobre meditação para ansiedade; por que você começa e para, e o que fazer diferente; 3 práticas de 5 minutos para dias corridos; o que aprendi com 5 mil pessoas em 5 anos de aulas; o que a ciência diz sobre o que seus avós já sabiam.
 
-## Títulos virais (cardápio do ano, um por mês)
+## 5. O que planta (Sementes)
 
-- O que ninguém te conta sobre meditação para ansiedade.
-- Por que yoga não é só alongamento chique pra gente rica.
-- A diferença entre estar calmo e estar dissociado.
-- O que a ciência diz sobre o que seus avós já sabiam.
-- Por que você começa e para, e o que fazer diferente.
-- 3 práticas de 5 minutos para os dias corridos.
-- O que aprendi com 5 mil pessoas em 5 anos de aulas.
-- O que ninguém te conta sobre roda de cura.
-(O título "Sou psicólogo, faço yoga e conduzo cerimônias" e o "3 práticas que um psicólogo usa" da base não servem aqui: misturam as portas.)
+- "Dá para levar o essencial do yoga para dentro de casa."
+- "Quinze minutos por dia mudam mais que uma hora por mês."
+- "Você não precisa ser flexível para começar; precisa começar para ficar flexível."
+- "Criança que respira também aprende a esperar." (yoga kids)
+- "O yoga já está no SUS. Agora pode estar na sua rotina."
 
-## Urgências ocultas para testar primeiro
+## 6. Em que momento (Narrativa Temporária)
 
-Insônia e cabeça que não desliga à noite; corpo parado e dor no fim do dia (já testado no reel da semana 1); crise de ansiedade no meio do expediente; cansaço que não passa no fim de semana; voltar a praticar depois de parar.
+Janeiro é o pico natural (novos hábitos). Primeira campanha sugerida: **Yoga Essencial**, com desafio de 7 dias e aula gratuita ao vivo de prática em casa, turma com data real. Preparar em dezembro (lista de espera, conteúdo de aquecimento). Meio do ano: volta às aulas e férias com as crianças (yoga kids).
 
-## Campanhas
+---
 
-Janeiro é o pico natural (novos hábitos): preparar em dezembro. Primeira campanha sugerida: desafio de 7 dias com aula gratuita sobre respiração para dormir, oferta do Yoga Essencial com turma de data real. Decisões ainda abertas ficam no caderno.
+## O motor (Ladeira)
+
+- **Etapa**: do zero ao primeiro faturamento digital, com audiência local forte.
+- **Urgências ocultas para testar**: dor nas costas e corpo parado; insônia e cabeça que não desliga; criança agitada e muita tela; equilíbrio e medo de cair na terceira idade; voltar a praticar depois de parar; cansaço que não passa.
+- **Prova permitida**: números reais, demonstração real (aula, parque, estúdio, SUS só com autorização), dado com fonte.
+- **Estrela-guia sugerida**: inscrições por mês no Yoga Essencial (até o lançamento: pessoas na lista de espera).
+- **Quadro de reels**: *PICS com ciência* (detalhes e 12 episódios em `conteudo.md`).

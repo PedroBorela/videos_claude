@@ -2,9 +2,45 @@
 
 Síntese das apostilas que o Allan enviou: Concepção de Produto (1 a 4), Introdução 1.0 e 2.0 (habilidades, 8 erros, crescimento por etapas, escala, projeção financeira, desafio da primeira venda), Anúncios, Página de Vendas e Copywriting (fundamentos, páginas, VSL, captura). Os módulos de Fluxos de Venda, Tráfego e Estratégias de Conteúdo não foram enviados; se o pedido depender deles, diga.
 
-Sumário: Produto · Oferta · Urgências · Mandala · Picos · Desafio · Peças · Números · Erros e etapas
+Sumário: O caminho de quem está começando · Os fluxos de venda deles · Produto · Oferta · Urgências · Mandala · Picos · Desafio · Peças · Números · Cuidados do Ladeira
 
 ---
+
+## O caminho de quem está começando
+
+A regra do Ladeira é "a coisa certa no tempo certo". Eles estão na etapa do zero ao primeiro faturamento com produto digital, com audiência local forte (aulas, SUS, AABB, alunos). Nessa etapa, o caminho é:
+
+1. **Um produto por vez, com oferta clara.** Nome, para quem é, o que entrega, formato, preço, bônus reais, garantia. Antes de acelerar conteúdo.
+2. **Primeira venda rápida, com a audiência que já existe.** O Desafio da Primeira Venda em 7 dias (aula gratuita ao vivo, grupo, live com convite, acompanhamento). Primeira turma ao vivo, gravada; a gravação vira o produto perpétuo.
+3. **Validar antes de embelezar.** 80% estratégia, produto, copy, funil e números; 20% visual. Uma página simples num dia vale mais que uma linda em um mês.
+4. **Ligar a mandala.** Conteúdo constante nas quatro fases (descoberta, relacionamento, conversão, remarketing), com o quadro de reels puxando descoberta e o carrossel e o post aprofundando relacionamento.
+5. **Perpétuo + janelas.** O produto fica à venda sempre (página + vídeo de vendas) e 2 ou 3 vezes por ano abre uma turma com tema, data e bônus.
+6. **Anúncio só depois de saber que converte.** O MVP direto do Ladeira em 7 passos, quando houver verba: oferta → página → vídeo de vendas → anúncio de conversão → campanha → remarketing → métricas diárias. Começar com verba pequena de teste ("verba de guerra"), sem conclusões com poucos cliques.
+7. **Medir todo dia o que se controla** (peças publicadas, convites, conversas) e toda semana o resultado (inscrições, vendas).
+
+Os fluxos de venda maiores do curso (low ticket com order bump, upsell e downsell, high ticket, webinário, chatbot) são de etapas seguintes. O módulo de Fluxos de Venda não foi enviado; para detalhes, peça a apostila.
+
+## Os fluxos de venda deles
+
+Decisões do Allan (novembro de 2026). Cada perfil tem a sua esteira e nenhuma empurra para a outra.
+
+### Natureza Psi · Primeiros Socorros Emocionais
+- **O que é**: um método de autorregulação emocional, psicoeducativo, para atravessar crises e emoções difíceis no dia a dia. Não substitui psicoterapia.
+- **Formato sugerido** (decisão deles): curso curto gravado (aulas de 7 a 15 minutos, como recomenda o Ladeira para produto simples) com um guia prático de bolso como entregável de alívio imediato.
+- **Preço**: faixa de produto de entrada do curso (e-book ou mini curso, de R$37 a R$147). No Instagram, preço não aparece como chamariz; aparece na página, como informação.
+- **Fluxo**: quadro *Descomplicando a saúde mental* (descoberta) → carrossel e post com uma ferramenta prática (relacionamento) → convite para a lista de espera ou para uma aula gratuita de psicoeducação (conversão) → página com vídeo de vendas de valor e checkout → e-mail ou WhatsApp para quem visitou e não comprou, com dúvidas respondidas (remarketing, sem pressão inventada) → página de agradecimento que informa, sem empurrar, que existe atendimento individual com o Allan e a Thaís.
+- **Adaptação ética**: sem promessa de resultado, sem depoimento de paciente, sem escassez inventada, sem medo como alavanca; aviso de que não substitui psicoterapia; CVV 188 nos temas de risco. Detalhe em `etica.md`.
+
+### Natureza em Cura · Yoga Essencial
+- **O que é**: como praticar yoga em casa e no dia a dia; o essencial do yoga para a vida de quem não tem tempo nem experiência. Nome aprovado pelo Allan ("Yoga Essencial").
+- **Formato sugerido**: primeira turma ao vivo e curta (por exemplo, 4 semanas, práticas guiadas de 15 a 20 minutos, com os 8 passos do Ashtanga como fio), gravada; a gravação vira o produto perpétuo. Conduzida pela Thaís, com o Allan.
+- **Preço**: começar conservador para bem-estar e subir a cada turma; testar.
+- **Fluxo**: quadro *PICS com ciência* e reels de prática (descoberta) → carrossel e post sobre yoga no dia a dia, para adultos, terceira idade e pais (relacionamento) → Desafio de 7 dias com aula gratuita ao vivo de prática (conversão) → turma com data real → replay, dúvidas e último dia sem escassez inventada (remarketing) → depois, versão gravada sempre à venda.
+- **Ao lado**: turmas presenciais (adultos, terceira idade) e **Yoga Kids com a Thaís** (serviço presencial: aula experimental gratuita e conteúdo para os pais).
+- **Secundário**: reiki, roda de cura. Cerimônias com medicina fora do feed.
+
+### Ordem dos lançamentos
+O Ladeira alerta contra lançar vários produtos ao mesmo tempo. Recomendação do mentor (decisão deles): **Yoga Essencial em janeiro** (pico de novos hábitos, audiência maior e o desafio de 7 dias pronto para rodar) e **Primeiros Socorros Emocionais em seguida** (fevereiro ou março), depois de 8 a 10 semanas do quadro *Descomplicando a saúde mental* aquecendo o perfil e enchendo a lista de espera. Se preferirem começar pelos Primeiros Socorros, inverter a ordem e manter um por vez.
 
 ## Produto
 
@@ -17,12 +53,12 @@ Sumário: Produto · Oferta · Urgências · Mandala · Picos · Desafio · Peç
 **QFD**: o *quadro* é o resultado tangível que a pessoa quer; a *furadeira* é o método; a compra acontece quando o método parece plausível, possível de aplicar e confiável. Em mercado saturado, o diferencial é o caminho.
 
 **Mecanismo único**: apaixonar-se pelo problema, não pela solução. Escolher a *eficiência* do método (temporal, econômica, energética, emocional, prática, precisa, segura, escalável). Para eles: **emocional** (menos estresse). Estratégias para dar forma ao método (escolher 1 a 3): lógica "se, então"; enquadramento em categorias; listas com nomes fortes; fases que não se pulam; bônus para empecilhos (dia de crise, viagem, mudança de rotina); dinâmica de entrega (hábito diário). Nunca mentir, nunca "furadeira mirabolante". Dar nome próprio ao método.
-- Encaixe deles: fases (8 passos do Ashtanga), dinâmica de entrega (ritual "vou me cuidar" de 15 minutos), bônus de empecilho. O nome "Clínica Ancestral do Cuidado" da base precisa ser trocado (ver ética).
+- Encaixe no Yoga Essencial: fases (os 8 passos do Ashtanga como fio), dinâmica de entrega (prática curta diária em casa), bônus de empecilho (dia sem tempo, dor nas costas, viagem). Encaixe nos Primeiros Socorros Emocionais: lógica "se, então" (se a crise começa assim, então faça isto), lista com nomes fortes (as técnicas), eficiência emocional. O nome "Clínica Ancestral do Cuidado" da base precisa ser trocado (ver ética).
 
 **Preço**: saúde e bem-estar têm valoração moderada. Começar conservador e subir; testar elasticidade (subir por 30 dias e comparar faturamento). Referências do curso: e-book e planilha R$37 a 147, curso R$600 a 2.500, mentoria em grupo R$1.500 a 5.000.
 
 **Esteira e setas**: produto acessível alimenta o premium, sem canibalizar. Para cada produto, mapear todas as setas que levam a ele (página de agradecimento, grupo, stories, a própria aula, e-mail, área de membros do produto anterior).
-- Esteira deles (da base): aula gratuita (AABB, parque) → 10 Técnicas de Primeiros Socorros Emocionais → Autocontrole e Equilíbrio Emocional na Prática → Yoga Essencial (3 meses, 8 passos do Ashtanga) → Mentoria Natureza em Cura.
+- Esteiras deles (decisão de novembro de 2026; cada perfil tem a sua, sem cruzar portas): ver "Os fluxos de venda deles" acima.
 
 **Ativação**: cliente que comprou, aplicou e teve resultado vale muito mais. Pensar no que ajuda a pessoa a praticar depois da compra.
 
@@ -39,7 +75,7 @@ Dúvidas, dores, desejos e assuntos ligados ao produto que a pessoa já procura.
 
 Método: analisar o produto → listar conexões (problemas indiretos, dores além da principal, medos) → validar (buscas, autocompletar do Google e YouTube, perguntas reais de alunos) → um conteúdo por urgência (e, quando houver anúncio, um anúncio e uma página por urgência). Escolher 5 a 10, testar 3, olhar em 30/60/90 dias.
 
-Para a Natureza em Cura: insônia, ansiedade antes de dormir, dor nas costas e corpo parado, cansaço que não passa, crise no meio do dia, cabeça que não desliga, respiração curta, estresse no trabalho, voltar a praticar depois de parar. Na Natureza Psi as urgências viram psicoeducação, sem oferta (ver `natureza-psi.md`).
+Para a Natureza em Cura: dor nas costas e corpo parado, insônia e cabeça que não desliga, criança agitada e muita tela (yoga kids), equilíbrio e medo de cair na terceira idade, cansaço que não passa, voltar a praticar depois de parar. Na Natureza Psi as urgências viram psicoeducação, sem oferta (ver `natureza-psi.md`).
 
 ## Mandala
 
@@ -87,8 +123,19 @@ O curso cita 10% a 15% de conversão entre presentes na live; trate como referê
 - **Indicadores que eles controlam** (definir e ajustar): posts por semana, lives, convites enviados. **Indicadores de resultado** (medir e melhorar): alcance, salvamentos, inscrições, vendas. Pergunta diária: o que fiz hoje para o negócio prosperar?
 - Com anúncio: CPA abaixo do preço com margem; CPC baixo e prejuízo = página não converte; CPC alto = criativo ou público.
 
-## Erros e etapas
+## Cuidados do Ladeira
 
-Os 8 erros do perpétuo, no que importa para eles: terceirizar a estratégia; produto sem marketing (todo produto precisa das quatro fases); produto complexo demais; inventar estrutura de copy antes de dominar as testadas; vários produtos ao mesmo tempo (um por vez); **parar as sementes** quando começa a vender (conteúdo regular nunca para); pausar o que funciona.
+O que o próprio curso pede para não fazer, aplicado a eles:
 
-Etapa atual deles: do zero a faturamento inicial com produto digital. O que fazer agora: oferta clara, primeira venda (desafio), constância com a mandala. O erro típico da etapa: muito conteúdo sem produto nem projeção.
+1. **Terceirizar a estratégia.** O Pedro e a IA executam; a estratégia (oferta, público, números) é do Allan e da Thaís. Dominar o básico: CPA, CPC, margem.
+2. **Produto sem marketing.** Todo produto precisa das quatro fases da mandala desde o início, e de verba e tempo para testar.
+3. **Produto complexo demais.** Aulas curtas, poucas, práticas. Produto simples vende.
+4. **Inventar a estrutura de copy antes de dominar as testadas.** Começar pelas estruturas do curso (promessa do vídeo, para quem é, prova, história, jeito errado × certo, oferta); inovar depois.
+5. **Vários produtos ao mesmo tempo.** Um lançamento por vez.
+6. **Parar as sementes quando começa a vender.** O conteúdo semanal (1 carrossel, 1 post, 1 reel) nunca para, nem em semana de lançamento.
+7. **Pausar o que funciona.** Testar o novo em paralelo.
+8. **Perfeccionismo e medo de lançar.** Pensar no pior cenário, testar pequeno, lançar a primeira turma.
+9. **Muito conteúdo sem produto nem projeção** ("barato é tonto"): o erro típico da etapa deles. Conteúdo sem oferta não paga as contas.
+10. **"Tentei de tudo"** quase sempre é execução insuficiente: poucas peças, pouco tempo, pouca análise. Lei dos grandes números.
+
+E o cuidado ético que o curso não traz e a mentoria acrescenta: as técnicas de medo, escassez e "confirmar suspeitas" passam pelo filtro de `etica.md` antes de qualquer uso.

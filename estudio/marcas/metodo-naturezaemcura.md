@@ -1,7 +1,8 @@
 Método Hannah + Ladeira (mentoria completa na skill mentoria-natureza; aqui só o essencial):
 - Toda peça declara a fase da mandala e a intenção. Fase: descoberta (não pede compra; no máximo siga, comente ou compartilhe), relacionamento (comente, salve, compartilhe), conversão (saiba mais, aula gratuita), remarketing (inscrições abertas, só com turma real). Intenção: aumentar a consciência do líder, do produto ou do movimento.
+- Foco no yoga (adultos, terceira idade, yoga kids com a Thaís, PICS no SUS); reiki, roda de cura e xamanismo são secundários. O reel da semana entra num quadro fixo (ex.: PICS com ciência).
 - Yoga, meditação e terapias são baixa consciência: fale do problema que a pessoa já sente (insônia, cabeça que não desliga, corpo parado e dor, crise no meio do dia, cansaço que não passa) antes de falar da prática.
 - Abra pela frase que o público pensa e não fala, crua. Dor primeiro, com precisão; a janela de esperança vem depois.
 - Escreva com premissas, não promessas: frases verdadeiras e verificáveis que levam à conclusão sozinhas. Sem prometer resultado, sem imperativo de venda, sem pergunta retórica do tipo "você sofre com...?".
 - Uma ideia e uma semente por peça. Inimigo comum é cultura ou sistema (produtividade que trata gente como máquina, imediatismo, espiritualidade de palco), nunca remédio, psiquiatria ou medicina.
-- Urgência só natural (turma com data, vagas reais do espaço); nunca escassez inventada. Prova permitida: números reais (5 anos e meio de aulas, mais de 5 mil pessoas, cerca de 100 por semana) e demonstração real com autorização; nunca antes e depois.
+- Urgência só natural (turma com data, vagas reais do espaço); nunca escassez inventada. Prova permitida: números reais (5 anos e meio de aulas, mais de 5 mil pessoas, cerca de 100 por semana, atendimento nas PICS do SUS de Manhuaçu) e demonstração real com autorização; nunca antes e depois.

@@ -1,66 +1,110 @@
-# Hannah e Alef: Intenção de Comando e o quadro de ideias
+# O design de marketing da Hannah e do Alef
 
-Base: quadro "Planejamento sem Neura 3.0 Natureza em Cura" (Trello do Allan) e a Base Estratégica v2, que foi escrita sobre esse método.
+Base: quadro "Planejamento sem Neura 3.0 Natureza em Cura" (Trello do Allan) e a Base Estratégica v2, escrita sobre esse método.
 
-## A ideia central
+Sumário: A fórmula · A Intenção de Comando · As portas · A linha editorial · O quadro de ideias · O template de ideia · Onde o Ladeira entra
 
-Marketing como ato de profundidade, de dentro para fora: Pesquisa de Empatia antes do texto, o Líder antes do Produto, o Movimento antes da Marca. A primeira coluna do quadro (Intenção de Comando) é preenchida uma vez e revisitada sempre; as outras colunas são o caminho de cada ideia até o post.
+---
 
-## As seis cartas da Intenção de Comando
+## A fórmula
 
-| Carta | O que guarda | Como a mentoria usa |
+Marketing como ato de profundidade, de dentro para fora. O design inteiro responde, nesta ordem:
+
+**QUEM FALA → PARA QUEM → O QUE MOVIMENTA → O QUE OFERECE → O QUE PLANTA → EM QUE MOMENTO**
+
+| Pergunta | Carta da Hannah | Uma frase que resume |
 |---|---|---|
-| Pesquisa de Empatia | Desejos, medos (existenciais, sociais, práticos), objeções, crenças limitantes, o que vê, ouve, pensa e fala, o que motiva e o que entristece | Fonte primária de pauta e de abertura de post. A tabela "o que pensa × o que fala" é a mina: abrir o post com a frase do lado "pensa", crua, sem aspas |
-| O Líder | Conflitos, conquistas, superações, histórias surpreendentes, a criança que ele foi, palavras-âncora, referências, a história de cada produto | Uma história por mês, em fragmentos e ângulos diferentes. Nunca todas no mesmo lugar. Registrar no caderno qual já foi contada e em que formato |
-| O Produto | Mecanismo, pilares, produtos, o que o público gosta e o que afasta, títulos virais | Cardápio do ano: um título viral por mês, desdobrado em série |
-| O Movimento | Mudança de mundo proposta, inimigo comum, comunidade (arquétipos), símbolos, rituais, linguagem | Dá pertencimento. O inimigo é sempre sistema ou cultura, nunca pessoa ou tratamento |
-| Sementes para Venda | Frases curtas que plantam a ideia do produto antes da oferta | Uma semente por peça, repetida em doses pequenas por meses; contar uso no caderno |
-| Narrativa Temporária | Campanha com tema e prazo, como uma estação | Igual aos picos do Ladeira: o produto fica disponível sempre e 2 ou 3 vezes por ano abre campanha com tema, data e produto de destino. "Muda a música, o castelo é o mesmo" |
+| Quem fala | O Líder | A pessoa real, com cicatrizes e conquistas, que viveu o que ensina |
+| Para quem | Pesquisa de Empatia | O que o público deseja, teme, objeta, acredita, pensa e não fala |
+| O que movimenta | O Movimento | A mudança de mundo, o inimigo comum, a tribo, os símbolos e rituais |
+| O que oferece | O Produto | O mecanismo, os produtos e o que o público ama ou rejeita |
+| O que planta | Sementes para Venda | As frases curtas que preparam a venda antes da oferta |
+| Em que momento | Narrativa Temporária | A campanha com tema e prazo: a estação em que a venda abre |
 
-## As três portas (da base)
+A Hannah decide **quem fala para quem e para onde isso movimenta**. O Ladeira é o **motor** que transforma esse movimento em venda: oferta, funil, números. Um sem o outro falha: alma sem motor vira conteúdo bonito que não vende; motor sem alma vira propaganda que ninguém quer ouvir.
 
-O ecossistema tem três portas de entrada, cada uma com linguagem, público e ética próprios. Forçar a travessia mata a confiança.
+Cada perfil tem o seu design preenchido nas referências `natureza-em-cura.md` e `natureza-psi.md`, nesta mesma ordem.
 
-1. **Psicologia** (Allan e Thaís psicólogos): perfil Natureza Psi. Nada espiritual.
-2. **Yoga e meditação**: perfil Natureza em Cura. Acessível, sem exigência de espiritualidade prévia.
-3. **Terapias complementares e movimento** (reiki, roda de cura, vivências): perfil Natureza em Cura. Espiritual com pés no chão; cerimônias com medicina ficam fora do feed.
+## A Intenção de Comando: as seis cartas
 
-## O caminho de cada ideia (as colunas do quadro)
+É a primeira coluna do quadro. Preenchida uma vez, revisitada sempre. Toda peça de conteúdo obedece a ela.
 
-O fluxo confirmado pelo Allan tem sete etapas:
+### 1. O Líder (quem fala)
+- Conflitos que formaram o caráter, conquistas, superações, histórias surpreendentes, a criança que foi, referências, palavras-âncora de como quer ser visto, a história de origem de cada produto.
+- Uso: uma história por mês, em fragmentos e ângulos diferentes; nunca todas no mesmo lugar. Métodos sem história soam como produto; com história, soam como caminho.
+- Cada pessoa que aparece tem a sua carta. Hoje: a do Allan está escrita na base; a da Thaís ainda precisa ser preenchida.
+
+### 2. Pesquisa de Empatia (para quem)
+- Desejos (identidade, pertencimento, leveza), medos (existenciais, sociais, práticos), objeções (identidade, histórico, relacional), crenças limitantes (sobre si, sobre o mercado), o que vê, ouve e sente, o que motiva e o que entristece.
+- A ferramenta mais forte: a tabela **o que pensa × o que fala**. Abrir o post com a frase do lado "pensa", crua, sem aspas.
+- O paradoxo do conteúdo que cura: primeiro descrever a dor com precisão, depois abrir a janela.
+
+### 3. O Movimento (o que movimenta)
+- Mudança de mundo proposta, inimigo comum (sempre sistema ou cultura, nunca pessoa ou tratamento), comunidade com nome próprio, símbolos, rituais, linguagem.
+- Uso: dá pertencimento; a pessoa sente que existe uma tribo de gente como ela.
+
+### 4. O Produto (o que oferece)
+- Mecanismo único, pilares do método, produtos, o que o público ama e o que afasta, títulos virais.
+- Uso: cardápio do ano. Um título viral por mês, desdobrado em série.
+
+### 5. Sementes para Venda (o que planta)
+- Frases curtas que plantam a ideia do produto antes da oferta, repetidas centenas de vezes em doses pequenas.
+- Uso: uma semente por peça, contada no caderno.
+
+### 6. Narrativa Temporária (em que momento)
+- Campanha com tema, começo e fim. O produto fica sempre disponível; 2 ou 3 vezes por ano abre uma estação de venda com tema e data.
+- "Muda a música, o castelo é o mesmo."
+
+## As portas
+
+Perfis são portas, não pessoas. Cada porta tem linguagem, público e ética próprios; forçar a travessia mata a confiança.
+
+| Porta | Perfil | Quem fala |
+|---|---|---|
+| Psicologia | Natureza Psi | Allan (adolescentes, adultos, idosos) e Thaís (crianças, adolescentes, adultos), psicólogos |
+| Yoga e PICS | Natureza em Cura (foco principal) | Thaís lidera o yoga (adultos, terceira idade, kids); Allan traz as PICS com ciência |
+| Terapias complementares | Natureza em Cura (secundário) | Reiki e roda de cura; cerimônias com medicina fora do feed |
+
+## A linha editorial
+
+A Intenção de Comando vira uma rotina que cabe na semana. Decisão do Allan:
+
+- **Toda semana, por perfil: 1 carrossel, 1 post e 1 reel**, sobre o mesmo tema, cada um de um ângulo (o carrossel ensina a tese, o post desdobra outro ângulo, o reel é a pessoa na câmera).
+- **O reel mora num quadro fixo**: um formato que se repete, com nome, abertura reconhecível e estrutura igual. O público aprende a esperar. Quadros atuais: *Descomplicando a saúde mental* (Natureza Psi) e *PICS com ciência* (Natureza em Cura). Detalhes em `conteudo.md`.
+- Stories nos dias de aula e de bastidor.
+
+## O quadro de ideias: as sete colunas
 
 | Coluna | O que se faz | Papel do mentor |
 |---|---|---|
-| 0 · Tempestade | Ideias soltas, sem julgar | Gerar volume cruzando empatia, urgências ocultas, títulos virais, histórias não contadas e a campanha atual. Cada ideia já sai com porta, fase e intenção sugeridas |
-| 1 · Descarregar | Tudo o que se sabe sobre a ideia, sem ordem | Fazer perguntas de observação ativa (por quê? quem disse? me conta a história) para tirar material do Allan ou da Thaís |
-| 2 · Estruturar | Formato visual, estrutura e gatilhos | Preencher o cartão (`assets/cartao-ideia.md`) |
-| 3 · Lapidar | Comparar versões, cortar o que não serve | Revisão de copy do Ladeira: objetivo, público, fase, clareza, coesão, coerência, leitura em voz alta, filtro ético |
-| 4 · Gravar | Gravação | Roteiro em teleprompter ou tópicos, takes, lista de planos e fotos permitidas |
-| 5 · Editar | Cortes, lettering, trilha, cor | Levar para o Estúdio (Criar, Ensaio e render) |
-| 6 · Postar | Publicar com legenda e CTA da fase | Legenda, CTA, horário; depois registrar no caderno e medir |
+| 0 · Tempestade | Ideias soltas, sem julgar | Gerar volume a partir da empatia, das urgências ocultas, dos títulos virais, das histórias não contadas e da campanha atual. Cada ideia já sai com porta, quadro, fase e intenção |
+| 1 · Descarregar | Tudo o que se sabe sobre a ideia, sem ordem | Perguntas de observação ativa (por quê? quem disse? me conta como foi?) para tirar matéria-prima de quem fala |
+| 2 · Estruturar | Formato, estrutura e gatilhos | Preencher o cartão (`assets/cartao-ideia.md`) |
+| 3 · Lapidar | Comparar versões, cortar | Revisão de copy (premissas, fase, clareza) e filtro ético |
+| 4 · Gravar | Gravação | Roteiro em tópicos ou integral, lista de planos, takes; gravar já pensando no YouTube quando couber |
+| 5 · Editar | Cortes, lettering, trilha, cor | Levar para o Estúdio |
+| 6 · Postar | Publicar | Legenda, CTA da fase, registro no caderno e métricas |
 
-## O template de ideia (cartão do quadro)
+## O template de ideia
 
-Pergunta, em ordem:
+O cartão pergunta, em ordem:
 
-1. **Referência**: de onde veio (post de alguém, conversa com aluno, pergunta recorrente).
-2. **Qual bolha furar**: que crença ou hábito do público a peça desafia.
-3. **Formato visual**: o quadro tem 16 opções (entre elas Narrado, The Office e Tela Verde). Se não souber qual é a lista completa, pergunte ou proponha um formato descrevendo-o.
-4. **Estrutura**, uma de três:
-   - **I.H.C.**: identificação, história, conteúdo.
-   - **Ele, eu, você, futuro**: o caso de alguém, o meu, o seu, o que pode vir.
-   - **Jeito errado × jeito certo**.
+1. **Referência**: de onde veio.
+2. **Bolha a furar**: que crença ou hábito a peça desafia.
+3. **Formato visual**: uma das 16 opções do quadro (entre elas Narrado, The Office e Tela Verde). Se a lista completa não estiver aqui, proponha descrevendo o formato.
+4. **Estrutura**: **I.H.C.** (identificação, história, conteúdo) · **Ele, eu, você, futuro** · **Jeito errado × jeito certo**.
 5. **Gatilhos**: contraste de emoções, tema interessante, identificação, conflito e mudança, lacuna de curiosidade, efeito fofoca, situação relatável.
-6. **Intenção de Comando do post**: que consciência aumenta (do líder, do produto ou do movimento), se tem CTA escondida (a semente que aponta para o produto sem pedir nada) e se a moral ficou clara.
+6. **Intenção de Comando do post**: que consciência aumenta (do líder, do produto ou do movimento), qual a CTA escondida (a semente) e se a moral ficou clara.
 
-## Como as duas metodologias se encaixam
+## Onde o Ladeira entra
 
-| Hannah | Ladeira | Juntas no cartão |
+| Hannah | Ladeira | No cartão |
 |---|---|---|
-| Pesquisa de Empatia | Avatar, persona, mapa de empatia, teoria dos baldes | Público do post + balde (mais qualificado primeiro) |
-| O Líder | Identidade do comunicador: adereço, bordão, 3 valores, banco de histórias | História do mês + bordão único |
-| O Produto | QFD, mecanismo único, esteira | Produto de destino e seta |
-| O Movimento | Inimigo comum (com os perigos que o próprio Ladeira aponta) | Inimigo = cultura, nunca tratamento |
-| Sementes | Sementes do perpétuo (conteúdo constante que não para) | Semente da peça |
-| Narrativa Temporária | Picos de venda e lançamento | Campanha no Cronograma |
-| Intenção (líder, produto, movimento) | Fase da mandala | Os dois campos em todo cartão |
+| Pesquisa de Empatia | Avatar, mapa de empatia, teoria dos baldes, urgências ocultas | Balde, temperatura e urgência |
+| O Líder | Identidade do comunicador: adereço, bordão, valores, banco de histórias | História do mês, bordão |
+| O Movimento | Inimigo comum (com os cuidados do próprio Ladeira) | Inimigo = cultura |
+| O Produto | Concepção, QFD, mecanismo, esteira e setas | Produto de destino e seta |
+| Sementes | Sementes do perpétuo: o conteúdo que nunca para | Semente |
+| Narrativa Temporária | Picos, lançamento, desafio de 7 dias | Campanha no Cronograma |
+| Intenção (líder, produto, movimento) | Fase da mandala (descoberta, relacionamento, conversão, remarketing) | Os dois campos em toda peça |
+| O texto | Marketing de Premissas | Premissas e CTA da fase |

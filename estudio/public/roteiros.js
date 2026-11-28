@@ -191,14 +191,15 @@ window.Roteiros = (() => {
   }
 
   function semana() {
+    const P = C.ambientes?.[S.amb]?.semana || {};   // o ambiente pode trazer público, pilares e cadência próprios
     return `<div class="rt-novo">
       <h2>Planejar a semana</h2>
       <p class="ed-dica">A IA monta 7 dias de posts (formato, pilar, fórmula do gancho, objetivo, horário) pela skill ig-content-planner. Cada dia vira um rascunho de roteiro aqui.</p>
       <div class="form">
         <label class="full"><span class="lbl">Tema da semana (opcional)</span><input data-sm="tema" placeholder="ex.: conceitos de programação explicados simples"></label>
-        <label class="full"><span class="lbl">Público</span><input data-sm="publico" value="iniciantes em programação e donos de negócio que contratam site"></label>
-        <label class="full"><span class="lbl">Pilares</span><input data-sm="pilares" value="40% educativo, 30% história, 20% engajamento, 10% promoção"></label>
-        <label class="full"><span class="lbl">Cadência</span><input data-sm="cadencia" value="4 posts no feed + stories diários"></label>
+        <label class="full"><span class="lbl">Público</span><input data-sm="publico" value="${esc(P.publico || 'iniciantes em programação e donos de negócio que contratam site')}"></label>
+        <label class="full"><span class="lbl">Pilares</span><input data-sm="pilares" value="${esc(P.pilares || '40% educativo, 30% história, 20% engajamento, 10% promoção')}"></label>
+        <label class="full"><span class="lbl">Cadência</span><input data-sm="cadencia" value="${esc(P.cadencia || '4 posts no feed + stories diários')}"></label>
       </div>
       ${job ? pensando('Montando a semana…') : `<div class="btns"><button class="btn primary" data-rt="semana-ir">Montar a semana</button>${seletorIA(BASE_RT, modelo, 'data-rt-modelo')}<button class="btn ghost" data-rt="voltar">Cancelar</button></div>`}
     </div>`;
