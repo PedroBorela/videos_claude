@@ -13,6 +13,8 @@ A memória da mentoria. O mentor lê no começo de cada conversa e atualiza no f
 | 29/11/2026 | O conteúdo semanal nasce da produção do produto: cada etapa e cada aula viram peças da semana. | Decisão do Allan. |
 | 29/11/2026 | Ênfase psicológica (TCC, neurociência), não yoga, mesmo que o Allan também ensine o método nas aulas de yoga. | Decisão do Allan. |
 | 29/11/2026 | **Etapa 1 fechada.** Foco do produto: família 1 (ligado no 220: ansiedade, pânico, falta de ar, aperto no peito, pensamento acelerado, raiva, insônia de mente acelerada, estômago de nervoso) e família 2 (carga acumulada: choro, tristeza, sobrecarga, conflitos, tensão, dor intensa e fibromialgia). Complemento: família 3 (antes de prova, ENEM, TCC, apresentação) e família 4 (baixa ativação, letargia). Lançamento puxado pela família 1. | O fio comum é o momento "meu Deus, o que eu vou fazer?"; um produto para todos, comunicação segmentada por situação (urgência oculta). |
+| 29/11/2026 | **Etapa 2 fechada.** Nome: **Primeiros Socorros Emocionais · Método P.A.R.E.** Amplitude: o que fazer na hora da crise. Público consciente do problema, não da solução: a comunicação começa pelo momento e pela dor; "autorregulação" e "psicoeducação" ficam dentro do curso. Frase-base: "O que fazer na hora que a crise bate: um método de 4 passos, criado por um psicólogo a partir da TCC, para atravessar crises de ansiedade, choro e sobrecarga e conseguir seguir o dia." Frase de comunicação: "Existe primeiro socorro para o corpo. Também existe para a mente." Postura: existem outros métodos e cada profissional ensina do seu jeito; este é o do Allan, nascido da prática dele (e isso vira conteúdo). | Decisão do Allan. |
+| 29/11/2026 | O jeito de explicar do Allan vira o roteiro-mãe da comunicação: crise "inflamada" → desinflamar, "desligar a ansiedade da tomada" → do 220 para o 110 → a química do alívio → depois, o autocuidado integral (11 Passos). Candidato a bordão: "desligar a ansiedade da tomada". | É como ele já ensina; a ponte para os 11 Passos vira seta natural para o próximo produto. |
 
 ## Em aberto
 - PSE · ordem dos módulos: experimentar a versão emergencial já no Módulo 0 e levar os 11 Passos para o fim? (`primeiros_socorros/diagnostico.md` §9)
@@ -22,7 +24,7 @@ A memória da mentoria. O mentor lê no começo de cada conversa e atualiza no f
 - PSE · conferir o óleo "âmbar", os números da apresentação (100 a 120 pessoas por semana, mais de 5 mil atendidas) e o texto "quase uma década de clínica".
 - PSE · etapas 1 a 5 e 7 a 12 do produto (para quem, posicionamento, QFD, mecanismo, origem, oferta, setas, premissas, peças, lançamento, números) ainda não começaram. Janela natural: lista de espera em dezembro, lançamento no Janeiro Branco.
 
-- PSE · etapa 2 (posicionamento) em andamento. Adolescentes: falar com o jovem que compra sozinho, com os pais ou com os dois?
+- PSE · etapa 3 (quadro e furadeira) em andamento. Adolescentes: proposta de falar com o jovem de 16 a 24 que compra sozinho (aguarda confirmação).
 
 ## Falas reais (de forma geral, sem identificar ninguém)
 Antes: "Meu Deus, o que eu vou fazer?" · vai ao pronto-socorro achando que está morrendo · acorda com dor e acha que o dia acabou.
