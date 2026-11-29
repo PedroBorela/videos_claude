@@ -33,7 +33,7 @@ Referências: `ladeira-vtsd.md` (produto, oferta, mandala, peças, números, cui
 Copie, cole e anexe o material indicado. Com a skill instalada, ela entra sozinha.
 
 **Conversa 1 · Conteúdos e colônia de férias**
-> Mentoria Natureza: vamos produzir os conteúdos de dezembro dos dois perfis com o material da colônia de férias da Thaís (anexo) e o nosso Instagram (prints anexos). Use a semana de 1 carrossel, 1 post e 1 reel por perfil, os quadros, as etiquetas (cartas da Hannah, fase, intenção) e as premissas. Comece analisando o Instagram e me proponha o plano de dezembro.
+> Mentoria Natureza: vamos produzir os conteúdos de dezembro dos dois perfis com o material da colônia de férias da Thaís (anexo) e o nosso Instagram (prints anexos), plantando as sementes das turmas de arteterapia e de yoga da Thaís. Use a semana de 1 carrossel, 1 post e 1 reel por perfil, os quadros, as etiquetas (cartas da Hannah, fase, intenção) e as premissas. Comece analisando o Instagram e me proponha o plano de dezembro.
 
 **Conversa 2 · Primeiros Socorros Emocionais**
 > Mentoria Natureza: vamos desenvolver o produto Primeiros Socorros Emocionais da Natureza Psi, seguindo as 12 etapas de desenvolvimento de produto da skill, uma por vez. Este é o material que eu já tenho: (anexo). Comece pela etapa 1.

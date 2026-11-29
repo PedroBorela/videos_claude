@@ -4,7 +4,7 @@ Centro de cuidado e cultura em Manhuaçu-MG, desde 2018. Ambiente `naturezaemcur
 
 **Os dois perfis são complementares.** Aqui o centro é o yoga e as práticas integrativas: o trabalho do Allan nos postinhos de Manhuaçu, o yoga da Thaís para crianças e adultos, reiki, cerimônias e o movimento. Allan e Thaís podem dizer que são psicólogos para dar autoridade.
 
-**Metas**: mais crianças e mais adultos no yoga da Thaís; lançar o Yoga Essencial (Allan e Thaís); mostrar o resultado do trabalho nos postinhos.
+**Metas**: mais crianças e mais adultos no yoga da Thaís; turmas de arteterapia da Thaís formadas; lançar o Yoga Essencial (Allan e Thaís); mostrar o resultado do trabalho nos postinhos.
 
 ---
 
@@ -20,6 +20,7 @@ Centro de cuidado e cultura em Manhuaçu-MG, desde 2018. Ambiente `naturezaemcur
 **Thaís Aguiar**: psicóloga, professora de yoga e terapeuta holística. Lidera o yoga.
 - Dá aula de yoga numa academia de Manhuaçu, com público crescendo; vai abrir **turma de yoga para adultos**.
 - **Colônia de férias** em dezembro: arteterapia, cerâmica fria, mandala, brincadeiras livres, cinema, yoga.
+- **Arteterapia** (projeto): uma turma de manhã e uma de tarde, e uma turma voltada para mulheres.
 - Em 2027: **yoga arte para crianças** (manhã ou tarde), unindo yoga e arteterapia.
 - Carta O Líder dela ainda a preencher.
 
@@ -28,11 +29,11 @@ Voz: companheiros que estiveram no mesmo buraco, não gurus. Quentes, diretos, c
 ## 2. Para quem (Pesquisa de Empatia)
 
 **Baldes**:
-1. Pais de crianças (colônia, yoga kids, yoga arte): criança agitada, ansiosa, com muita tela, férias sem rotina.
+1. Pais de crianças (colônia, yoga kids, yoga arte, arteterapia): criança agitada, ansiosa, com muita tela, férias sem rotina.
 2. Adultos que querem começar ou voltar ao yoga (turma da Thaís, Yoga Essencial).
 3. Pessoas com dor crônica, fibromialgia, insônia, ansiedade, que ouviram falar do yoga nos postinhos.
 4. Terceira idade e seus filhos.
-5. Mulheres (yoga, grupo, rituais).
+5. Mulheres (yoga, arteterapia para mulheres, grupo, rituais): querem um tempo e um espaço só delas, para criar, sentir e descansar.
 6. Buscadores de espiritualidade com pé no chão: reiki, roda, cerimônias.
 
 **O que pensa × o que fala**:
@@ -57,10 +58,11 @@ Bordão candidato: "Desperte sua natureza em cura".
 | Conteúdo diário | Quadro *Queixa e resultado*; quadro *PICS com ciência* | Allan (e Thaís) |
 | Entrada para crianças | **Colônia de férias** (dezembro) | Thaís |
 | Turmas | **Yoga adultos** (academia e turma nova), **yoga kids**, **yoga arte** para crianças (2027) | Thaís |
+| Turmas | **Arteterapia**: turma de manhã, turma de tarde e turma para mulheres (projeto) | Thaís |
 | Produto digital | **Yoga Essencial**: yoga em casa, no dia a dia; versões possíveis para crianças, adolescentes, adultos, idosos e mulheres | Allan e Thaís |
 | Vivências | Reiki (sessões e formação), roda de cura, cerimônias xamânicas | Allan |
 
-**Setas**: a colônia leva para o yoga kids e o yoga arte; os pais da colônia levam para a turma de adultos; o quadro *Queixa e resultado* e a reputação dos postinhos levam para o Yoga Essencial e as turmas; o Yoga Essencial leva para as turmas presenciais e as vivências.
+**Setas**: a colônia leva para o yoga kids, o yoga arte e a arteterapia; as mães da colônia e das turmas infantis levam para a arteterapia para mulheres e para a turma de adultos; a arteterapia leva para o yoga e, quando fizer sentido, para o atendimento psicológico da Thaís; o quadro *Queixa e resultado* e a reputação dos postinhos levam para o Yoga Essencial e as turmas; o Yoga Essencial leva para as turmas presenciais e as vivências.
 
 ## 5. O que planta (Sementes)
 
@@ -78,6 +80,6 @@ Dezembro: **colônia de férias** da Thaís (o primeiro movimento) e abertura da
 ## O motor (Ladeira)
 
 - **Quadros de reels**: *Queixa e resultado* (diário, o que o Allan mais gosta de fazer) e *PICS com ciência* (`conteudo.md`).
-- **Urgências ocultas**: dor na coluna, insônia, fibromialgia, ansiedade, criança agitada e com muita tela, férias sem rotina, terceira idade sem disposição, recuperação depois de lesão.
+- **Urgências ocultas**: dor na coluna, insônia, fibromialgia, ansiedade, criança agitada e com muita tela, férias sem rotina, terceira idade sem disposição, recuperação depois de lesão, mulher sem tempo nem espaço para si, emoção que não vira palavra (a arte expressa o que a fala não alcança).
 - **Prova**: os números dos postinhos, demonstração real das aulas, depoimentos e antes e depois autorizados.
-- **Estrela-guia sugerida**: alunos ativos nas turmas da Thaís (crianças + adultos).
+- **Estrela-guia sugerida**: alunos ativos nas turmas da Thaís (yoga e arteterapia, crianças e adultos).

@@ -62,7 +62,7 @@ Perfis são portas de entrada, e os dois perfis são **complementares**: ambos f
 | Perfil | Centro | Quem fala |
 |---|---|---|
 | Natureza Psi | Psicologia: atendimento individual, acompanhamento de desenvolvimento humano, terapia em grupo, produtos de habilidades psicológicas; espiritualidade com visão neurocientífica | Allan (adolescentes, adultos, idosos) e Thaís (crianças, adolescentes, adultos) |
-| Natureza em Cura | Yoga e PICS (postinhos, turmas da Thaís, colônia, Yoga Essencial), reiki, cerimônias, saberes indígenas | Allan e Thaís; podem dizer que são psicólogos |
+| Natureza em Cura | Yoga e PICS (postinhos, turmas de yoga e arteterapia da Thaís, colônia, Yoga Essencial), reiki, cerimônias, saberes indígenas | Allan e Thaís; podem dizer que são psicólogos |
 
 ## A linha editorial
 

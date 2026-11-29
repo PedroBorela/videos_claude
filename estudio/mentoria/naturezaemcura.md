@@ -22,10 +22,12 @@ A memória da mentoria (skill `mentoria-natureza`). O mentor lê no começo de c
 | 2026-11-29 | Primeiro movimento: fim de ano com a colônia de férias, não o desafio de 7 dias | Decisão do Allan |
 | 2026-11-29 | Yoga Essencial lançado pelos dois, com versões por público | Decisão do Allan |
 | 2026-11-29 | Conteúdos da colônia em conversa própria | Decisão do Allan |
+| 2026-11-29 | Thaís: turmas de arteterapia de manhã, de tarde e para mulheres (projeto), na esteira com setas | Decisão do Allan |
 
 ## Em aberto
 - Material da colônia (vai para a conversa de conteúdos) e prints do Instagram.
 - Data, formato e preço da turma de yoga para adultos da Thaís.
+- Dias, horários e formato das turmas de arteterapia (manhã, tarde, mulheres).
 - Formato e preço da primeira turma do Yoga Essencial (sugestão: 4 semanas ao vivo, práticas de 15 a 20 minutos, gravada; preço conservador e subir a cada turma).
 - Ordem dos lançamentos (um por vez, decidir nas conversas de produto).
 - Desafio de 7 dias: guardado para um lançamento futuro.

@@ -4,7 +4,7 @@ Centro de Cuidado e Cultura em Manhuaçu, desde 2018. Instagram: **@naturezaemcu
 
 Aulas de yoga, meditação, sessões e curso de reiki, encontros terapêuticos, palestras e aulas particulares.
 
-**Quem fala:** o Allan Borela (psicólogo, professor de yoga, mestre Reiki, condutor de cerimônias; yoga em 8 postinhos de Manhuaçu pelo contrato com a prefeitura) ou a Thaís Aguiar (psicóloga, professora de yoga e terapeuta holística; lidera o yoga, a colônia de férias e o yoga kids), na primeira pessoa. Os dois podem dizer que são psicólogos. Perfil complementar à Natureza Psi.
+**Quem fala:** o Allan Borela (psicólogo, professor de yoga, mestre Reiki, condutor de cerimônias; yoga em 8 postinhos de Manhuaçu pelo contrato com a prefeitura) ou a Thaís Aguiar (psicóloga, professora de yoga, arteterapeuta e terapeuta holística; lidera o yoga, a arteterapia, a colônia de férias e o yoga kids), na primeira pessoa. Os dois podem dizer que são psicólogos. Perfil complementar à Natureza Psi.
 
 No Estúdio este é o ambiente **Natureza em Cura** (`naturezaemcura` em `estudio/meta.json`). A voz e a paleta de lá entram sozinhas nos Roteiros, no brainstorm, no Assistente e no Criar.
 

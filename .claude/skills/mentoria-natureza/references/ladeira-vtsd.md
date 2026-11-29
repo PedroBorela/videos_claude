@@ -25,7 +25,7 @@ Os fluxos de venda maiores do curso (low ticket com order bump, upsell e downsel
 Decisões do Allan (29 de novembro de 2026). Os perfis são complementares; cada um tem a sua esteira, e as setas podem cruzar de um para o outro quando for natural.
 
 ### Metas
-Mais atendimentos particulares do Allan e da Thaís; mais crianças e adultos no yoga da Thaís; lançar terapia em grupo; lançar os Primeiros Socorros Emocionais, depois o treinamento de habilidades psicológicas; lançar o Yoga Essencial juntos.
+Mais atendimentos particulares do Allan e da Thaís; mais crianças e adultos no yoga da Thaís; turmas de arteterapia da Thaís (manhã, tarde, mulheres); lançar terapia em grupo; lançar os Primeiros Socorros Emocionais, depois o treinamento de habilidades psicológicas; lançar o Yoga Essencial juntos.
 
 ### Natureza Psi: do SUS e do conteúdo ao atendimento
 | Degrau | O quê | Setas que levam até ele |
@@ -43,6 +43,7 @@ Mais atendimentos particulares do Allan e da Thaís; mais crianças e adultos no
 | Porta pública | Yoga em 8 postinhos de Manhuaçu (contrato com a prefeitura) | Reputação; quadro *Queixa e resultado* |
 | Entrada para crianças | **Colônia de férias** da Thaís (dezembro) | Pais da academia, alunos, conteúdo |
 | Turmas | **Yoga adultos**, **yoga kids**, **yoga arte** (2027), com a Thaís | A colônia (crianças e pais), a academia, o quadro |
+| Turmas | **Arteterapia** com a Thaís: manhã, tarde e turma para mulheres (projeto) | A colônia (crianças e mães), as turmas de yoga, bastidores das atividades |
 | Produto digital | **Yoga Essencial** (yoga em casa, no dia a dia; versões por público), Allan e Thaís | Quadros, lista de espera, alunos das turmas |
 | Vivências | Reiki, roda de cura, cerimônias (Allan) | Alunos, comunidade, conteúdo do movimento |
 

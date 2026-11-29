@@ -4,4 +4,4 @@ Método Hannah + Ladeira + Light Copy (mentoria completa na skill mentoria-natur
 - Premissas, não promessas: P1, P2, P3 verdadeiras e verificáveis, tiradas da ciência (com fonte), do método (yoga, PICS, tradição) ou do know-how (4 anos e 8 postinhos, cerca de 100 pessoas por semana, os resultados das aulas); a conclusão chega sozinha; depois, a chamada da fase. Sem imperativo de venda, sem pergunta retórica.
 - Yoga, meditação e PICS são baixa consciência: fale da queixa que a pessoa já sente (coluna, insônia, fibromialgia, ansiedade, criança agitada, férias sem rotina) antes da prática.
 - Abra pela frase que o público pensa e não fala. Dor primeiro, com precisão; a janela vem depois. Uma ideia e uma semente por peça.
-- Destinos: turmas e colônia da Thaís, Yoga Essencial, vivências (reiki, roda, cerimônias).
+- Destinos: colônia da Thaís, turmas de yoga (adultos, kids, yoga arte) e de arteterapia (manhã, tarde, mulheres), Yoga Essencial, vivências (reiki, roda, cerimônias).

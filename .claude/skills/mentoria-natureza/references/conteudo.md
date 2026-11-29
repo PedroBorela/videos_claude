@@ -128,7 +128,7 @@ Um quadro é um formato de reel que se repete toda semana: nome fixo, abertura r
 - **Yoga em 1 minuto** (Natureza em Cura): uma postura ou respiração para um momento do dia (ao acordar, no trabalho, antes de dormir); semente do Yoga Essencial.
 - **Pergunta que eu recebo** (Natureza Psi): uma dúvida real e genérica de caixinha, respondida em premissas.
 - **Habilidade da semana** (Natureza Psi): uma habilidade psicológica treinável (a partir do livro de Terapia de Habilidades Psicológicas); semente do produto de treinamento.
-- **Colônia e yoga arte** (Natureza em Cura): bastidores das atividades da Thaís com as crianças (com autorização dos pais), falando com os pais.
+- **Colônia, arteterapia e yoga arte** (Natureza em Cura): bastidores das atividades da Thaís com crianças e com mulheres (com autorização), mostrando o que a arte desbloqueia; semente das turmas de arteterapia.
 
 ## Do Instagram ao YouTube
 
