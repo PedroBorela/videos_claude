@@ -14,14 +14,23 @@ A memória da mentoria (skill `mentoria-natureza`). O mentor lê no começo de c
 | 2026-11-28 | Produto digital: Yoga Essencial (yoga em casa, no dia a dia); nome aprovado | Decisão do Allan |
 | 2026-11-28 | Primeiros Socorros Emocionais saem daqui e vão para a Natureza Psi | Decisão do Allan; portas separadas |
 | 2026-11-28 | Conteúdo pensado para ir ao YouTube mais tarde | Decisão do Allan |
+| 2026-11-29 | Regras da casa revistas: os dois podem dizer que são psicólogos; indígena, símbolos e cerimônias (inclusive ayahuasca e rapé) no feed; antes e depois e depoimentos com autorização | Decisão do Allan |
+| 2026-11-29 | Perfis complementares: os dois falam com todos os públicos, cada um enfatizando o seu | Decisão do Allan |
+| 2026-11-29 | Allan: yoga só nos 8 postinhos (contrato com a prefeitura, 4 anos, cerca de 100 por semana); parou na AABB | Fato |
+| 2026-11-29 | Quadro diário *Queixa e resultado* (o que o Allan mais gosta de fazer) | Decisão do Allan |
+| 2026-11-29 | Thaís: academia, turma nova de adultos, colônia de férias em dezembro, yoga arte para crianças em 2027 | Decisão |
+| 2026-11-29 | Primeiro movimento: fim de ano com a colônia de férias, não o desafio de 7 dias | Decisão do Allan |
+| 2026-11-29 | Yoga Essencial lançado pelos dois, com versões por público | Decisão do Allan |
+| 2026-11-29 | Conteúdos da colônia em conversa própria | Decisão do Allan |
 
 ## Em aberto
+- Material da colônia (vai para a conversa de conteúdos) e prints do Instagram.
+- Data, formato e preço da turma de yoga para adultos da Thaís.
 - Formato e preço da primeira turma do Yoga Essencial (sugestão: 4 semanas ao vivo, práticas de 15 a 20 minutos, gravada; preço conservador e subir a cada turma).
-- Ordem dos lançamentos: sugestão Yoga Essencial em janeiro e Primeiros Socorros Emocionais (Psi) em fevereiro ou março, um por vez.
-- Confirmar com o vínculo do Allan com a prefeitura o que pode ser divulgado sobre o trabalho nas PICS do SUS.
-- Quando rodar o primeiro desafio de 7 dias? Sugestão: janeiro, preparando em dezembro.
-- Estrela-guia do primeiro trimestre? Sugestão: pessoas na lista de espera até o lançamento; depois, inscrições por mês no Yoga Essencial.
-- Novo nome para o mecanismo no lugar de "Clínica Ancestral do Cuidado".
+- Ordem dos lançamentos (um por vez, decidir nas conversas de produto).
+- Desafio de 7 dias: guardado para um lançamento futuro.
+- Estrela-guia do primeiro trimestre? Sugestão: alunos ativos nas turmas da Thaís (crianças + adultos).
+- Nome do mecanismo ("Clínica Ancestral do Cuidado" está na base; manter ou trocar?).
 - Bordão único: "Desperte sua natureza em cura"? (testar 30 dias)
 - Carta O Líder da Thaís (banco de histórias dela).
 

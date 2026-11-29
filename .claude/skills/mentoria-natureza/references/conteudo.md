@@ -8,7 +8,9 @@ Sumário: A semana · As três perguntas de toda peça · Carrossel · Post · R
 
 ## A semana
 
-Decisão do Allan: **por perfil, toda semana, 1 carrossel + 1 post + 1 reel**, sobre o mesmo tema, cada um de um ângulo. Mais stories nos dias de aula.
+Decisão do Allan: **por perfil, toda semana, no mínimo 1 carrossel + 1 post + 1 reel**, sobre o mesmo tema, cada um de um ângulo. Mais stories nos dias de aula.
+
+Na Natureza em Cura, além do mínimo, o Allan quer **reels curtos quase diários** no quadro *Queixa e resultado*: é o que ele mais gosta de fazer e é volume com propósito (lei dos grandes números). Os dois perfis são complementares: falam com todos os públicos, cada um enfatizando o seu.
 
 | Peça | Papel na semana | Fase da mandala mais comum |
 |---|---|---|
@@ -23,7 +25,7 @@ Equilíbrio do mês: maioria descoberta e relacionamento; conversão quando houv
 
 ## As três perguntas de toda peça
 
-Antes de escrever qualquer peça, responda em uma linha cada:
+Toda peça sai com as etiquetas: cartas da Hannah, fase, intenção e premissas (`fases-e-premissas.md`, que também diz como cada fase muda a estrutura). Antes de escrever, responda em uma linha cada:
 
 1. **Hannah: quem fala, para quem e o que movimenta?** (Thaís para pais de crianças agitadas; movimento: presença em vez de pressa.)
 2. **Ladeira: em que fase está e para qual produto aponta?** (Descoberta; semente do Yoga Essencial.)
@@ -95,12 +97,23 @@ Um quadro é um formato de reel que se repete toda semana: nome fixo, abertura r
 - **Abertura fixa**: "Descomplicando a saúde mental:" + o termo ou a frase que a pessoa pensa ("Crise de ansiedade não é frescura", "Por que a cabeça acelera na hora de deitar").
 - **Estrutura**: jeito errado × jeito certo, em premissas. O mito comum → o que a ciência descreve (com fonte) → o que dá para fazer agora, uma ferramenta simples de autorregulação.
 - **Fase e produto**: descoberta; semente dos Primeiros Socorros Emocionais ("existe um jeito de atravessar a crise sem ser governado por ela").
-- **Fecho**: em tema de risco, CVV 188; "não substitui acompanhamento profissional".
-- **Primeiros 12 episódios** (cada um é uma urgência oculta): crise de ansiedade × ataque de pânico; por que a cabeça acelera na hora de deitar; respiração na crise: o que a fisiologia explica; burnout não é preguiça; luto não tem prazo certo; birra × crise emocional na criança (Thaís); adolescente trancado no quarto: quando é fase e quando pedir ajuda; procrastinação é sobre emoção, não sobre agenda; terapia não é só para quem está no limite; o que é ACT em 40 segundos; idoso e solidão (Allan); quando procurar um psicólogo e quando procurar um psiquiatra (e por que podem caminhar juntos).
+- **Fecho**: em tema de risco, CVV 188. Chamada de conversão quando couber: "chama no direct que te explico como funciona o atendimento".
+- **Espiritualidade com neurociência**: episódios pontuais sobre meditação, oração, rituais e práticas contemplativas vistos pela neurociência e pela ACT.
+- **Primeiros 12 episódios** (cada um é uma urgência oculta): crise de ansiedade × ataque de pânico; por que a cabeça acelera na hora de deitar; respiração na crise: o que a fisiologia explica; burnout não é preguiça; luto não tem prazo certo; birra × crise emocional na criança (Thaís); adolescente trancado no quarto: quando é fase e quando pedir ajuda; procrastinação é sobre emoção, não sobre agenda; terapia não é só para quem está no limite; o que é ACT em 40 segundos; idoso e solidão (Allan); quando procurar um psicólogo e quando procurar um psiquiatra (e por que podem caminhar juntos). Para o acompanhamento de desenvolvimento humano: autoestima não é se achar o máximo; produtividade com bem-estar; por que a disciplina falha quando a emoção não é cuidada; habilidade psicológica se treina.
+
+### Queixa e resultado (Natureza em Cura)
+
+- **Quem**: o Allan, com o olhar técnico da psicologia; a Thaís com as turmas dela.
+- **O que é**: vídeo curto (20 a 45 s) com uma queixa real que chegou às aulas e o que a prática promoveu. Insônia, dor na coluna, dor imediata, fibromialgia, recuperação de fratura, ansiedade, depressão, TDAH, terceira idade sem disposição, criança agitada.
+- **Formato visual sugerido**: na câmera, no postinho ou no estúdio, com cenas reais da aula; a queixa escrita na tela no começo e o resultado no fim.
+- **Abertura fixa**: "Chegou assim:" + a queixa, em uma frase.
+- **Estrutura**: I.H.C. em premissas. Identificação (a queixa, com as palavras de quem sente) → o que acontece no corpo e na cabeça (explicação técnica curta) → o que foi feito na aula → o resultado (com autorização, pode ter depoimento ou antes e depois).
+- **Fase e produto**: descoberta (às vezes relacionamento); semente do Yoga Essencial e das turmas da Thaís.
+- **Banco de pautas**: cada aluno com uma história é um episódio. Anote no caderno as queixas que chegam toda semana.
 
 ### PICS com ciência (Natureza em Cura)
 
-- **Quem**: o Allan (que atende nas PICS do SUS de Manhuaçu); a Thaís quando o tema for yoga para crianças ou para o dia a dia.
+- **Quem**: o Allan (yoga em 8 postinhos de Manhuaçu e oficinas com PICS no SUS de Reduto); a Thaís quando o tema for yoga para crianças ou para o dia a dia.
 - **O que são**: as Práticas Integrativas e Complementares em Saúde, oferecidas pelo SUS pela Política Nacional de Práticas Integrativas e Complementares (PNPIC), criada em 2006 e ampliada em 2017 e 2018 para 29 práticas, entre elas yoga, meditação e reiki. Confirme as portarias e a lista no site do Ministério da Saúde antes de citar números.
 - **Formato visual sugerido**: Narrado, com cenas reais de prática (estúdio, parque, SUS com autorização) e o dado na tarja verde da marca, com a fonte na tela.
 - **Abertura fixa**: "PICS com ciência:" + a prática e a pergunta real ("yoga no SUS: o que a pesquisa mostra").
@@ -114,6 +127,8 @@ Um quadro é um formato de reel que se repete toda semana: nome fixo, abertura r
 - **Yoga Kids com a Thaís** (Natureza em Cura): uma prática de 30 segundos para fazer com a criança; fala com os pais; semente das turmas kids. Imagem de criança só com autorização escrita dos responsáveis.
 - **Yoga em 1 minuto** (Natureza em Cura): uma postura ou respiração para um momento do dia (ao acordar, no trabalho, antes de dormir); semente do Yoga Essencial.
 - **Pergunta que eu recebo** (Natureza Psi): uma dúvida real e genérica de caixinha, respondida em premissas.
+- **Habilidade da semana** (Natureza Psi): uma habilidade psicológica treinável (a partir do livro de Terapia de Habilidades Psicológicas); semente do produto de treinamento.
+- **Colônia e yoga arte** (Natureza em Cura): bastidores das atividades da Thaís com as crianças (com autorização dos pais), falando com os pais.
 
 ## Do Instagram ao YouTube
 

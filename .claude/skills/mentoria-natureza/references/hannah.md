@@ -57,20 +57,19 @@ Cada perfil tem o seu design preenchido nas referências `natureza-em-cura.md` e
 
 ## As portas
 
-Perfis são portas, não pessoas. Cada porta tem linguagem, público e ética próprios; forçar a travessia mata a confiança.
+Perfis são portas de entrada, e os dois perfis são **complementares**: ambos falam com todos os públicos, cada um enfatizando o seu. O convite para atravessar de um para o outro é natural (por exemplo, o aluno de yoga que descobre o atendimento psicológico).
 
-| Porta | Perfil | Quem fala |
+| Perfil | Centro | Quem fala |
 |---|---|---|
-| Psicologia | Natureza Psi | Allan (adolescentes, adultos, idosos) e Thaís (crianças, adolescentes, adultos), psicólogos |
-| Yoga e PICS | Natureza em Cura (foco principal) | Thaís lidera o yoga (adultos, terceira idade, kids); Allan traz as PICS com ciência |
-| Terapias complementares | Natureza em Cura (secundário) | Reiki e roda de cura; cerimônias com medicina fora do feed |
+| Natureza Psi | Psicologia: atendimento individual, acompanhamento de desenvolvimento humano, terapia em grupo, produtos de habilidades psicológicas; espiritualidade com visão neurocientífica | Allan (adolescentes, adultos, idosos) e Thaís (crianças, adolescentes, adultos) |
+| Natureza em Cura | Yoga e PICS (postinhos, turmas da Thaís, colônia, Yoga Essencial), reiki, cerimônias, saberes indígenas | Allan e Thaís; podem dizer que são psicólogos |
 
 ## A linha editorial
 
 A Intenção de Comando vira uma rotina que cabe na semana. Decisão do Allan:
 
-- **Toda semana, por perfil: 1 carrossel, 1 post e 1 reel**, sobre o mesmo tema, cada um de um ângulo (o carrossel ensina a tese, o post desdobra outro ângulo, o reel é a pessoa na câmera).
-- **O reel mora num quadro fixo**: um formato que se repete, com nome, abertura reconhecível e estrutura igual. O público aprende a esperar. Quadros atuais: *Descomplicando a saúde mental* (Natureza Psi) e *PICS com ciência* (Natureza em Cura). Detalhes em `conteudo.md`.
+- **Toda semana, por perfil: no mínimo 1 carrossel, 1 post e 1 reel**, sobre o mesmo tema, cada um de um ângulo (o carrossel ensina a tese, o post desdobra outro ângulo, o reel é a pessoa na câmera). Na Natureza em Cura, reels curtos quase diários no quadro *Queixa e resultado*.
+- **O reel mora num quadro fixo**: um formato que se repete, com nome, abertura reconhecível e estrutura igual. O público aprende a esperar. Quadros atuais: *Descomplicando a saúde mental* (Natureza Psi), *Queixa e resultado* e *PICS com ciência* (Natureza em Cura). Detalhes em `conteudo.md`.
 - Stories nos dias de aula e de bastidor.
 
 ## O quadro de ideias: as sete colunas
@@ -80,7 +79,7 @@ A Intenção de Comando vira uma rotina que cabe na semana. Decisão do Allan:
 | 0 · Tempestade | Ideias soltas, sem julgar | Gerar volume a partir da empatia, das urgências ocultas, dos títulos virais, das histórias não contadas e da campanha atual. Cada ideia já sai com porta, quadro, fase e intenção |
 | 1 · Descarregar | Tudo o que se sabe sobre a ideia, sem ordem | Perguntas de observação ativa (por quê? quem disse? me conta como foi?) para tirar matéria-prima de quem fala |
 | 2 · Estruturar | Formato, estrutura e gatilhos | Preencher o cartão (`assets/cartao-ideia.md`) |
-| 3 · Lapidar | Comparar versões, cortar | Revisão de copy (premissas, fase, clareza) e filtro ético |
+| 3 · Lapidar | Comparar versões, cortar | Revisão de copy (premissas, fase, clareza) e regras da casa |
 | 4 · Gravar | Gravação | Roteiro em tópicos ou integral, lista de planos, takes; gravar já pensando no YouTube quando couber |
 | 5 · Editar | Cortes, lettering, trilha, cor | Levar para o Estúdio |
 | 6 · Postar | Publicar | Legenda, CTA da fase, registro no caderno e métricas |

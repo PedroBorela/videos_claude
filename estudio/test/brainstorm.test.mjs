@@ -47,24 +47,24 @@ test('brainstorm: ordena pelo potencial, prende o formato e o potencial e grava 
   assert.equal(salvo.brainstorms[0].projeto, 'naturezaflores');
 });
 
-test('ambientes com voz própria: Natureza em Cura e Natureza Psi falam com o tom e os limites deles', () => {
+test('ambientes com voz própria: Natureza em Cura e Natureza Psi falam com o tom, as regras e o método deles', () => {
   const nc = vozDoProjeto('naturezaemcura'), np = vozDoProjeto('naturezapsi');
   assert.match(nc.quem, /Natureza em Cura/);
   assert.match(nc.fala, /Allan ou a Thaís/);
-  assert.match(nc.quem, /nenhum dos dois fala como psicólogo/);
-  assert.match(nc.regras, /nunca usar o título de psicólogo/);
-  assert.match(np.quem, /Thaís Aguiar, psicóloga/);
-  assert.match(nc.regras, /nenhuma promessa de cura/);
-  assert.match(nc.regras, /indígena/);
+  assert.match(nc.quem, /8 postinhos/);
+  assert.match(nc.quem, /podem dizer que são psicólogos/);
+  assert.match(nc.regras, /indígenas/);
   assert.match(nc.regras, /#AC62EA/);
   assert.match(np.quem, /Allan Borela/);
+  assert.match(np.quem, /SUS de Reduto/);
+  assert.match(np.quem, /crianças, adolescentes e adultos/);
+  assert.match(np.regras, /valor da consulta psicológica não aparece como propaganda/);
   assert.match(np.regras, /CVV 188/);
   assert.match(np.regras, /sem roxo, lótus, folha ou mandala/);
-  assert.match(nc.regras, /=== MÉTODO DE CONTEÚDO ===[\s\S]*fase da mandala/);
-  assert.match(nc.regras, /premissas, não promessas/);
-  assert.match(np.regras, /Funil ético: sem preço como chamariz/);
-  assert.match(np.regras, /não substitui psicoterapia/);
-  assert.match(nc.regras, /Foco no yoga/);
-  assert.match(np.quem, /crianças, adolescentes e adultos/);
-  for (const v of [nc, np]) { assert.doesNotMatch(v.regras, /VOZ DO PEDRO/); assert.match(v.regras, /nunca "comenta PALAVRA/); assert.equal(v.proprio, false); }
+  for (const v of [nc, np]) {
+    assert.match(v.regras, /=== MÉTODO DE CONTEÚDO ===[\s\S]*etiquetas/);
+    assert.match(v.regras, /A fase muda a estrutura/);
+    assert.match(v.regras, /Premissas, não promessas/);
+    assert.doesNotMatch(v.regras, /VOZ DO PEDRO/); assert.match(v.regras, /nunca "comenta PALAVRA/); assert.equal(v.proprio, false);
+  }
 });

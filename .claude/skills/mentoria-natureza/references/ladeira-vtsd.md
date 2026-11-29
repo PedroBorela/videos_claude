@@ -11,7 +11,7 @@ Sumário: O caminho de quem está começando · Os fluxos de venda deles · Prod
 A regra do Ladeira é "a coisa certa no tempo certo". Eles estão na etapa do zero ao primeiro faturamento com produto digital, com audiência local forte (aulas, SUS, AABB, alunos). Nessa etapa, o caminho é:
 
 1. **Um produto por vez, com oferta clara.** Nome, para quem é, o que entrega, formato, preço, bônus reais, garantia. Antes de acelerar conteúdo.
-2. **Primeira venda rápida, com a audiência que já existe.** O Desafio da Primeira Venda em 7 dias (aula gratuita ao vivo, grupo, live com convite, acompanhamento). Primeira turma ao vivo, gravada; a gravação vira o produto perpétuo.
+2. **Primeira venda rápida, com a audiência que já existe.** Para eles: a colônia, as turmas e os atendimentos já vendem hoje. Para os produtos digitais, o Desafio da Primeira Venda em 7 dias (aula gratuita ao vivo, grupo, live com convite, acompanhamento) é a ferramenta do Ladeira; primeira turma ao vivo, gravada; a gravação vira o produto perpétuo.
 3. **Validar antes de embelezar.** 80% estratégia, produto, copy, funil e números; 20% visual. Uma página simples num dia vale mais que uma linda em um mês.
 4. **Ligar a mandala.** Conteúdo constante nas quatro fases (descoberta, relacionamento, conversão, remarketing), com o quadro de reels puxando descoberta e o carrossel e o post aprofundando relacionamento.
 5. **Perpétuo + janelas.** O produto fica à venda sempre (página + vídeo de vendas) e 2 ou 3 vezes por ano abre uma turma com tema, data e bônus.
@@ -22,25 +22,32 @@ Os fluxos de venda maiores do curso (low ticket com order bump, upsell e downsel
 
 ## Os fluxos de venda deles
 
-Decisões do Allan (novembro de 2026). Cada perfil tem a sua esteira e nenhuma empurra para a outra.
+Decisões do Allan (29 de novembro de 2026). Os perfis são complementares; cada um tem a sua esteira, e as setas podem cruzar de um para o outro quando for natural.
 
-### Natureza Psi · Primeiros Socorros Emocionais
-- **O que é**: um método de autorregulação emocional, psicoeducativo, para atravessar crises e emoções difíceis no dia a dia. Não substitui psicoterapia.
-- **Formato sugerido** (decisão deles): curso curto gravado (aulas de 7 a 15 minutos, como recomenda o Ladeira para produto simples) com um guia prático de bolso como entregável de alívio imediato.
-- **Preço**: faixa de produto de entrada do curso (e-book ou mini curso, de R$37 a R$147). No Instagram, preço não aparece como chamariz; aparece na página, como informação.
-- **Fluxo**: quadro *Descomplicando a saúde mental* (descoberta) → carrossel e post com uma ferramenta prática (relacionamento) → convite para a lista de espera ou para uma aula gratuita de psicoeducação (conversão) → página com vídeo de vendas de valor e checkout → e-mail ou WhatsApp para quem visitou e não comprou, com dúvidas respondidas (remarketing, sem pressão inventada) → página de agradecimento que informa, sem empurrar, que existe atendimento individual com o Allan e a Thaís.
-- **Adaptação ética**: sem promessa de resultado, sem depoimento de paciente, sem escassez inventada, sem medo como alavanca; aviso de que não substitui psicoterapia; CVV 188 nos temas de risco. Detalhe em `etica.md`.
+### Metas
+Mais atendimentos particulares do Allan e da Thaís; mais crianças e adultos no yoga da Thaís; lançar terapia em grupo; lançar os Primeiros Socorros Emocionais, depois o treinamento de habilidades psicológicas; lançar o Yoga Essencial juntos.
 
-### Natureza em Cura · Yoga Essencial
-- **O que é**: como praticar yoga em casa e no dia a dia; o essencial do yoga para a vida de quem não tem tempo nem experiência. Nome aprovado pelo Allan ("Yoga Essencial").
-- **Formato sugerido**: primeira turma ao vivo e curta (por exemplo, 4 semanas, práticas guiadas de 15 a 20 minutos, com os 8 passos do Ashtanga como fio), gravada; a gravação vira o produto perpétuo. Conduzida pela Thaís, com o Allan.
-- **Preço**: começar conservador para bem-estar e subir a cada turma; testar.
-- **Fluxo**: quadro *PICS com ciência* e reels de prática (descoberta) → carrossel e post sobre yoga no dia a dia, para adultos, terceira idade e pais (relacionamento) → Desafio de 7 dias com aula gratuita ao vivo de prática (conversão) → turma com data real → replay, dúvidas e último dia sem escassez inventada (remarketing) → depois, versão gravada sempre à venda.
-- **Ao lado**: turmas presenciais (adultos, terceira idade) e **Yoga Kids com a Thaís** (serviço presencial: aula experimental gratuita e conteúdo para os pais).
-- **Secundário**: reiki, roda de cura. Cerimônias com medicina fora do feed.
+### Natureza Psi: do SUS e do conteúdo ao atendimento
+| Degrau | O quê | Setas que levam até ele |
+|---|---|---|
+| Porta pública | SUS de Reduto (atendimento e oficinas com PICS), palestras em escolas | Reputação; "se você é de Reduto, te atendo no SUS; se não é, no particular" |
+| Conteúdo | Quadro *Descomplicando a saúde mental*, ferramentas, espiritualidade com neurociência | Descoberta e relacionamento |
+| Produto digital de entrada | **Primeiros Socorros Emocionais** (conversa própria) | Lista de espera, aula gratuita, quadro |
+| Produto digital | **Treinamento de habilidades psicológicas** (conversa própria) | Quem comprou os Primeiros Socorros; quadro *Habilidade da semana* |
+| Grupo | **Terapia em grupo** (Allan) e **grupo para mulheres** (Thaís), no estúdio | Página de agradecimento dos produtos; conteúdo; lista |
+| Atendimento | **Psicoterapia individual** (Allan: adolescentes, adultos, idosos; Thaís: crianças, adolescentes, adultos) e **acompanhamento de desenvolvimento humano** (performance, autoestima, produtividade, bem-estar) | Tudo acima; "chama no direct que te explico como funciona" |
 
-### Ordem dos lançamentos
-O Ladeira alerta contra lançar vários produtos ao mesmo tempo. Recomendação do mentor (decisão deles): **Yoga Essencial em janeiro** (pico de novos hábitos, audiência maior e o desafio de 7 dias pronto para rodar) e **Primeiros Socorros Emocionais em seguida** (fevereiro ou março), depois de 8 a 10 semanas do quadro *Descomplicando a saúde mental* aquecendo o perfil e enchendo a lista de espera. Se preferirem começar pelos Primeiros Socorros, inverter a ordem e manter um por vez.
+### Natureza em Cura: dos postinhos e da colônia às turmas
+| Degrau | O quê | Setas que levam até ele |
+|---|---|---|
+| Porta pública | Yoga em 8 postinhos de Manhuaçu (contrato com a prefeitura) | Reputação; quadro *Queixa e resultado* |
+| Entrada para crianças | **Colônia de férias** da Thaís (dezembro) | Pais da academia, alunos, conteúdo |
+| Turmas | **Yoga adultos**, **yoga kids**, **yoga arte** (2027), com a Thaís | A colônia (crianças e pais), a academia, o quadro |
+| Produto digital | **Yoga Essencial** (yoga em casa, no dia a dia; versões por público), Allan e Thaís | Quadros, lista de espera, alunos das turmas |
+| Vivências | Reiki, roda de cura, cerimônias (Allan) | Alunos, comunidade, conteúdo do movimento |
+
+### Primeiro movimento
+Não é o desafio de 7 dias. É o **fim de ano com a colônia de férias da Thaís** (dezembro), abrindo a turma de yoga para adultos, as listas de espera dos produtos e os quadros em ritmo. O desafio de 7 dias fica como ferramenta para um lançamento posterior (por exemplo, o Yoga Essencial ou os Primeiros Socorros). A ordem dos lançamentos é decidida nas conversas de cada produto; o Ladeira recomenda um por vez.
 
 ## Produto
 
@@ -75,7 +82,7 @@ Dúvidas, dores, desejos e assuntos ligados ao produto que a pessoa já procura.
 
 Método: analisar o produto → listar conexões (problemas indiretos, dores além da principal, medos) → validar (buscas, autocompletar do Google e YouTube, perguntas reais de alunos) → um conteúdo por urgência (e, quando houver anúncio, um anúncio e uma página por urgência). Escolher 5 a 10, testar 3, olhar em 30/60/90 dias.
 
-Para a Natureza em Cura: dor nas costas e corpo parado, insônia e cabeça que não desliga, criança agitada e muita tela (yoga kids), equilíbrio e medo de cair na terceira idade, cansaço que não passa, voltar a praticar depois de parar. Na Natureza Psi as urgências viram psicoeducação, sem oferta (ver `natureza-psi.md`).
+Para a Natureza em Cura: dor na coluna, insônia, fibromialgia, ansiedade, criança agitada e com muita tela, férias sem rotina, terceira idade sem disposição, recuperação depois de lesão. Para a Natureza Psi: crise de ansiedade, sobrecarga, autoestima, procrastinação, produtividade sem bem-estar, filho que explode, luto.
 
 ## Mandala
 
@@ -86,7 +93,7 @@ Quatro fases; cada peça sabe em qual está, e a fase decide o CTA.
 | Descoberta | Quem não conhece | Nada, ou siga / comente / compartilhe | Pedir compra |
 | Relacionamento | Seguidores, quem já assistiu | Comente, compartilhe, salve | Pressão |
 | Conversão | Morno, que já conhece o problema | Saiba mais, entenda, aula gratuita | Compra direta sem contexto |
-| Remarketing | Quem visitou a página ou entrou no grupo | Garanta a vaga, inscrições abertas | Escassez inventada |
+| Remarketing | Quem visitou a página ou entrou no grupo | Garanta a vaga, inscrições abertas | Prazo ou vaga que não são reais |
 
 Ganchos: **direto** (fala do problema ou do produto; público menor, converte mais), **indireto** (tema solto que conecta ao produto; escala), **filtro** ("Para você que dá aula o dia inteiro..."). Categorias para gerar volume: comparação, problema e solução, explicação, curiosidade com dado, história, certo × errado, demonstração. Muitos criativos: pessoas diferentes respondem a ganchos diferentes.
 

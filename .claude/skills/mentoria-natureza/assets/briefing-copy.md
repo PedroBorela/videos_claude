@@ -11,4 +11,5 @@
 - **Big idea (uma frase):**
 - **Premissas que sustentam a big idea:**
 - **CTA:**
-- **O que não pode aparecer (filtro ético):**
+- **Etiquetas:** cartas da Hannah · fase · intenção
+- **Regras da casa a lembrar:**

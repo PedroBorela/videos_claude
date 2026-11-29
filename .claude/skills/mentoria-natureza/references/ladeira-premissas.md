@@ -26,7 +26,7 @@ Decisão é emocional, justificativa é lógica; persuasão é lógica + emoçã
 - **Factual e aferível**: pode ser verificada. Nas nossas marcas, só com fonte checada ou com número da própria base (5 anos e meio, mais de 5 mil pessoas, cerca de 100 por semana).
 - **Específica**: detalhe concreto vence o genérico.
 - **Irrefutável × refutável**: "todo mundo tem trauma de infância" é refutável e quebra a confiança. Preferir o que ninguém contesta.
-- **Caso real**: de aluno, só com autorização, sem antes e depois. Na Natureza Psi, nunca caso de paciente.
+- **Caso real**: de aluno ou paciente, de forma geral ou com autorização; pode ter depoimento e antes e depois autorizados.
 - **Comparação inesperada**: aproxima duas coisas distantes ("quem trabalha com o corpo dorme bem até em colchão ruim").
 
 **Exemplo na voz da Natureza em Cura** (corpo parado):
@@ -56,7 +56,7 @@ Antes de qualquer texto de venda, preencher `assets/briefing-copy.md`: objetivo 
 
 ## Criatividade
 
-- **Observação ativa**: questionar o cotidiano (por quê? quem disse? desde quando?), curiosidade real, ser do contra, perguntar às pessoas (qual seu medo? me conta essa história), notar a diferença entre o que alguém fala e o que faz, procurar o lado engraçado do sério e o lado sério do engraçado, sentir. Conversas com alunos são a melhor matéria-prima. Pacientes, não: o que acontece no consultório não vira conteúdo.
+- **Observação ativa**: questionar o cotidiano (por quê? quem disse? desde quando?), curiosidade real, ser do contra, perguntar às pessoas (qual seu medo? me conta essa história), notar a diferença entre o que alguém fala e o que faz, procurar o lado engraçado do sério e o lado sério do engraçado, sentir. Conversas com alunos, pacientes (de forma geral ou com autorização) e participantes das oficinas são a melhor matéria-prima.
 - **Processo**: objetivo → inspiração e repertório → reunião de criação → iluminação → incubação → escrever → verificar (bom senso) → refletir.
 - **Reunião de criação**: até 8 pessoas (Allan, Thaís, Pedro, um aluno, alguém de fora); um líder que só extrai e não julga, um redator; 10 a 30 minutos; técnicas: associação livre, mudar o ponto de vista, diálogo imaginado, oposto, listas, argumentos e contra-argumentos, sinônimos e antônimos. O líder decide depois, sozinho.
 - **Identidade do comunicador**: quanto mais personalidade, mais força. Opinião (o que ama, o que recusa), símbolo visual repetido, um bordão só (candidato forte: "Desperte sua natureza em cura"), nomes próprios para as coisas deles (o ritual "vou me cuidar", os 8 passos).
@@ -73,7 +73,7 @@ Atenção ("repara nos seus ombros agora"), enquadramento (como o mesmo fato é 
 3. O CTA é o da fase?
 4. Clareza, coesão, coerência.
 5. Tem promessa, imperativo de venda ou pergunta retórica sobrando?
-6. Passou no filtro ético?
+6. Segue as regras da casa?
 7. Leu em voz alta, para si e para outra pessoa?
 
 ## Lei dos grandes números

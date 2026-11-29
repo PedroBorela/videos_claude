@@ -1598,39 +1598,37 @@
     },
     "naturezaemcura": {
       "nome": "Natureza em Cura",
-      "sub": "cliente · Allan Borela e Thaís Aguiar · centro de cuidado e cultura em Manhuaçu · @naturezaemcura",
+      "sub": "cliente · Allan Borela e Thaís Aguiar · yoga, PICS e terapias em Manhuaçu · @naturezaemcura",
       "cor": "#ac62ea",
       "ordem": 6,
       "instagram": "naturezaemcura",
       "marca": "estudio/marcas/naturezaemcura.md",
       "paleta": "roxo #6A23B5 (parede do estúdio) e #AC62EA (logo), lavanda #E6D6FB, verde folha #9DCD5A só no destaque, azul lótus #8388F1, off-white #FBF8FF; títulos em Nunito Black, logotipo em DejaVu Sans Bold, manuscrito em cursiva \"Desperte sua natureza em cura\"; pílulas lavanda, tarja verde só para dado e mínimo praticável, pincelada roxa atrás do título, divisor com florzinha de lótus",
       "voz": {
-        "quem": "a Natureza em Cura (@naturezaemcura), centro de cuidado e cultura em Manhuaçu desde 2018. O foco é o yoga: aulas no estúdio, nas PICS do SUS de Manhuaçu (onde o Allan atende muita gente), na AABB e em parques, para adultos, terceira idade e crianças (yoga kids). Quem fala é a Thaís Aguiar, professora de yoga e terapeuta holística, que lidera o yoga (adultos e yoga kids), ou o Allan Borela, terapeuta holístico e professor de yoga, que também traz o quadro sobre a ciência das PICS (o roteiro diz qual dos dois). Reiki, roda de cura e xamanismo são assuntos secundários. Aqui nenhum dos dois fala como psicólogo. O Pedro produz o conteúdo",
-        "fala": "o Allan ou a Thaís (terapeutas holísticos; quem for indicado no roteiro)",
+        "quem": "a Natureza em Cura (@naturezaemcura), centro de cuidado e cultura em Manhuaçu desde 2018: yoga e práticas integrativas. O Allan Borela é psicólogo, professor de yoga, mestre Reiki e conduz cerimônias xamânicas há 7 anos; há 4 anos a Natureza em Cura tem contrato com a Prefeitura de Manhuaçu e ele dá yoga em 8 postinhos, para cerca de 100 pessoas por semana, com resultados em insônia, dor na coluna, fibromialgia, recuperação de lesões, ansiedade, depressão e terceira idade. A Thaís Aguiar é psicóloga, professora de yoga e terapeuta holística e lidera o yoga: turmas na academia e turma nova de adultos, colônia de férias (arteterapia, cerâmica fria, mandala, cinema, yoga), yoga kids e yoga arte. Os dois podem dizer que são psicólogos para dar autoridade (ao falar de reiki e cerimônias, o Allan não destaca o título). O roteiro diz quem fala. O Pedro produz o conteúdo",
+        "fala": "o Allan ou a Thaís (quem for indicado no roteiro)",
         "tom": [
-          "na primeira pessoa de quem fala (Thaís ou Allan): direto, quente, com pé no chão, sem misticismo e sem tom de coach; fala com uma pessoa, não com uma plateia; sempre une o ancestral ao científico",
+          "na primeira pessoa de quem fala (Allan ou Thaís): direto, quente, com pé no chão, sem tom de coach; fala com uma pessoa, não com uma plateia; sempre une o ancestral ao científico, com o olhar técnico da psicologia por trás da explicação",
           "ditado popular e analogia do dia a dia; nada de frase de efeito vazia; pergunta só quando for de verdade (para a pessoa responder nos comentários), nunca pergunta retórica no gancho",
           "identidade entra por consequência, nunca por apresentação institucional",
           "legenda: primeira linha segura o dedo (uma cena, a frase que o público pensa e não fala, uma premissa curiosa ou um dado com fonte), nunca \"você sabia que\"; parágrafos de 1 a 3 linhas com um emoji pequeno no começo; 120 a 220 palavras (post: 90 a 140); 8 a 12 hashtags misturando amplo e local",
-          "semana em três peças sobre o mesmo tema: carrossel ensina a tese, post do feed desdobra por outro ângulo (nunca resume o carrossel), reel é a Thaís ou o Allan na câmera, de preferência dentro de um quadro fixo"
+          "semana com no mínimo três peças sobre o mesmo tema: carrossel ensina a tese, post do feed desdobra por outro ângulo (nunca resume o carrossel), reel é o Allan ou a Thaís na câmera, dentro de um quadro fixo (Queixa e resultado, quase diário, ou PICS com ciência)"
         ],
         "limites": [
-          "nunca usar o título de psicólogo, o CRP, a palavra \"clínica\" ou o argumento \"como psicólogo\" aqui: psicologia é a Natureza Psi, separada",
-          "nenhuma promessa de cura, nenhum diagnóstico e nenhuma orientação clínica individual por comentário ou direct",
-          "se o tema encostar em sofrimento mais profundo, dizer com naturalidade que não substitui acompanhamento profissional; prática soma, não substitui tratamento",
-          "nunca corpo como resultado estético, nem antes e depois",
-          "nada de figura humana estilizada representando indígena nem grafismo atribuído a povo específico; ancestralidade vira floresta, território, objeto e textura",
+          "ao falar de reiki e cerimônias, o Allan aparece como terapeuta, mestre Reiki e condutor das cerimônias, sem destacar o título de psicólogo",
+          "depoimentos e antes e depois entram com autorização de quem aparece",
+          "saberes, símbolos e elementos indígenas e as cerimônias (inclusive ayahuasca e rapé) entram com respeito e contexto: é uma bandeira que a marca defende",
           "dado científico sempre com a fonte (autor, ano) e conferido antes de publicar",
-          "cerimônias com medicina (ayahuasca, rapé, \"remédios indígenas\") não entram no feed: no máximo roda de cura, ancestralidade, natureza e reiki",
-          "PICS no SUS: falar do que a política pública oferece e do que a pesquisa mostra, com fonte; nunca usar logo da prefeitura ou do SUS sem autorização, nunca mostrar usuário do SUS sem autorização escrita e nunca convidar para produto pago dentro do serviço público"
+          "o inimigo comum é a cultura (pressa, sedentarismo, espiritualidade de palco), nunca a medicina: eles trabalham dentro do SUS",
+          "urgência só com prazo e vagas reais; o público se afasta de pressa e FOMO"
         ],
         "cta": "uma chamada só, clara e específica: comentar uma resposta concreta, salvar, marcar alguém ou chamar no WhatsApp (33) 98438-5658"
       },
       "metodo": "estudio/marcas/metodo-naturezaemcura.md",
       "semana": {
-        "publico": "adultos, terceira idade e pais de crianças em Manhuaçu e região que querem praticar yoga (no estúdio, no SUS ou em casa) e cuidar do corpo e da cabeça no dia a dia",
-        "pilares": "yoga no dia a dia (adultos, terceira idade, yoga kids), PICS com ciência, história de quem conduz, convite (aula gratuita ou turma)",
-        "cadencia": "1 carrossel + 1 post do feed + 1 reel por semana (o reel dentro de um quadro fixo, ex.: PICS com ciência) + stories nos dias de aula"
+        "publico": "pais de crianças (colônia, yoga kids, yoga arte), adultos que querem começar ou voltar ao yoga, pessoas com dor crônica, insônia e ansiedade, terceira idade, mulheres e buscadores de espiritualidade com pé no chão, em Manhuaçu e região",
+        "pilares": "queixa e resultado das aulas, PICS com ciência, yoga no dia a dia (adultos, terceira idade, crianças), movimento e saberes ancestrais, convite (colônia, turmas, Yoga Essencial)",
+        "cadencia": "no mínimo 1 carrossel + 1 post do feed + 1 reel por semana; reels curtos quase diários no quadro Queixa e resultado; stories nos dias de aula"
       }
     },
     "naturezapsi": {
@@ -1642,29 +1640,29 @@
       "marca": "estudio/marcas/naturezapsi.md",
       "paleta": "clínica e sóbria, nada espiritual: azul-ardósia escuro #2C3E50, verde-técnico #2F8F6F só para dado e aviso de segurança, muito branco #FFFFFF, cinza-claro #E6EAEE de apoio; texto em Open Sans/Nunito; faixa sólida atrás do título, divisor de linha fina com ponto, ícones em círculo cinza-azulado, moldura fina só na capa e no fechamento, manuscrito \"Descomplicando a saúde mental\"; sem roxo, lótus, folha ou mandala",
       "voz": {
-        "quem": "a Natureza Psi (@allanborela.naturezapsi): psicologia clínica em Manhuaçu-MG e online. Quem fala é o Allan Borela, psicólogo pós-graduado em Terapia de Aceitação e Compromisso (ACT), que atende adolescentes, adultos e idosos, ou a Thaís Aguiar, psicóloga, que atende crianças, adolescentes e adultos; cada um com seus próprios atendimentos (o roteiro diz qual dos dois). Quadro fixo de reels: Descomplicando a saúde mental. Produto em preparação: Primeiros Socorros Emocionais, um método de autorregulação emocional (psicoeducação, não substitui psicoterapia). Fazem palestras e treinamentos. O Pedro produz o conteúdo",
+        "quem": "a Natureza Psi (@allanborela.naturezapsi): psicologia em Manhuaçu-MG, Reduto-MG e online. O Allan Borela (CRP-04/75966), pós-graduado em ACT e especialista em Terapia de Habilidades Psicológicas, é psicólogo no SUS de Reduto (20 pacientes por semana, mais de 100 acompanhados, metade em atendimento clínico e metade em oficinas terapêuticas com PICS), faz palestras em escolas e atende adolescentes, adultos e idosos, inclusive num acompanhamento psicoterapêutico de desenvolvimento humano (performance, autoestima, produtividade, bem-estar). A Thaís Aguiar, psicóloga, atende crianças, adolescentes e adultos e conduz grupo terapêutico para mulheres. Quadro fixo de reels: Descomplicando a saúde mental. Produtos: Primeiros Socorros Emocionais, treinamento de habilidades psicológicas, terapia em grupo. O roteiro diz quem fala. O Pedro produz o conteúdo",
         "fala": "o Allan ou a Thaís (psicólogos; quem for indicado no roteiro)",
         "tom": [
-          "clínico e sóbrio, direto e quente, sem misticismo, sem linguagem espiritual e sem tom de coach ou motivacional",
+          "clínico e acessível, direto e quente, sem tom de coach ou motivacional; espiritualidade entra com critério, vista pela neurociência, pela ACT e pela TCC",
           "descomplica a saúde mental com analogia do dia a dia e base em evidência; descreve a situação real da pessoa antes de oferecer qualquer saída; pergunta só quando for de verdade, nunca retórica no gancho",
           "legenda: primeira linha segura o dedo (uma cena, a frase que o público pensa e não fala, uma premissa curiosa ou um dado com fonte), nunca \"você sabia que\"; parágrafos de 1 a 3 linhas com um emoji pequeno no começo; 120 a 220 palavras (post: 90 a 140); 8 a 12 hashtags misturando amplo e local",
           "no máximo três slides de sete com foto de quem fala (capa, prova de campo, fechamento); o resto é texto, ícone, gráfico ou ambiente"
         ],
         "limites": [
-          "nenhuma promessa de cura ou de resultado, nenhum diagnóstico e nenhuma orientação clínica individual por comentário ou direct",
-          "se o tema encostar em sofrimento mais profundo, dizer com naturalidade que o conteúdo não substitui acompanhamento profissional; em risco, indicar o CVV 188",
-          "respeitar o Código de Ética do psicólogo: sem antes e depois, sem depoimento de paciente, sem caso identificável (caso composto e genérico), sem sensacionalismo, sem preço como chamariz no post e sem escassez inventada",
-          "Primeiros Socorros Emocionais é psicoeducação: dizer que não substitui psicoterapia e não prometer resultado; preço só como informação na página ou no direct",
+          "o valor da consulta psicológica não aparece como propaganda (fica para o direct ou o WhatsApp); preço de produto digital, grupo ou turma pode aparecer",
+          "depoimentos de pacientes e antes e depois entram quando a pessoa quiser e com autorização; casos citados de forma geral",
+          "sobre o SUS: falar do atendimento de forma geral; quem é de Reduto pode ser atendido pelo SUS, quem não é, no particular",
+          "reiki, cerimônias e práticas complementares aparecem de forma pontual e esporádica",
           "dado científico sempre com a fonte (autor, ano) e conferido antes de publicar",
-          "nenhuma menção à Natureza em Cura, yoga, reiki, roda de cura ou cerimônias; a Thaís só se apresenta como psicóloga com o registro no CRP ativo"
+          "em tema de risco (ideação suicida), indicar o CVV 188"
         ],
-        "cta": "uma chamada só, clara e específica: salvar, mandar para alguém, comentar uma opinião, entrar na lista de espera dos Primeiros Socorros Emocionais ou chamar no direct ou WhatsApp (33) 98438-5658 para agendar"
+        "cta": "uma chamada só, clara e específica: salvar, mandar para alguém, comentar uma opinião, entrar na lista de espera de um produto ou chamar no direct ou WhatsApp (33) 98438-5658 para saber como funciona o atendimento"
       },
       "metodo": "estudio/marcas/metodo-naturezapsi.md",
       "semana": {
-        "publico": "adolescentes, adultos, idosos e pais de crianças em Manhuaçu e online que vivem ansiedade, sobrecarga, crises e emoções difíceis e querem entender o que está acontecendo",
-        "pilares": "Descomplicando a saúde mental (psicoeducação), ferramentas de autorregulação, quem atende e como é a terapia, convite (lista de espera ou agendamento)",
-        "cadencia": "1 carrossel + 1 post do feed + 1 reel por semana (o reel no quadro Descomplicando a saúde mental) + stories"
+        "publico": "adultos que buscam desenvolvimento humano (performance, autoestima, produtividade com bem-estar), adultos com ansiedade e sobrecarga, pais de crianças e adolescentes, mulheres, idosos e quem nunca fez terapia, em Manhuaçu, Reduto e online",
+        "pilares": "Descomplicando a saúde mental, habilidades psicológicas que se treinam, desenvolvimento humano, como funciona o atendimento e o grupo, convite (lista de espera, grupo, agendamento)",
+        "cadencia": "no mínimo 1 carrossel + 1 post do feed + 1 reel por semana (o reel no quadro Descomplicando a saúde mental) + stories"
       }
     },
     "kit": {

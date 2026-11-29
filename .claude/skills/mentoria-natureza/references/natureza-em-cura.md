@@ -1,106 +1,83 @@
 # Natureza em Cura (@naturezaemcura) · design de marketing
 
-Centro de cuidado e cultura em Manhuaçu-MG, desde 2018. Ambiente `naturezaemcura` no Estúdio; voz, limites e paleta em `estudio/meta.json` e guia visual em `estudio/marcas/naturezaemcura.md`.
+Centro de cuidado e cultura em Manhuaçu-MG, desde 2018. Ambiente `naturezaemcura` no Estúdio; voz e paleta em `estudio/meta.json`; guia visual em `estudio/marcas/naturezaemcura.md`. Regras em `etica.md`.
 
-**Foco (decisão de novembro de 2026)**: o **yoga**. Yoga nas PICS do SUS de Manhuaçu (onde o Allan atende muita gente), no estúdio, na AABB e em parques; para adultos, terceira idade e, principalmente, **yoga kids com a Thaís**, que lidera o yoga. Reiki, roda de cura e xamanismo ficam como assuntos secundários; cerimônias com medicina fora do feed.
+**Os dois perfis são complementares.** Aqui o centro é o yoga e as práticas integrativas: o trabalho do Allan nos postinhos de Manhuaçu, o yoga da Thaís para crianças e adultos, reiki, cerimônias e o movimento. Allan e Thaís podem dizer que são psicólogos para dar autoridade.
 
-**Métodos**: Hannah inteira e Ladeira inteiro, com urgência só natural.
+**Metas**: mais crianças e mais adultos no yoga da Thaís; lançar o Yoga Essencial (Allan e Thaís); mostrar o resultado do trabalho nos postinhos.
 
 ---
 
 ## 1. Quem fala (O Líder)
 
-**Thaís Aguiar**, professora de yoga e terapeuta holística: rosto do yoga (adultos, terceira idade, yoga kids). A carta O Líder dela ainda não está escrita: antes de criar histórias para ela, pergunte ou proponha preencher no caderno (formação, como chegou ao yoga, por que crianças, o que vê nas aulas, palavras-âncora).
+**Allan Borela**: psicólogo, professor de yoga, mestre Reiki, condutor de cerimônias xamânicas há 7 anos, estudioso de teosofia e filosofia espiritual.
+- Há 4 anos tem contrato da Natureza em Cura com a Prefeitura de Manhuaçu: yoga em **8 postinhos**, cerca de **100 pessoas por semana**. Hoje não dá aula de yoga fora dos postinhos (parou na AABB).
+- Resultados que ele vê: alívio de insônia, de dor na coluna e de dor imediata, descarga emocional (gente que chora e sai aliviada), mais mobilidade e vontade de viver em quem tem fibromialgia, recuperação depois de fratura de braço e perna, melhora em quem vive com depressão, ansiedade, bipolaridade e TDAH, disposição na terceira idade. De crianças a idosos.
+- O olhar técnico da psicologia sustenta a explicação, separado com tranquilidade do discurso espiritual.
+- Números de prova: 4 anos e 8 postinhos, cerca de 100 por semana; mais de 5 mil pessoas já passaram pelas aulas ao longo da trajetória.
+- Histórias do banco (uma por mês, registrar no caderno): abriu o estúdio na pandemia; começou com 1 a 3 alunos; parou de beber depois de 10 anos; foi gago; meditou um ano inteiro todo dia; moto até Guarapari; o 3 e o 7; o que a avó ensinou. Mais íntimas só se estiverem em `privado/`.
 
-**Allan Borela**, terapeuta holístico e professor de yoga: rosto do quadro *PICS com ciência* e do movimento. Aqui ninguém fala como psicólogo.
+**Thaís Aguiar**: psicóloga, professora de yoga e terapeuta holística. Lidera o yoga.
+- Dá aula de yoga numa academia de Manhuaçu, com público crescendo; vai abrir **turma de yoga para adultos**.
+- **Colônia de férias** em dezembro: arteterapia, cerâmica fria, mandala, brincadeiras livres, cinema, yoga.
+- Em 2027: **yoga arte para crianças** (manhã ou tarde), unindo yoga e arteterapia.
+- Carta O Líder dela ainda a preencher.
 
-Números de prova do Allan: 5 anos e meio de aulas, mais de 5 mil pessoas, cerca de 100 por semana, mais de um ano de aulas gratuitas na AABB, aulas em parques, atendimento nas PICS do SUS de Manhuaçu, trabalho em 9 locais da Prefeitura no estágio.
-
-Histórias que o Allan listou como títulos para contar em público (uma por mês; registrar no caderno):
-- Abriu o próprio estúdio na pandemia, com um empréstimo pequeno, depois de perder os alunos.
-- Começou com 1 a 3 alunos; hoje atende mais de 100.
-- Por que parou de beber depois de 10 anos.
-- Foi gago e tinha língua presa; hoje conduz aulas e palestras.
-- Meditou todos os dias por um ano inteiro.
-- A viagem de moto até Guarapari; o 3 e o 7 na vida dele.
-- O que a avó ensinou que a faculdade não ensinou.
-- Por que dá aula gratuita e o que acontece com quem aparece.
-Detalhes mais íntimos só se estiverem em `privado/` e com o Allan confirmando.
-
-Voz: companheiros que estiveram no mesmo buraco, não gurus. Quentes, diretos, com humor, unindo ancestral e científico. Frase-síntese do Allan: "Eu não vim pra te ensinar sobre cura porque li sobre ela. Vim porque precisei dela."
+Voz: companheiros que estiveram no mesmo buraco, não gurus. Quentes, diretos, com humor, unindo ancestral e científico.
 
 ## 2. Para quem (Pesquisa de Empatia)
 
-**Baldes de público (Ladeira), do mais qualificado ao mais distante**:
-1. Quem já pratica ou já praticou com eles (alunos, AABB, SUS, parque) e quer continuar em casa.
-2. Pais de crianças agitadas, ansiosas ou com muita tela (yoga kids).
-3. Terceira idade e seus filhos (equilíbrio, dor, solidão, movimento).
-4. Adultos sedentários e estressados que "sabem que deviam se mexer".
-5. Curiosos sobre PICS e práticas naturais com pé no chão.
+**Baldes**:
+1. Pais de crianças (colônia, yoga kids, yoga arte): criança agitada, ansiosa, com muita tela, férias sem rotina.
+2. Adultos que querem começar ou voltar ao yoga (turma da Thaís, Yoga Essencial).
+3. Pessoas com dor crônica, fibromialgia, insônia, ansiedade, que ouviram falar do yoga nos postinhos.
+4. Terceira idade e seus filhos.
+5. Mulheres (yoga, grupo, rituais).
+6. Buscadores de espiritualidade com pé no chão: reiki, roda, cerimônias.
 
-**Desejos** (existenciais, não de consumo): sair do automático, cuidar do corpo com carinho, pertencer a um grupo que acolhe, uma rotina estável sem depender de motivação, práticas que respeitam a ciência.
-
-**Medos**: se decepcionar de novo, não ter tempo, não sustentar, parecer esotérico, se sentir ridículo começando, gastar e não funcionar.
-
-**Objeções**: "não sou flexível", "sou agitado demais", "não tenho tempo", "já tentei e larguei", "isso é coisa de gente rica", "meu problema é físico", "minha família acha bobagem".
-
-**O que pensa × o que fala** (abrir post com o lado "pensa"):
+**O que pensa × o que fala**:
 - Pensa: "Meu corpo pede uma pausa, mas sempre deixo pra depois." Fala: "Tô cansada, mas agora não dá."
-- Pensa: "Começo e paro, começo e desisto." Fala: "Essas coisas são pra quem tem disciplina."
+- Pensa: "Dói tanto que eu já nem acredito que melhora." Fala: "Fibromialgia é assim mesmo."
 - Pensa: "Meu filho não para um segundo e eu não sei mais o que fazer." Fala: "Criança é assim mesmo."
-- Pensa: "Tenho medo de cair e virar um peso." Fala: "Na minha idade é normal doer."
+- Pensa: "Começo e paro, começo e desisto." Fala: "Essas coisas são pra quem tem disciplina."
 
-**O que acende**: ver alguém simples como ela praticar; o "eu consigo" depois de uma respiração; pequenos resultados (dormir melhor, menos dor, criança mais calma); prática que não exige dinheiro, só presença.
-
-**O que afasta**: discurso bonito sem profundidade, iluminação encenada, espiritualidade sem embasamento, técnica complexa sem contexto, promessa rápida, corpo perfeito em praia, pressa e FOMO.
-
-**Ponto A → Ponto B**: no automático, corpo parado e cabeça cheia → uma prática curta que cabe no dia, corpo mais leve, pertencimento. "Não é sobre virar outra pessoa. É sobre voltar a ser quem você sempre foi."
+**Objeções**: "não sou flexível", "sou agitado demais", "não tenho tempo", "meu problema é físico", "isso é coisa de gente rica", "minha família acha bobagem".
 
 ## 3. O que movimenta (O Movimento)
 
-Mudança proposta: o yoga e as práticas integrativas como **tecnologia de saúde ao alcance de todo mundo**, não como modismo de quem tem tempo e dinheiro. O fato de estarem no SUS é a prova viva disso.
+Yoga e práticas integrativas como **saúde ao alcance de todos**, com resultado de verdade, e a defesa dos saberes ancestrais e indígenas como bandeira. A prova está nos postinhos: gente simples, de todas as idades, melhorando. Inimigo: a cultura da pressa, o sedentarismo normalizado, a espiritualidade de palco, o preconceito contra práticas ancestrais. Símbolos, rituais e elementos indígenas entram no feed, com respeito e contexto.
 
-Inimigo comum (sempre cultura ou sistema): a cultura da produtividade que trata gente como máquina, o imediatismo, o sedentarismo normalizado, a espiritualidade de palco, a ideia de que cuidar de si é luxo. Nunca remédio, medicina ou tratamento.
-
-Comunidade: "curadores de si mesmos", "místicos com pés no chão", "guerreiros da presença". Rituais que aparecem no feed: respiração ao acordar, prática curta em casa, meditação antes de dormir, o ritual "vou me cuidar" de 15 minutos.
-
-Bordão candidato (testar 30 dias, um só): "Desperte sua natureza em cura". Frases do movimento: "O caminho é por dentro", "A cura não é mágica, é prática", "Quem se diverte não desiste".
+Bordão candidato: "Desperte sua natureza em cura".
 
 ## 4. O que oferece (O Produto)
 
-**Mecanismo**: o essencial do yoga, organizado em passos que não se pulam, numa prática curta que cabe no dia, conduzida por quem atende gente real todos os dias (do SUS ao parque). Eficiência emocional e prática. O nome "Clínica Ancestral do Cuidado" está suspenso (ver ética).
-
-**Produtos** (fluxo de venda completo em `ladeira-vtsd.md`):
-| Degrau | Produto | Quem conduz |
+| Degrau | O quê | Quem |
 |---|---|---|
-| Entrada gratuita | Aulas no SUS (serviço público, sem venda), AABB, parque, aula gratuita online | Allan e Thaís |
-| Produto digital | **Yoga Essencial**: yoga em casa, no dia a dia; o essencial do yoga para a vida | Thaís, com o Allan |
-| Serviço | Turmas presenciais de adultos e terceira idade | Thaís e Allan |
-| Serviço | **Yoga Kids** (turmas presenciais, aula experimental gratuita) | Thaís |
-| Secundário | Reiki (sessões e curso), roda de cura, excursões, yoga corporativo | Allan |
+| Porta pública | Yoga nos 8 postinhos de Manhuaçu (contrato com a prefeitura) | Allan |
+| Conteúdo diário | Quadro *Queixa e resultado*; quadro *PICS com ciência* | Allan (e Thaís) |
+| Entrada para crianças | **Colônia de férias** (dezembro) | Thaís |
+| Turmas | **Yoga adultos** (academia e turma nova), **yoga kids**, **yoga arte** para crianças (2027) | Thaís |
+| Produto digital | **Yoga Essencial**: yoga em casa, no dia a dia; versões possíveis para crianças, adolescentes, adultos, idosos e mulheres | Allan e Thaís |
+| Vivências | Reiki (sessões e formação), roda de cura, cerimônias xamânicas | Allan |
 
-Os Primeiros Socorros Emocionais agora são produto da Natureza Psi e não entram aqui (portas separadas).
-
-**Títulos virais** (um por mês): por que yoga não é só alongamento chique pra gente rica; o que ninguém te conta sobre meditação para ansiedade; por que você começa e para, e o que fazer diferente; 3 práticas de 5 minutos para dias corridos; o que aprendi com 5 mil pessoas em 5 anos de aulas; o que a ciência diz sobre o que seus avós já sabiam.
+**Setas**: a colônia leva para o yoga kids e o yoga arte; os pais da colônia levam para a turma de adultos; o quadro *Queixa e resultado* e a reputação dos postinhos levam para o Yoga Essencial e as turmas; o Yoga Essencial leva para as turmas presenciais e as vivências.
 
 ## 5. O que planta (Sementes)
 
 - "Dá para levar o essencial do yoga para dentro de casa."
-- "Quinze minutos por dia mudam mais que uma hora por mês."
-- "Você não precisa ser flexível para começar; precisa começar para ficar flexível."
-- "Criança que respira também aprende a esperar." (yoga kids)
+- "Criança que respira também aprende a esperar."
 - "O yoga já está no SUS. Agora pode estar na sua rotina."
+- "Você não precisa ser flexível para começar; precisa começar para ficar flexível."
 
 ## 6. Em que momento (Narrativa Temporária)
 
-Janeiro é o pico natural (novos hábitos). Primeira campanha sugerida: **Yoga Essencial**, com desafio de 7 dias e aula gratuita ao vivo de prática em casa, turma com data real. Preparar em dezembro (lista de espera, conteúdo de aquecimento). Meio do ano: volta às aulas e férias com as crianças (yoga kids).
+Dezembro: **colônia de férias** da Thaís (o primeiro movimento) e abertura da turma de adultos. Janeiro: novos hábitos, turmas de yoga e Yoga Essencial. Meio do ano: férias e nova colônia.
 
 ---
 
 ## O motor (Ladeira)
 
-- **Etapa**: do zero ao primeiro faturamento digital, com audiência local forte.
-- **Urgências ocultas para testar**: dor nas costas e corpo parado; insônia e cabeça que não desliga; criança agitada e muita tela; equilíbrio e medo de cair na terceira idade; voltar a praticar depois de parar; cansaço que não passa.
-- **Prova permitida**: números reais, demonstração real (aula, parque, estúdio, SUS só com autorização), dado com fonte.
-- **Estrela-guia sugerida**: inscrições por mês no Yoga Essencial (até o lançamento: pessoas na lista de espera).
-- **Quadro de reels**: *PICS com ciência* (detalhes e 12 episódios em `conteudo.md`).
+- **Quadros de reels**: *Queixa e resultado* (diário, o que o Allan mais gosta de fazer) e *PICS com ciência* (`conteudo.md`).
+- **Urgências ocultas**: dor na coluna, insônia, fibromialgia, ansiedade, criança agitada e com muita tela, férias sem rotina, terceira idade sem disposição, recuperação depois de lesão.
+- **Prova**: os números dos postinhos, demonstração real das aulas, depoimentos e antes e depois autorizados.
+- **Estrela-guia sugerida**: alunos ativos nas turmas da Thaís (crianças + adultos).

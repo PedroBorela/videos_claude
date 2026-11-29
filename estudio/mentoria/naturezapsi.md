@@ -12,13 +12,20 @@ A memória da mentoria (skill `mentoria-natureza`). O mentor lê no começo de c
 | 2026-11-28 | Thaís entra na Natureza Psi: atende crianças, adolescentes e adultos; Allan atende adolescentes, adultos e idosos | Decisão do Allan |
 | 2026-11-28 | Semana: 1 carrossel + 1 post + 1 reel; reel no quadro fixo *Descomplicando a saúde mental* | Decisão do Allan |
 | 2026-11 | Urgências ocultas entram como psicoeducação | Útil para o público sem promessa |
+| 2026-11-29 | Regras da casa revistas: valor da consulta não aparece como propaganda; preço de produto digital pode; depoimentos e antes e depois com autorização; espiritualidade com critério e visão neurocientífica | Decisão do Allan |
+| 2026-11-29 | Perfis complementares | Decisão do Allan |
+| 2026-11-29 | Allan: psicólogo no SUS de Reduto (20 por semana, mais de 100 acompanhados; metade clínica, metade oficinas com PICS); palestras em escolas; especialista em Terapia de Habilidades Psicológicas | Fato |
+| 2026-11-29 | Oferta do SUS: "se você é de Reduto, te atendo no SUS; se não, no particular" | Decisão do Allan |
+| 2026-11-29 | Produtos e serviços: atendimento individual (Allan e Thaís), acompanhamento de desenvolvimento humano, terapia em grupo (Allan) e grupo para mulheres (Thaís), Primeiros Socorros Emocionais, treinamento de habilidades psicológicas | Decisão do Allan |
+| 2026-11-29 | Primeiros Socorros e Habilidades Psicológicas desenvolvidos em conversas próprias | Decisão do Allan |
+| 2026-11-29 | Metas: mais atendimentos particulares do Allan e da Thaís | Decisão do Allan |
 
 ## Em aberto
+- Livro de Terapia de Habilidades Psicológicas (vai para a conversa própria).
+- Formato, preço e data da terapia em grupo e do grupo para mulheres.
+- Nome e formato do acompanhamento de desenvolvimento humano.
 - Primeiros episódios do quadro: sugestão em `.claude/skills/mentoria-natureza/references/conteudo.md` (12 temas).
-- Formato e preço dos Primeiros Socorros Emocionais (sugestão: curso curto gravado + guia de bolso, faixa de produto de entrada).
-- Data do lançamento (sugestão: fevereiro ou março, depois do Yoga Essencial) e lista de espera aberta já em dezembro.
-- Levar a página e o formato da aula gratuita para orientação do CRP-04 antes do lançamento.
-- Thaís: confirmar registro no CRP ativo antes de se apresentar como psicóloga.
+- Primeiros Socorros Emocionais: tudo será decidido na conversa própria (12 etapas em `references/produtos.md`). Lista de espera pode abrir já em dezembro.
 
 ## Histórias do líder já contadas
 | Data | Quem | História | Formato | Resultado |

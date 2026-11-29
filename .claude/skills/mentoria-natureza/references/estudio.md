@@ -1,6 +1,6 @@
 # Levando para o Estúdio
 
-O Estúdio do Pedro roda no computador (`node estudio/server.mjs`, porta 4321) e junta pesquisa, roteiro, pedido de vídeo, render e métricas. Os ambientes `naturezaemcura` e `naturezapsi` já têm voz, limites e paleta próprios em `estudio/meta.json`, e esses textos entram sozinhos em todo pedido à IA do Estúdio. As regras compactas do método (fase, intenção, premissas, filtro ético) também entram, a partir de `estudio/marcas/metodo-<ambiente>.md`.
+O Estúdio do Pedro roda no computador (`node estudio/server.mjs`, porta 4321) e junta pesquisa, roteiro, pedido de vídeo, render e métricas. Os ambientes `naturezaemcura` e `naturezapsi` já têm voz, limites e paleta próprios em `estudio/meta.json`, e esses textos entram sozinhos em todo pedido à IA do Estúdio. As regras compactas do método (etiquetas, fase com a sua estrutura, intenção, premissas e regras da casa) também entram, a partir de `estudio/marcas/metodo-<ambiente>.md`.
 
 A tela "Como funciona" do próprio Estúdio explica cada tela em detalhe.
 
@@ -12,7 +12,7 @@ A tela "Como funciona" do próprio Estúdio explica cada tela em detalhe.
 | 0 · Tempestade | **Referências** (o que funciona no nicho), **Analisar vídeo** (desmontar um reel que funcionou e gerar ideias), Criar roteiro → "Planejar a semana" | Lista de ideias já com porta, fase, intenção e semente |
 | 1 · Descarregar | Conversa com o mentor (aqui) ou o botão IA | Perguntas de observação ativa; anotar respostas no cartão |
 | 2 · Estruturar | **Criar roteiro**: Assunto e Briefing | O cartão preenchido vira o assunto + o briefing (formato, objetivo = fase, público = balde e temperatura) |
-| 3 · Lapidar | Criar roteiro: Ganchos, Roteiro, Auditoria, Ajustes (botão IA com o roteiro aberto) | Escolher gancho (direto, indireto ou filtro), revisar com o checklist de premissas e o filtro ético |
+| 3 · Lapidar | Criar roteiro: Ganchos, Roteiro, Auditoria, Ajustes (botão IA com o roteiro aberto) | Escolher gancho (direto, indireto ou filtro), revisar com o checklist de premissas e as regras da casa |
 | 4 · Gravar | **Criar** → Roteiro (teleprompter) e Voz (takes) | Roteiro em tópicos ou integral, lista de planos e fotos permitidas |
 | 5 · Editar | **Criar** (estilo, efeitos, som, quadros-chave, imagens) → **Pedidos enviados** → **Ensaio e render** | Pedido coerente com a paleta do ambiente; textos de tela curtos e legíveis no celular |
 | 6 · Postar | **Painel** e **Cronograma** (agendar), depois **Analytics** | Legenda, CTA da fase, registro no caderno |
@@ -28,4 +28,4 @@ A tela "Como funciona" do próprio Estúdio explica cada tela em detalhe.
 
 ## O que ainda vai virar tela (proposta da fase 1, aguardando decisões)
 
-Telas de Intenção de Comando e de Produto e Oferta por ambiente, quadro de ideias com as colunas da Hannah, tempestade com urgências ocultas, gerador de peças de venda, campanhas no Cronograma, painel com estrela-guia e filtro ético automático. Até lá, esta skill e o caderno fazem esse papel.
+Telas de Intenção de Comando e de Produto e Oferta por ambiente, quadro de ideias com as colunas da Hannah, tempestade com urgências ocultas, gerador de peças de venda, campanhas no Cronograma, painel com estrela-guia e etiquetas em toda peça. Até lá, esta skill e o caderno fazem esse papel.

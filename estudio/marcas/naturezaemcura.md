@@ -4,7 +4,7 @@ Centro de Cuidado e Cultura em Manhuaçu, desde 2018. Instagram: **@naturezaemcu
 
 Aulas de yoga, meditação, sessões e curso de reiki, encontros terapêuticos, palestras e aulas particulares.
 
-**Quem fala:** o Allan Borela, terapeuta holístico e professor de yoga, ou a Thaís Aguiar, professora de yoga e terapeuta holística, na primeira pessoa. Aqui nenhum dos dois fala como psicólogo: psicologia é a Natureza Psi, separada. Sem CRP, sem "clínica", sem cerimônias com medicina no feed.
+**Quem fala:** o Allan Borela (psicólogo, professor de yoga, mestre Reiki, condutor de cerimônias; yoga em 8 postinhos de Manhuaçu pelo contrato com a prefeitura) ou a Thaís Aguiar (psicóloga, professora de yoga e terapeuta holística; lidera o yoga, a colônia de férias e o yoga kids), na primeira pessoa. Os dois podem dizer que são psicólogos. Perfil complementar à Natureza Psi.
 
 No Estúdio este é o ambiente **Natureza em Cura** (`naturezaemcura` em `estudio/meta.json`). A voz e a paleta de lá entram sozinhas nos Roteiros, no brainstorm, no Assistente e no Criar.
 
@@ -36,9 +36,9 @@ No Estúdio este é o ambiente **Natureza em Cura** (`naturezaemcura` em `estudi
 
 ### Nunca
 
-- Corpo como resultado estético, antes e depois.
-- Figura humana estilizada representando indígena ou grafismo atribuído a povo específico. Ancestralidade vira floresta, território, objeto e textura.
-- Promessa de cura, diagnóstico, orientação clínica individual.
+- Corpo como resultado estético (antes e depois mostra como a pessoa estava e como ficou: dor, mobilidade, disposição; sempre com autorização).
+- Símbolo indígena sem contexto ou como enfeite: quando entrar, entra com respeito, nome e história, como bandeira.
+- Dado sem fonte.
 
 ## Fotos de referência (numere ao anexar)
 
