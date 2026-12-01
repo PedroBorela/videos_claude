@@ -1,0 +1,145 @@
+{
+  "versao": 1,
+  "video": "zelia_93/out/zelia_93.mp4",
+  "dur": 74.364,
+  "resumo": "Reel de 74 s com a narração do filho sobre a mãe, Zélia, 93 anos: a caminhada dela começa pequena, ao longe, e se aproxima cena a cena até a tela cheia; a família vira uma bolinha por pessoa, a viuvez e a demência viram uma régua de anos, o cuidado vira dois arcos que trocam de lugar, e o vídeo fecha com a pergunta para quem tem pais idosos e alguns segundos de caminhada sem narração.",
+  "cenas": [
+    {
+      "inicio": 0,
+      "fim": 3.9,
+      "titulo": "Gancho: ao longe",
+      "oQueFaz": "A caminhada abre pequena, ao longe, como uma porta que se abre; “O envelhecimento também nos ensina sobre a vida.” sobe palavra por palavra.",
+      "como": "Janela que abre na horizontal (outExpo) e cresce devagar; palavras sobem por máscaras de linha.",
+      "efeitos": [
+        "porta",
+        "tipografia cinética"
+      ],
+      "som": "Piano rarefeito entrando.",
+      "quadro": 1.5
+    },
+    {
+      "inicio": 3.9,
+      "fim": 7.8,
+      "titulo": "Esta é minha mãe",
+      "oQueFaz": "A janela se aproxima e ocupa o centro; o nome Zélia entra grande com um traço mostarda, Ferreira Borella embaixo.",
+      "como": "Transição de janela inOutCubic; nome em itálico subindo pela máscara; traço desenhado.",
+      "efeitos": [
+        "aproximação",
+        "sublinhado desenhado"
+      ],
+      "som": "Voz e piano.",
+      "quadro": 6.5
+    },
+    {
+      "inicio": 7.8,
+      "fim": 9.7,
+      "titulo": "93 anos",
+      "oQueFaz": "A janela vai para a esquerda e um 93 enorme rola como odômetro atrás dela.",
+      "como": "Odômetro por dígito com máscara, número atrás da janela (profundidade).",
+      "efeitos": [
+        "odômetro"
+      ],
+      "som": "Pluma grave no 93.",
+      "quadro": 9.0
+    },
+    {
+      "inicio": 9.7,
+      "fim": 17.8,
+      "titulo": "A família",
+      "oQueFaz": "Uma bolinha por pessoa: 12 filhos, 20 netos, 9 bisnetos, 2 trinetos (em mostarda), cada geração no instante em que é falada.",
+      "como": "Bolinhas com mola em sequência; contador acompanha.",
+      "efeitos": [
+        "dados",
+        "mola"
+      ],
+      "som": "Um tique de madeira por bolinha.",
+      "quadro": 16.5
+    },
+    {
+      "inicio": 17.8,
+      "fim": 26.6,
+      "titulo": "Uma mulher",
+      "oQueFaz": "Rolo de palavras: guerreira → trabalhadeira → companheira; depois “que construiu uma linda família pautada em princípios e valores.”",
+      "como": "Rolo vertical sincronizado à fala.",
+      "efeitos": [
+        "rolo de palavras"
+      ],
+      "som": "Tique em cada palavra.",
+      "quadro": 20.0
+    },
+    {
+      "inicio": 26.6,
+      "fim": 36.0,
+      "titulo": "15 e 10 anos",
+      "oQueFaz": "Régua da vida (um traço por ano, 0 a 93): colchete dos 15 anos de viuvez e faixa mostarda dos 10 anos de demência; o número rola de 15 para 10.",
+      "como": "Régua desenhada, colchetes com outExpo, odômetro.",
+      "efeitos": [
+        "régua",
+        "odômetro"
+      ],
+      "som": "Voz e piano.",
+      "quadro": 31.0
+    },
+    {
+      "inicio": 36.0,
+      "fim": 45.9,
+      "titulo": "O cuidado que volta",
+      "oQueFaz": "Ela vira um círculo; o anel “nós, seus filhos” aparece ao lado. Arco mostarda nós → ela (assumimos o cuidado), arco tracejado ela → nós (recebemos dela). Em “mudança de lugar” os dois trocam de lugar girando.",
+      "como": "Giro de 180° em volta do meio, ponto correndo pelos arcos.",
+      "efeitos": [
+        "arcos",
+        "troca de lugar"
+      ],
+      "som": "Pluma no “Hoje”, sopro até “lugar”.",
+      "quadro": 43.5
+    },
+    {
+      "inicio": 45.9,
+      "fim": 52.6,
+      "titulo": "O processo",
+      "oQueFaz": "Mobiliza, emociona, faz pensar; a régua corre sob “a passagem do tempo”.",
+      "como": "Lista por máscaras, régua rolando.",
+      "efeitos": [
+        "régua correndo"
+      ],
+      "som": "Voz e piano.",
+      "quadro": 51.5
+    },
+    {
+      "inicio": 52.6,
+      "fim": 58.6,
+      "titulo": "A pergunta",
+      "oQueFaz": "A caminhada ocupa a metade de cima, a pergunta embaixo.",
+      "como": "Janela vai às bordas.",
+      "efeitos": [
+        "tipografia"
+      ],
+      "som": "Voz e piano.",
+      "quadro": 57.0
+    },
+    {
+      "inicio": 58.6,
+      "fim": 69.3,
+      "titulo": "Tela cheia e a pergunta para você",
+      "oQueFaz": "A imagem toma a tela inteira; “Afinal, um dia também estaremos nessa etapa da vida.” e a pergunta final, palavra por palavra, sobre um véu escuro.",
+      "como": "Janela em tela cheia, véu em gradiente, texto branco.",
+      "efeitos": [
+        "tela cheia"
+      ],
+      "som": "Sopro antes do “Afinal”.",
+      "quadro": 66.0
+    },
+    {
+      "inicio": 69.3,
+      "fim": 74.4,
+      "titulo": "Caminhada sem narração",
+      "oQueFaz": "Só ela caminhando, em câmera lenta; entra a assinatura “Zélia, 93 anos”.",
+      "como": "Texto sai descendo; traço e assinatura.",
+      "efeitos": [
+        "respiro"
+      ],
+      "som": "Piano e cordas, acorde final de Fá.",
+      "quadro": 73.0
+    }
+  ]
+}

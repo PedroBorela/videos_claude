@@ -1,0 +1,197 @@
+{
+  "w": 1080,
+  "h": 1920,
+  "fps": 30,
+  "dur": 74.364,
+  "pagina": "index.html",
+  "audio": "out/score.wav",
+  "seletor": "",
+  "controles": {
+    "textoAbertura": {
+      "tipo": "texto",
+      "rotulo": "Abertura (| quebra linha, *itálico na cor de acento*)",
+      "valor": "O envelhecimento|também nos ensina|sobre a *vida.*",
+      "trecho": "0,0–4,0 s"
+    },
+    "rotuloMae": {
+      "tipo": "texto",
+      "rotulo": "Rótulo acima do nome",
+      "valor": "esta é minha mãe",
+      "trecho": "3,9–7,8 s"
+    },
+    "nome": {
+      "tipo": "texto",
+      "rotulo": "Nome",
+      "valor": "Zélia",
+      "trecho": "5,3–17,8 s"
+    },
+    "sobrenome": {
+      "tipo": "texto",
+      "rotulo": "Sobrenome",
+      "valor": "Ferreira Borella",
+      "trecho": "5,8–9,7 s"
+    },
+    "idade": {
+      "tipo": "numero",
+      "rotulo": "Idade (odômetro e régua de anos)",
+      "valor": 93,
+      "trecho": "7,8–35,5 s"
+    },
+    "rotuloIdade": {
+      "tipo": "texto",
+      "rotulo": "Rótulo da idade",
+      "valor": "anos",
+      "trecho": "7,8–17,8 s"
+    },
+    "geracoes": {
+      "tipo": "texto",
+      "rotulo": "Gerações (separadas por |)",
+      "valor": "filhos|netos|bisnetos|trinetos",
+      "trecho": "9,7–17,8 s"
+    },
+    "contagens": {
+      "tipo": "texto",
+      "rotulo": "Quantas pessoas em cada geração (uma bolinha por pessoa)",
+      "valor": "12|20|9|2",
+      "trecho": "9,7–17,8 s"
+    },
+    "rotuloMulher": {
+      "tipo": "texto",
+      "rotulo": "Rótulo acima do rolo de palavras",
+      "valor": "uma mulher",
+      "trecho": "17,8–26,6 s"
+    },
+    "adjetivos": {
+      "tipo": "texto",
+      "rotulo": "Rolo de palavras (separadas por |)",
+      "valor": "guerreira,|trabalhadeira,|companheira,",
+      "trecho": "17,8–21,7 s"
+    },
+    "textoFamilia": {
+      "tipo": "texto",
+      "rotulo": "Frase da família",
+      "valor": "que construiu uma linda família|pautada em *princípios e valores.*",
+      "trecho": "21,7–26,6 s"
+    },
+    "rotuloViuva": {
+      "tipo": "texto",
+      "rotulo": "Rótulo dos 15 anos (1ª palavra vai pequena)",
+      "valor": "anos viúva",
+      "trecho": "26,6–28,8 s"
+    },
+    "rotuloDemencia": {
+      "tipo": "texto",
+      "rotulo": "Rótulo dos 10 anos (1ª palavra vai pequena)",
+      "valor": "anos com demência",
+      "trecho": "28,8–36,0 s"
+    },
+    "textoMudancas": {
+      "tipo": "texto",
+      "rotulo": "Frase das mudanças",
+      "valor": "que trouxe mudanças para a sua vida|e para a nossa família.",
+      "trecho": "31,4–36,0 s"
+    },
+    "textoHoje": {
+      "tipo": "texto",
+      "rotulo": "Palavra do alto na cena do cuidado",
+      "valor": "Hoje,",
+      "trecho": "36,0–45,9 s"
+    },
+    "rotuloNos": {
+      "tipo": "texto",
+      "rotulo": "Anel dos filhos",
+      "valor": "nós",
+      "trecho": "36,8–45,9 s"
+    },
+    "rotuloFilhos": {
+      "tipo": "texto",
+      "rotulo": "Rótulo pequeno no anel",
+      "valor": "seus filhos",
+      "trecho": "36,8–45,9 s"
+    },
+    "textoCuidado": {
+      "tipo": "texto",
+      "rotulo": "Frase do cuidado",
+      "valor": "assumimos o cuidado|que um dia *recebemos dela.*",
+      "trecho": "38,2–42,2 s"
+    },
+    "textoLugar": {
+      "tipo": "texto",
+      "rotulo": "Frase da troca de lugar",
+      "valor": "Esta *mudança de lugar*|não é simples.",
+      "trecho": "42,2–45,9 s"
+    },
+    "textoProcesso": {
+      "tipo": "texto",
+      "rotulo": "Lista do processo",
+      "valor": "nos *mobiliza,*|nos *emociona,*|nos faz *pensar*",
+      "trecho": "45,9–52,6 s"
+    },
+    "textoTempo": {
+      "tipo": "texto",
+      "rotulo": "Linha sobre a régua que corre",
+      "valor": "sobre a passagem do *tempo.*",
+      "trecho": "50,4–52,6 s"
+    },
+    "textoPergunta": {
+      "tipo": "texto",
+      "rotulo": "Pergunta",
+      "valor": "Como estamos vivendo hoje|para chegar à *velhice*|da melhor maneira possível?",
+      "trecho": "52,6–58,6 s"
+    },
+    "textoAfinal": {
+      "tipo": "texto",
+      "rotulo": "Frase na tela cheia",
+      "valor": "Afinal, um dia também|estaremos nessa etapa|da *vida.*",
+      "trecho": "58,6–62,8 s"
+    },
+    "textoFinal": {
+      "tipo": "texto",
+      "rotulo": "Pergunta para quem assiste",
+      "valor": "E vocês, que têm pais idosos,|como têm vivido essa experiência|de *cuidar* de quem um dia|*cuidou* de vocês?",
+      "trecho": "62,6–70,5 s"
+    },
+    "assinatura": {
+      "tipo": "texto",
+      "rotulo": "Assinatura na caminhada final",
+      "valor": "Zélia, 93 anos",
+      "trecho": "71,5–74,4 s"
+    },
+    "caudaTexto": {
+      "tipo": "numero",
+      "rotulo": "Segundos que a pergunta final fica depois da fala",
+      "valor": 1.2,
+      "trecho": "69,3–72 s"
+    },
+    "corPapel": {
+      "tipo": "cor",
+      "rotulo": "Cor do papel (fundo)",
+      "valor": "#F3EEE4",
+      "trecho": "0–58,6 s"
+    },
+    "corTinta": {
+      "tipo": "cor",
+      "rotulo": "Cor do texto",
+      "valor": "#1F2A24",
+      "trecho": "0–58,6 s"
+    },
+    "corAcento": {
+      "tipo": "cor",
+      "rotulo": "Cor de acento (o mostarda do suéter)",
+      "valor": "#B8860B",
+      "trecho": "0–74,4 s"
+    },
+    "zoomFinal": {
+      "tipo": "numero",
+      "rotulo": "Aproximação dentro da imagem ao longo do vídeo (1 = sem zoom)",
+      "valor": 1.1,
+      "trecho": "0–74,4 s"
+    },
+    "focoVertical": {
+      "tipo": "numero",
+      "rotulo": "Altura do foco do recorte (0 = topo, 1 = base)",
+      "valor": 0.57,
+      "trecho": "0–74,4 s"
+    }
+  }
+}
