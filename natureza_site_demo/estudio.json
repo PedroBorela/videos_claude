@@ -1,0 +1,257 @@
+{
+  "w": 1080,
+  "h": 1920,
+  "fps": 60,
+  "dur": 48,
+  "pagina": "index.html",
+  "audio": "out/score.wav",
+  "seletor": "",
+  "controles": {
+    "gancho1": {
+      "tipo": "texto",
+      "rotulo": "Abertura · linha 1",
+      "valor": "Presente",
+      "trecho": "0–4 s"
+    },
+    "gancho2": {
+      "tipo": "texto",
+      "rotulo": "Abertura · linha 2 (cor de destaque, sublinhada)",
+      "valor": "pra hoje?",
+      "trecho": "0–4 s"
+    },
+    "ganchoChip": {
+      "tipo": "texto",
+      "rotulo": "Abertura · selo de entrega",
+      "valor": "Entrega a partir de hoje",
+      "trecho": "2–4 s"
+    },
+    "ganchoLista": {
+      "tipo": "texto",
+      "rotulo": "Abertura · título da lista de passos",
+      "valor": "Como comprar:",
+      "trecho": "2,3–4 s"
+    },
+    "preco": {
+      "tipo": "texto",
+      "rotulo": "Preço na etiqueta (abertura e card)",
+      "valor": "R$ 179,90",
+      "trecho": "3–4 s · 10,5–11,5 s"
+    },
+    "siteKicker": {
+      "tipo": "texto",
+      "rotulo": "Site · linha pequena",
+      "valor": "NO SEU CELULAR",
+      "trecho": "4–8 s"
+    },
+    "site1": {
+      "tipo": "texto",
+      "rotulo": "Site · título linha 1",
+      "valor": "Flores, buquês",
+      "trecho": "6–8 s"
+    },
+    "site2": {
+      "tipo": "texto",
+      "rotulo": "Site · título linha 2",
+      "valor": "e presentes.",
+      "trecho": "6–8 s"
+    },
+    "url": {
+      "tipo": "texto",
+      "rotulo": "Endereço do site (barra do navegador e final)",
+      "valor": "naturezaemflores.com.br",
+      "trecho": "4–48 s"
+    },
+    "passo1": {
+      "tipo": "texto",
+      "rotulo": "Passo 1 · título",
+      "valor": "Escolha o presente",
+      "trecho": "8–12 s"
+    },
+    "produtoKicker": {
+      "tipo": "texto",
+      "rotulo": "Produto · linha pequena",
+      "valor": "PASSO 1 · ESCOLHA",
+      "trecho": "12–16 s"
+    },
+    "produto1": {
+      "tipo": "texto",
+      "rotulo": "Produto · título linha 1",
+      "valor": "Foto, detalhes",
+      "trecho": "12–16 s"
+    },
+    "produto2": {
+      "tipo": "texto",
+      "rotulo": "Produto · título linha 2",
+      "valor": "e preço claro.",
+      "trecho": "12–16 s"
+    },
+    "chipProduto1": {
+      "tipo": "texto",
+      "rotulo": "Produto · selo 1",
+      "valor": "3 girassóis naturais",
+      "trecho": "13–14,5 s"
+    },
+    "chipProduto2": {
+      "tipo": "texto",
+      "rotulo": "Produto · selo 2",
+      "valor": "3 rosas naturais",
+      "trecho": "13,5–14,5 s"
+    },
+    "chipProduto3": {
+      "tipo": "texto",
+      "rotulo": "Produto · selo 3",
+      "valor": "Montado à mão pela loja",
+      "trecho": "14–14,5 s"
+    },
+    "passo2": {
+      "tipo": "texto",
+      "rotulo": "Passo 2 · título",
+      "valor": "Escreva o cartão",
+      "trecho": "16–22 s"
+    },
+    "dataBR": {
+      "tipo": "texto",
+      "rotulo": "Data de entrega mostrada no formulário",
+      "valor": "01/12/2026",
+      "trecho": "17–22 s"
+    },
+    "cartaoChip": {
+      "tipo": "texto",
+      "rotulo": "Cartão · selo",
+      "valor": "A loja imprime e entrega junto",
+      "trecho": "20,5–22 s"
+    },
+    "passo3": {
+      "tipo": "texto",
+      "rotulo": "Passo 3 · título",
+      "valor": "Adicione à sacola",
+      "trecho": "22–28 s"
+    },
+    "sacolaLinha": {
+      "tipo": "texto",
+      "rotulo": "Sacola · linha sob o título",
+      "valor": "+ um mimo, se quiser.",
+      "trecho": "25–28 s"
+    },
+    "passo4": {
+      "tipo": "texto",
+      "rotulo": "Passo 4 · título",
+      "valor": "Diga onde e quando",
+      "trecho": "28–34 s"
+    },
+    "chipRetirada": {
+      "tipo": "texto",
+      "rotulo": "Checkout · selo de retirada",
+      "valor": "Ou retire na loja, sem taxa",
+      "trecho": "30,5–31,8 s"
+    },
+    "chipPreparo": {
+      "tipo": "texto",
+      "rotulo": "Checkout · selo de preparo",
+      "valor": "Preparo em 2 a 3 horas",
+      "trecho": "33–33,8 s"
+    },
+    "passo5": {
+      "tipo": "texto",
+      "rotulo": "Passo 5 · título",
+      "valor": "Pague com Pix ou cartão",
+      "trecho": "34–38 s"
+    },
+    "chipSeguro": {
+      "tipo": "texto",
+      "rotulo": "Pagamento · selo",
+      "valor": "Pagamento seguro pelo Mercado Pago",
+      "trecho": "35,5–38 s"
+    },
+    "pago1": {
+      "tipo": "texto",
+      "rotulo": "Pagamento · etapa 1",
+      "valor": "Pedido confirmado",
+      "trecho": "36,2–38 s"
+    },
+    "pago2": {
+      "tipo": "texto",
+      "rotulo": "Pagamento · etapa 2",
+      "valor": "O preparo começa na aprovação",
+      "trecho": "36,7–38 s"
+    },
+    "pago3": {
+      "tipo": "texto",
+      "rotulo": "Pagamento · etapa 3",
+      "valor": "Acompanhe em Minha conta",
+      "trecho": "37,2–38 s"
+    },
+    "provaKicker": {
+      "tipo": "texto",
+      "rotulo": "Depoimentos · linha pequena",
+      "valor": "DEPOIMENTOS",
+      "trecho": "38–42 s"
+    },
+    "prova1": {
+      "tipo": "texto",
+      "rotulo": "Depoimentos · título linha 1",
+      "valor": "Quem recebeu,",
+      "trecho": "38–42 s"
+    },
+    "prova2": {
+      "tipo": "texto",
+      "rotulo": "Depoimentos · título linha 2",
+      "valor": "conta.",
+      "trecho": "38–42 s"
+    },
+    "cta1": {
+      "tipo": "texto",
+      "rotulo": "Final · linha 1",
+      "valor": "Peça agora",
+      "trecho": "42–48 s"
+    },
+    "cta2": {
+      "tipo": "texto",
+      "rotulo": "Final · linha 2",
+      "valor": "pelo site.",
+      "trecho": "42–48 s"
+    },
+    "ctaWhats": {
+      "tipo": "texto",
+      "rotulo": "Final · chamada do WhatsApp",
+      "valor": "Ou peça no WhatsApp",
+      "trecho": "44,5–48 s"
+    },
+    "whats": {
+      "tipo": "texto",
+      "rotulo": "Final · número do WhatsApp",
+      "valor": "(33) 98438-4617",
+      "trecho": "44,5–48 s"
+    },
+    "horario": {
+      "tipo": "texto",
+      "rotulo": "Final · horário",
+      "valor": "Seg a sex 8h30–19h30 · Sáb 8h30–15h30",
+      "trecho": "45–48 s"
+    },
+    "ctaFinal": {
+      "tipo": "texto",
+      "rotulo": "Final · última linha",
+      "valor": "Entrega a partir de hoje.",
+      "trecho": "46–48 s"
+    },
+    "corDestaque": {
+      "tipo": "cor",
+      "rotulo": "Cor de destaque (laranja da marca)",
+      "valor": "#F29A02",
+      "trecho": "0–48 s"
+    },
+    "corFundo": {
+      "tipo": "cor",
+      "rotulo": "Cor de fundo",
+      "valor": "#F6F1E7",
+      "trecho": "0–48 s"
+    },
+    "corTexto": {
+      "tipo": "cor",
+      "rotulo": "Cor do texto",
+      "valor": "#23291F",
+      "trecho": "0–48 s"
+    }
+  }
+}

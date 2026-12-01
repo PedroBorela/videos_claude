@@ -1,0 +1,127 @@
+{
+  "versao": 1,
+  "video": "natureza_site_demo/out/natureza_como_comprar.mp4",
+  "dur": 48,
+  "resumo": "Demonstração do site naturezaemflores.com.br: mostra, com telas reais do site, como comprar em 5 passos (escolher, escrever o cartão, sacola, entrega, pagamento) e termina chamando para pedir pelo site ou WhatsApp.",
+  "cenas": [
+    {
+      "inicio": 0,
+      "fim": 4,
+      "titulo": "Gancho",
+      "oQueFaz": "“Presente pra hoje?” sobe da máscara enquanto a foto do Buquê de 3 Girassóis e 3 Rosas entra com mola; selo de entrega e a lista dos 5 passos estalam um por meio tempo.",
+      "como": "sHook: riseLine por linha, sublinhado desenhado por traço, pop com outBack, photoCard com spring.",
+      "efeitos": [
+        "tipografia cinética",
+        "mola",
+        "pop"
+      ],
+      "som": "Batida e arpejo marcam cada linha; pops sobem na escala.",
+      "quadro": 4
+    },
+    {
+      "inicio": 4,
+      "fim": 8,
+      "titulo": "O site no celular",
+      "oQueFaz": "O celular sobe, a câmera mergulha na barra do navegador, o endereço é digitado, a home carrega e as categorias saltam da tela como adesivos.",
+      "como": "Câmera por quadros-chave (CAM), screenSite com chrome() e viewport('home'), siteStickers converte coordenadas da tela em mundo.",
+      "efeitos": [
+        "mergulho de câmera",
+        "digitação",
+        "adesivos"
+      ],
+      "som": "Cliques de digitação por letra; toque no ir; pops nas categorias.",
+      "quadro": 12
+    },
+    {
+      "inicio": 8,
+      "fim": 16,
+      "titulo": "Passo 1 · Escolha",
+      "oQueFaz": "A home rola até Imperdíveis, o toque no Buquê de 3 Girassóis e 3 Rosas levanta o card, que voa e vira a foto da página do produto; zoom no título e preço com selos.",
+      "como": "homeScroll, liftedCard (match-cut até a foto do produto), productCallouts.",
+      "efeitos": [
+        "rolagem",
+        "card levantado",
+        "match-cut"
+      ],
+      "som": "Whoosh no passo; toque; pops nos selos.",
+      "quadro": 24
+    },
+    {
+      "inicio": 16,
+      "fim": 22,
+      "titulo": "Passo 2 · Cartão",
+      "oQueFaz": "“É um presente?” abre, data e período são escolhidos, De/Para e a mensagem são digitados; o cartão impresso sai da tela com a mesma mensagem.",
+      "como": "screenProduct: painel abre empurrando a página; typingPatch revela o campo preenchido; giftCard.",
+      "efeitos": [
+        "formulário vivo",
+        "cartão físico"
+      ],
+      "som": "Cliques de digitação sincronizados com as letras.",
+      "quadro": 38
+    },
+    {
+      "inicio": 22,
+      "fim": 28,
+      "titulo": "Passo 3 · Sacola",
+      "oQueFaz": "Toque em Adicionar ao carrinho, o buquê voa em arco até a sacola (selo 1), a gaveta Sua sacola desliza e um Ferrero Rocher é adicionado (R$ 187,80).",
+      "como": "flyToBag, screenBag com drawer/drawer2, bagCallouts.",
+      "efeitos": [
+        "arco",
+        "gaveta"
+      ],
+      "som": "Sino quando o item cai na sacola.",
+      "quadro": 50
+    },
+    {
+      "inicio": 28,
+      "fim": 34,
+      "titulo": "Passo 4 · Entrega",
+      "oQueFaz": "Checkout real: nome e WhatsApp digitados, entrega ou retirada sem taxa, CEP, Hoje e Tarde; selo do tempo de preparo.",
+      "como": "screenCheckout com coScroll, typingPatch, coverField, checkoutCallouts.",
+      "efeitos": [
+        "checkout",
+        "digitação"
+      ],
+      "som": "Toques e cliques no grid.",
+      "quadro": 62
+    },
+    {
+      "inicio": 34,
+      "fim": 38,
+      "titulo": "Passo 5 · Pagamento",
+      "oQueFaz": "Pix e Cartão entram como blocos, selo do Mercado Pago e a sequência confirmado → preparo → Minha conta.",
+      "como": "sPay em motion graphics com o texto do checkout.",
+      "efeitos": [
+        "blocos",
+        "checklist"
+      ],
+      "som": "Acorde de confirmação.",
+      "quadro": 72
+    },
+    {
+      "inicio": 38,
+      "fim": 42,
+      "titulo": "Depoimentos",
+      "oQueFaz": "Três depoimentos reais do site entram alternando lados.",
+      "como": "sProof com REVIEWS literais.",
+      "efeitos": [
+        "cards"
+      ],
+      "som": "Breakdown com pad e plucks; riser até o final.",
+      "quadro": 80
+    },
+    {
+      "inicio": 42,
+      "fim": 48,
+      "titulo": "Chamada final",
+      "oQueFaz": "A tela vira laranja, “Peça agora pelo site.”, o endereço é digitado e o botão é tocado; WhatsApp, horário, produto e logo.",
+      "como": "sCta.",
+      "efeitos": [
+        "virada de cor",
+        "barra de endereço"
+      ],
+      "som": "Drop no tempo 84, acorde final no 92.",
+      "quadro": 90
+    }
+  ]
+}
