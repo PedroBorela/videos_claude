@@ -28,7 +28,7 @@
     "sobrenome": {
       "tipo": "texto",
       "rotulo": "Sobrenome",
-      "valor": "Ferreira Borella",
+      "valor": "Ferreira Borela",
       "trecho": "5,8–9,7 s"
     },
     "idade": {
@@ -51,7 +51,7 @@
     },
     "contagens": {
       "tipo": "texto",
-      "rotulo": "Quantas pessoas em cada geração (uma bolinha por pessoa)",
+      "rotulo": "Quantas pessoas em cada geração (um boneco por pessoa)",
       "valor": "12|20|9|2",
       "trecho": "9,7–17,8 s"
     },
@@ -192,6 +192,12 @@
       "rotulo": "Altura do foco do recorte (0 = topo, 1 = base)",
       "valor": 0.57,
       "trecho": "0–74,4 s"
+    },
+    "chamada": {
+      "tipo": "texto",
+      "rotulo": "Chamada final (três itens separados por |)",
+      "valor": "Curte|Comenta|Compartilha",
+      "trecho": "72,2–74,4 s"
     }
   }
 }

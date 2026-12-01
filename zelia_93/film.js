@@ -273,7 +273,7 @@ function cenaAbertura(t) {
 }
 
 // ---- 2. o nome ----
-const NOME1 = cv_('nome', 'Zélia'), NOME2 = cv_('sobrenome', 'Ferreira Borella');
+const NOME1 = cv_('nome', 'Zélia'), NOME2 = cv_('sobrenome', 'Ferreira Borela');
 const ROT_MAE = cv_('rotuloMae', 'esta é minha mãe');
 function cenaNome(t) {
   if (t < T.esta - 0.3 || t > T.uma + 1) return;
@@ -324,9 +324,24 @@ function cenaIdade(t) {
   ctx.restore();
 }
 
-// ---- 4. a família: uma bolinha por pessoa, geração por geração ----
+// ---- 4. a família: um boneco por pessoa, geração por geração ----
 const GER = cv_('geracoes', 'filhos|netos|bisnetos|trinetos').split('|').map((s) => s.trim());
 const CONT = cv_('contagens', '12|20|9|2').split('|').map((s) => parseInt(s, 10) || 0);
+// boneco de perfil (cabeça + ombros), apoiado na base, altura h
+function boneco(cx, base, h, cor) {
+  if (h <= 0.5) return;
+  const rc = h * 0.19, wo = h * 0.25;
+  ctx.fillStyle = cor;
+  ctx.beginPath(); ctx.arc(cx, base - h + rc, rc, 0, Math.PI * 2); ctx.fill();
+  const top = base - h * 0.5;
+  ctx.beginPath();
+  ctx.moveTo(cx - wo, base);
+  ctx.lineTo(cx - wo, top + wo * 0.9);
+  ctx.quadraticCurveTo(cx - wo, top, cx, top);
+  ctx.quadraticCurveTo(cx + wo, top, cx + wo, top + wo * 0.9);
+  ctx.lineTo(cx + wo, base);
+  ctx.closePath(); ctx.fill();
+}
 function cenaFamilia(t) {
   if (t < T.mae2 - 0.4 || t > T.uma + 1.2) return;
   const y0 = 1000, dy = 132, pitch = 36, d = 26, xd = 290;
@@ -338,15 +353,14 @@ function cenaFamilia(t) {
     const sai = E.inCubic(ramp(t, T.uma - 0.35 + k * 0.07, T.uma + 0.25 + k * 0.07));
     const sx = -sai * 1150;
     const dt = Math.min(0.06, 0.9 / Math.max(1, n));
-    // quantas já apareceram (o número acompanha as bolinhas)
+    // quantos já apareceram (o número acompanha os bonecos)
     let vis = 0;
     for (let i = 0; i < n; i++) {
       const ti = tn + i * dt;
       if (t < ti) continue;
       vis = Math.min(n, vis + 1);
       const s = spring(t, ti, 10, 14);
-      ctx.fillStyle = k === GER.length - 1 ? ACENTO : TINTA;
-      ctx.beginPath(); ctx.arc(xd + d / 2 + i * pitch + sx, y - 30, (d / 2) * clamp(s, 0, 1.3), 0, Math.PI * 2); ctx.fill();
+      boneco(xd + d / 2 + i * pitch + sx, y - 2, 58 * clamp(s, 0, 1.25), k === GER.length - 1 ? ACENTO : TINTA);
     }
     const vu = clamp(ramp(t, tn, tn + dt * n));
     // número + nome da geração
@@ -523,7 +537,7 @@ function cenaPergunta(t) {
   // véu escuro por baixo do texto (só na tela cheia)
   const vu = E.inOutCubic(ramp(t, T.afinal - 0.3, T.afinal + 0.8));
   const fimTexto = FIM + cn_('caudaTexto', 1.2);
-  const vs = 1 - E.inOutCubic(ramp(t, fimTexto, fimTexto + 1.4)) * 0.55;
+  const vs = 1 - E.inOutCubic(ramp(t, fimTexto, fimTexto + 1.4)) * 0.25;
   if (vu > 0) {
     const g = ctx.createLinearGradient(0, 860, 0, H);
     g.addColorStop(0, 'rgba(14,20,16,0)'); g.addColorStop(0.45, `rgba(14,20,16,${0.5 * vu * vs})`); g.addColorStop(1, `rgba(14,20,16,${0.78 * vu * vs})`);
@@ -546,6 +560,45 @@ function cenaPergunta(t) {
     txt(cv_('assinatura', 'Zélia, 93 anos'), 90, 1470 + (1 - ua) * 100, fDisp(76, true), BRANCO);
     ctx.restore();
   }
+  // chamada: curte, comenta e compartilha, um ícone de cada vez na grade de batidas
+  const itens = cv_('chamada', 'Curte|Comenta|Compartilha').split('|').map((x) => x.trim()).slice(0, 3);
+  const yc = 1590, ic = 46, gap = 54;
+  let xx = 90;
+  itens.forEach((nome, i) => {
+    const ti = Q(ta + 0.75 + i * P * 0.5);
+    const wt = larg(nome, fUI(40));
+    const si = clamp(spring(t, ti, 9, 13), 0, 1.25);
+    if (t >= ti) {
+      icone(i, xx + ic / 2, yc, ic * si, i === 0 && t > ti + 0.25);
+      const ut = E.outCubic(ramp(t, ti + 0.05, ti + 0.45));
+      ctx.save(); ctx.beginPath(); ctx.rect(xx + ic + 14, yc - 40, wt + 20, 64); ctx.clip();
+      txt(nome, xx + ic + 16, yc + 14 + (1 - ut) * 60, fUI(40), BRANCO);
+      ctx.restore();
+    }
+    xx += ic + 16 + wt + gap;
+  });
+}
+// ícones da chamada, em traço branco: coração (enche de mostarda), balão e avião de papel
+function icone(k, cx, cy, s, cheio) {
+  if (s <= 0.5) return;
+  ctx.save(); ctx.translate(cx, cy); ctx.scale(s / 46, s / 46);
+  ctx.strokeStyle = BRANCO; ctx.lineWidth = 4; ctx.lineJoin = 'round'; ctx.lineCap = 'round';
+  ctx.beginPath();
+  if (k === 0) {
+    ctx.moveTo(0, 18);
+    ctx.bezierCurveTo(-30, -2, -24, -24, -11, -22); ctx.bezierCurveTo(-4, -21, 0, -15, 0, -11);
+    ctx.bezierCurveTo(0, -15, 4, -21, 11, -22); ctx.bezierCurveTo(24, -24, 30, -2, 0, 18);
+    ctx.closePath();
+    if (cheio) { ctx.fillStyle = '#E5B54A'; ctx.fill(); }
+  } else if (k === 1) {
+    ctx.roundRect(-21, -19, 42, 30, 9);
+    ctx.moveTo(-8, 11); ctx.lineTo(-13, 21); ctx.lineTo(3, 11);
+  } else {
+    ctx.moveTo(-21, -3); ctx.lineTo(21, -19); ctx.lineTo(8, 21); ctx.lineTo(1, 4); ctx.closePath();
+    ctx.moveTo(1, 4); ctx.lineTo(21, -19);
+  }
+  ctx.stroke();
+  ctx.restore();
 }
 
 // ---------- quadro ----------

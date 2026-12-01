@@ -9,16 +9,16 @@ Segue as observações do roteiro: voz natural; a caminhada começa **ao longe**
 | tempo | cena | na tela |
 |---|---|---|
 | 0–3,9 s | Gancho | janela pequena, ao longe, abre como porta · “O envelhecimento também nos ensina sobre a *vida.*” |
-| 3,9–7,8 s | Esta é minha mãe | a janela se aproxima · **Zélia** / Ferreira Borella, traço mostarda |
+| 3,9–7,8 s | Esta é minha mãe | a janela se aproxima · **Zélia** / Ferreira Borela, traço mostarda |
 | 7,8–9,7 s | 93 anos | odômetro 93 atrás da janela |
-| 9,7–17,8 s | A família | uma bolinha por pessoa: 12 filhos, 20 netos, 9 bisnetos, 2 trinetos |
+| 9,7–17,8 s | A família | um boneco por pessoa: 12 filhos, 20 netos, 9 bisnetos, 2 trinetos |
 | 17,8–26,6 s | Uma mulher | rolo guerreira → trabalhadeira → companheira · princípios e valores |
 | 26,6–36,0 s | 15 e 10 anos | régua da vida (um traço por ano): 15 anos viúva, 10 anos com demência |
 | 36,0–45,9 s | O cuidado que volta | círculo dela e anel “nós”, arcos de ida e volta; trocam de lugar em “mudança de lugar” |
 | 45,9–52,6 s | O processo | mobiliza, emociona, faz pensar · a régua corre sob “a passagem do tempo” |
 | 52,6–58,6 s | A pergunta | caminhada na metade de cima, pergunta embaixo |
 | 58,6–69,3 s | Tela cheia | “Afinal…” e a pergunta para quem tem pais idosos |
-| 69,3–74,4 s | Caminhada | sem narração · assinatura “Zélia, 93 anos” |
+| 69,3–74,4 s | Caminhada | sem narração · assinatura “Zélia, 93 anos” · Curte, Comenta, Compartilha |
 
 ## Edição da narração (93 s → 69 s de fala)
 

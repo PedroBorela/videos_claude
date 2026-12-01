@@ -2,7 +2,7 @@
   "versao": 1,
   "video": "zelia_93/out/zelia_93.mp4",
   "dur": 74.364,
-  "resumo": "Reel de 74 s com a narração do filho sobre a mãe, Zélia, 93 anos: a caminhada dela começa pequena, ao longe, e se aproxima cena a cena até a tela cheia; a família vira uma bolinha por pessoa, a viuvez e a demência viram uma régua de anos, o cuidado vira dois arcos que trocam de lugar, e o vídeo fecha com a pergunta para quem tem pais idosos e alguns segundos de caminhada sem narração.",
+  "resumo": "Reel de 74 s com a narração do filho sobre a mãe, Zélia, 93 anos: a caminhada dela começa pequena, ao longe, e se aproxima cena a cena até a tela cheia; a família vira um boneco por pessoa, a viuvez e a demência viram uma régua de anos, o cuidado vira dois arcos que trocam de lugar, e o vídeo fecha com a pergunta para quem tem pais idosos e alguns segundos de caminhada sem narração.",
   "cenas": [
     {
       "inicio": 0,
@@ -21,7 +21,7 @@
       "inicio": 3.9,
       "fim": 7.8,
       "titulo": "Esta é minha mãe",
-      "oQueFaz": "A janela se aproxima e ocupa o centro; o nome Zélia entra grande com um traço mostarda, Ferreira Borella embaixo.",
+      "oQueFaz": "A janela se aproxima e ocupa o centro; o nome Zélia entra grande com um traço mostarda, Ferreira Borela embaixo.",
       "como": "Transição de janela inOutCubic; nome em itálico subindo pela máscara; traço desenhado.",
       "efeitos": [
         "aproximação",
@@ -46,13 +46,13 @@
       "inicio": 9.7,
       "fim": 17.8,
       "titulo": "A família",
-      "oQueFaz": "Uma bolinha por pessoa: 12 filhos, 20 netos, 9 bisnetos, 2 trinetos (em mostarda), cada geração no instante em que é falada.",
+      "oQueFaz": "Um boneco por pessoa: 12 filhos, 20 netos, 9 bisnetos, 2 trinetos (em mostarda), cada geração no instante em que é falada.",
       "como": "Bolinhas com mola em sequência; contador acompanha.",
       "efeitos": [
         "dados",
         "mola"
       ],
-      "som": "Um tique de madeira por bolinha.",
+      "som": "Um tique de madeira por boneco.",
       "quadro": 16.5
     },
     {
@@ -133,12 +133,12 @@
       "inicio": 69.3,
       "fim": 74.4,
       "titulo": "Caminhada sem narração",
-      "oQueFaz": "Só ela caminhando, em câmera lenta; entra a assinatura “Zélia, 93 anos”.",
+      "oQueFaz": "Só ela caminhando, em câmera lenta; entra a assinatura “Zélia, 93 anos”. Em seguida, a chamada: Curte, Comenta, Compartilha, com coração (que enche de mostarda), balão e avião de papel.",
       "como": "Texto sai descendo; traço e assinatura.",
       "efeitos": [
         "respiro"
       ],
-      "som": "Piano e cordas, acorde final de Fá.",
+      "som": "Piano e cordas, acorde final de Fá. Um tique em cada item da chamada.",
       "quadro": 73.0
     }
   ]

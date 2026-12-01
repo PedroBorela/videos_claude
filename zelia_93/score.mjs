@@ -146,6 +146,11 @@ export function eventos() {
   ev.push({ k: 'thump', t: p('hoje'), f: 55, amp: 0.22 });
   ev.push({ k: 'swell', t0: p('lugar') - 0.9, t1: p('lugar') });
   ev.push({ k: 'swell', t0: p('afinal') - 1.4, t1: p('afinal'), amp: 0.06 });
+  // chamada final (curte, comenta, compartilha): mesma conta de film.js
+  let cauda = 1.2;
+  try { cauda = +JSON.parse(fs.readFileSync(path.join(HERE, 'estudio.json'), 'utf8')).controles.caudaTexto.valor || 1.2; } catch {}
+  const ta = Q(TEMPO.fimVoz) + cauda + 1.0;
+  for (let i = 0; i < 3; i++) ev.push({ k: 'tick', t: Q(ta + 0.75 + i * BEAT * 0.5), f: 1700 + i * 260, amp: 0.1 });
   return ev;
 }
 
