@@ -4,7 +4,7 @@ Centro de Cuidado e Cultura em Manhuaçu, desde 2018. Instagram: **@naturezaemcu
 
 Aulas de yoga, meditação, sessões e curso de reiki, encontros terapêuticos, palestras e aulas particulares.
 
-**Quem fala:** o Allan Borela, psicólogo e empreendedor à frente do centro, na primeira pessoa. O olhar de psicólogo aparece no cuidado com as palavras, não em jargão clínico.
+**Quem fala:** o Allan Borela (psicólogo, professor de yoga, mestre Reiki, condutor de cerimônias; yoga em 8 postinhos de Manhuaçu pelo contrato com a prefeitura) ou a Thaís Aguiar (psicóloga, professora de yoga, arteterapeuta e terapeuta holística; lidera o yoga, a arteterapia, a colônia de férias e o yoga kids), na primeira pessoa. Os dois podem dizer que são psicólogos. Perfil complementar à Natureza Psi.
 
 No Estúdio este é o ambiente **Natureza em Cura** (`naturezaemcura` em `estudio/meta.json`). A voz e a paleta de lá entram sozinhas nos Roteiros, no brainstorm, no Assistente e no Criar.
 
@@ -36,9 +36,9 @@ No Estúdio este é o ambiente **Natureza em Cura** (`naturezaemcura` em `estudi
 
 ### Nunca
 
-- Corpo como resultado estético, antes e depois.
-- Figura humana estilizada representando indígena ou grafismo atribuído a povo específico. Ancestralidade vira floresta, território, objeto e textura.
-- Promessa de cura, diagnóstico, orientação clínica individual.
+- Corpo como resultado estético (antes e depois mostra como a pessoa estava e como ficou: dor, mobilidade, disposição; sempre com autorização).
+- Símbolo indígena sem contexto ou como enfeite: quando entrar, entra com respeito, nome e história, como bandeira.
+- Dado sem fonte.
 
 ## Fotos de referência (numere ao anexar)
 
@@ -90,7 +90,7 @@ Legenda de verdade, bem escrita, com recursos literários, e não texto de vende
 
 - **Carrossel** ensina a tese, do gancho ao mínimo praticável. É o conteúdo que se salva.
 - **Post do feed** desdobra por outro ângulo (aplicação, público, ferramenta, checagem, crédito). Nunca resume o carrossel.
-- **Reels** é o Allan na câmera: um com cena de campo, caso composto e pesquisa; outro curto e prático.
+- **Reels** é o Allan ou a Thaís na câmera: um com cena de campo, caso composto e pesquisa; outro curto e prático.
 
 Regra de ouro: antes de gerar qualquer arte, leia o texto do slide em voz alta. Se travar na boca, corrija ali mesmo.
 

@@ -1,8 +1,8 @@
 # Natureza Psi · guia de marca
 
-Allan Borela, psicólogo clínico (CRP-04/75966). Instagram: **@allanborela.naturezapsi** · site allanborelapsicologo.com.br · WhatsApp (33) 98438-5658 · Manhuaçu-MG ou online.
+Allan Borela, psicólogo clínico (CRP-04/75966), e Thaís Aguiar, psicóloga. Cada um com seus próprios atendimentos; perfil complementar à Natureza em Cura. Instagram: **@allanborela.naturezapsi** · site allanborelapsicologo.com.br · WhatsApp (33) 98438-5658 · Manhuaçu-MG ou online.
 
-Pós-graduado em Terapia de Aceitação e Compromisso (ACT). Atendimento a adolescentes, adultos, idosos e grupos. Palestras e treinamentos.
+Allan: pós-graduado em Terapia de Aceitação e Compromisso (ACT), especialista em Terapia de Habilidades Psicológicas, psicólogo no SUS de Reduto (atendimento clínico e oficinas terapêuticas com PICS); atende adolescentes, adultos e idosos e faz acompanhamento de desenvolvimento humano. Thaís: atende crianças, adolescentes e adultos; grupo para mulheres. Palestras e treinamentos.
 
 No Estúdio este é o ambiente **Natureza Psi** (`naturezapsi` em `estudio/meta.json`). A voz e a paleta de lá entram sozinhas nos Roteiros, no brainstorm, no Assistente e no Criar.
 
@@ -33,9 +33,10 @@ Clínica e sóbria, **nada espiritual**.
 
 ### Nunca
 
-- Lótus, folha, mandala, roxo ou qualquer linguagem espiritual.
+- Lótus, folha, mandala ou roxo no visual (a identidade é sóbria; a espiritualidade entra no texto, com critério e visão neurocientífica).
 - Mais de três slides de sete com foto do Allan (capa, prova de campo e fechamento).
-- Antes e depois, depoimento de paciente, caso identificável, promessa de resultado, diagnóstico ou orientação clínica individual.
+- Valor da consulta como propaganda (fica para o direct).
+- Depoimento ou antes e depois sem autorização.
 
 ## Fotos de referência (numere ao anexar)
 
@@ -89,4 +90,4 @@ Legenda de verdade, bem escrita, com recursos literários, e não texto de vende
 
 - **Carrossel** ensina a tese. É o conteúdo que se salva.
 - **Post do feed** desdobra por outro ângulo. Nunca resume o carrossel.
-- **Reels** é o Allan na câmera: caso composto e pesquisa (é onde nasce a autoridade), ou uma técnica curta e prática.
+- **Reels** é o Allan ou a Thaís na câmera: caso composto e pesquisa (é onde nasce a autoridade), ou uma técnica curta e prática.
