@@ -40,7 +40,7 @@ A memória da mentoria (skill `mentoria-natureza`). O mentor lê no começo de c
 - Número: · Meta: · Onde medimos:
 
 ## Campanha atual (Narrativa Temporária)
-- Tema: · Datas: · Produto de destino: · Sementes da fase:
+- Tema: fim de ano · Evento: Yoga e Arte Floral (Thaís e Sara), 12/12 · Peça: `pecas/2026-12-12-yoga-arte-floral-stories.md` (stories de conversão) · Destino seguinte: arteterapia para mulheres e yoga adultos · Semente: "Quando a mão se ocupa, a cabeça descansa."
 
 ## Histórias do líder já contadas
 | Data | Quem | História | Formato | Resultado |
@@ -49,6 +49,7 @@ A memória da mentoria (skill `mentoria-natureza`). O mentor lê no começo de c
 ## Sementes (contagem)
 | Semente | Vezes | Última peça |
 |---|---|---|
+| Quando a mão se ocupa, a cabeça descansa. | 1 | Stories Yoga e Arte Floral (dez/2026) |
 
 ## Urgências ocultas em teste
 | Urgência | Peças | O que aconteceu |
