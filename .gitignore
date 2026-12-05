@@ -72,3 +72,5 @@ black-october-prints/*_rects.json
 !black-october/**/*.woff2
 !black-october/**/*.ttf
 !black-october-prints/entrega/*.png
+# Fotos com crianças: não versionar (o repositório é público)
+natureza_fotos/

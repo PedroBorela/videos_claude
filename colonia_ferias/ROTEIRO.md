@@ -1,19 +1,30 @@
-# Natureza em Cura · Colônia de Férias · Roteiro
+# Natureza em Cura · Colônia de Férias com a Tia Tatá · Roteiro
 
-Reel vertical 1080×1920, cerca de 55 s. Narração da Thaís Campbell (só a voz gravada, ou voz com ela aparecendo na câmera), com animação e fotos do estúdio por cima.
+Reel vertical 1080×1920, cerca de 58 s. Narração da Thaís Campbell, a **Tia Tatá** (só a voz gravada, ou voz com ela aparecendo na câmera), com animação e fotos do estúdio por cima.
 
-**Datas:** turma 1 de **14 a 18 de dezembro** (segunda a sexta) e turma 2 de **21 a 23 de dezembro** (segunda a quarta, antes do Natal).
+**Fonte:** carrossel `arte_colonia_de_ferias.pdf` (4 slides) e as fotos enviadas em 5/12.
+
+**Datas:** semana 1 de **14 a 18 de dezembro** (segunda a sexta) e semana 2 de **21 a 23 de dezembro** (segunda a quarta, antes do Natal). Dá para vir **por dia, por semana inteira, ou nas 2 semanas**.
+
+| plano | valor |
+|---|---|
+| Pacote semanal | **R$ 260** por semana |
+| Para alunos de Yoga Kids | **R$ 230** por semana |
+| Diária avulsa | **R$ 60** por dia |
+| Fechando as 2 semanas | mantém o mesmo valor por semana |
+
+**Vivências:** yoga, pintura e artes, plantio, culinária divertida, brincadeiras e cuidado, mandalas de lã. *"As experiências variam ao longo dos dias e semanas."*
 
 ---
 
 ## A ideia: o "Álbum das Primeiras Vezes"
 
-Pai e mãe que procuram colônia de férias não querem só "um lugar pra deixar o filho". Querem que as férias **valham alguma coisa**. Por isso o vídeo não vende atividades, vende **memórias**: cada atividade aparece como uma *primeira vez* da criança.
+Pai e mãe que procuram colônia de férias não querem só "um lugar pra deixar o filho". Querem que as férias **valham alguma coisa**. Por isso o vídeo não vende atividades, vende **memórias**: cada vivência aparece como uma *primeira vez* da criança.
 
 O fio condutor visual é **um fio de lã colorido**, o mesmo das mandalas (olho de Deus) que as crianças já tecem no estúdio. O fio:
 - no gancho, **enrola o celular** até cobrir a tela;
 - depois **costura as "primeiras vezes"**, uma a uma, como figurinhas num álbum;
-- e no fim **tece o calendário**, marcando os dias da colônia.
+- e no fim **tece o calendário** e **amarra as etiquetas de preço**.
 
 ---
 
@@ -22,20 +33,28 @@ O fio condutor visual é **um fio de lã colorido**, o mesmo das mandalas (olho 
 | tempo | bloco | Thaís fala | na tela |
 |---|---|---|---|
 | 0–4 s | **GANCHO** | "Daqui a vinte anos, seu filho não vai lembrar quantas horas passou no celular nessas férias." | Tela de celular em close: **TEMPO DE USO · 6h47**. O número sobe sozinho, rápido. Um fio de lã roxo entra pela borda e começa a enrolar o aparelho. |
-| 4–9 s | **VIRADA** | "Mas ele vai lembrar da primeira mandala que fez com as próprias mãos." | O fio cobre a tela por completo, o celular vira uma **mandala** de lã. Corte seco para a foto real: as crianças mostrando as mandalas. |
-| 9–14 s | **QUEM FALA** | "Eu sou a Thaís, e nessas férias o Natureza em Cura abre as portas para a **Colônia de Férias**." | Thaís na sala roxa (vídeo ou foto). Título **COLÔNIA DE FÉRIAS** é costurado na tela pelo fio, letra por letra. |
-| 14–30 s | **AS PRIMEIRAS VEZES** | "A primeira vez que ele fica na postura da árvore… sem cair. A primeira vez que respira fundo e sente o corpo acalmar. A primeira vez que cria algo do zero. E aquele amigo novo, que ele só conheceu porque estava aqui." | Álbum que vai enchendo. A cada frase, uma figurinha nova é costurada na página com o carimbo **1ª VEZ**: ① criança na árvore balançando e firmando, ② roda de respiração (a figurinha "infla e desinfla"), ③ mãos tecendo, ④ duas crianças rindo juntas. O contador **1ª VEZ #1 → #4** vai subindo. |
-| 30–37 s | **PRA QUEM DECIDE** | "É corpo em movimento, cabeça mais tranquila e coração cheio. Longe da tela, perto de gente." | Três palavras grandes, uma por batida: **CORPO · CABEÇA · CORAÇÃO**. Na última frase o celular do gancho volta pequeno e sai de cena, e entra a foto da turma toda. |
-| 37–47 s | **DATAS** | "São duas turmas: de 14 a 18 de dezembro, e de 21 a 23, pra fechar o ano antes do Natal." | Calendário de dezembro. O fio passa por cima e **tece os dias**: 14 a 18 se acendem, depois 21 a 23. O dia 24 ganha uma estrelinha. |
-| 47–55 s | **CHAMADA** | "As turmas são pequenas, pra cada criança ser vista de perto. Chama a gente no WhatsApp e garante a vaga do seu filho." | **VAGAS LIMITADAS** · WhatsApp **(33) 99977-4309** · Rua da Conceição, 170 · Coqueiro · Manhuaçu-MG. |
-| 55–58 s | **FECHO** | *(voz de criança, opcional)* "Tia, amanhã tem de novo?" | A lótus da marca desabrocha. **Desperte sua natureza em cura.** |
+| 4–8 s | **VIRADA** | "Mas ele vai lembrar da primeira mandala que fez com as próprias mãos." | O fio cobre a tela por completo e o celular vira uma **mandala** de lã. Corte seco para a foto real: `mandala_criancas_novelos.jpg`. |
+| 8–13 s | **QUEM FALA** | "Eu sou a Thaís, a Tia Tatá, e em dezembro o Natureza em Cura abre a **Colônia de Férias**." | `thais_apresentando.jpg`: ela está com as mãos abertas, "apresentando", e o título **COLÔNIA DE FÉRIAS com a Tia Tatá** é costurado pelo fio, letra por letra, exatamente no espaço para onde a mão dela aponta. |
+| 13–27 s | **AS PRIMEIRAS VEZES** | "A primeira vez que ele fica na postura da árvore… sem cair. A primeira plantinha que ele mesmo plantou. O primeiro bolo que ajudou a fazer. E os amigos novos, que ele só conheceu porque estava aqui." | Um álbum vai enchendo. A cada frase, uma figurinha nova é costurada na página com o carimbo **1ª VEZ**: ① `kids_posturas_arvore.jpg`, ② crianças com os vasinhos (recorte do slide 1 da arte), ③ crianças com o bolo (recorte do slide 3), ④ `thais_kids_em_pe.jpg`. O contador **1ª VEZ #1 → #4** vai subindo. |
+| 27–32 s | **TUDO QUE TEM** | "Tem yoga, pintura, plantio, culinária e muita brincadeira. Tudo com carinho e cuidado." | Cinco palavras grandes, uma por batida: **YOGA · PINTURA · PLANTIO · CULINÁRIA · BRINCADEIRA**. Cada palavra pisca a sua foto por trás (a pintura vem do recorte do slide 2). Na última, o celular do gancho volta pequeno e sai de cena, e entra `thais_kids_sentados.jpg`. |
+| 32–39 s | **DATAS** | "São duas semanas: de 14 a 18, e de 21 a 23 de dezembro. Pode vir em uma, nas duas, ou só em alguns dias." | Calendário de dezembro. O fio passa por cima e **tece os dias**: 14 a 18 se acendem, depois 21 a 23. O dia 24 ganha uma estrelinha. |
+| 39–49 s | **VALORES** | "A semana inteira sai 260 reais. Quem já é aluno do Yoga Kids paga 230. E se preferir alguns dias, a diária é 60 reais." | O fio desce do calendário e amarra três etiquetas, uma por frase: **SEMANA R$ 260** · **ALUNO YOGA KIDS R$ 230/semana** · **DIÁRIA R$ 60**. Por último, entra em letra menor: *fechando as 2 semanas, mantém o mesmo valor por semana*. |
+| 49–55 s | **CHAMADA** | "Chama no WhatsApp e garante a vaga do seu filho. Esperamos vocês!" | **Garanta a vaga pelo WhatsApp** · **(33) 99977-4309** · @NaturezaemCura · Rua da Conceição, 170 · Coqueiro · Manhuaçu-MG. Fundo: `thais_prece.jpg`. |
+| 55–58 s | **FECHO** | *(voz de criança, opcional)* "Tia Tatá, amanhã tem de novo?" | A lótus da marca desabrocha. **Desperte sua natureza em cura.** |
 
-**Narração:** cerca de 135 palavras. Em ritmo calmo e sorrindo, dá entre 52 e 56 s.
+**Narração:** cerca de 150 palavras. Em ritmo calmo e sorrindo, dá entre 54 e 58 s.
 
 ### Por que esse gancho funciona
 - **Fala com a culpa que todo pai sente nas férias**, o excesso de tela, mas sem dar bronca. A frase pinta o futuro ("daqui a vinte anos"), não aponta o dedo.
 - **Já mostra a solução no segundo 4.** A tela vira mandala, e a promessa está feita antes de o pai pensar em rolar o feed.
 - O número **6h47 subindo** prende o olho nos primeiros 2 segundos, mesmo com o som desligado.
+
+### O que mudou em relação à primeira versão
+- A Thaís agora se apresenta como **Tia Tatá**, como está na arte.
+- As "primeiras vezes" agora são as **vivências reais** da arte (plantio e culinária no lugar de "roda de respiração" e "criar algo do zero"), e cada uma tem foto.
+- O bloco "corpo, cabeça, coração" virou **TUDO QUE TEM**, com as cinco vivências.
+- Entrou o bloco de **VALORES**.
+- Saíram "turmas pequenas" e "vagas limitadas", que não estão na arte. A chamada usa as palavras da arte: "Garanta a vaga pelo WhatsApp" e "Esperamos vocês!".
 
 ---
 
@@ -52,8 +71,28 @@ Na tela: a pergunta escrita à mão, uma foto antiga "de família" em tom sépia
 
 Na tela: a mandala aparece em close, girando, antes de qualquer texto. Precisa gravar o áudio de uma criança, com autorização dos pais.
 
-**D · Contagem regressiva (mais direto, para anúncio pago)**
-> "Faltam X dias para as férias. Você já sabe o que seu filho vai fazer com elas?"
+**D · Diária (mais direto, para anúncio pago)**
+> "Sessenta reais. É o que custa um dia de férias que seu filho vai lembrar."
+
+---
+
+## Texto para a Thaís gravar
+
+Uma frase por vez, duas vezes cada, com 2 segundos de silêncio entre elas. No gancho, uma pausa curta antes do "Mas…": é ali que o vídeo vira.
+
+1. Daqui a vinte anos, seu filho não vai lembrar quantas horas passou no celular nessas férias.
+2. Mas ele vai lembrar da primeira mandala que fez com as próprias mãos.
+3. Eu sou a Thaís, a Tia Tatá, e em dezembro o Natureza em Cura abre a Colônia de Férias.
+4. A primeira vez que ele fica na postura da árvore… sem cair.
+5. A primeira plantinha que ele mesmo plantou.
+6. O primeiro bolo que ajudou a fazer.
+7. E os amigos novos, que ele só conheceu porque estava aqui.
+8. Tem yoga, pintura, plantio, culinária e muita brincadeira. Tudo com carinho e cuidado.
+9. São duas semanas: de 14 a 18, e de 21 a 23 de dezembro.
+10. Pode vir em uma, nas duas, ou só em alguns dias.
+11. A semana inteira sai 260 reais. Quem já é aluno do Yoga Kids paga 230.
+12. E se preferir alguns dias, a diária é 60 reais.
+13. Chama no WhatsApp e garante a vaga do seu filho. Esperamos vocês!
 
 ---
 
@@ -61,41 +100,41 @@ Na tela: a mandala aparece em close, girando, antes de qualquer texto. Precisa g
 
 > Daqui a 20 anos, que férias seu filho vai lembrar? 🌿
 >
-> Nessas férias o Natureza em Cura abre a **Colônia de Férias** com a Thaís Campbell: yoga, respiração, mandalas tecidas à mão, brincadeira e amizades novas. Um monte de primeiras vezes.
+> Em dezembro o Natureza em Cura abre a **Colônia de Férias com a Tia Tatá**: yoga, pintura e artes, plantio, culinária divertida, mandalas de lã, brincadeiras e muito carinho. Um monte de primeiras vezes.
 >
-> 📅 Turma 1: 14 a 18 de dezembro
-> 📅 Turma 2: 21 a 23 de dezembro
-> 👧🧒 Turmas pequenas · vagas limitadas
+> 📅 Semana 1: 14 a 18 de dezembro
+> 📅 Semana 2: 21 a 23 de dezembro
+> 💜 Pacote semanal: R$ 260
+> 🧘 Alunos de Yoga Kids: R$ 230 por semana
+> ☀️ Diária avulsa: R$ 60
 > 📍 Rua da Conceição, 170 · Coqueiro · Manhuaçu-MG
-> 💬 WhatsApp (33) 99977-4309
+> 💬 Garanta a vaga pelo WhatsApp (33) 99977-4309
 >
-> Desperte sua natureza em cura 💜
+> Esperamos vocês! Desperte sua natureza em cura 💜
 
 ---
 
-## Falta confirmar antes de animar
+## Material
 
+As fotos ficam em `natureza_fotos/`, fora do git, porque o repositório é público e as fotos têm crianças.
+
+| arquivo | onde entra |
+|---|---|
+| `mandala_criancas_novelos.jpg` | VIRADA |
+| `thais_apresentando.jpg` | QUEM FALA |
+| `kids_posturas_arvore.jpg` | figurinha ① árvore |
+| `arte_colonia/slide-1.png` (recorte: crianças com os vasinhos) | figurinha ② plantio |
+| `arte_colonia/slide-3.png` (recorte: crianças com o bolo) | figurinha ③ culinária |
+| `thais_kids_em_pe.jpg` | figurinha ④ amigos |
+| `arte_colonia/slide-2.png` (recorte: pintura) | TUDO QUE TEM |
+| `thais_kids_sentados.jpg` | TUDO QUE TEM (fecho) |
+| `thais_prece.jpg` | CHAMADA |
+
+As fotos de plantio, bolo e pintura só existem dentro da arte, em tamanho pequeno. Como figurinha do álbum elas funcionam; se tiverem os **originais**, a qualidade sobe.
+
+## Falta confirmar antes de animar
+- [ ] **Semana 2 (21 a 23) tem só 3 dias.** O pacote semanal dela também é R$ 260? Pela diária, 3 dias sairiam R$ 180. Se for diferente, ajusto o bloco VALORES.
 - [ ] **Horário** de cada dia (manhã, tarde ou integral?)
 - [ ] **Faixa etária** (ex.: 5 a 12 anos?)
-- [ ] **Valor**: por semana, por dia, e se tem desconto para as duas turmas. Entra na tela ou só no WhatsApp?
-- [ ] **Dá para fazer só uma turma ou as duas?** Se puder as duas, acrescentar: "Pode vir em uma, ou nas duas."
-- [ ] **Quantas vagas** por turma (se for um número pequeno, vale mostrar: "só 10 vagas").
-- [ ] **Atividades** que de fato vão rolar. O roteiro cita yoga (postura da árvore), respiração, mandala/artesanato e brincadeiras. Tem música, contação de história, lanche, atividade ao ar livre? Dá para trocar uma das "primeiras vezes".
+- [ ] **Quantas vagas** por semana. Se for um número pequeno, vale mostrar ("só 10 vagas").
 - [ ] **Fotos das crianças**: usar só as que os pais autorizaram.
-
-## Como a Thaís grava a narração
-
-1. Lugar silencioso, sem ventilador e sem eco (um quarto com cama e cortina funciona bem). Celular a um palmo da boca.
-2. Gravar **bloco por bloco**, duas vezes cada, com um respiro de 2 segundos entre um e outro. Pode errar e repetir, a gente corta.
-3. Falar **sorrindo**, como quem conta uma novidade para uma amiga, e não como quem lê um anúncio.
-4. No gancho, uma pausa curta antes do "Mas…": é ali que o vídeo vira.
-5. Se for aparecer na câmera: celular na vertical, na altura dos olhos, luz da janela de frente, fundo na parede roxa com a placa.
-6. Mandar o áudio original (o arquivo de áudio do WhatsApp serve), sem filtro.
-
-## Imagens que ajudam (se der para fotografar ou filmar)
-
-- Uma criança na **postura da árvore** (melhor ainda se balançar um pouco antes de firmar).
-- **Mãos tecendo** a mandala, bem de perto.
-- **Roda de respiração**: crianças sentadas, de olhos fechados.
-- **Duas ou três crianças rindo juntas.**
-- Um **celular virado para baixo** sobre o tapete de yoga, para o gancho.

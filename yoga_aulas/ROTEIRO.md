@@ -1,17 +1,17 @@
 # Natureza em Cura · Aulas de Yoga · Roteiro
 
-Reel vertical 1080×1920, cerca de 60 s. Narração da Thaís Campbell (só a voz gravada, ou voz com ela aparecendo na câmera), com animação e as fotos do estúdio por cima.
+Reel vertical 1080×1920, cerca de 65 s. Narração da Thaís Campbell (só a voz gravada), com animação, as fotos do estúdio e trechos do vídeo do estúdio por cima.
 
-**Fonte:** carrossel `colonia_de_ferias_carrossel.pdf`. Apesar do nome, o conteúdo é sobre as **aulas regulares de yoga**, e não sobre a colônia de férias.
+**Fontes:** carrossel `colonia_de_ferias_carrossel.pdf` (apesar do nome, é sobre as **aulas regulares de yoga**), as respostas do Pedro e as fotos/vídeo enviados em 4–5/12.
 
-| aula | dias | horário |
-|---|---|---|
-| Yoga Kids | segunda e quarta | 18h às 19h |
-| Yoga para adolescentes | terça e quinta | 15h às 16h |
-| Yoga para adultos | terça e quinta | 19h às 20h |
-| Mandala Yoga (artesanato criativo) | sexta | 18h às 19h |
+| aula | dias | horário | valor |
+|---|---|---|---|
+| Yoga Kids | segunda e quarta | 18h às 19h | 1x/semana **R$ 105** · 2x/semana **R$ 145** |
+| Yoga para adolescentes | terça e quinta | 15h às 16h | 1x/semana **R$ 105** · 2x/semana **R$ 145** |
+| Yoga para adultos | terça e quinta | 19h às 20h | 1x/semana **R$ 105** · 2x/semana **R$ 145** |
+| Mandala Yoga (artesanato criativo) | sexta | 18h às 19h | 1x/semana **R$ 135/mês** |
 
-Endereço: Rua da Conceição, 170 · Coqueiro · Manhuaçu-MG · WhatsApp (33) 99977-4309
+Endereço: Rua da Conceição, 170 · Coqueiro · Manhuaçu-MG · WhatsApp (33) 99977-4309 · Instagram @NaturezaemCura
 
 ---
 
@@ -24,7 +24,7 @@ O fio condutor visual é **um círculo de respiração**, que infla e desinfla c
 - abre cada bloco do vídeo, como uma "inspiração", e fecha cada um, como uma "expiração";
 - no fim vira a lótus da marca.
 
-**Regra de leitura:** o que está escrito na tela é **informação** (aula, dias, horário). O que a Thaís fala é **convite**. Quem assiste sem som sai sabendo os horários; quem assiste com som sai com vontade de ir.
+**Regra de leitura:** o que está escrito na tela é **informação** (aula, dias, horário, preço). O que a Thaís fala é **convite**. Quem assiste sem som sai sabendo os horários e os preços; quem assiste com som sai com vontade de ir.
 
 ---
 
@@ -33,19 +33,24 @@ O fio condutor visual é **um círculo de respiração**, que infla e desinfla c
 | tempo | bloco | Thaís fala | na tela |
 |---|---|---|---|
 | 0–3 s | **GANCHO** | "Quem na sua casa tá precisando mais de yoga: você… ou seu filho?" | Uma enquete enorme ocupa a tela, com duas barras: **VOCÊ** e **SEU FILHO**. As porcentagens brigam ao vivo (48% → 61% → 39% → 55%) e a barra vencedora troca a cada meio segundo. |
-| 3–7 s | **VIRADA** | "Pode marcar os dois. Aqui tem aula pra família inteira." | As duas barras se juntam numa só: **OS DOIS · 100%**. A barra se enrola e vira o círculo de respiração, que inspira e se abre revelando a foto da turma (Thaís com as crianças, mãos em prece). |
-| 7–13 s | **QUEM FALA** | "Eu sou a Thaís Campbell, professora de yoga [**+ formação ou tempo de prática**], e em quarenta segundos eu te mostro tudo que tem no Natureza em Cura." | Thaís em vídeo ou na foto da aula de adultos. O nome **Thaís Campbell** é escrito à mão na tela, com o traço verde da marca sublinhando. |
-| 13–22 s | **PRA VOCÊ · ADULTO** | "Pra você: terça e quinta, das sete às oito da noite. Respiração, alongamento, relaxamento e meditação. É a hora em que o seu dia finalmente desacelera." | Começa um rabisco nervoso, o "seu dia", com palavras soltas: *e-mail, trânsito, mercado, reunião*. Na palavra "desacelera", o rabisco se alisa numa onda lenta de respiração. As quatro práticas aparecem uma em cada crista da onda. Fica fixo o cartão **ADULTO · TER e QUI · 19h–20h**. |
-| 22–30 s | **YOGA KIDS** | "Pros pequenos, o Yoga Kids: segunda e quarta, das seis às sete. Movimento, atenção e muita imaginação." | As letras de **KIDS** fazem posturas: o **I** vira a árvore e balança até firmar, o **K** vira guerreiro, o **S** se enrola como um gato. Corte para a foto real das crianças. Cartão **YOGA KIDS · SEG e QUA · 18h–19h**. |
-| 30–37 s | **ADOLESCENTES** | "Pros adolescentes: terça e quinta, das três às quatro da tarde. Uma hora sem notificação, pra respirar, focar e se conhecer." | Bolhas de notificação se empilham até **+99**. A cada respiração do círculo, uma fileira some. No fim, sobra um sino com um traço e a tela respira vazia. Cartão **ADOLESCENTES · TER e QUI · 15h–16h**. |
-| 37–44 s | **MANDALA YOGA** | "E na sexta, das seis às sete, tem Mandala Yoga: a gente tece mandalas com fio colorido. Presença e criatividade nas mãos." | Um fio tece um "olho de Deus" ao vivo: o losango cresce volta a volta, nas cores dos novelos da foto (laranja, verde-água, rosa, vinho). Corte para a foto real das mandalas prontas. Cartão **MANDALA YOGA · SEX · 18h–19h**. |
-| 44–48 s | **A SEMANA** | "Viu? De segunda a sexta, tem um horário pra alguém da sua casa." | Grade da semana **SEG · TER · QUA · QUI · SEX**. Os quatro cartões voam e se encaixam nos dias, um por batida. A semana fica cheia. |
-| 48–53 s | **LOCALIZAÇÃO** | "O estúdio fica na Rua da Conceição, 170, no Coqueiro, [**motivo da ótima localização, ex.: "a cinco minutinhos do centro"**]." | Mapa ilustrado, desenhado em traço e não tirado do Google. Um alfinete em forma de lótus cai no Coqueiro, e uma rota se desenha desde [**ponto de referência**] com o tempo de trajeto. Endereço grande, legível. |
-| 53–57 s | **VALORES** | "[**valores, ex.: "A mensalidade sai a partir de R$ __"** ou **"A primeira aula é experimental"**]." | Etiquetas de preço penduradas nos cartões das turmas, ou um único valor grande. Depende de como vocês querem apresentar o preço. |
-| 57–62 s | **CHAMADA** | "Chama no WhatsApp e reserva a sua vaga. Ou a do seu filho. Ou as duas." | A enquete do gancho volta: **VOCÊ ✔ · SEU FILHO ✔**. Embaixo, grande: **WhatsApp (33) 99977-4309** · *reserve sua vaga*. |
-| 62–65 s | **FECHO** | *(opcional, ela mesma)* "Desperte sua natureza em cura." | O círculo de respiração expira pela última vez e desabrocha na lótus da marca. Assinatura manuscrita **Desperte sua natureza em cura**. |
+| 3–7 s | **VIRADA** | "Pode marcar os dois. Aqui tem aula pra família inteira." | As duas barras se juntam numa só: **OS DOIS · 100%**. A barra se enrola e vira o círculo de respiração, que inspira e se abre revelando a turma: `thais_kids_sentados.jpg`. |
+| 7–12 s | **QUEM FALA** | "Eu sou a Thaís, professora de yoga. E as crianças me chamam de Tia Tatá." | `thais_prece.jpg`, com um zoom bem lento. O nome **Thaís Campbell** é escrito à mão, com o traço verde da marca. No "Tia Tatá", corte para `thais_kids_em_pe.jpg` e entra o selo manuscrito: **uma professora excelente, pra você e pros seus filhos**. |
+| 12–20 s | **PRA VOCÊ · ADULTO** | "Pra você: terça e quinta, das sete às oito da noite. Respiração, alongamento, relaxamento e meditação. A hora em que o seu dia finalmente desacelera." | Começa um rabisco nervoso, o "seu dia", com palavras soltas: *e-mail, trânsito, mercado, reunião*. No "desacelera", o rabisco se alisa numa onda lenta de respiração, e as quatro práticas aparecem uma em cada crista. Fundo: a turma de adultos (recorte do slide 2 do carrossel). Cartão fixo: **ADULTO · TER e QUI · 19h–20h**. |
+| 20–27 s | **YOGA KIDS** | "Pros pequenos, o Yoga Kids: segunda e quarta, das seis às sete. Movimento, atenção e muita imaginação." | As letras de **KIDS** fazem as mesmas posturas da foto: o **I** vira a árvore, o **D** faz a ponte e o **K** fica de ponta-cabeça. Corte seco para `kids_posturas_arvore.jpg`, com as crianças nas mesmas posições (um *match cut*). Fecha em `kids_ceu_estrelado.jpg`. Cartão **YOGA KIDS · SEG e QUA · 18h–19h**. |
+| 27–33 s | **ADOLESCENTES** | "Pros adolescentes: terça e quinta, das três às quatro da tarde. Uma hora sem notificação, pra respirar, focar e se conhecer." | Bolhas de notificação se empilham até **+99**. A cada respiração do círculo, uma fileira some. No fim, sobra um sino com um traço e a tela respira vazia. Cartão **ADOLESCENTES · TER e QUI · 15h–16h**. *(Ainda não temos foto de adolescente; o bloco funciona só com animação.)* |
+| 33–39 s | **MANDALA YOGA** | "E na sexta, das seis às sete, tem Mandala Yoga: a gente tece mandalas com fio colorido. Presença e criatividade nas mãos." | Um fio tece um "olho de Deus" ao vivo: o losango cresce volta a volta, nas cores dos novelos da foto (laranja, verde-água, rosa, vinho). Corte para `mandala_criancas_novelos.jpg`. Cartão **MANDALA YOGA · SEX · 18h–19h**. |
+| 39–42 s | **A SEMANA** | "De segunda a sexta, tem horário pra alguém da sua casa." | Grade da semana **SEG · TER · QUA · QUI · SEX**. Os quatro cartões voam e se encaixam nos dias, um por batida. A semana fica cheia. |
+| 42–50 s | **LOCALIZAÇÃO** | "O estúdio fica dentro do Coqueiro, um dos bairros mais bem localizados de Manhuaçu. E é um cantinho silencioso, do jeito que uma aula de yoga pede." | Mapa ilustrado de Manhuaçu, em traço (esquemático, sem ser um print do Google). O **Coqueiro** se acende e um alfinete em forma de lótus cai nele, com o endereço **Rua da Conceição, 170** bem legível. **Som:** por baixo da voz, um ruído de cidade (buzina, motor) que vai sumindo. No "silencioso", corte para o `tour_estudio.mp4` (a sala com os tapetes e o céu estrelado projetado) e sobra só o som de uma tigela tibetana. |
+| 50–57 s | **VALORES** | "Yoga uma vez por semana sai 105 reais por mês. Duas vezes, 145. E a Mandala Yoga, 135." | Três etiquetas penduradas num fio de lã, como um varal: **YOGA 1x/semana R$ 105** · **YOGA 2x/semana R$ 145** · **MANDALA YOGA R$ 135**, com "por mês" pequeno embaixo. Quando a de 2x entra, ela ganha um carimbo: **a 2ª aula da semana sai por só R$ 40**. |
+| 57–62 s | **CHAMADA** | "Chama no WhatsApp e reserva a sua vaga. Ou a do seu filho. Ou as duas." | A enquete do gancho volta: **VOCÊ ✔ · SEU FILHO ✔**. Embaixo, grande: **WhatsApp (33) 99977-4309** · *reserve sua vaga*. Fundo: `thais_apresentando.jpg`. |
+| 62–65 s | **FECHO** | *(ela mesma)* "Desperte sua natureza em cura." | O círculo de respiração expira pela última vez e desabrocha na lótus da marca. Assinatura manuscrita **Desperte sua natureza em cura** · @NaturezaemCura. |
 
-**Narração:** cerca de 165 palavras, contando os trechos entre colchetes. Em ritmo calmo e sorrindo, dá cerca de 60 a 65 s. Se precisar encurtar, o primeiro corte é o bloco "A SEMANA", que também funciona só com imagem.
+**Narração:** cerca de 170 palavras. Em ritmo calmo e sorrindo, dá entre 62 e 66 s. Se precisar encurtar, o primeiro corte é o bloco "A SEMANA", que funciona só com imagem.
+
+### Por que "excelente professora" está na tela e não na voz
+Na boca da própria Thaís, "eu sou uma excelente professora" soa como autopropaganda. Escrita na tela, por cima da foto dela rodeada de crianças sorrindo, a frase vira um selo, e a foto prova o que o selo diz. O apelido "Tia Tatá" faz o resto: ninguém ganha apelido carinhoso de criança sem ser uma boa professora.
+
+**Opção mais forte, se der:** uma mãe ou um aluno grava uma frase de 3 segundos ("A Thaís é uma professora incrível") e ela entra logo depois do "Tia Tatá".
 
 ### Por que esse gancho funciona
 - **É uma pergunta que a pessoa responde sem querer.** Quem responde "eu" é o público adulto; quem responde "meu filho" é o pai ou a mãe. Os dois públicos ficam presos no mesmo segundo.
@@ -68,16 +73,46 @@ Na tela, uma agenda de celular entupida de blocos (*reunião, buscar na escola, 
 
 ---
 
-## Dá pra fazer? Sim.
+## Texto para a Thaís gravar
 
-Faço o vídeo inteiro aqui, em código, no mesmo esquema dos outros filmes do estúdio: animação, cartões de horário, mapa ilustrado, trilha e efeitos sonoros sintetizados, e as fotos do carrossel. Consegui extrair do PDF as 4 fotos originais (1122×1402); dá pra usar no vertical com um corte leve. Textos, cores e tempos ficam editáveis no Estúdio.
+Uma frase por vez, duas vezes cada, com 2 segundos de silêncio entre elas. Celular a um palmo da boca, num cômodo sem eco (quarto com cama e cortina funciona bem). Falar sorrindo, como quem conta uma novidade para uma amiga. Pode mandar o áudio do WhatsApp mesmo, sem filtro.
 
-### O que preciso de vocês
-1. **Os valores.** O PDF não tem preço nenhum. Mensalidade por turma? Desconto para irmãos ou para mãe + filho? Aula experimental?
-2. **Por que a localização é ótima.** Perto do centro, fácil de estacionar, perto de alguma escola, ponto de referência conhecido? Com isso eu desenho a rota no mapa.
-3. **Uma linha sobre a Thaís.** Formação, tempo de prática ou o que ela quiser destacar no bloco "QUEM FALA".
-4. **A voz da Thaís gravada.** Celular a um palmo da boca, num cômodo sem eco (quarto com cama e cortina funciona bem), uma frase por vez com uma pausa entre elas. WAV ou M4A. Eu corto e sincronizo.
-5. *(opcional)* **5 a 10 s de vídeo** da Thaís na sala roxa, falando para a câmera ou fazendo uma postura. Isso deixa o bloco "QUEM FALA" bem mais vivo do que a foto parada.
-6. **Conferir a grafia "Campbell".** No slide 5 do carrossel está escrito "Campbel", com um L só.
+1. Quem na sua casa tá precisando mais de yoga: você… ou seu filho?
+2. Pode marcar os dois. Aqui tem aula pra família inteira.
+3. Eu sou a Thaís, professora de yoga. E as crianças me chamam de Tia Tatá.
+4. Pra você: terça e quinta, das sete às oito da noite.
+5. Respiração, alongamento, relaxamento e meditação. A hora em que o seu dia finalmente desacelera.
+6. Pros pequenos, o Yoga Kids: segunda e quarta, das seis às sete. Movimento, atenção e muita imaginação.
+7. Pros adolescentes: terça e quinta, das três às quatro da tarde.
+8. Uma hora sem notificação, pra respirar, focar e se conhecer.
+9. E na sexta, das seis às sete, tem Mandala Yoga: a gente tece mandalas com fio colorido. Presença e criatividade nas mãos.
+10. De segunda a sexta, tem horário pra alguém da sua casa.
+11. O estúdio fica dentro do Coqueiro, um dos bairros mais bem localizados de Manhuaçu.
+12. E é um cantinho silencioso, do jeito que uma aula de yoga pede.
+13. Yoga uma vez por semana sai 105 reais por mês. Duas vezes, 145. E a Mandala Yoga, 135.
+14. Chama no WhatsApp e reserva a sua vaga. Ou a do seu filho. Ou as duas.
+15. Desperte sua natureza em cura.
 
-Enquanto a gravação não chega, posso montar um **animatic sem voz** (o vídeo com as legendas no lugar da fala) para vocês aprovarem o ritmo e o visual antes.
+---
+
+## Material
+
+As fotos e o vídeo ficam em `natureza_fotos/`, fora do git, porque o repositório é público e as fotos têm crianças.
+
+| arquivo | onde entra |
+|---|---|
+| `thais_kids_sentados.jpg` | VIRADA |
+| `thais_prece.jpg` | QUEM FALA (nome) |
+| `thais_kids_em_pe.jpg` | QUEM FALA (selo "professora excelente") |
+| `carrossel_yoga/slide-2.png` (recorte da foto) | ADULTO |
+| `kids_posturas_arvore.jpg` | YOGA KIDS (match cut das posturas) |
+| `kids_ceu_estrelado.jpg` | YOGA KIDS (fecho) |
+| `mandala_criancas_novelos.jpg` | MANDALA YOGA |
+| `tour_estudio.mp4` (sala vazia, céu estrelado) | LOCALIZAÇÃO |
+| `thais_apresentando.jpg` | CHAMADA |
+
+## Falta confirmar
+- [ ] Os R$ 105 e R$ 145 são **por mês**, como a Mandala Yoga? O roteiro assume que sim.
+- [ ] O mesmo preço vale para **Kids, Adolescente e Adulto**? O roteiro assume que sim.
+- [ ] **Foto de adolescente** e a **foto original da turma de adultos**. Hoje a de adultos só existe dentro do carrossel, com texto por cima, e dá para usar só a metade de cima.
+- [ ] Grafia **"Campbell"**: no slide 5 do carrossel está "Campbel", com um L só.
