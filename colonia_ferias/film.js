@@ -181,6 +181,36 @@ function leaf(c, x, y, s, rot, t, grow = 1) {
   });
   c.restore();
 }
+// raminho caprichado: galho curvo, folhas cheias com nervura presas no galho, brotando em sequência e balançando
+function ramo(c, x, y, len, rot, t, t0, o = {}) {
+  const { flip = 1, bend = 0.18, n = 6, size = 1, fill = '#9ED65F', line = '#4F8A22', dur = 0.9, seed = 1 } = o;
+  if (t < t0) return;
+  const grow = E.outCubic(ramp(t, t0, t0 + dur));
+  const P0 = [0, 0], P1 = [bend * len, -len * 0.55], P2 = [-bend * 0.3 * len, -len];
+  const at = (u) => [(1 - u) * (1 - u) * P0[0] + 2 * u * (1 - u) * P1[0] + u * u * P2[0], (1 - u) * (1 - u) * P0[1] + 2 * u * (1 - u) * P1[1] + u * u * P2[1]];
+  const tan = (u) => Math.atan2(2 * (1 - u) * (P1[1] - P0[1]) + 2 * u * (P2[1] - P1[1]), 2 * (1 - u) * (P1[0] - P0[0]) + 2 * u * (P2[0] - P1[0]));
+  c.save(); c.translate(x, y); c.scale(flip, 1); c.rotate(rot + 0.045 * Math.sin(t * 1.7 + seed));
+  // galho afinando
+  c.lineCap = 'round'; c.strokeStyle = line;
+  const steps = 40;
+  for (let k = 0; k < steps * grow; k++) {
+    const a = at(k / steps), b = at(Math.min(grow, (k + 1) / steps));
+    c.lineWidth = lerp(11, 4, k / steps); c.beginPath(); c.moveTo(a[0], a[1]); c.lineTo(b[0], b[1]); c.stroke();
+  }
+  const folha = (u, side, L) => {
+    const k = E.outBack(clamp((grow - u) / 0.22), 2.2);
+    if (k <= 0) return;
+    const [px, py] = at(u), ang = tan(u) + side * 0.95 + 0.08 * Math.sin(t * 2.6 + u * 9 + seed);
+    c.save(); c.translate(px, py); c.rotate(ang); c.scale(k, k);
+    c.beginPath(); c.moveTo(0, 0); c.quadraticCurveTo(L * 0.45, -L * 0.32, L, 0); c.quadraticCurveTo(L * 0.45, L * 0.32, 0, 0); c.closePath();
+    c.fillStyle = fill; c.fill(); c.lineWidth = 4.5; c.strokeStyle = line; c.stroke();
+    c.beginPath(); c.moveTo(L * 0.08, 0); c.quadraticCurveTo(L * 0.5, -L * 0.04, L * 0.86, 0); c.lineWidth = 3; c.stroke();
+    c.restore();
+  };
+  for (let i = 0; i < n; i++) { const u = 0.18 + (i / n) * 0.72; folha(u, i % 2 ? 1 : -1, len * 0.3 * size * (1 - i * 0.07)); }
+  folha(0.97, 0, len * 0.26 * size); // folha da ponta
+  c.restore();
+}
 function sun(c, x, y, s, t, prog = 1) {
   if (prog <= 0) return;
   c.save(); c.translate(x, y); c.scale(s, s);
@@ -657,7 +687,7 @@ function sVivencias(c, t) {
 // =====================================================================
 const QD = {
   titulo: cv_('quandoTitulo', 'QUANDO?'), mes: cv_('quandoMes', 'DEZEMBRO'),
-  s1: cv_('semana1', '14 a 18 de dezembro · seg a sex'), s2: cv_('semana2', '21 a 23 de dezembro · seg a qua'),
+  s1: cv_('semana1', '7 a 11 de dezembro · seg a sex'), s2: cv_('semana2', '14 a 18 de dezembro · seg a sex'),
   hora: cv_('horario', '13h às 17h30'), idade: cv_('idade', 'a partir de 4 anos'),
 };
 function sQuando(c, t) {
@@ -674,21 +704,21 @@ function sQuando(c, t) {
   c.fillStyle = '#9B86B8'; c.font = FONT.u(36, 800);
   ['D', 'S', 'T', 'Q', 'Q', 'S', 'S'].forEach((d, i) => c.fillText(d, x0 + i * cell, top + 155));
   const first = 2; // 1º de dezembro de 2026 cai numa terça
-  const on = (d) => { const list = [[14, 72], [15, 72.5], [16, 73], [17, 73.5], [18, 74], [21, 76], [22, 76.5], [23, 77]]; const f = list.find((q) => q[0] === d); return f ? B(f[1]) : null; };
+  const on = (d) => { const list = [[7, 72], [8, 72.5], [9, 73], [10, 73.5], [11, 74], [14, 75.5], [15, 76], [16, 76.5], [17, 77], [18, 77.5]]; const f = list.find((q) => q[0] === d); return f ? B(f[1]) : null; };
   for (let d = 1; d <= 31; d++) {
     const k = d - 1 + first, col = k % 7, row = Math.floor(k / 7);
     const x = x0 + col * cell, y = top + 232 + row * rh;
     const ts = on(d);
     if (ts !== null && t > ts) {
       const e = popS(t, ts, 0.3, 2.6);
-      c.fillStyle = d <= 18 ? ROXO_L : VERDE; c.beginPath(); c.arc(x, y, 46 * e, 0, TAU); c.fill();
+      c.fillStyle = d <= 11 ? ROXO_L : VERDE; c.beginPath(); c.arc(x, y, 46 * e, 0, TAU); c.fill();
       c.fillStyle = '#FFFFFF';
     } else c.fillStyle = d === 24 || d === 25 ? '#E8457A' : INK;
     c.font = FONT.d(48, 600); c.fillText(String(d), x, y + 2);
   }
   c.restore();
   pill(c, QD.s1, 540, 1175, { t0: B(74.5), px: 48, bgc: ROXO_L, kind: 'u', w: 800 });
-  pill(c, QD.s2, 540, 1290, { t0: B(77.5), px: 48, bgc: VERDE, kind: 'u', w: 800 });
+  pill(c, QD.s2, 540, 1290, { t0: B(78), px: 48, bgc: VERDE, kind: 'u', w: 800 });
   // relógio girando de 13h até 17h30
   if (t > B(78.5)) {
     const e = popS(t, B(78.5), 0.35, 2.4), cx2 = 200, cy2 = 1440;
@@ -709,9 +739,9 @@ function sQuando(c, t) {
 const VL = {
   a: cv_('valores1', 'PLANOS E'), b: cv_('valores2', 'INVESTIMENTO'),
   tags: [
-    { t: cv_('preco1Nome', 'SEMANA INTEIRA'), v: cv_('preco1', '260'), s: cv_('preco1Sub', '14 a 18 de dez'), bg: ROXO, fg: '#FFFFFF', sub: LAV },
+    { t: cv_('preco1Nome', 'SEMANA INTEIRA'), v: cv_('preco1', '260'), s: cv_('preco1Sub', 'por semana'), bg: ROXO, fg: '#FFFFFF', sub: LAV },
     { t: cv_('preco2Nome', 'ALUNO YOGA KIDS'), v: cv_('preco2', '230'), s: cv_('preco2Sub', 'por semana'), bg: LAV, fg: ROXO_T2, sub: ROXO },
-    { t: cv_('preco3Nome', 'SEMANA 21 A 23'), v: cv_('preco3', '180'), s: cv_('preco3Sub', '3 dias'), bg: '#8E45D6', fg: '#FFFFFF', sub: LAV },
+    { t: cv_('preco3Nome', 'AS 2 SEMANAS'), v: cv_('preco3', '520'), s: cv_('preco3Sub', '7 a 18 de dez'), bg: '#8E45D6', fg: '#FFFFFF', sub: LAV },
     { t: cv_('preco4Nome', 'DIÁRIA AVULSA'), v: cv_('preco4', '60'), s: cv_('preco4Sub', 'por dia'), bg: VERDE, fg: '#FFFFFF', sub: '#F2FFE6' },
   ],
 };
@@ -768,12 +798,14 @@ function sChamada(c, t) {
   chunky(c, CT.a, 540, 300, 150, { t0: B(100), stag: 0.02, white: true, shadow: '#3B0C74' });
   chunky(c, CT.b, 540, 460, 160, { t0: B(100.25), stag: 0.03, white: true, shadow: '#3B0C74' });
   c.restore();
+  ramo(c, 70, 1250, 380, -0.12, t, B(101.5), { seed: 1 });
+  ramo(c, 1010, 1250, 380, -0.12, t, B(101.75), { flip: -1, seed: 2 });
+  ramo(c, 150, 700, 230, -0.9, t, B(102.5), { seed: 3, n: 4 });
+  ramo(c, 930, 700, 230, -0.9, t, B(102.75), { flip: -1, seed: 4, n: 4 });
   photoBlob(c, 'prece', 540, 900, 760, 680, B(101), { seed: 91, rot: 0.02 });
   pill(c, CT.zap, 540, 1375, { t0: B(102), px: 74, bgc: '#4FC244', bg2: '#2EA043', icon: iconFn('zap', '#FFFFFF', '#2EA043') });
   pill(c, CT.insta, 540, 1505, { t0: B(103), px: 54, bgc: '#FFFFFF', fg: ROXO_T2, icon: iconFn('camera', LAV, ROXO) });
   pill(c, CT.end, 540, 1615, { t0: B(104), px: 42, bgc: LAV, fg: ROXO_T2, kind: 'u', w: 800, icon: iconFn('pin', '#FFFFFF', ROXO) });
-  leaf(c, 80, 760, 0.8, -0.4, t, ramp(t, B(102), B(103)));
-  leaf(c, 1000, 740, 0.8, 0.4, t, ramp(t, B(102.5), B(103.5)));
 }
 function paperSpots(c, t) {
   c.fillStyle = '#8E45D6';
@@ -788,6 +820,8 @@ const FE = { a: cv_('fecho1', 'Esperamos vocês!'), manuscrito: cv_('manuscrito'
 function sFecho(c, t) {
   paper(c, t, 70, LAV_BG);
   const br = 1 + 0.015 * Math.sin((t - B(112)) * 2) * clamp(t - B(112));
+  ramo(c, 340, 860, 380, -0.5, t, B(110.25), { seed: 5, bend: 0.3 });
+  ramo(c, 740, 860, 380, -0.5, t, B(110.5), { flip: -1, seed: 6, bend: 0.3 });
   lotus(c, 540, 600, 600 * br, B(110));
   // logotipo em DejaVu Bold (como no cartão)
   if (t > B(111)) {
@@ -808,8 +842,6 @@ function sFecho(c, t) {
     stroke(c, VERDE, 7); c.beginPath(); c.moveTo(540 - 200 * E.outCubic(ramp(t, B(114.5), B(115.5))), 1490); c.quadraticCurveTo(540, 1510, 540 + 200 * E.outCubic(ramp(t, B(114.5), B(115.5))), 1490); c.stroke();
   }
   pill(c, FE.pilula, 540, 1600, { t0: B(114), px: 44, bgc: '#B57BEE', bg2: '#8E45D6' });
-  leaf(c, 90, 330, 0.9, -0.5, t, ramp(t, B(110.5), B(111.5)));
-  leaf(c, 990, 330, 0.9, 0.5, t, ramp(t, B(110.8), B(111.8)));
 }
 
 // =====================================================================

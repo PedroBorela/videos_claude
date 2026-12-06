@@ -12,8 +12,8 @@ Reel de 59 s, 1080×1920 a 60 fps, 120 BPM. Trilha (ukulele, metalofone, palmas,
 | 26–56 | 13–28 s | Primeiras vezes: carimbo 1ª VEZ #1 a #5 (árvore, plantinha, obra de arte, bolo, amigos novos), cada uma com seu efeito |
 | 56–60 | 28–30 s | Álbum com as 5 figurinhas |
 | 60–70 | 30–35 s | Vivências criativas: a foto troca a cada batida, junto com a pílula |
-| 70–84 | 35–42 s | Quando: calendário de dezembro, 13h às 17h30, a partir de 4 anos |
-| 84–100 | 42–50 s | Planos e investimento: 4 etiquetas no varal de lã (R$ 260 · R$ 230 · R$ 180 · R$ 60) |
+| 70–84 | 35–42 s | Quando: calendário de dezembro (7 a 11 e 14 a 18), 13h às 17h30, a partir de 4 anos |
+| 84–100 | 42–50 s | Planos e investimento: 4 etiquetas no varal de lã (R$ 260 · R$ 230 · R$ 520 as 2 semanas · R$ 60) |
 | 100–110 | 50–55 s | Garanta a vaga: WhatsApp, Instagram e endereço |
 | 110–118 | 55–59 s | Lótus, "Esperamos vocês!" e o manuscrito |
 

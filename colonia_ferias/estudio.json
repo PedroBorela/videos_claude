@@ -220,13 +220,13 @@
     "semana1": {
       "tipo": "texto",
       "rotulo": "Quando · semana 1",
-      "valor": "14 a 18 de dezembro · seg a sex",
+      "valor": "7 a 11 de dezembro · seg a sex",
       "trecho": "37–42 s"
     },
     "semana2": {
       "tipo": "texto",
       "rotulo": "Quando · semana 2",
-      "valor": "21 a 23 de dezembro · seg a qua",
+      "valor": "14 a 18 de dezembro · seg a sex",
       "trecho": "38,5–42 s"
     },
     "horario": {
@@ -268,7 +268,7 @@
     "preco1Sub": {
       "tipo": "texto",
       "rotulo": "Etiqueta 1 · detalhe",
-      "valor": "14 a 18 de dez",
+      "valor": "por semana",
       "trecho": "42,5–50 s"
     },
     "preco2Nome": {
@@ -292,19 +292,19 @@
     "preco3Nome": {
       "tipo": "texto",
       "rotulo": "Etiqueta 3 · nome",
-      "valor": "SEMANA 21 A 23",
+      "valor": "AS 2 SEMANAS",
       "trecho": "45,5–50 s"
     },
     "preco3": {
       "tipo": "numero",
       "rotulo": "Etiqueta 3 · valor (R$)",
-      "valor": 180,
+      "valor": 520,
       "trecho": "45,5–50 s"
     },
     "preco3Sub": {
       "tipo": "texto",
       "rotulo": "Etiqueta 3 · detalhe",
-      "valor": "3 dias",
+      "valor": "7 a 18 de dez",
       "trecho": "45,5–50 s"
     },
     "preco4Nome": {
