@@ -74,3 +74,4 @@ black-october-prints/*_rects.json
 !black-october-prints/entrega/*.png
 # Fotos com crianças: não versionar (o repositório é público)
 natureza_fotos/
+colonia_ferias/fotos

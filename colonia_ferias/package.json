@@ -1,0 +1,18 @@
+{
+  "name": "colonia-ferias",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "render": "node render.mjs",
+    "sheet": "node render.mjs --sheet",
+    "serve": "node render.mjs --serve"
+  },
+  "dependencies": {
+    "@fontsource/courgette": "^5.2.0",
+    "@fontsource/fredoka": "^5.2.0",
+    "@fontsource/nunito": "^5.2.0",
+    "dejavu-fonts-ttf": "^2.37.3",
+    "puppeteer-core": "^25.12.0"
+  }
+}

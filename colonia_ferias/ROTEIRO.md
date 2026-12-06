@@ -1,5 +1,7 @@
 # Natureza em Cura · Colônia de Férias com a Tia Tatá · Roteiro
 
+> **Versão 1 já animada** (sem narração, só texto, música e efeitos): veja `README.md` nesta pasta. O roteiro abaixo é o da versão narrada.
+
 Reel vertical 1080×1920, cerca de 58 s. Narração da Thaís Campbell, a **Tia Tatá** (só a voz gravada, ou voz com ela aparecendo na câmera), com animação e fotos do estúdio por cima.
 
 **Fonte:** carrossel `arte_colonia_de_ferias.pdf` (4 slides) e as fotos enviadas em 5/12.
@@ -11,7 +13,9 @@ Reel vertical 1080×1920, cerca de 58 s. Narração da Thaís Campbell, a **Tia 
 | Pacote semanal | **R$ 260** por semana |
 | Para alunos de Yoga Kids | **R$ 230** por semana |
 | Diária avulsa | **R$ 60** por dia |
-| Fechando as 2 semanas | mantém o mesmo valor por semana |
+| Semana 2 (21 a 23, 3 dias) | **R$ 180** |
+
+**Horário:** das 13h às 17h30. **Idade:** a partir de 4 anos.
 
 **Vivências:** yoga, pintura e artes, plantio, culinária divertida, brincadeiras e cuidado, mandalas de lã. *"As experiências variam ao longo dos dias e semanas."*
 
@@ -107,6 +111,8 @@ Uma frase por vez, duas vezes cada, com 2 segundos de silêncio entre elas. No g
 > 💜 Pacote semanal: R$ 260
 > 🧘 Alunos de Yoga Kids: R$ 230 por semana
 > ☀️ Diária avulsa: R$ 60
+> 🗓️ Semana de 21 a 23 (3 dias): R$ 180
+> ⏰ Das 13h às 17h30 · a partir de 4 anos
 > 📍 Rua da Conceição, 170 · Coqueiro · Manhuaçu-MG
 > 💬 Garanta a vaga pelo WhatsApp (33) 99977-4309
 >
@@ -133,8 +139,8 @@ As fotos ficam em `natureza_fotos/`, fora do git, porque o repositório é públ
 As fotos de plantio, bolo e pintura só existem dentro da arte, em tamanho pequeno. Como figurinha do álbum elas funcionam; se tiverem os **originais**, a qualidade sobe.
 
 ## Falta confirmar antes de animar
-- [ ] **Semana 2 (21 a 23) tem só 3 dias.** O pacote semanal dela também é R$ 260? Pela diária, 3 dias sairiam R$ 180. Se for diferente, ajusto o bloco VALORES.
-- [ ] **Horário** de cada dia (manhã, tarde ou integral?)
-- [ ] **Faixa etária** (ex.: 5 a 12 anos?)
+- [x] Semana 2 (21 a 23): R$ 180 pelos 3 dias.
+- [x] Horário: 13h às 17h30. Faixa etária: a partir de 4 anos.
+- [ ] O desconto de aluno do Yoga Kids (R$ 230) vale também na semana de 21 a 23?
 - [ ] **Quantas vagas** por semana. Se for um número pequeno, vale mostrar ("só 10 vagas").
 - [ ] **Fotos das crianças**: usar só as que os pais autorizaram.
