@@ -1,6 +1,6 @@
 # Natureza em Cura · Aulas de Yoga · Roteiro v3: "Você conhece alguém assim?"
 
-> **Proposta para aprovação.** O vídeo ainda não foi alterado: ele segue a v2 ("Quanto pesa a sua cabeça?") até este roteiro ser aprovado.
+> **Aprovado em 6/12** (sem os 27 kg e sem as 9 horas). O vídeo ainda segue a v2 até a Thaís gravar este texto.
 
 Reel vertical 1080×1920, cerca de 75 s, narrado pela Thaís, com animação e fotos do estúdio.
 
@@ -24,8 +24,6 @@ Assim, o yoga e o artesanato contam a mesma história: os dois desembolam a cabe
 | O Brasil é o **país mais ansioso do mundo**: 9,3% da população | Organização Mundial da Saúde, relatório de 2017 | nenhum |
 | Numa meta-análise de 2026 que comparou exercícios contra a ansiedade, o **yoga ficou à frente da musculação e do aeróbico** | Liu et al., *Psychology Research and Behavior Management*, vol. 19, 2026 (meta-análise em rede bayesiana) | Ver o aviso abaixo. |
 | **20 minutos colorindo uma mandala** reduziram a ansiedade mais do que desenhar livremente | Curry & Kasser, *Art Therapy*, 2005; repetido por van der Vennet & Serice, 2012 | O estudo foi com mandala de colorir, então o texto diz "colorir". |
-| O brasileiro passa **mais de 9 horas por dia** na internet (só na tela, apoio) | Bain & Company, 2025 | nenhum |
-| Com a cabeça inclinada para o celular, o pescoço carrega uns **27 kg** (só na tela, apoio) | Hansraj, 2014 | nenhum |
 
 **Aviso sobre a meta-análise.** No estudo de 2026, o yoga ficou **à frente** da musculação e do aeróbico no ranking, mas:
 - a meditação ficou em 1º lugar;
@@ -41,9 +39,9 @@ Por isso o texto diz **"ficou à frente"**, e não "comprovou que é mais eficaz
 |---|---|---|---|
 | 0–3 s | **GANCHO** | "Você conhece algum adulto ansioso?" | **VOCÊ CONHECE ALGUÉM ASSIM?** Um adulto desenhado com o coração batendo na camisa e um relógio girando rápido. Em cima da cabeça, um rabisco de fio começa a embolar. Som: tique-taque e coração. |
 | 3–5,5 s | | "Uma criança que não para quieta?" | Entra uma criança pulando sem parar (brinquedos voando), também com o fio embolando na cabeça. |
-| 5,5–9 s | | "Um adolescente que não consegue se concentrar?" | Entra um adolescente com o celular apitando (+99) e a cabeça caindo para a tela, com a pílula **cabeça baixa: 27 kg na nuca**. O fio dele é o mais embolado. |
+| 5,5–9 s | | "Um adolescente que não consegue se concentrar?" | Entra um adolescente com o celular apitando (+99) e o olhar pulando de notificação em notificação. O fio dele é o mais embolado. |
 | 9–12 s | **O NÓ** | "Pois é. Os três podem ser sinais de ansiedade." | Os três fios se puxam para o centro e viram **um nó só**. Carimbo: **ANSIEDADE**. |
-| 12–17 s | **O BRASIL** | "E o Brasil é o país mais ansioso do mundo, segundo a OMS." | Fundo roxo escuro. O nó encolhe e vira o mapa do Brasil, todo de fio embolado. A medalha de **1º LUGAR** despenca. Pílulas: **9,3% da população (OMS)** · **9 horas por dia conectados**. |
+| 12–17 s | **O BRASIL** | "E o Brasil é o país mais ansioso do mundo, segundo a OMS." | Fundo roxo escuro. O nó encolhe e vira o mapa do Brasil, todo de fio embolado. A medalha de **1º LUGAR** despenca. Pílula: **9,3% da população (OMS)**. |
 | 17–21 s | **O QUIZ** | "Agora me diz: qual atividade mais alivia a ansiedade? Musculação? Aeróbico?" | Um quiz no estilo do Instagram: **QUAL MAIS ALIVIA A ANSIEDADE?** com três botões: 🏋 Musculação · 🏃 Aeróbico · 🧘 Yoga. Um dedinho fica indeciso entre os dois primeiros. |
 | 21–26 s | **O PÓDIO** | "Uma meta-análise de 2026 comparou os exercícios, e o yoga ficou na frente dos dois." | O quiz vira um **pódio**: o aeróbico sobe no 3º, a musculação no 2º e o yoga, com o boneco meditando, no topo, com confete de pétalas. Fonte: *Liu et al., 2026*. |
 | 26–29 s | **A VIRADA** | "E sabe o que mais acalma uma cabeça embolada?" | Volta o nó de fio. Uma mão puxa a ponta e o nó **começa a se desfazer**, com som de fio esticando. |
@@ -84,7 +82,6 @@ Uma frase por vez, duas vezes cada, com 2 segundos de silêncio entre elas.
 
 ## O que aproveita da v2
 
-- O boneco da cabeça inclinada, para o "27 kg" no cartão do adolescente.
 - A medalha e o eletrocardiograma.
 - A mandala tecida ao vivo.
 - O varal de preços.
@@ -92,7 +89,7 @@ Uma frase por vez, duas vezes cada, com 2 segundos de silêncio entre elas.
 - A Thaís com o carimbo.
 - O fecho com os ramos nos cantos.
 
-Saem a pausa para respirar, o relógio de 24 h e os cartões dos pediatras.
+Saem o peso da cabeça (27 kg), as 9 horas de tela, a pausa para respirar, o relógio de 24 h e os cartões dos pediatras.
 
 ## Falta confirmar
 
