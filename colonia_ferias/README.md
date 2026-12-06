@@ -1,6 +1,6 @@
 # Natureza em Cura · Colônia de Férias com a Tia Tatá
 
-Reel de 71 s com a narração da Thaís (59 s sem voz), 1080×1920 a 60 fps, 120 BPM. Trilha (ukulele, metalofone, palmas, baixo) e efeitos sintetizados em código. Os tempos da tabela abaixo são os da versão sem voz; com a voz, as cenas seguem `tempo.json`.
+Reel de 73,75 s com a narração da Thaís (59 s sem voz), 1080×1920 a 60 fps, 120 BPM. Trilha (ukulele, metalofone, palmas, baixo) e efeitos sintetizados em código. Os tempos da tabela abaixo são os da versão sem voz; com a voz, as cenas seguem `tempo.json`.
 
 ## Cenas (batidas de projeto → segundos)
 

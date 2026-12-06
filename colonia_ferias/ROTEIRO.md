@@ -36,9 +36,9 @@ O fio condutor visual é **um fio de lã colorido**, o mesmo das mandalas (olho 
 
 | tempo | bloco | Thaís fala | na tela |
 |---|---|---|---|
-| 0–4 s | **GANCHO** | "Não deixe seu filho se perder nas telas, nas férias. Daqui a 5 ou 10 anos, ele não vai se lembrar de nada disso." *(versão gravada)* | Tela de celular em close: **TEMPO DE USO · 6h47**. O número sobe sozinho, rápido. Um fio de lã roxo entra pela borda e começa a enrolar o aparelho. |
+| 0–4 s | **GANCHO** | "Não deixe seu filho se perder nas telas, nessas férias. Daqui a 5 ou 10 anos, ele não vai se lembrar de nada disso." *(versão gravada)* | Tela de celular em close: **TEMPO DE USO · 6h47**. O número sobe sozinho, rápido. Um fio de lã roxo entra pela borda e começa a enrolar o aparelho. |
 | 4–8 s | **VIRADA** | "Mas ele vai lembrar da primeira mandala que fez com as próprias mãos." | O fio cobre a tela por completo e o celular vira uma **mandala** de lã. Corte seco para a foto real: `mandala_criancas_novelos.jpg`. |
-| 8–13 s | **QUEM FALA** | "Eu sou a Thaís, a Tia Tatá, e em dezembro o Natureza em Cura abre a **Colônia de Férias**." | `thais_apresentando.jpg`: ela está com as mãos abertas, "apresentando", e o título **COLÔNIA DE FÉRIAS com a Tia Tatá** é costurado pelo fio, letra por letra, exatamente no espaço para onde a mão dela aponta. |
+| 8–13 s | **QUEM FALA** | "Eu sou a Thaís (entram a foto e o nome dela), a Tia Tatá, e em dezembro o Natureza em Cura abre a **Colônia de Férias**." | `thais_apresentando.jpg`: ela está com as mãos abertas, "apresentando", e o título **COLÔNIA DE FÉRIAS com a Tia Tatá** é costurado pelo fio, letra por letra, exatamente no espaço para onde a mão dela aponta. |
 | 13–27 s | **AS PRIMEIRAS VEZES** | "A primeira vez que ele fica na postura da árvore… sem cair. A primeira plantinha que ele mesmo plantou. O primeiro bolo que ajudou a fazer. E os amigos novos, que ele só conheceu porque estava aqui." | Um álbum vai enchendo. A cada frase, uma figurinha nova é costurada na página com o carimbo **1ª VEZ**: ① `kids_posturas_arvore.jpg`, ② crianças com os vasinhos (recorte do slide 1 da arte), ③ crianças com o bolo (recorte do slide 3), ④ `thais_kids_em_pe.jpg`. O contador **1ª VEZ #1 → #4** vai subindo. |
 | 27–32 s | **TUDO QUE TEM** | "Tem yoga, pintura, plantio, culinária e muita brincadeira. Tudo com carinho e cuidado." | Cinco palavras grandes, uma por batida: **YOGA · PINTURA · PLANTIO · CULINÁRIA · BRINCADEIRA**. Cada palavra pisca a sua foto por trás (a pintura vem do recorte do slide 2). Na última, o celular do gancho volta pequeno e sai de cena, e entra `thais_kids_sentados.jpg`. |
 | 32–39 s | **DATAS** | "São duas semanas: de 7 a 11, e de 14 a 18 de dezembro. Pode vir em uma, nas duas, ou só em alguns dias." | Calendário de dezembro. O fio passa por cima e **tece os dias**: 7 a 11 se acendem, depois 14 a 18. |
@@ -80,21 +80,21 @@ Na tela: a mandala aparece em close, girando, antes de qualquer texto. Precisa g
 
 ---
 
-## Narração gravada (versão animada com voz, 71 s)
+## Narração gravada (versão animada com voz, 73,75 s)
 
-A Thaís gravou o áudio em 6/12. Ela mudou o começo, e o vídeo foi alterado para acompanhar: o gancho agora diz **"Não deixe seu filho se perder nas telas"** e depois **"Daqui a 5 ou 10 anos, ele não vai lembrar de nada disso…"**. Com a voz, o vídeo passou de 59 s para 71 s, e cada cena entra na palavra certa. O mapa de tempo está em `tools/editar_voz.py` e `tempo.json`.
+A Thaís gravou o áudio em 6/12. Ela mudou o começo, e o vídeo foi alterado para acompanhar: o gancho agora diz **"Não deixe seu filho se perder nas telas"** e depois **"Daqui a 5 ou 10 anos, ele não vai lembrar de nada disso…"**. Com a voz, o vídeo passou de 59 s para 73,75 s, e cada cena entra na palavra certa. Na revisão de 6/12, as imagens das primeiras vezes ganharam pausas maiores na voz, para cada foto ficar mais tempo na tela, e a pausa entre a chamada e o fecho foi tirada. O mapa de tempo está em `tools/editar_voz.py` e `tempo.json`.
 
 | cena | tempo | fala gravada |
 |---|---|---|
-| Gancho | 0–6,5 s | Não deixe seu filho se perder nas telas, nas férias. Daqui a 5 ou 10 anos, ele não vai se lembrar de nada disso… |
-| Virada | 6,5–11 s | …mas vai lembrar da primeira mandala que fez com as próprias mãos. |
-| Quem fala | 11–16 s | Eu sou a Thaís, a Tia Tatá, e essa é a Colônia de Férias da Natureza em Cura. |
-| Primeiras vezes | 16,5–27 s | Ele vai se lembrar da primeira vez na postura da árvore sem cair, plantando a própria plantinha, criando a própria obra de arte, fazendo bolo com os amigos e fazendo amigos novos. |
-| Álbum e vivências | 27,5–36,5 s | Um álbum inteiro de primeira vez. Tem yoga, pintura, plantio, culinária, brincadeira e muito carinho. |
-| Quando | 37–48 s | São duas semanas, de 7 a 11 e de 14 a 18 de dezembro, de 1 da tarde a 5 e meia. Para as crianças a partir de 4 anos… |
-| Valores | 48–61 s | …a semana inteira sai 260 reais. Para aluno do Yoga Kids sai 230. As duas semanas saem 520. E a diária avulsa, 60 reais. |
-| Chamada | 61–66 s | Garanta a vaga do seu filho. Chama a gente no WhatsApp. |
-| Fecho | 66–71 s | Esperamos vocês. Desperte a sua natureza em cura. |
+| Gancho | 0–7 s | Não deixe seu filho se perder nas telas, nessas férias. Daqui a 5 ou 10 anos, ele não vai se lembrar de nada disso… |
+| Virada | 7–11,5 s | …mas vai lembrar da primeira mandala que fez com as próprias mãos. |
+| Quem fala | 11,5–17 s | Eu sou a Thaís (entram a foto e o nome dela), a Tia Tatá, e essa é a Colônia de Férias da Natureza em Cura. |
+| Primeiras vezes | 17–31,5 s | Ele vai se lembrar da primeira vez na postura da árvore sem cair, plantando a própria plantinha, criando a própria obra de arte, fazendo bolo com os amigos e fazendo amigos novos. |
+| Álbum e vivências | 31,5–40,5 s | Um álbum inteiro de primeira vez. Tem yoga, pintura, plantio, culinária, brincadeira e muito carinho. |
+| Quando | 40,5–52 s | São duas semanas, de 7 a 11 e de 14 a 18 de dezembro, de 1 da tarde a 5 e meia. Para as crianças a partir de 4 anos… |
+| Valores | 52–65 s | …a semana inteira sai 260 reais. Para aluno do Yoga Kids sai 230. As duas semanas saem 520. E a diária avulsa, 60 reais. |
+| Chamada | 65–68 s | Garanta a vaga do seu filho. Chama a gente no WhatsApp. |
+| Fecho | 68–73,75 s | Esperamos vocês. Desperte a sua natureza em cura. |
 
 ---
 
