@@ -49,7 +49,7 @@ Por isso o texto diz **"ficou à frente"**, e não "comprovou que é mais eficaz
 | 37–42 s | | "A arte acalma, desperta a criatividade e faz o tempo passar leve." | A mandala pronta gira devagar. Quatro palavras orbitam e entram uma a uma, no ritmo: **bem-estar · criatividade · foco · tempo leve**. Depois, a foto das crianças com as mandalas. |
 | 42–47 s | **A NATUREZA EM CURA** | "É pra isso que a Natureza em Cura existe: cuidar do mal do século, em cada pessoa da sua casa." | O fio da mandala se estica e desenha a **lótus da marca**. **O MAL DO SÉCULO TEM CUIDADO** · crianças · adolescentes · adultos (os três personagens do começo voltam, agora sem o fio na cabeça e sorrindo). |
 | 47–52 s | **A PROFESSORA** | "Eu sou a Thaís Campbell, professora de yoga, e vou cuidar de vocês." | Foto `thais_prece`, o nome **Thaís Campbell** e o carimbo verde **PROFESSORA RECÉM-FORMADA**. |
-| 52–61 s | **AS TURMAS** | "Tem Yoga Kids, Yoga pra adolescentes, Yoga pra adultos. E na sexta, a Mandala Yoga: yoga e artesanato juntos." | Quatro cartões entram presos por um fio, cada um com foto e horário: **YOGA KIDS** seg e qua, 18h · **ADOLESCENTES** ter e qui, 15h · **ADULTOS** ter e qui, 19h · **MANDALA YOGA** sex, 18h. |
+| 52–61 s | **AS TURMAS** | "Tem Yoga Kids, Yoga pra adolescentes, Yoga pra adultos. E na sexta, a Mandala Yoga: yoga e artesanato juntos." | Quatro cartões entram presos por um fio, cada um com foto e horário: **YOGA KIDS** seg e qua, 18h · **ADOLESCENTES** ter e qui, 15h · **ADULTOS** ter e qui, 19h · **MANDALA YOGA** sex, 18h (crianças e adultos). |
 | 61–66 s | **VALORES** | "Uma vez por semana, 105 reais. Duas vezes, 145. Mandala Yoga, 135." | Etiquetas no varal de lã, como na v2: **R$ 105 · R$ 145 · R$ 135** e o selo **2ª aula na semana: + R$ 40**. |
 | 66–71 s | **CHAMADA** | "Chama no WhatsApp e vem desatar esse nó com a gente." | **VEM DESATAR ESSE NÓ**: o último pedaço de fio se solta e vira um laço. WhatsApp **(33) 99977-4309** · @NaturezaemCura · Rua da Conceição, 170 · Coqueiro. |
 | 71–75 s | **FECHO** | "Desperte sua natureza em cura." | Lótus, logotipo, assinatura manuscrita e os ramos crescendo nos quatro cantos. |
@@ -91,7 +91,7 @@ Uma frase por vez, duas vezes cada, com 2 segundos de silêncio entre elas.
 
 Saem o peso da cabeça (27 kg), as 9 horas de tela, a pausa para respirar, o relógio de 24 h e os cartões dos pediatras.
 
-## Falta confirmar
+## Confirmado
 
-- [ ] Mandala Yoga: só crianças, ou adultos também?
-- [ ] Os horários da tabela continuam valendo (Kids seg e qua 18h · Adolescentes ter e qui 15h · Adultos ter e qui 19h · Mandala sex 18h)?
+- Mandala Yoga é para crianças **e adultos**. O cartão diz "crianças e adultos".
+- Os horários continuam os mesmos: Kids seg e qua 18h · Adolescentes ter e qui 15h · Adultos ter e qui 19h · Mandala sex 18h.
