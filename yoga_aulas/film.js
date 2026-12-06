@@ -489,9 +489,8 @@ function figura(c, x, y, ang, o = {}) {
     c.save(); c.globalAlpha = graus; c.setLineDash([14, 14]); stroke(c, ROXO_L, 6);
     c.beginPath(); c.moveTo(0, 0); c.lineTo(0, -330); c.stroke(); c.setLineDash([]);
     if (ang > 0.02) { stroke(c, ROSA, 8); c.beginPath(); c.arc(0, 0, 300, -Math.PI / 2, -Math.PI / 2 + ang); c.stroke(); }
-    const am = -Math.PI / 2 + ang / 2;
-    c.fillStyle = ROSA; c.font = FONT.d(64); c.textAlign = 'center';
-    c.fillText(`${Math.round((ang * 180) / Math.PI)}°`, Math.cos(am) * 420, Math.sin(am) * 420 + 20);
+    c.fillStyle = ROSA; c.font = FONT.d(64); c.textAlign = 'right';
+    c.fillText(`${Math.round((ang * 180) / Math.PI)}°`, -30, -250);
     c.restore();
   }
   // tronco
