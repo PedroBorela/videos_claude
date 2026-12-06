@@ -231,9 +231,9 @@ export function synth() {
   // 16–26 · título
   groove(16, 26);
   whoosh(B(16), 0.35, 0.15, 3000, 500);
-  [16.5, 17, 18].forEach((b, j) => stamp(B(b), 0.4 - j * 0.05));
-  pop(B(19), 620, 0.13); whoosh(B(20), 0.3, 0.12, 600, 3000, 0.3); shutter(B(20), 0.12, 0.3);
-  pop(B(22), 700, 0.1);
+  shutter(B(16.1), 0.12, 0.3); pop(B(16.9), 620, 0.13); pop(B(18), 700, 0.12);
+  [19.6, 20.3].forEach((b, j) => stamp(B(b), 0.4 - j * 0.05)); whoosh(B(21), 0.3, 0.1, 600, 3000, 0.3);
+  pop(B(21.5), 760, 0.1);
   // 26–56 · primeiras vezes: 5 figurinhas de 6 batidas
   groove(26, 56);
   for (let i = 0; i < 5; i++) {
@@ -243,7 +243,7 @@ export function synth() {
   }
   boing(B(28), 0.14); boing(B(29), 0.09); pop(B(30), 880, 0.12);                 // árvore balança e firma
   [34, 34.5, 35, 35.5].forEach((b, j) => sprout(B(b), 0.1, 300 + j * 60));       // brotos
-  [39.5, 40.5, 41.5].forEach((b, j) => { splat(B(b), 0.2, -0.3 + j * 0.3); shutter(B(b) + 0.03, 0.08); }); // pinturas
+  [38.2, 39.3, 40.4].forEach((b, j) => { splat(B(b), 0.2, -0.3 + j * 0.3); shutter(B(b) + 0.03, 0.08); }); // pinturas
   sprinkles(B(46), 1.8, 0.05); pop(B(46.5), 600, 0.08);                         // granulado
   [52, 52.5, 53, 53.5, 54].forEach((b, j) => pop(B(b), 700 + j * 90, 0.1, (j % 2 ? 0.3 : -0.3))); // corações
   // 56–60 · álbum

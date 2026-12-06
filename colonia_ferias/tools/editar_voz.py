@@ -12,32 +12,38 @@ import numpy as np
 SR = 48000
 # cortes [início, fim) e respiros (instante, segundos) no áudio original
 CORTES = [(0.0, 0.35)]
-RESPIROS = [(64.85, 1.2)]   # segura a chamada depois do "WhatsApp" antes do fecho
+RESPIROS = [(20.48, 0.5), (22.5, 0.9), (24.7, 0.9), (26.4, 0.8), (28.05, 0.6)]  # mais tempo para cada foto das primeiras vezes
 FIM_VOZ = 68.2    # fim do "Cura."
 CAUDA = 2.2
 # batida de projeto → instante no áudio ORIGINAL (ou ('ed', s) = instante já no áudio editado)
 ANCORAS = [
     (0, 'e0'),
+    (2.9, 2.75),    # nessas férias
     (4.2, 3.70),    # Daqui a 5 ou 10 anos
     (9, 7.45),      # mas → corte para a foto das mandalas
     (9.6, 7.55),
     (10.4, 9.10),   # primeira mandala
     (11.2, 10.25),  # com as próprias mãos
     (12.5, 10.95),
-    (16, 11.70),    # Eu sou a Thaís
-    (22, 16.30),    # ...Natureza em Cura.
+    (16, 11.70),    # Eu sou a Thaís → foto dela
+    (16.9, 12.42),  # Thaís → nome
+    (18, 13.20),    # a Tia Tatá
+    (19.6, 14.55),  # Colônia
+    (20.3, 15.00),  # de Férias
+    (21, 15.50),    # da Natureza em Cura
+    (22, 16.30),
     (26, 16.95),    # Ele vai se lembrar da primeira vez
     (27, 18.60),    # na postura
     (29.5, 19.85),  # sem cair
-    (32, 20.80),    # plantando
+    (32, 20.75),    # plantando
     (33.2, 21.55),  # plantinha
-    (38, 22.55),    # criando
+    (38, 22.60),    # criando
     (39.2, 23.50),  # obra de arte
-    (44, 24.70),    # fazendo bolo
-    (45.2, 25.75),  # amigos
+    (44, 24.80),    # fazendo bolo
+    (45.2, 25.75),  # com os amigos
     (50, 26.45),    # e fazendo
     (51.2, 26.85),  # amigos novos
-    (56, 27.80),    # Um álbum inteiro
+    (56, 28.10),    # Um álbum inteiro
     (60, 31.00),    # Tem
     (61, 31.60),    # yoga
     (62, 32.30),    # pintura
@@ -61,9 +67,9 @@ ANCORAS = [
     (94, 59.30),    # diária avulsa 60
     (100, 61.50),   # Garanta a vaga
     (102, 63.50),   # Chama a gente no WhatsApp
-    (104, 64.50),
-    (108, ('ed', 65.20)),
-    (110, ('ed', 65.55)),  # lótus abre no respiro
+    (104, 64.30),
+    (108, 64.55),
+    (110, 64.68),   # lótus abre já no "Esperamos"
     (112, 64.94),   # Esperamos vocês
     (113, 66.46),   # Desperte a sua natureza em cura
     (115, 67.90),

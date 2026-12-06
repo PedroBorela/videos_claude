@@ -431,7 +431,7 @@ function logoLockup(c, x, y, s, t0) { // lótus + "Natureza em Cura" lado a lado
 // 1 · GANCHO (B0–B9): tempo de tela subindo, fio de lã enrola o celular
 // =====================================================================
 const GH = {
-  l1: lista_('gancho1', ['Não deixe seu filho', 'se perder nas telas']),
+  l1: lista_('gancho1', ['Não deixe seu filho', 'se perder nas telas', 'nessas férias']),
   l2: lista_('gancho2', ['Daqui a 5 ou 10 anos,', 'ele não vai lembrar', 'de nada disso…']),
   tempo: cv_('ganchoTempo', '6h47'),
   notif: lista_('ganchoNotificacoes', ['Vídeo novo pra você', 'Nova fase liberada!', '+12 curtidas', 'Desafio do dia', 'Você está aqui há 6h']),
@@ -518,8 +518,9 @@ function sHook(c, t) {
   paper(c, t, 1, LAV_BG);
   // textos do topo
   if (t < B(4.2)) {
-    chunky(c, GH.l1[0], 540, 290, 112, { t0: 0, stag: 0.025 });
-    chunky(c, GH.l1[1] || '', 540, 430, 112, { t0: B(0.9), stag: 0.025 });
+    chunky(c, GH.l1[0], 540, 250, 108, { t0: 0, stag: 0.025 });
+    chunky(c, GH.l1[1] || '', 540, 380, 108, { t0: B(0.9), stag: 0.025 });
+    chunky(c, GH.l1[2] || '', 540, 515, 116, { t0: B(2.9), stag: 0.03, c1: '#8FD14F', c2: VERDE_D });
   } else {
     chunky(c, GH.l2[0], 540, 250, 88, { t0: B(4.2), stag: 0.018 });
     chunky(c, GH.l2[1] || '', 540, 365, 88, { t0: B(4.6), stag: 0.018 });
@@ -568,19 +569,20 @@ function sVirada(c, t) {
 const TI = { a: cv_('titulo1', 'COLÔNIA DE'), b: cv_('titulo2', 'FÉRIAS'), tia: cv_('tituloPilula', 'com a Tia Tatá'), nome: cv_('tituloNome', 'Thaís Campbell') };
 function sTitulo(c, t) {
   paper(c, t, 2);
-  leaf(c, 70, 300, 0.9, -0.5, t, E.outCubic(ramp(t, B(16), B(17.5))));
-  leaf(c, 1010, 290, 0.9, 0.5, t, E.outCubic(ramp(t, B(16.3), B(17.8))));
-  logoLockup(c, 600, 230, 0.95, B(16));
-  chunky(c, TI.a, 540, 520, 150, { t0: B(16.5), stag: 0.04 });
-  chunky(c, TI.b, 540, 690, 190, { t0: B(18), stag: 0.05 });
-  dashes(c, 95, 560, 1.1, Math.PI, ramp(t, B(18.4), B(19)));
-  dashes(c, 985, 560, 1.1, 0, ramp(t, B(18.4), B(19)));
-  pill(c, TI.tia, 540, 800, { t0: B(19), px: 58, bgc: '#B57BEE', bg2: '#8E45D6' });
-  sun(c, 130, 1640, 0.95, t, ramp(t, B(20.5), B(21.5)));
-  plane(c, t, B(18), B(21));
-  photoBlob(c, 'tata', 560, 1320, 760, 690, B(20), { seed: 4, rot: -0.02 });
-  pill(c, TI.nome, 800, 1010, { t0: B(21), px: 38, bgc: VERDE, rot: 0.06, kind: 'u', w: 900, padX: 26 });
-  heart(c, 180, 1110, 34, B(22), ROXO_L);
+  // "Eu sou a Thaís": foto e nome primeiro; o título entra quando ela fala "Colônia de Férias"
+  photoBlob(c, 'tata', 560, 1320, 760, 690, B(16.1), { seed: 4, rot: -0.02 });
+  pill(c, TI.nome, 560, 1010, { t0: B(16.9), px: 58, bgc: VERDE, rot: -0.03 });
+  pill(c, TI.tia, 540, 800, { t0: B(18), px: 58, bgc: '#B57BEE', bg2: '#8E45D6' });
+  leaf(c, 70, 300, 0.9, -0.5, t, E.outCubic(ramp(t, B(19.6), B(20.8))));
+  leaf(c, 1010, 290, 0.9, 0.5, t, E.outCubic(ramp(t, B(19.8), B(21))));
+  chunky(c, TI.a, 540, 520, 150, { t0: B(19.6), stag: 0.03 });
+  chunky(c, TI.b, 540, 690, 190, { t0: B(20.3), stag: 0.04 });
+  dashes(c, 95, 560, 1.1, Math.PI, ramp(t, B(20.5), B(21)));
+  dashes(c, 985, 560, 1.1, 0, ramp(t, B(20.5), B(21)));
+  logoLockup(c, 600, 230, 0.95, B(21));
+  sun(c, 130, 1640, 0.95, t, ramp(t, B(21), B(22)));
+  plane(c, t, B(20.3), B(23));
+  heart(c, 180, 1110, 34, B(21.5), ROXO_L);
   heart(c, 930, 1560, 26, B(22.5), VERDE);
 }
 // =====================================================================
@@ -628,13 +630,12 @@ function sVez(c, t, i) {
     photoBlob(c, 'plantio', 540, 1110, 880, 900, B(b0), { seed: 22, rot: 0.02 });
     [[170, 1560, 0.9], [380, 1590, 0.7], [700, 1590, 0.75], [910, 1560, 0.95]].forEach(([x, y, s], j) => sprout(c, x, y, s, B(b0 + 2 + j * 0.5)));
   } else if (i === 2) {
-    splatShape(c, 260, 1000, 150, 31, '#F6D23A', B(b0 + 1.5));
-    splatShape(c, 820, 900, 130, 32, '#8A9BF2', B(b0 + 2.5));
-    splatShape(c, 560, 1400, 150, 33, '#9DD95E', B(b0 + 3.5));
-    polaroid(c, 'pintArvore', 300, 1060, 380, 540, -0.08, B(b0 + 1.5), [-600, 300]);
-    polaroid(c, 'pintBolas', 780, 1000, 380, 540, 0.07, B(b0 + 2.5), [600, 300]);
-    polaroid(c, 'pintEspeto', 540, 1300, 360, 480, -0.02, B(b0 + 3.5), [0, 900]);
-    if (t < B(b0 + 1.5)) { c.save(); c.globalAlpha = 0.9; leaf(c, 540, 1300, 1.2, 0, t, 1); c.restore(); }
+    splatShape(c, 260, 1000, 150, 31, '#F6D23A', B(b0 + 0.2));
+    splatShape(c, 820, 900, 130, 32, '#8A9BF2', B(b0 + 1.3));
+    splatShape(c, 560, 1400, 150, 33, '#9DD95E', B(b0 + 2.4));
+    polaroid(c, 'pintArvore', 300, 1060, 380, 540, -0.08, B(b0 + 0.2), [-600, 300]);
+    polaroid(c, 'pintBolas', 780, 1000, 380, 540, 0.07, B(b0 + 1.3), [600, 300]);
+    polaroid(c, 'pintEspeto', 540, 1300, 360, 480, -0.02, B(b0 + 2.4), [0, 900]);
   } else if (i === 3) {
     photoBlob(c, 'boloPe', 520, 1080, 860, 860, B(b0), { seed: 24, rot: -0.02 });
     polaroid(c, 'boloMesa', 800, 1420, 300, 300, 0.1, B(b0 + 2.5), [500, 200]);
@@ -683,7 +684,7 @@ function sVivencias(c, t) {
   chunky(c, VV.a, 540, 270, 124, { t0: B(60), stag: 0.03 });
   chunky(c, VV.b, 540, 400, 124, { t0: B(60.4), stag: 0.03 });
   // foto troca a cada batida, acompanhando o item
-  const idx = clamp(Math.floor((t - B(61)) / P), -1, 4);
+  let idx = -1; for (let j = 0; j < 5; j++) if (t >= B(61 + j)) idx = j;
   if (idx >= 0) photoBlob(c, VV_FOTO[idx], 540, 730, 820, 500, idx === 0 ? B(61) : B(61 + idx), { seed: 41 + idx, from: idx === 0 ? 0.2 : 0.85 });
   // uma pílula por linha, em zigue-zague
   VV.itens.slice(0, 5).forEach((s_, j) => {
