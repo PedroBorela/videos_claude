@@ -1,0 +1,471 @@
+{
+  "id": "o-cadeado-da-internet-789ccc",
+  "estilo": "janela",
+  "titulo": "O cadeado da internet",
+  "tema": "Boato: OpenAI/Anthropic teriam um jeito rápido de fatorar números grandes (quebraria o RSA)",
+  "conteudo": "🔓🚨 One of the best-known computer scientists in the field says AI labs may be sitting on a breakthrough that could break the encryption protecting the internet.\n\nScott Aaronson, a professor at the University of Texas and former OpenAI researcher, wrote on his blog that he has heard many rumors that OpenAI, Anthropic or both found a way to factor large numbers in polynomial time.\n\nRSA encryption, which secures banking, websites and government systems, depends on that problem being too hard for normal computers, so a method like this could break it without needing a quantum computer.\n\nAaronson says he is virtually certain, from multiple reliable sources, that the labs are holding one or more cryptography bombshells, although he is much less sure what exactly they are.\n\nThe rumors come days after both labs posted AI-generated proofs of VP ≠ VNP, a close cousin of P vs NP, and neither OpenAI nor Anthropic has commented or released any proof of a factoring breakthrough.\n\nWhat are your thoughts on this? 🤔💬\n—\n\n➡️ If you want to keep up with all the AI news, useful tips, and important developments, join 100k+ subscribers reading our free newsletter",
+  "perfil": "@pedroborela.dev",
+  "serie": "",
+  "acento": "#E8731A",
+  "slides": [
+    {
+      "papel": "capa",
+      "tema": "cor",
+      "cor": "#C98A10",
+      "cor2": "#F4B731",
+      "titulo": [
+        {
+          "t": "O cadeado",
+          "cor": "#FFFFFF"
+        },
+        {
+          "t": "da internet",
+          "cor": "#1E1306"
+        }
+      ],
+      "sub": "pode ter rachado",
+      "subCor": "#FFFFFF",
+      "subAlinhar": "left",
+      "tituloY": 120,
+      "sobre": "boato da semana",
+      "arrasta": true
+    },
+    {
+      "papel": "contexto",
+      "tema": "claro",
+      "texto": "Quase todo site com\ncadeado depende\nde *uma conta*...",
+      "pos": "topo",
+      "chips": [
+        "bancos",
+        "compras online",
+        "e-mail",
+        "login"
+      ]
+    },
+    {
+      "papel": "explicação",
+      "tema": "escuro",
+      "texto": "Multiplicar dois primos\né fácil. *Desfazer* a conta,\nquase impossível.",
+      "pos": "topo-direita"
+    },
+    {
+      "papel": "gancho",
+      "tema": "claro",
+      "texto": "Pelo menos,\n*até agora*...",
+      "pos": "meio"
+    },
+    {
+      "papel": "fonte",
+      "tema": "escuro",
+      "texto": "Scott Aaronson, cientista\nda computação, diz ter\nouvido *vários boatos*:",
+      "pos": "topo",
+      "etiqueta": "boato, não confirmado"
+    },
+    {
+      "papel": "boato",
+      "tema": "claro",
+      "texto": "OpenAI, Anthropic ou as\nduas teriam um jeito\n*eficiente* de desfazer isso.",
+      "pos": "topo"
+    },
+    {
+      "papel": "impacto",
+      "tema": "escuro",
+      "texto": "Isso quebraria o RSA, que\nprotege bancos e sites,\n*sem computador quântico*.",
+      "pos": "topo"
+    },
+    {
+      "papel": "o que se sabe",
+      "tema": "claro",
+      "texto": "O que se sabe *de verdade*:",
+      "pos": "topo",
+      "lista": [
+        "ele ouviu vários boatos",
+        "tem quase certeza de algo",
+        "nenhum laboratório comentou",
+        "nenhum artigo foi publicado"
+      ]
+    },
+    {
+      "papel": "ressalva",
+      "tema": "escuro",
+      "texto": "E mesmo se for verdade,\n*polinomial* não quer dizer\nrápido na prática.",
+      "pos": "topo"
+    },
+    {
+      "papel": "CTA",
+      "tema": "cor",
+      "cor": "#C98A10",
+      "cor2": "#F4B731",
+      "titulo": [
+        {
+          "t": "Ligado",
+          "cor": "#FFFFFF"
+        },
+        {
+          "t": "+ protegido",
+          "cor": "#1E1306"
+        }
+      ],
+      "sub": "segue pra saber se vira fato\ne como se *proteger*",
+      "subCor": "#FFFFFF",
+      "tituloY": 150
+    }
+  ],
+  "objetos": [
+    {
+      "a": "cadeado",
+      "s": 0,
+      "x": 270,
+      "y": 690,
+      "w": 560,
+      "rot": -5,
+      "camada": "frente",
+      "blur": 0,
+      "sombra": true
+    },
+    {
+      "a": "nuvem",
+      "s": 0,
+      "x": 560,
+      "y": 1120,
+      "w": 1100,
+      "rot": 0,
+      "camada": "frente",
+      "blur": 0
+    },
+    {
+      "a": "nuvem",
+      "s": 1,
+      "x": -300,
+      "y": 1060,
+      "w": 900,
+      "rot": 0,
+      "camada": "fundo",
+      "blur": 0,
+      "op": 0.9
+    },
+    {
+      "a": "esfera",
+      "s": 1,
+      "x": 520,
+      "y": 600,
+      "w": 1140,
+      "rot": -4,
+      "camada": "frente",
+      "blur": 0,
+      "sombra": true
+    },
+    {
+      "a": "nuvem",
+      "s": 3,
+      "x": -200,
+      "y": 1000,
+      "w": 1000,
+      "rot": 0,
+      "camada": "fundo",
+      "blur": 0
+    },
+    {
+      "a": "telefone",
+      "s": 3,
+      "x": 560,
+      "y": 760,
+      "w": 820,
+      "rot": -8,
+      "camada": "frente",
+      "blur": 0,
+      "sombra": true
+    },
+    {
+      "a": "chave",
+      "s": 4,
+      "x": 840,
+      "y": 520,
+      "w": 130,
+      "rot": -25,
+      "camada": "frente",
+      "blur": 6
+    },
+    {
+      "a": "chave",
+      "s": 5,
+      "x": 380,
+      "y": 680,
+      "w": 1000,
+      "rot": -24,
+      "camada": "frente",
+      "blur": 0,
+      "sombra": true
+    },
+    {
+      "a": "cadeado",
+      "s": 6,
+      "x": 560,
+      "y": 600,
+      "w": 520,
+      "rot": 9,
+      "camada": "frente",
+      "blur": 0,
+      "sombra": true
+    },
+    {
+      "a": "estilhacos",
+      "s": 6,
+      "x": 470,
+      "y": 930,
+      "w": 190,
+      "rot": 0,
+      "camada": "frente",
+      "blur": 0
+    },
+    {
+      "a": "nuvem",
+      "s": 7,
+      "x": -250,
+      "y": 1080,
+      "w": 950,
+      "rot": 0,
+      "camada": "fundo",
+      "blur": 0
+    },
+    {
+      "a": "moldura",
+      "s": 7,
+      "x": 600,
+      "y": 900,
+      "w": 680,
+      "rot": 7,
+      "camada": "frente",
+      "blur": 0,
+      "sombra": true
+    },
+    {
+      "a": "chave",
+      "s": 8,
+      "x": 160,
+      "y": 1000,
+      "w": 150,
+      "rot": 20,
+      "camada": "frente",
+      "blur": 6
+    },
+    {
+      "a": "cadeado_ok",
+      "s": 9,
+      "x": 320,
+      "y": 830,
+      "w": 440,
+      "rot": 4,
+      "camada": "frente",
+      "blur": 0,
+      "sombra": true
+    },
+    {
+      "a": "nuvem",
+      "s": 9,
+      "x": -260,
+      "y": 1190,
+      "w": 1200,
+      "rot": 0,
+      "camada": "frente",
+      "blur": 0
+    },
+    {
+      "a": "nuvem",
+      "s": 9,
+      "x": 480,
+      "y": 1170,
+      "w": 900,
+      "rot": 0,
+      "camada": "frente",
+      "blur": 0,
+      "espelhar": true
+    },
+    {
+      "a": "chave",
+      "s": 0,
+      "x": 790,
+      "y": -70,
+      "w": 440,
+      "rot": 160,
+      "camada": "frente",
+      "blur": 10
+    },
+    {
+      "a": "estilhacos",
+      "s": 0,
+      "x": -120,
+      "y": 980,
+      "w": 480,
+      "rot": 15,
+      "camada": "frente",
+      "blur": 10
+    },
+    {
+      "a": "estilhacos",
+      "s": 1,
+      "x": 800,
+      "y": 60,
+      "w": 380,
+      "rot": -20,
+      "camada": "frente",
+      "blur": 11
+    },
+    {
+      "a": "chave",
+      "s": 2,
+      "x": 640,
+      "y": 1060,
+      "w": 600,
+      "rot": -15,
+      "camada": "frente",
+      "blur": 11
+    },
+    {
+      "a": "estilhacos",
+      "s": 3,
+      "x": -90,
+      "y": 140,
+      "w": 380,
+      "rot": 40,
+      "camada": "frente",
+      "blur": 10
+    },
+    {
+      "a": "estilhacos",
+      "s": 4,
+      "x": 790,
+      "y": 980,
+      "w": 440,
+      "rot": -10,
+      "camada": "frente",
+      "blur": 11
+    },
+    {
+      "a": "estilhacos",
+      "s": 5,
+      "x": 820,
+      "y": 40,
+      "w": 380,
+      "rot": 10,
+      "camada": "frente",
+      "blur": 11
+    },
+    {
+      "a": "estilhacos",
+      "s": 6,
+      "x": -130,
+      "y": -20,
+      "w": 440,
+      "rot": 160,
+      "camada": "frente",
+      "blur": 12
+    },
+    {
+      "a": "estilhacos",
+      "s": 7,
+      "x": 860,
+      "y": 60,
+      "w": 320,
+      "rot": -25,
+      "camada": "frente",
+      "blur": 11
+    },
+    {
+      "a": "estilhacos",
+      "s": 8,
+      "x": 780,
+      "y": -10,
+      "w": 440,
+      "rot": 30,
+      "camada": "frente",
+      "blur": 11
+    },
+    {
+      "a": "estilhacos",
+      "s": 9,
+      "x": 800,
+      "y": 80,
+      "w": 400,
+      "rot": -30,
+      "camada": "frente",
+      "blur": 11
+    }
+  ],
+  "assets": [
+    {
+      "id": "cadeado",
+      "tipo": "recorte",
+      "prompt": "um cadeado antigo enorme de ouro maciço polido, render 3D fotorrealista de estúdio, iluminação dramática quente, reflexos ricos, nitidez alta, com uma rachadura fina e luminosa laranja atravessando o corpo e pequenos fragmentos se soltando"
+    },
+    {
+      "id": "cadeado_ok",
+      "tipo": "recorte",
+      "prompt": "um cadeado antigo enorme de ouro maciço polido, render 3D fotorrealista de estúdio, iluminação dramática quente, reflexos ricos, nitidez alta, intacto e fechado, levemente de três quartos, buraco da fechadura com brilho laranja suave"
+    },
+    {
+      "id": "nuvem",
+      "tipo": "recorte",
+      "prompt": "um aglomerado largo e baixo de nuvens cúmulo brancas, volumosas e fofas, iluminadas por luz suave de estúdio, formato horizontal (bem mais largo que alto)"
+    },
+    {
+      "id": "esfera",
+      "tipo": "recorte",
+      "prompt": "uma esfera de mármore branco polido partida ao meio em duas metades que se afastam no ar, o interior das metades é de ouro maciço brilhante, pequenos fragmentos de mármore entre elas, formato horizontal"
+    },
+    {
+      "id": "telefone",
+      "tipo": "recorte",
+      "prompt": "um telefone antigo de disco feito de ouro maciço polido, render 3D fotorrealista de estúdio, iluminação dramática quente, reflexos ricos, nitidez alta, com o fone fora do gancho flutuando e o fio espiral longo e solto"
+    },
+    {
+      "id": "chave",
+      "tipo": "recorte",
+      "prompt": "uma chave antiga ornamentada de ouro maciço polido, render 3D fotorrealista de estúdio, iluminação dramática quente, reflexos ricos, nitidez alta, comprida, vista inteira de lado, na diagonal"
+    },
+    {
+      "id": "moldura",
+      "tipo": "recorte",
+      "prompt": "uma moldura de quadro barroca dourada ornamentada, vazia (sem pintura dentro, o miolo também é magenta), levemente inclinada em perspectiva, render 3D fotorrealista"
+    },
+    {
+      "id": "fundo_escuro",
+      "tipo": "fundo",
+      "prompt": "fundo de estúdio quase preto, marrom-café muito escuro, com fumaça suave e textura de névoa, um brilho quente dourado-alaranjado difuso vindo de baixo e do centro, pequenas partículas de poeira dourada e bokeh desfocado espalhados, grão de filme. Nenhum objeto, só atmosfera."
+    },
+    {
+      "id": "fundo_claro",
+      "tipo": "fundo",
+      "prompt": "fundo claro creme-acinzentado de estúdio, papel levemente texturizado, névoa suave e nuvens cinza-claras muito difusas na parte de baixo, luz suave quente vinda do alto à direita, poeira fina no ar, grão de filme. Nenhum objeto, só atmosfera."
+    },
+    {
+      "id": "estilhacos",
+      "tipo": "recorte",
+      "prompt": "um punhado de estilhaços e lascas irregulares de ouro maciço polido voando no ar, de tamanhos variados, alguns com faíscas laranja nas bordas, render 3D fotorrealista, iluminação dramática quente"
+    }
+  ],
+  "legenda": "O cadeado da internet pode ter rachado. Ou não. 🔓\n\nScott Aaronson (Universidade do Texas, ex-pesquisador da OpenAI) escreveu no blog dele, em 24/11, que ouviu vários boatos: OpenAI, Anthropic ou as duas teriam achado um jeito de fatorar números grandes em tempo polinomial.\n\nPor que isso importa: o RSA, que protege bancos, sites e sistemas de governo, depende de essa conta ser difícil demais para computadores comuns. Um método assim quebraria o RSA sem computador quântico.\n\nO que se sabe de verdade:\n• Aaronson diz ter \"quase certeza\", por várias fontes, de que os laboratórios têm descobertas importantes em criptografia, mas bem menos certeza do que exatamente são (tradução livre).\n• Nenhum dos dois laboratórios comentou. Nenhum artigo ou demonstração foi publicado.\n• Polinomial não quer dizer rápido na prática.\n\nPor enquanto é boato. Segue pra saber se vira fato e o que fazer pra se proteger.\n\nFontes: blog Shtetl-Optimized (Scott Aaronson, 24 e 25/11); quantumstate.news; aiweekly.co\n\n#criptografia #segurancadigital #inteligenciaartificial #openai #anthropic",
+  "criadoEm": "2026-11-30T15:43:02.599Z",
+  "atualizadoEm": "2026-11-30T16:15:06.942Z",
+  "render": {
+    "slides": [
+      "estudio/carrosseis-ia/o-cadeado-da-internet-789ccc/slides/01.png",
+      "estudio/carrosseis-ia/o-cadeado-da-internet-789ccc/slides/02.png",
+      "estudio/carrosseis-ia/o-cadeado-da-internet-789ccc/slides/03.png",
+      "estudio/carrosseis-ia/o-cadeado-da-internet-789ccc/slides/04.png",
+      "estudio/carrosseis-ia/o-cadeado-da-internet-789ccc/slides/05.png",
+      "estudio/carrosseis-ia/o-cadeado-da-internet-789ccc/slides/06.png",
+      "estudio/carrosseis-ia/o-cadeado-da-internet-789ccc/slides/07.png",
+      "estudio/carrosseis-ia/o-cadeado-da-internet-789ccc/slides/08.png",
+      "estudio/carrosseis-ia/o-cadeado-da-internet-789ccc/slides/09.png",
+      "estudio/carrosseis-ia/o-cadeado-da-internet-789ccc/slides/10.png"
+    ],
+    "contato": "estudio/carrosseis-ia/o-cadeado-da-internet-789ccc/contato.png",
+    "em": "2026-11-30T16:15:06.941Z"
+  },
+  "contador": true,
+  "fundos": {
+    "escuro": "fundo_escuro",
+    "claro": "fundo_claro"
+  }
+}

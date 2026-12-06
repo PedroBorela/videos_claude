@@ -265,6 +265,7 @@ function rail() {
     <h6>Criar</h6>
     ${nav('montagem', 'Montagem', 'montagem', C.pecas.filter((p) => p.montagem && noAmb(p)).length || null)}
     ${nav('modelos', 'Modelos', 'modelo')}
+    ${nav('carrosselia', 'Carrossel IA', 'modelo')}
     ${nav('roteiros', 'Roteiro', 'roteiro')}
     ${nav('criar', 'Pedir para a IA', 'criar', novos || null)}
     ${nav('ensaio', 'Ensaio e render', 'timeline')}
@@ -299,7 +300,7 @@ function rail() {
   `;
 }
 
-const VISTA_NOME = { painel: 'Painel', cronograma: 'Cronograma', pecas: 'Peças', skills: 'Habilidades', libs: 'Bibliotecas', efeitos: 'Efeitos', estilos: 'Estilos', sons: 'Sons', assets: 'Assets', lixeira: 'Lixeira', criar: 'Pedir para a IA', roteiros: 'Roteiro', analytics: 'Analytics', referencias: 'Referências', videoia: 'Analisar vídeo', pedidos: 'Pedidos enviados', planejamento: 'Planejamento', diagnostico: 'Diagnóstico', montagem: 'Montagem', modelos: 'Modelos', ensaio: 'Ensaio e render', cenas: 'Cenas', editor: 'Timeline', imagem: 'Editar imagem', docs: 'Como funciona' };
+const VISTA_NOME = { painel: 'Painel', cronograma: 'Cronograma', pecas: 'Peças', skills: 'Habilidades', libs: 'Bibliotecas', efeitos: 'Efeitos', estilos: 'Estilos', sons: 'Sons', assets: 'Assets', lixeira: 'Lixeira', criar: 'Pedir para a IA', roteiros: 'Roteiro', analytics: 'Analytics', referencias: 'Referências', videoia: 'Analisar vídeo', pedidos: 'Pedidos enviados', planejamento: 'Planejamento', diagnostico: 'Diagnóstico', montagem: 'Montagem', modelos: 'Modelos', carrosselia: 'Carrossel IA', ensaio: 'Ensaio e render', cenas: 'Cenas', editor: 'Timeline', imagem: 'Editar imagem', docs: 'Como funciona' };
 // os níveis acima da tela atual: [rótulo, href, id da peça para já deixar selecionada]
 function trilha() {
   const v = S.view, p = S.param, raiz = ['Estúdio', '#/painel'];
@@ -1052,6 +1053,7 @@ function renderMain() {
   if (S.view === 'diagnostico') { window.Editor?.desmontar?.(); window.Diagnostico?.montar($('#main'), S.param); return; }
   if (S.view === 'planejamento') { window.Editor?.desmontar?.(); window.Plano?.montar($('#main'), S.param); return; }
   if (S.view === 'montagem') { window.Editor?.desmontar?.(); window.Montagem?.montar($('#main'), S.param); return; }
+  if (S.view === 'carrosselia') { window.Editor?.desmontar?.(); window.CarrosselIA?.montar($('#main'), S.param); return; }
   if (S.view === 'modelos') { window.Editor?.desmontar?.(); window.Modelos?.montar($('#main'), S.param); return; }
   if (S.view === 'pedidos') { window.Editor?.desmontar?.(); window.Pedidos?.montar($('#main'), S.param); return; }
   if (S.view === 'editor') { window.Editor?.montar($('#main'), S.param); return; }

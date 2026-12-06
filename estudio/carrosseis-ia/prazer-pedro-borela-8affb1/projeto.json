@@ -1,0 +1,472 @@
+{
+  "id": "prazer-pedro-borela-8affb1",
+  "estilo": "janela",
+  "titulo": "Prazer, Pedro Borela",
+  "tema": "Carrossel de apresentação do @pedroborela.dev: quem eu sou e as séries do perfil",
+  "conteudo": "Pedro Borela, dev full-stack em Manhuaçu/MG. Séries: Últimas 24h (52 mil views), IA e matemática (45 mil views), Engenharia Reversa (Subway Surfers, Duolingo, TikTok), segurança digital. Vídeos feitos em código. Faz sites, sistemas e vídeos para marcas.",
+  "perfil": "@pedroborela.dev",
+  "serie": "",
+  "acento": "#2EE68A",
+  "slides": [
+    {
+      "papel": "capa",
+      "tema": "cor",
+      "cor": "#051B33",
+      "cor2": "#0B5266",
+      "sobre": "prazer, eu sou o",
+      "titulo": [
+        {
+          "t": "Pedro",
+          "cor": "#FFFFFF",
+          "largura": 760
+        },
+        {
+          "t": "Borela",
+          "cor": "#2EE68A",
+          "largura": 760
+        }
+      ],
+      "sub": "e eu traduzo a tecnologia",
+      "subCor": "#DDEBF3",
+      "tituloY": 120,
+      "arrasta": true
+    },
+    {
+      "papel": "quem sou",
+      "tema": "escuro",
+      "texto": "Sou dev full-stack em\nManhuaçu, MG, e faço\nvídeos *em código*.",
+      "chips": [
+        "sites",
+        "sistemas",
+        "motion"
+      ]
+    },
+    {
+      "papel": "séries",
+      "tema": "claro",
+      "texto": "Por aqui você\nencontra *4 séries*:",
+      "lista": [
+        "Últimas 24h",
+        "IA e matemática",
+        "Engenharia Reversa",
+        "Segurança digital"
+      ]
+    },
+    {
+      "papel": "série 1",
+      "tema": "escuro",
+      "etiqueta": "Últimas 24h",
+      "etiquetaCor": "#2EE68A",
+      "texto": "O mundo da tecnologia,\npaís por país, em\n*um minuto*.",
+      "chips": [
+        "52 mil views",
+        "geopolítica",
+        "hackers"
+      ]
+    },
+    {
+      "papel": "série 2",
+      "tema": "claro",
+      "etiqueta": "IA e matemática",
+      "etiquetaCor": "#3DA5FF",
+      "texto": "Problemas que valem\nUS$ 1 milhão,\n*explicados* sem drama.",
+      "chips": [
+        "45 mil views",
+        "Riemann",
+        "Navier–Stokes"
+      ]
+    },
+    {
+      "papel": "série 3",
+      "tema": "escuro",
+      "etiqueta": "Engenharia Reversa",
+      "etiquetaCor": "#2EE68A",
+      "texto": "Como o Subway Surfers,\no Duolingo e o TikTok\n*te prendem*."
+    },
+    {
+      "papel": "série 4",
+      "tema": "claro",
+      "etiqueta": "Segurança digital",
+      "etiquetaCor": "#3DA5FF",
+      "texto": "Golpes e falhas\nexplicados pra você\n*se proteger*."
+    },
+    {
+      "papel": "bastidor",
+      "tema": "escuro",
+      "texto": "E cada vídeo daqui\né **um programa**,\nescrito *linha por linha*."
+    },
+    {
+      "papel": "serviço",
+      "tema": "claro",
+      "texto": "Também faço *sites\ne vídeos* pra marcas\nque querem ser lembradas.",
+      "caixa": {
+        "pequeno": "agenda aberta para projetos",
+        "grande": "chama no **direct**"
+      }
+    },
+    {
+      "papel": "CTA",
+      "tema": "cor",
+      "cor": "#051B33",
+      "cor2": "#0B5266",
+      "sobre": "bem-vindo",
+      "titulo": [
+        {
+          "t": "Segue",
+          "cor": "#FFFFFF",
+          "largura": 620
+        },
+        {
+          "t": "e fica ligado",
+          "cor": "#2EE68A",
+          "largura": 860
+        }
+      ],
+      "sub": "notícias + dicas de segurança",
+      "subCor": "#DDEBF3",
+      "tituloY": 150
+    }
+  ],
+  "objetos": [
+    {
+      "a": "blob",
+      "s": 0,
+      "x": 270,
+      "y": 830,
+      "w": 600,
+      "rot": -6,
+      "camada": "frente",
+      "blur": 0,
+      "sombra": true,
+      "brilho": true
+    },
+    {
+      "a": "fragmentos",
+      "s": 0,
+      "x": 860,
+      "y": 960,
+      "w": 380,
+      "rot": 20,
+      "camada": "frente",
+      "blur": 0
+    },
+    {
+      "a": "fragmentos",
+      "s": 0,
+      "x": -130,
+      "y": 1010,
+      "w": 440,
+      "rot": 10,
+      "camada": "frente",
+      "blur": 11
+    },
+    {
+      "a": "fragmentos",
+      "s": 0,
+      "x": 830,
+      "y": -70,
+      "w": 380,
+      "rot": 200,
+      "camada": "frente",
+      "blur": 13
+    },
+    {
+      "a": "notebook",
+      "s": 1,
+      "x": 330,
+      "y": 780,
+      "w": 940,
+      "rot": -4,
+      "camada": "frente",
+      "blur": 0,
+      "sombra": true
+    },
+    {
+      "a": "fragmentos",
+      "s": 1,
+      "x": 820,
+      "y": -40,
+      "w": 360,
+      "rot": -30,
+      "camada": "frente",
+      "blur": 12
+    },
+    {
+      "a": "globo",
+      "s": 2,
+      "x": 860,
+      "y": 690,
+      "w": 760,
+      "rot": 8,
+      "camada": "frente",
+      "blur": 0,
+      "sombra": true
+    },
+    {
+      "a": "fragmentos",
+      "s": 2,
+      "x": -140,
+      "y": 1080,
+      "w": 420,
+      "rot": 40,
+      "camada": "frente",
+      "blur": 12
+    },
+    {
+      "a": "fragmentos",
+      "s": 3,
+      "x": 820,
+      "y": -40,
+      "w": 360,
+      "rot": 150,
+      "camada": "frente",
+      "blur": 13
+    },
+    {
+      "a": "cristal",
+      "s": 4,
+      "x": 560,
+      "y": 600,
+      "w": 640,
+      "rot": 10,
+      "camada": "frente",
+      "blur": 0,
+      "sombra": true
+    },
+    {
+      "a": "fragmentos",
+      "s": 4,
+      "x": -150,
+      "y": 1040,
+      "w": 420,
+      "rot": -20,
+      "camada": "frente",
+      "blur": 12
+    },
+    {
+      "a": "celular",
+      "s": 5,
+      "x": 520,
+      "y": 620,
+      "w": 680,
+      "rot": -8,
+      "camada": "frente",
+      "blur": 0,
+      "sombra": true
+    },
+    {
+      "a": "fragmentos",
+      "s": 5,
+      "x": -140,
+      "y": -60,
+      "w": 400,
+      "rot": 60,
+      "camada": "frente",
+      "blur": 13
+    },
+    {
+      "a": "escudo",
+      "s": 6,
+      "x": 500,
+      "y": 660,
+      "w": 720,
+      "rot": 6,
+      "camada": "frente",
+      "blur": 0,
+      "sombra": true
+    },
+    {
+      "a": "fragmentos",
+      "s": 6,
+      "x": -150,
+      "y": 1040,
+      "w": 420,
+      "rot": 10,
+      "camada": "frente",
+      "blur": 12
+    },
+    {
+      "a": "notebook",
+      "s": 7,
+      "x": 360,
+      "y": 600,
+      "w": 940,
+      "rot": 4,
+      "camada": "frente",
+      "blur": 0,
+      "sombra": true,
+      "espelhar": true
+    },
+    {
+      "a": "fragmentos",
+      "s": 7,
+      "x": 820,
+      "y": -50,
+      "w": 380,
+      "rot": -40,
+      "camada": "frente",
+      "blur": 13
+    },
+    {
+      "a": "blob",
+      "s": 8,
+      "x": 640,
+      "y": 820,
+      "w": 560,
+      "rot": 12,
+      "camada": "frente",
+      "blur": 0,
+      "sombra": true
+    },
+    {
+      "a": "fragmentos",
+      "s": 8,
+      "x": -140,
+      "y": 1060,
+      "w": 400,
+      "rot": 30,
+      "camada": "frente",
+      "blur": 12
+    },
+    {
+      "a": "escudo",
+      "s": 9,
+      "x": 300,
+      "y": 800,
+      "w": 500,
+      "rot": -4,
+      "camada": "frente",
+      "blur": 0,
+      "sombra": true
+    },
+    {
+      "a": "fragmentos",
+      "s": 9,
+      "x": 830,
+      "y": -60,
+      "w": 380,
+      "rot": 120,
+      "camada": "frente",
+      "blur": 13
+    },
+    {
+      "a": "fragmentos",
+      "s": 9,
+      "x": -120,
+      "y": 1040,
+      "w": 420,
+      "rot": -15,
+      "camada": "frente",
+      "blur": 11
+    }
+  ],
+  "assets": [
+    {
+      "id": "blob",
+      "tipo": "recorte",
+      "prompt": "uma bolha orgânica de vidro líquido iridescente, formas suaves e onduladas como uma gota viva, render 3D fotorrealista de estúdio, vidro transparente com refração, reflexos e brilho em verde-esmeralda e azul elétrico, iluminação dramática fria, nitidez alta"
+    },
+    {
+      "id": "globo",
+      "tipo": "recorte",
+      "prompt": "um globo terrestre de vidro transparente com os continentes em vidro verde-esmeralda brilhante e finas linhas de luz azuis conectando cidades ao redor, render 3D fotorrealista de estúdio, vidro transparente com refração, reflexos e brilho em verde-esmeralda e azul elétrico, iluminação dramática fria, nitidez alta"
+    },
+    {
+      "id": "cristal",
+      "tipo": "recorte",
+      "prompt": "um icosaedro de cristal lapidado flutuando, arestas iluminadas, render 3D fotorrealista de estúdio, vidro transparente com refração, reflexos e brilho em verde-esmeralda e azul elétrico, iluminação dramática fria, nitidez alta"
+    },
+    {
+      "id": "celular",
+      "tipo": "recorte",
+      "prompt": "um smartphone de vidro transparente explodido em camadas que flutuam separadas, revelando engrenagens e circuitos luminosos verdes e azuis por dentro, tela sem nenhum texto, render 3D fotorrealista de estúdio, vidro transparente com refração, reflexos e brilho em verde-esmeralda e azul elétrico, iluminação dramática fria, nitidez alta"
+    },
+    {
+      "id": "escudo",
+      "tipo": "recorte",
+      "prompt": "um escudo grosso de vidro com um cadeado embutido no centro, bordas iluminadas em verde-esmeralda, render 3D fotorrealista de estúdio, vidro transparente com refração, reflexos e brilho em verde-esmeralda e azul elétrico, iluminação dramática fria, nitidez alta"
+    },
+    {
+      "id": "notebook",
+      "tipo": "recorte",
+      "prompt": "um notebook aberto em três quartos, corpo de alumínio escuro, a tela emite luz azul e verde abstrata em ondas, sem nenhum texto, letra ou interface legível, render 3D fotorrealista de estúdio. Só o notebook: sem nuvens, sem fumaça, sem partículas, sem outros objetos."
+    },
+    {
+      "id": "fragmentos",
+      "tipo": "recorte",
+      "prompt": "um punhado de cacos e gotas de vidro transparente voando, tamanhos variados, reflexos verde-esmeralda e azul, render 3D fotorrealista de estúdio, vidro transparente com refração, reflexos e brilho em verde-esmeralda e azul elétrico, iluminação dramática fria, nitidez alta"
+    },
+    {
+      "id": "fundo_escuro",
+      "tipo": "fundo",
+      "prompt": "fundo de estúdio azul-marinho quase preto, névoa e fumaça suave, brilho difuso azul e verde-esmeralda vindo de baixo, partículas de luz e bokeh ciano, grão de filme. Nenhum objeto, só atmosfera."
+    },
+    {
+      "id": "fundo_claro",
+      "tipo": "fundo",
+      "prompt": "fundo claro gelo-menta muito suave, papel levemente texturizado, névoa e nuvens difusas azul-acinzentadas embaixo, luz fria suave do alto, poeira fina, grão de filme. Nenhum objeto, só atmosfera."
+    }
+  ],
+  "legenda": "Prazer, Pedro Borela 👋\n\nSou dev full-stack em Manhuaçu (MG) e faço vídeos inteiros em código. Por aqui você encontra:\n\n🌍 Últimas 24h: o que aconteceu na tecnologia, país por país\n🧮 IA e matemática: problemas gigantes explicados sem drama\n🔍 Engenharia Reversa: como os apps te prendem\n🔐 Segurança digital: golpes e falhas pra você se proteger\n\nE se você tem uma marca, também faço sites e vídeos. Chama no direct.\n\nSegue pra ficar ligado 💚💙\n\n#tecnologia #programacao #segurancadigital #inteligenciaartificial #desenvolvimentoweb",
+  "criadoEm": "2026-11-30T16:14:54.877Z",
+  "atualizadoEm": "2026-11-30T16:30:19.221Z",
+  "paleta": {
+    "acento2": "#3DA5FF",
+    "lista": [
+      "#2EE68A",
+      "#1FA3FF"
+    ],
+    "num": [
+      "#9BF7C8",
+      "#18B873"
+    ],
+    "etqTinta": "#03140C",
+    "temas": {
+      "escuro": {
+        "bg": "radial-gradient(120% 80% at 50% 45%, #0D1B2C 0%, #050A12 70%)",
+        "tinta": "#EEF4F8",
+        "cab": "#D8E6F0",
+        "brilho": "rgba(40,150,255,.30)",
+        "poeira": "150,230,255",
+        "acento": "#2EE68A",
+        "acento2": "#3DA5FF"
+      },
+      "claro": {
+        "bg": "radial-gradient(110% 80% at 40% 30%, #F4F9F8 0%, #DCE8EA 100%)",
+        "tinta": "#0B1A24",
+        "cab": "#0B1A24",
+        "brilho": "rgba(255,255,255,.75)",
+        "poeira": "40,90,110",
+        "acento": "#0C9A57",
+        "acento2": "#1666D8"
+      },
+      "cor": {
+        "tinta": "#FFFFFF",
+        "cab": "#E6F2F7",
+        "poeira": "170,255,220",
+        "brilho": "rgba(46,230,138,.28)"
+      }
+    }
+  },
+  "contador": true,
+  "fundos": {
+    "escuro": "fundo_escuro",
+    "claro": "fundo_claro"
+  },
+  "render": {
+    "slides": [
+      "estudio/carrosseis-ia/prazer-pedro-borela-8affb1/slides/01.png",
+      "estudio/carrosseis-ia/prazer-pedro-borela-8affb1/slides/02.png",
+      "estudio/carrosseis-ia/prazer-pedro-borela-8affb1/slides/03.png",
+      "estudio/carrosseis-ia/prazer-pedro-borela-8affb1/slides/04.png",
+      "estudio/carrosseis-ia/prazer-pedro-borela-8affb1/slides/05.png",
+      "estudio/carrosseis-ia/prazer-pedro-borela-8affb1/slides/06.png",
+      "estudio/carrosseis-ia/prazer-pedro-borela-8affb1/slides/07.png",
+      "estudio/carrosseis-ia/prazer-pedro-borela-8affb1/slides/08.png",
+      "estudio/carrosseis-ia/prazer-pedro-borela-8affb1/slides/09.png",
+      "estudio/carrosseis-ia/prazer-pedro-borela-8affb1/slides/10.png"
+    ],
+    "contato": "estudio/carrosseis-ia/prazer-pedro-borela-8affb1/contato.png",
+    "em": "2026-11-30T16:30:19.220Z"
+  }
+}

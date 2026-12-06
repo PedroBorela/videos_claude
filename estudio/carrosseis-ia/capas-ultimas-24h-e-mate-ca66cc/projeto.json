@@ -1,0 +1,554 @@
+{
+  "id": "capas-ultimas-24h-e-mate-ca66cc",
+  "estilo": "capa-reel",
+  "titulo": "Capas: Últimas 24h e matemática",
+  "tema": "Capas padronizadas dos reels Últimas 24h #04–#07 e dos vídeos de IA e matemática",
+  "conteudo": "capas de reel",
+  "perfil": "@pedroborela.dev",
+  "serie": "",
+  "acento": "#FF3B30",
+  "slides": [
+    {
+      "serie": "Últimas 24h",
+      "ep": "#04",
+      "data": "19 – 21 nov",
+      "fundo": "q04",
+      "titulo": [
+        {
+          "t": "A paz que"
+        },
+        {
+          "t": "durou 24h",
+          "cor": "#FF3B30"
+        }
+      ],
+      "sub": "Trump, Putin e *Xi*",
+      "acento": "#FF3B30",
+      "tinta": "rgba(255,59,48,.22)",
+      "fundoZoom": 1.4,
+      "fundoBlur": 12,
+      "brilho": {
+        "x": 540,
+        "y": 1290,
+        "r": 560
+      }
+    },
+    {
+      "serie": "Últimas 24h",
+      "ep": "#05",
+      "data": "13 – 20 nov",
+      "fundo": "q05",
+      "titulo": [
+        {
+          "t": "Hackers no"
+        },
+        {
+          "t": "Pix de BH",
+          "cor": "#FF3B30"
+        }
+      ],
+      "sub": "e mais a semana em *Minas*",
+      "acento": "#FF3B30",
+      "tinta": "rgba(255,59,48,.22)",
+      "fundoZoom": 1.4,
+      "fundoBlur": 12,
+      "brilho": {
+        "x": 540,
+        "y": 1260,
+        "r": 560
+      }
+    },
+    {
+      "serie": "Últimas 24h",
+      "ep": "#06",
+      "data": "20 – 23 nov",
+      "fundo": "q06",
+      "titulo": [
+        {
+          "t": "677",
+          "cor": "#FF3B30",
+          "largura": 520
+        },
+        {
+          "t": "maquininhas"
+        }
+      ],
+      "sub": "com *vírus* no Brasil",
+      "acento": "#FF3B30",
+      "tinta": "rgba(255,59,48,.22)",
+      "fundoZoom": 1.4,
+      "fundoBlur": 12,
+      "brilho": {
+        "x": 540,
+        "y": 1300,
+        "r": 560
+      }
+    },
+    {
+      "serie": "Últimas 24h",
+      "ep": "#07",
+      "data": "24 – 25 nov",
+      "fundo": "q07",
+      "titulo": [
+        {
+          "t": "A IA mexeu na"
+        },
+        {
+          "t": "criptografia",
+          "cor": "#FF3B30"
+        }
+      ],
+      "sub": "e o recorde de *1992*",
+      "acento": "#FF3B30",
+      "tinta": "rgba(255,59,48,.22)",
+      "fundoZoom": 1.4,
+      "fundoBlur": 12,
+      "brilho": {
+        "x": 540,
+        "y": 1280,
+        "r": 560
+      }
+    },
+    {
+      "serie": "IA + Matemática",
+      "ep": "Riemann",
+      "fundo": "qprimos",
+      "titulo": [
+        {
+          "t": "Um problema"
+        },
+        {
+          "t": "de 1859",
+          "cor": "#6FB7FF"
+        }
+      ],
+      "sub": "provado com ajuda de *uma IA*",
+      "acento": "#6FB7FF",
+      "tinta": "rgba(111,183,255,.22)",
+      "fundoZoom": 1.4,
+      "fundoBlur": 12,
+      "brilho": {
+        "x": 540,
+        "y": 1330,
+        "r": 560
+      }
+    },
+    {
+      "serie": "IA + Matemática",
+      "ep": "Riemann",
+      "fundo": "qriemann",
+      "titulo": [
+        {
+          "t": "Riemann"
+        },
+        {
+          "t": "a fundo",
+          "cor": "#6FB7FF"
+        }
+      ],
+      "sub": "provada, mas *não entendida*",
+      "acento": "#6FB7FF",
+      "tinta": "rgba(111,183,255,.22)",
+      "fundoBlur": 5,
+      "fundoLuz": 0.62,
+      "fundoZoom": 1.4,
+      "brilho": {
+        "x": 540,
+        "y": 1330,
+        "r": 560
+      }
+    },
+    {
+      "serie": "IA + Matemática",
+      "ep": "Navier–Stokes",
+      "fundo": "qnavier",
+      "titulo": [
+        {
+          "t": "Água",
+          "largura": 520
+        },
+        {
+          "t": "infinitamente rápida",
+          "cor": "#6FB7FF"
+        }
+      ],
+      "sub": "e a IA que diz ter *provado*",
+      "acento": "#6FB7FF",
+      "tinta": "rgba(111,183,255,.22)",
+      "fundoZoom": 1.4,
+      "fundoBlur": 12,
+      "brilho": {
+        "x": 540,
+        "y": 1300,
+        "r": 560
+      }
+    },
+    {
+      "serie": "Últimas 24h",
+      "ep": "#07",
+      "data": "24 – 25 nov",
+      "fundo": "q07",
+      "titulo": [
+        {
+          "t": "A matemática"
+        },
+        {
+          "t": "do seu banco",
+          "cor": "#FF3B30"
+        }
+      ],
+      "sub": "e a IA do *Google* que mexeu nela",
+      "acento": "#FF3B30",
+      "tinta": "rgba(255,59,48,.22)",
+      "fundoZoom": 1.4,
+      "fundoBlur": 12,
+      "brilho": {
+        "x": 540,
+        "y": 1280,
+        "r": 560
+      }
+    }
+  ],
+  "objetos": [
+    {
+      "a": "pomba",
+      "s": 0,
+      "x": 130,
+      "y": 1000,
+      "w": 820,
+      "rot": -6,
+      "camada": "frente",
+      "blur": 0
+    },
+    {
+      "a": "faiscas",
+      "s": 0,
+      "x": -180,
+      "y": 1560,
+      "w": 460,
+      "rot": 20,
+      "camada": "frente",
+      "blur": 10,
+      "op": 0.85
+    },
+    {
+      "a": "faiscas",
+      "s": 0,
+      "x": 820,
+      "y": 80,
+      "w": 360,
+      "rot": 160,
+      "camada": "frente",
+      "blur": 12,
+      "op": 0.85
+    },
+    {
+      "a": "anzol",
+      "s": 1,
+      "x": 560,
+      "y": 800,
+      "w": 400,
+      "rot": 8,
+      "camada": "atras",
+      "blur": 0
+    },
+    {
+      "a": "faiscas",
+      "s": 1,
+      "x": -170,
+      "y": 1560,
+      "w": 440,
+      "rot": -10,
+      "camada": "frente",
+      "blur": 10,
+      "op": 0.85
+    },
+    {
+      "a": "faiscas",
+      "s": 1,
+      "x": 840,
+      "y": 80,
+      "w": 340,
+      "rot": 150,
+      "camada": "frente",
+      "blur": 12,
+      "op": 0.85
+    },
+    {
+      "a": "maquininha",
+      "s": 2,
+      "x": 230,
+      "y": 1090,
+      "w": 620,
+      "rot": -8,
+      "camada": "frente",
+      "blur": 0
+    },
+    {
+      "a": "faiscas",
+      "s": 2,
+      "x": -160,
+      "y": 1580,
+      "w": 440,
+      "rot": 30,
+      "camada": "frente",
+      "blur": 10,
+      "op": 0.85
+    },
+    {
+      "a": "faiscas",
+      "s": 2,
+      "x": 820,
+      "y": 60,
+      "w": 360,
+      "rot": 170,
+      "camada": "frente",
+      "blur": 12,
+      "op": 0.85
+    },
+    {
+      "a": "cadeado",
+      "s": 3,
+      "x": 300,
+      "y": 960,
+      "w": 480,
+      "rot": 6,
+      "camada": "frente",
+      "blur": 0
+    },
+    {
+      "a": "faiscas",
+      "s": 3,
+      "x": -170,
+      "y": 1560,
+      "w": 460,
+      "rot": 0,
+      "camada": "frente",
+      "blur": 10,
+      "op": 0.85
+    },
+    {
+      "a": "faiscas",
+      "s": 3,
+      "x": 830,
+      "y": 70,
+      "w": 340,
+      "rot": 190,
+      "camada": "frente",
+      "blur": 12,
+      "op": 0.85
+    },
+    {
+      "a": "espiral",
+      "s": 4,
+      "x": 170,
+      "y": 960,
+      "w": 740,
+      "rot": 0,
+      "camada": "frente",
+      "blur": 0
+    },
+    {
+      "a": "faiscas",
+      "s": 4,
+      "x": -170,
+      "y": 1580,
+      "w": 420,
+      "rot": 40,
+      "camada": "frente",
+      "blur": 10,
+      "op": 0.85
+    },
+    {
+      "a": "faiscas",
+      "s": 4,
+      "x": 830,
+      "y": 60,
+      "w": 340,
+      "rot": 150,
+      "camada": "frente",
+      "blur": 12,
+      "op": 0.85
+    },
+    {
+      "a": "lupa",
+      "s": 5,
+      "x": 120,
+      "y": 1080,
+      "w": 840,
+      "rot": -14,
+      "camada": "frente",
+      "blur": 0
+    },
+    {
+      "a": "faiscas",
+      "s": 5,
+      "x": 820,
+      "y": 1560,
+      "w": 420,
+      "rot": -20,
+      "camada": "frente",
+      "blur": 10,
+      "op": 0.85
+    },
+    {
+      "a": "vortice",
+      "s": 6,
+      "x": 120,
+      "y": 1000,
+      "w": 840,
+      "rot": 0,
+      "camada": "frente",
+      "blur": 0
+    },
+    {
+      "a": "faiscas",
+      "s": 6,
+      "x": -170,
+      "y": 1560,
+      "w": 440,
+      "rot": 10,
+      "camada": "frente",
+      "blur": 10,
+      "op": 0.85
+    },
+    {
+      "a": "faiscas",
+      "s": 6,
+      "x": 830,
+      "y": 70,
+      "w": 340,
+      "rot": 180,
+      "camada": "frente",
+      "blur": 12,
+      "op": 0.85
+    },
+    {
+      "a": "cadeado",
+      "s": 7,
+      "x": 300,
+      "y": 960,
+      "w": 480,
+      "rot": 6,
+      "camada": "frente",
+      "blur": 0
+    },
+    {
+      "a": "faiscas",
+      "s": 7,
+      "x": -170,
+      "y": 1560,
+      "w": 460,
+      "rot": 0,
+      "camada": "frente",
+      "blur": 10,
+      "op": 0.85
+    },
+    {
+      "a": "faiscas",
+      "s": 7,
+      "x": 830,
+      "y": 70,
+      "w": 340,
+      "rot": 190,
+      "camada": "frente",
+      "blur": 12,
+      "op": 0.85
+    }
+  ],
+  "assets": [
+    {
+      "id": "q04",
+      "tipo": "capa",
+      "prompt": "quadro do próprio vídeo (não gerar)"
+    },
+    {
+      "id": "q05",
+      "tipo": "capa",
+      "prompt": "quadro do próprio vídeo (não gerar)"
+    },
+    {
+      "id": "q06",
+      "tipo": "capa",
+      "prompt": "quadro do próprio vídeo (não gerar)"
+    },
+    {
+      "id": "q07",
+      "tipo": "capa",
+      "prompt": "quadro do próprio vídeo (não gerar)"
+    },
+    {
+      "id": "qprimos",
+      "tipo": "capa",
+      "prompt": "quadro do próprio vídeo (não gerar)"
+    },
+    {
+      "id": "qriemann",
+      "tipo": "capa",
+      "prompt": "quadro do próprio vídeo (não gerar)"
+    },
+    {
+      "id": "qnavier",
+      "tipo": "capa",
+      "prompt": "quadro do próprio vídeo (não gerar)"
+    },
+    {
+      "id": "pomba",
+      "tipo": "recorte",
+      "prompt": "uma pomba branca de porcelana em voo com uma rachadura que atravessa o corpo e lascas se soltando, render 3D fotorrealista de estúdio, iluminação cinematográfica dramática, nitidez alta"
+    },
+    {
+      "id": "anzol",
+      "tipo": "recorte",
+      "prompt": "um smartphone preto fisgado na borda por um anzol de pesca cromado grande, a linha de pesca esticada para cima, a tela do celular emite brilho vermelho de alerta, sem nenhum texto, número ou logo, render 3D fotorrealista de estúdio, iluminação cinematográfica dramática"
+    },
+    {
+      "id": "maquininha",
+      "tipo": "recorte",
+      "prompt": "uma maquininha de cartão preta em três quartos com um cartão inserido, a tela emite um brilho vermelho de alerta com faíscas de falha digital, sem nenhum texto, número ou logo, render 3D fotorrealista de estúdio, iluminação cinematográfica dramática, nitidez alta"
+    },
+    {
+      "id": "cadeado",
+      "tipo": "recorte",
+      "prompt": "um cadeado de aço cromado fechado com uma rachadura vermelha luminosa atravessando o corpo, pequenos fragmentos se soltando, render 3D fotorrealista de estúdio, iluminação cinematográfica dramática, nitidez alta"
+    },
+    {
+      "id": "espiral",
+      "tipo": "recorte",
+      "prompt": "uma espiral 3D de centenas de pequenas esferas de vidro brilhantes, a maioria azul-clara e algumas douradas mais acesas, formando um redemoinho, render 3D fotorrealista de estúdio, iluminação cinematográfica dramática, nitidez alta"
+    },
+    {
+      "id": "lupa",
+      "tipo": "recorte",
+      "prompt": "uma lupa antiga de latão polido com lente de vidro grande e limpa, inclinada, render 3D fotorrealista de estúdio, iluminação cinematográfica dramática, nitidez alta"
+    },
+    {
+      "id": "vortice",
+      "tipo": "recorte",
+      "prompt": "um redemoinho de água cristalina em forma de funil, vórtice girando com respingos e gotas, água azul translúcida, render 3D fotorrealista de estúdio, iluminação cinematográfica dramática, nitidez alta"
+    },
+    {
+      "id": "faiscas",
+      "tipo": "recorte",
+      "prompt": "um punhado de faíscas e fragmentos brilhantes voando, alguns vermelhos e outros azuis, render 3D fotorrealista de estúdio, iluminação cinematográfica dramática, nitidez alta"
+    }
+  ],
+  "legenda": "Capas padronizadas das séries Últimas 24h (#04–#07) e IA + Matemática.",
+  "criadoEm": "2026-11-30T21:36:29.738Z",
+  "atualizadoEm": "2026-11-30T21:59:50.583Z",
+  "contador": false,
+  "render": {
+    "slides": [
+      "estudio/carrosseis-ia/capas-ultimas-24h-e-mate-ca66cc/slides/01.png",
+      "estudio/carrosseis-ia/capas-ultimas-24h-e-mate-ca66cc/slides/02.png",
+      "estudio/carrosseis-ia/capas-ultimas-24h-e-mate-ca66cc/slides/03.png",
+      "estudio/carrosseis-ia/capas-ultimas-24h-e-mate-ca66cc/slides/04.png",
+      "estudio/carrosseis-ia/capas-ultimas-24h-e-mate-ca66cc/slides/05.png",
+      "estudio/carrosseis-ia/capas-ultimas-24h-e-mate-ca66cc/slides/06.png",
+      "estudio/carrosseis-ia/capas-ultimas-24h-e-mate-ca66cc/slides/07.png",
+      "estudio/carrosseis-ia/capas-ultimas-24h-e-mate-ca66cc/slides/08.png"
+    ],
+    "contato": "estudio/carrosseis-ia/capas-ultimas-24h-e-mate-ca66cc/contato.png",
+    "em": "2026-11-30T21:59:50.582Z"
+  }
+}

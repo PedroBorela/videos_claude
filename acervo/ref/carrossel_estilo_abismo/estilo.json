@@ -1,0 +1,11 @@
+{
+  "id": "abismo",
+  "nome": "Abismo (polvo)",
+  "descricao": "Fundo do mar com raios de luz e partículas, palavra condensada gigante com o animal passando na frente, mesma tipografia do Campo azul. História em capítulos.",
+  "ficha": "ESTILO.md",
+  "molde": "molde.html",
+  "refs": [],
+  "acento": "#FFB412",
+  "temas": ["abismo"],
+  "visualAssets": "fotografia subaquática macro hiper-realista de cinema, altíssima definição, microtextura nítida e brilho úmido, luz principal vinda de cima à esquerda e recorte de luz ciano nas bordas"
+}

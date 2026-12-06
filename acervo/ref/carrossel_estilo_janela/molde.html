@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<!-- Molde do estilo "Janela editorial". O Estúdio troca __BASE__ e __DADOS__ e tira um print por slide (#0, #1…).
+     Um slide = 1080×1350. Objetos com x além de 1080 atravessam para o slide seguinte (continuidade).
+     Camadas: atrás do cartão → cartão (fundo, brilho, partículas, objetos "fundo", réguas, grão, topo, textos) → objetos "frente". -->
+<style>
+@font-face { font-family: Anton; src: url('__BASE__/fonts/Anton.woff2') format('woff2'), url('__BASE__/fonts/Anton-ext.woff2') format('woff2'); }
+@font-face { font-family: GS; font-weight: 400; src: url('__BASE__/fonts/GeneralSans-400.woff2') format('woff2'); }
+@font-face { font-family: GS; font-weight: 600; src: url('__BASE__/fonts/GeneralSans-600.woff2') format('woff2'); }
+@font-face { font-family: FrIt; font-style: italic; src: url('__BASE__/fonts/Fraunces-Italic.ttf') format('truetype'); }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1350px; overflow: hidden; background: #000; }
+#s { position: absolute; inset: 0; }
+.card { position: absolute; left: 40px; top: 40px; width: 1000px; height: 1270px; border-radius: 44px; overflow: hidden; }
+.card::after { content: ''; position: absolute; inset: 0; border-radius: 44px; box-shadow: inset 0 0 0 1.5px var(--borda); pointer-events: none; }
+.card .bg { position: absolute; inset: 0; }
+.card .bg img { width: 100%; height: 100%; object-fit: cover; }
+.obj { position: absolute; transform-origin: 50% 50%; pointer-events: none; }
+.obj img { width: 100%; display: block; }
+.regua { position: absolute; top: 120px; width: 40px; }
+.cab { position: absolute; left: 0; right: 0; top: 0; height: 110px; display: flex; align-items: center; justify-content: center; font: 400 34px GS; letter-spacing: .2px; }
+.cab b { font-weight: 600; }
+.cab .min, .cab .x { position: absolute; top: 34px; font: 400 44px GS; line-height: 1; }
+.cab .min { left: 52px; } .cab .x { right: 52px; }
+.bloco { position: absolute; left: 90px; right: 90px; display: flex; flex-direction: column; gap: 26px; }
+.txt { font: 400 66px/1.13 GS; letter-spacing: -.5px; }
+.txt em { font: italic 400 1.12em/1 FrIt; letter-spacing: -1px; }
+.txt strong { font-weight: 600; }
+.etq { align-self: var(--al); font: 600 34px/1 GS; padding: 14px 24px; border-radius: 12px; color: var(--etq-tinta); position: relative; }
+.etq svg { position: absolute; right: -26px; bottom: -30px; }
+.lista { display: flex; flex-direction: column; gap: 22px; }
+.lista div { display: flex; align-items: center; gap: 26px; height: 104px; padding: 0 30px; border-radius: 60px; font: 600 46px GS; letter-spacing: -.3px; background: var(--pilula); box-shadow: inset 0 0 0 1.5px var(--borda2); }
+.lista i { flex: none; width: 62px; height: 62px; border-radius: 50%; display: grid; place-items: center; font: 600 32px GS; font-style: normal; color: var(--etq-tinta); background: var(--num); }
+.lista .on { color: #fff; box-shadow: 0 18px 60px -10px var(--acento-glow); }
+.lista .on i { background: #fff; color: var(--acento); }
+.chips { display: flex; flex-wrap: wrap; gap: 14px; justify-content: var(--jal); }
+.chips span { font: 400 32px/1 GS; padding: 16px 24px; border-radius: 40px; background: var(--pilula); box-shadow: inset 0 0 0 1.5px var(--borda2); }
+.caixa { padding: 30px 36px; border-radius: 26px; background: var(--pilula); box-shadow: inset 0 0 0 1.5px var(--borda2); }
+.caixa small { display: block; font: 400 30px/1.2 GS; opacity: .8; margin-bottom: 8px; }
+.caixa b { font: 600 46px/1.1 GS; }
+.caixa em { font: italic 400 1.1em FrIt; }
+.tit { position: absolute; left: 70px; right: 70px; text-align: center; }
+.tit .l { font-family: Anton; text-transform: uppercase; line-height: 1.02; white-space: nowrap; }
+.tit .l.borrado { filter: blur(3px); }
+.sub { font: italic 400 76px/1 FrIt; }
+.cont { position: absolute; left: 50%; bottom: 34px; transform: translateX(-50%); font: 400 30px/1 GS; padding: 10px 22px; border-radius: 30px; box-shadow: inset 0 0 0 1.5px var(--borda2); }
+.arrasta { position: absolute; right: 84px; bottom: 84px; z-index: 5; font: 400 32px/1 GS; padding: 16px 26px; border-radius: 40px; background: rgba(0,0,0,.45); color: #fff; backdrop-filter: blur(6px); box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.25); }
+.grao { position: absolute; inset: 0; mix-blend-mode: overlay; opacity: .35; pointer-events: none; }
+.vinheta { position: absolute; inset: 0; pointer-events: none; }
+</style></head>
+<body><div id="s"></div>
+<svg width="0" height="0" style="position:absolute"><filter id="ruido"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="7"/><feColorMatrix type="saturate" values="0"/></filter></svg>
+<script>
+const D = /*__DADOS__*/null;
+const i = Number(location.hash.slice(1)) || 0;
+const S = D.slides[i], ACENTO = D.acento || '#E8731A', N = D.slides.length;
+const TEMAS = {
+  escuro: { bg: 'radial-gradient(120% 80% at 50% 45%, #221d18 0%, #0d0b0a 70%)', tinta: '#F2EEE7', cab: '#e9e4dc', borda: 'rgba(255,255,255,.10)', borda2: 'rgba(255,255,255,.16)', pilula: 'rgba(255,255,255,.06)', poeira: '255,214,150', brilho: 'rgba(232,130,30,.30)' },
+  claro:  { bg: 'radial-gradient(110% 80% at 40% 30%, #F6F4EF 0%, #E6E2DA 100%)', tinta: '#1C1A18', cab: '#1C1A18', borda: 'rgba(0,0,0,.06)', borda2: 'rgba(0,0,0,.12)', pilula: 'rgba(255,255,255,.55)', poeira: '90,80,70', brilho: 'rgba(255,255,255,.7)' },
+  cor:    { bg: null, tinta: '#FFFFFF', cab: '#1C1A18', borda: 'rgba(255,255,255,.18)', borda2: 'rgba(255,255,255,.35)', pilula: 'rgba(255,255,255,.18)', poeira: '255,240,200', brilho: 'rgba(255,240,190,.45)' },
+};
+// paleta do carrossel (opcional) por cima dos temas: cores de acento, fundos, brilho, poeira, lista e números
+const P = D.paleta || {};
+for (const [k, v] of Object.entries(P.temas || {})) Object.assign(TEMAS[k], v);
+const ACENTO2 = P.acento2 || ACENTO;
+const T = TEMAS[S.tema] || TEMAS.escuro;
+const r = document.documentElement.style;
+r.setProperty('--borda', T.borda); r.setProperty('--borda2', T.borda2); r.setProperty('--pilula', T.pilula); r.setProperty('--acento', ACENTO); r.setProperty('--acento-glow', ACENTO + '99');
+r.setProperty('--num', `radial-gradient(circle at 35% 30%, ${(D.paleta?.num || ['#FFD36A', '#E89A10']).join(', ')} 70%)`); r.setProperty('--etq-tinta', D.paleta?.etqTinta || '#1b1208');
+// ruído com semente (mulberry32): o mesmo slide sai sempre igual
+const rnd = ((a) => () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; })(1000 + i * 77);
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+// **palavra** = negrito na cor de acento; *palavra* = ênfase serif itálica na cor de acento
+const enfase = (s, cor) => esc(s).replace(/\*\*([^*]+)\*\*/g, `<strong style="color:${cor || T.acento2 || ACENTO2}">$1</strong>`).replace(/\*([^*]+)\*/g, `<em style="color:${cor || T.acento || ACENTO}">$1</em>`).replace(/\n/g, '<br>');
+const el = (tag, css, html) => { const e = document.createElement(tag); if (css) e.style.cssText = css; if (html != null) e.innerHTML = html; return e; };
+const raiz = document.getElementById('s');
+
+function objeto(o, dentroDoCard) {
+  const dx = (o.s - i) * 1080 - (dentroDoCard ? 40 : 0), dy = dentroDoCard ? -40 : 0;
+  const src = D.assets[o.a]; if (!src) return null;
+  // o.tf: transformação extra antes da rotação (ex.: "perspective(1400px) rotateY(-24deg)")
+  const e = el('div', `left:${o.x + dx}px;top:${o.y + dy}px;width:${o.w}px;transform:${o.tf || ''} rotate(${o.rot || 0}deg) scaleX(${o.espelhar ? -1 : 1});opacity:${o.op ?? 1};filter:${o.blur ? `blur(${o.blur}px)` : ''}${o.sombra ? ' drop-shadow(0 30px 40px rgba(0,0,0,.45))' : ''}${!o.blur && !o.sombra ? 'none' : ''}`);
+  // o.cartao: a imagem vira um cartão (capa de vídeo, print): canto arredondado, borda fina e sombra
+  const img = o.cartao ? `style="border-radius:${o.raio ?? 22}px;box-shadow:0 0 0 2px rgba(255,255,255,.14),0 34px 70px -10px rgba(0,0,0,.75)"` : '';
+  e.className = 'obj'; e.innerHTML = `<img src="${src}" ${img}>`; return e;
+}
+// régua com marcas de 10 em 10 e números de 50 em 50 (girados), como nas referências
+const regua = (lado, cor) => {
+  const rg = el('div', `${lado}:24px;opacity:.22`); rg.className = 'regua';
+  let svg = `<svg width="40" height="1040" viewBox="0 0 40 1040">`;
+  for (let k = 0; k <= 100; k++) {
+    const y = k * 10 + 4, L = k % 10 === 0 ? 20 : k % 5 === 0 ? 14 : 8, x0 = lado === 'left' ? 0 : 40 - L;
+    svg += `<line x1="${x0}" x2="${x0 + L}" y1="${y}" y2="${y}" stroke="${cor}" stroke-width="1.4"/>`;
+    if (k % 5 === 0) { const tx = lado === 'left' ? 30 : 10; svg += `<text x="${tx}" y="${y}" fill="${cor}" font-family="GS" font-size="11" text-anchor="middle" transform="rotate(90 ${tx} ${y})" dy="4">${k * 5}</text>`; }
+  }
+  rg.innerHTML = svg + '</svg>'; return rg;
+};
+// poeira/bokeh: pontinhos nítidos + alguns grandes desfocados
+const poeira = (qtd) => {
+  const c = document.createElement('canvas'); c.width = 1000; c.height = 1270; c.style.cssText = 'position:absolute;inset:0';
+  const g = c.getContext('2d');
+  for (let k = 0; k < qtd; k++) {
+    const x = rnd() * 1000, y = 120 + rnd() * 1100, grande = rnd() < .12, rr = grande ? 6 + rnd() * 16 : .8 + rnd() * 2.2, a = grande ? .08 + rnd() * .12 : .25 + rnd() * .55;
+    const gr = g.createRadialGradient(x, y, 0, x, y, rr); gr.addColorStop(0, `rgba(${T.poeira},${a})`); gr.addColorStop(1, `rgba(${T.poeira},0)`);
+    g.fillStyle = gr; g.beginPath(); g.arc(x, y, rr, 0, 7); g.fill();
+  }
+  return c;
+};
+
+// 1. atrás do cartão
+D.objetos.filter((o) => o.camada === 'atras').forEach((o) => { const e = objeto(o, false); e && raiz.append(e); });
+// 2. cartão
+const card = el('div'); card.className = 'card'; raiz.append(card);
+const bg = el('div', `background:${S.tema === 'cor' ? `radial-gradient(110% 80% at 50% 35%, ${S.cor2 || S.cor} 0%, ${S.cor} 75%)` : T.bg}`); bg.className = 'bg';
+const fundo = S.fundo || (S.tema !== 'cor' && D.fundos?.[S.tema]);
+if (fundo && D.assets[fundo]) bg.innerHTML = `<img src="${D.assets[fundo]}" style="opacity:${S.tema === 'cor' ? .5 : 1}">`;
+card.append(bg);
+// brilho atrás do objeto principal (ou no centro-baixo)
+const B = S.brilho || { x: 500, y: 820, r: 620 };
+if (B !== false && B.r) card.append(el('div', `position:absolute;left:${B.x - B.r}px;top:${B.y - B.r}px;width:${B.r * 2}px;height:${B.r * 2}px;border-radius:50%;background:radial-gradient(circle, ${B.cor || T.brilho} 0%, transparent 65%)`));
+card.append(poeira(S.poeira ?? (S.tema === 'claro' ? 70 : 140)));
+D.objetos.filter((o) => o.camada === 'fundo').forEach((o) => { const e = objeto(o, true); e && card.append(e); });
+// véu: escurece o que está atrás (ex.: parede de capas) para o texto ler bem; S.veu = força de 0 a 1
+if (S.veu) card.append(el('div', `position:absolute;inset:0;background:linear-gradient(to bottom, rgba(0,0,0,${S.veu}) 0%, rgba(0,0,0,${S.veu * .75}) 45%, rgba(0,0,0,${S.veu * .25}) 70%, rgba(0,0,0,${S.veu * .6}) 100%)`));
+card.append(regua('left', T.cab), regua('right', T.cab));
+const g = el('div'); g.className = 'grao'; g.innerHTML = '<svg width="1000" height="1270"><rect width="100%" height="100%" filter="url(#ruido)"/></svg>'; card.append(g);
+const vin = el('div', `background:radial-gradient(120% 90% at 50% 45%, transparent 55%, ${S.tema === 'claro' ? 'rgba(60,50,40,.18)' : 'rgba(0,0,0,.55)'} 100%)`); vin.className = 'vinheta'; card.append(vin);
+const cab = el('div', `color:${S.corCab || T.cab}`, `<span class="min">—</span><span>${esc(D.perfil)}${D.serie ? ` | <b>${esc(D.serie)}</b>` : ''}</span><span class="x">×</span>`); cab.className = 'cab'; card.append(cab);
+
+// 3. título display (capa e fecho): cada linha cresce até a largura disponível
+if (S.titulo?.length) {
+  const t = el('div', `top:${S.tituloY ?? 150}px`); t.className = 'tit';
+  if (S.sobre) t.append(el('div', `font:400 34px GS;letter-spacing:12px;text-transform:uppercase;color:${S.subCor || '#fff'};margin-bottom:14px`, esc(S.sobre)));
+  S.titulo.forEach((l) => { const d = el('div', `color:${l.cor || T.tinta}`, esc(l.t)); d.className = 'l' + (l.borrado ? ' borrado' : ''); d.dataset.alvo = l.largura || 860; t.append(d); });
+  if (S.sub) { const sb = el('div', `color:${S.subCor || '#fff'};margin-top:10px;text-align:${S.subAlinhar || 'center'}`, enfase(S.sub, S.subCor)); sb.className = 'sub'; t.append(sb); }
+  card.append(t);
+}
+// 4. bloco de informação: etiqueta, texto, lista, chips, caixa
+if (S.texto || S.etiqueta || S.lista?.length || S.chips?.length || S.caixa) {
+  const pos = S.pos || 'topo';
+  const css = { topo: `top:${S.textoY ?? 170}px`, meio: 'top:50%;transform:translateY(-50%)', baixo: 'bottom:150px' }[pos.split('-')[0]] || 'top:170px';
+  const al = pos.endsWith('direita') ? 'right' : pos.endsWith('centro') ? 'center' : 'left';
+  const b = el('div', `${css};text-align:${al};color:${S.tinta || T.tinta};--al:${al === 'left' ? 'flex-start' : al === 'right' ? 'flex-end' : 'center'};--jal:${al === 'left' ? 'flex-start' : al === 'right' ? 'flex-end' : 'center'}`); b.className = 'bloco';
+  if (S.etiqueta) { const e = el('span', `background:${S.etiquetaCor || ACENTO}`, esc(S.etiqueta) + '<svg width="34" height="40" viewBox="0 0 34 40"><path d="M3 2 L3 32 L11 25 L17 38 L22 36 L16 23 L27 23 Z" fill="#fff" stroke="#111" stroke-width="2" stroke-linejoin="round"/></svg>'); e.className = 'etq'; b.append(e); }
+  if (S.texto) { const t = el('div', S.tamanho ? `font-size:${S.tamanho}px` : '', enfase(S.texto)); t.className = 'txt'; b.append(t); }
+  if (S.lista?.length) {
+    const l = el('div'); l.className = 'lista';
+    S.lista.forEach((x, k) => { const on = (S.listaDestaque ?? S.lista.length - 1) === k; l.append(el('div', on ? `background:linear-gradient(100deg, ${(P.lista || ['#F9B330', ACENTO]).join(', ')})` : '', `<i>${k + 1}</i><span>${esc(x)}</span>`)); if (on) l.lastChild.className = 'on'; });
+    b.append(l);
+  }
+  if (S.chips?.length) { const c = el('div'); c.className = 'chips'; S.chips.forEach((x) => c.append(el('span', '', esc(x)))); b.append(c); }
+  if (S.caixa) { const c = el('div', 'text-align:left', `${S.caixa.pequeno ? `<small>${esc(S.caixa.pequeno)}</small>` : ''}<b>${enfase(S.caixa.grande || '')}</b>`); c.className = 'caixa'; b.append(c); }
+  card.append(b);
+}
+// 5. contador e "arrasta pro lado"
+if (D.contador !== false && i > 0) { const c = el('div', `color:${T.cab}`, `${String(i + 1).padStart(2, '0')} / ${String(N).padStart(2, '0')}`); c.className = 'cont'; card.append(c); }
+// 6. objetos na frente (saem do cartão)
+D.objetos.filter((o) => (o.camada || 'frente') === 'frente').forEach((o) => { const e = objeto(o, false); e && raiz.append(e); });
+// "arrasta pro lado" fica por cima de tudo (posição na tela inteira)
+if (S.arrasta) { const a = el('div', '', esc(S.arrasta === true ? 'arrasta pro lado →' : S.arrasta)); a.className = 'arrasta'; raiz.append(a); }
+
+document.fonts.ready.then(() => {
+  document.querySelectorAll('.tit .l[data-alvo]').forEach((d) => {
+    d.style.fontSize = '100px'; d.style.display = 'inline-block';
+    const w = d.getBoundingClientRect().width; d.style.fontSize = (100 * Number(d.dataset.alvo) / w) + 'px'; d.style.display = 'block';
+  });
+  document.title = 'pronto';
+});
+</script></body></html>

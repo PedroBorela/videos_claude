@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://use.typekit.net/xos8uza.css">
+<link rel="stylesheet" href="https://use.typekit.net/pwv8rqd.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Great+Vibes&family=Style+Script&family=Pinyon+Script&family=Imperial+Script&display=swap">
+<style>
+body { margin: 0; width: 2160px; background: #0668cf; display: grid; grid-template-columns: repeat(3, 720px); }
+svg { display: block; }
+text.rot { font: 20px Consolas, monospace; fill: #cfe3ff; }
+</style></head><body>
+<script>
+// cada candidata é ajustada à mesma caixa da referência (670 x 320) para comparar só o desenho da letra
+const cond = [['Anton', 400], ['dharma-gothic-e', 900], ['dharma-gothic-e', 800], ['obviously-compressed', 700], ['obviously-compressed', 900], ['league-gothic', 400]];
+const scr = [['snell-roundhand-lt-std', 700], ['Style Script', 400], ['Great Vibes', 400]];
+const caps = [['snell-roundhand-lt-std', 700], ['bickham-script-pro-3', 700], ['Great Vibes', 400], ['sloop-script-pro', 700], ['Pinyon Script', 400], ['Imperial Script', 400]];
+document.fonts.ready.then(() => {});
+const bloco = (n, w, txt, bw, bh, cor, extra = '') => `<svg data-bw="${bw}" data-bh="${bh}" width="720" height="${bh + 90}"><text class="rot" x="20" y="24">${n} ${w}</text><text class="g" style="font-family:'${n}';font-weight:${w};font-size:200px;fill:${cor};${extra}">${txt}</text></svg>`;
+document.body.innerHTML = cond.map(([n, w]) => bloco(n, w, 'POSTS', 670, 320, '#fff')).join('')
+  + scr.map(([n, w]) => bloco(n, w, 'Comenta', 600, 170, '#FFB412', 'stroke:#FFB412;stroke-width:2px')).join('')
+  + caps.map(([n, w]) => bloco(n, w, 'C', 330, 330, '#FFB412')).join('');
+const ajusta = () => document.querySelectorAll('svg').forEach((s) => { const t = s.querySelector('.g'); t.removeAttribute('transform'); const b = t.getBBox();
+  // largura e altura reais da tinta
+  const c = document.createElement('canvas').getContext('2d'); c.font = `${t.style.fontWeight} 200px ${t.style.fontFamily}`; const m = c.measureText(t.textContent);
+  const iw = m.actualBoundingBoxLeft + m.actualBoundingBoxRight, ih = m.actualBoundingBoxAscent + m.actualBoundingBoxDescent;
+  const bw = +s.dataset.bw, bh = +s.dataset.bh; let sx = bw / iw, sy = bh / ih;
+  if (t.textContent === 'C') sx = sy = Math.min(sx, sy);
+  t.setAttribute('transform', `translate(${25 + m.actualBoundingBoxLeft * sx}, ${50 + m.actualBoundingBoxAscent * sy}) scale(${sx}, ${sy})`); });
+setTimeout(() => document.fonts.ready.then(ajusta), 2500); setTimeout(ajusta, 5000);
+</script>
+</body></html>

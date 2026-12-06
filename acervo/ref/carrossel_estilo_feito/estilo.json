@@ -1,0 +1,283 @@
+{
+  "id": "feito",
+  "nome": "Bastidores (campo azul + herói grande)",
+  "descricao": "Campo azul do Calango com herói grande na frente do título e slides de bastidores: camadas, quem fez o quê, dicas, pedido, leque e fecho. Riscos desenhados em código.",
+  "ficha": "ESTILO.md",
+  "molde": "molde.html",
+  "refs": [],
+  "acento": "#FFB412",
+  "temas": [
+    "campo"
+  ],
+  "visualAssets": "fotografia comercial hiper-realista, altíssima definição, luz dourada de fim de tarde vinda da esquerda, cores saturadas e limpas, microtextura nítida, profundidade de campo de lente 50 mm",
+  "campos": {
+    "capa": [
+      [
+        "antes",
+        "Linha de cima: começo"
+      ],
+      [
+        "destaque",
+        "Linha de cima: palavra circulada"
+      ],
+      [
+        "depois",
+        "Linha de cima: fim"
+      ],
+      [
+        "capitular",
+        "Palavra gigante: 1ª letra (cursiva)"
+      ],
+      [
+        "resto",
+        "Palavra gigante: resto (5 ou 6 letras fica melhor)"
+      ],
+      [
+        "nota",
+        "Rabisco à mão",
+        "texto"
+      ],
+      [
+        "arrastaTexto",
+        "Botão do rodapé",
+        "linha",
+        "arrasta que eu mostro"
+      ]
+    ],
+    "camadas": [
+      [
+        "linha1",
+        "Título, 1ª linha"
+      ],
+      [
+        "linha2",
+        "Título, 2ª linha"
+      ],
+      [
+        "rotulos",
+        "Nomes das 6 camadas (um por linha)",
+        "lista"
+      ],
+      [
+        "texto",
+        "Frase de baixo",
+        "texto"
+      ],
+      [
+        "nota",
+        "Rabisco à mão",
+        "texto"
+      ],
+      [
+        "arrastaTexto",
+        "Botão do rodapé",
+        "linha",
+        "arrasta"
+      ]
+    ],
+    "quem": [
+      [
+        "linha1",
+        "Título, 1ª linha"
+      ],
+      [
+        "linha2",
+        "Título, 2ª linha"
+      ],
+      [
+        "itens",
+        "Quem fez o quê",
+        "pares"
+      ],
+      [
+        "texto",
+        "Frase de baixo",
+        "texto"
+      ],
+      [
+        "arrastaTexto",
+        "Botão do rodapé",
+        "linha",
+        "arrasta"
+      ]
+    ],
+    "heroi": [
+      [
+        "dica",
+        "Marcador pequeno"
+      ],
+      [
+        "linha1",
+        "Título, 1ª linha"
+      ],
+      [
+        "linha2",
+        "Título, 2ª linha"
+      ],
+      [
+        "texto",
+        "Frase de baixo",
+        "texto"
+      ],
+      [
+        "notaA",
+        "Rabisco do \"antes\""
+      ],
+      [
+        "notaB",
+        "Rabisco do \"depois\""
+      ],
+      [
+        "arrastaTexto",
+        "Botão do rodapé",
+        "linha",
+        "arrasta"
+      ]
+    ],
+    "letras": [
+      [
+        "dica",
+        "Marcador pequeno"
+      ],
+      [
+        "linha1",
+        "Título, 1ª linha"
+      ],
+      [
+        "linha2",
+        "Título, 2ª linha"
+      ],
+      [
+        "amostras",
+        "Palavras de exemplo (uma por linha: grita, assina, importa, explica)",
+        "lista",
+        [
+          "GRITA",
+          "Assina",
+          "palavra",
+          "explica isso."
+        ]
+      ],
+      [
+        "vozes",
+        "Nome da fonte | o que ela faz",
+        "pares"
+      ],
+      [
+        "texto",
+        "Frase de baixo",
+        "texto"
+      ],
+      [
+        "arrastaTexto",
+        "Botão do rodapé",
+        "linha",
+        "arrasta"
+      ]
+    ],
+    "pedido": [
+      [
+        "dica",
+        "Marcador pequeno"
+      ],
+      [
+        "linha1",
+        "Título, 1ª linha"
+      ],
+      [
+        "linha2",
+        "Título, 2ª linha"
+      ],
+      [
+        "cartao",
+        "Cabeçalho do cartão",
+        "linha",
+        "o que o Claude mandou pro ChatGPT"
+      ],
+      [
+        "prompt",
+        "Texto do cartão",
+        "texto"
+      ],
+      [
+        "regras",
+        "Lista com certinho (uma por linha)",
+        "lista"
+      ],
+      [
+        "nota",
+        "Rabisco à mão",
+        "texto"
+      ],
+      [
+        "arrastaTexto",
+        "Botão do rodapé",
+        "linha",
+        "arrasta"
+      ]
+    ],
+    "leque": [
+      [
+        "linha1",
+        "Título, 1ª linha"
+      ],
+      [
+        "linha2",
+        "Título, 2ª linha"
+      ],
+      [
+        "texto",
+        "Frase de baixo",
+        "texto"
+      ],
+      [
+        "nota",
+        "Rabisco à mão",
+        "texto"
+      ],
+      [
+        "arrastaTexto",
+        "Botão do rodapé",
+        "linha",
+        "arrasta"
+      ]
+    ],
+    "fecho": [
+      [
+        "antes",
+        "Linha de cima: começo"
+      ],
+      [
+        "destaque",
+        "Linha de cima: palavra circulada"
+      ],
+      [
+        "depois",
+        "Linha de cima: fim"
+      ],
+      [
+        "capitular",
+        "Palavra gigante: 1ª letra (cursiva)"
+      ],
+      [
+        "resto",
+        "Palavra gigante: resto (5 ou 6 letras fica melhor)"
+      ],
+      [
+        "texto",
+        "Frase de baixo",
+        "texto"
+      ],
+      [
+        "convite",
+        "Caixa do convite",
+        "texto"
+      ],
+      [
+        "nota",
+        "Rabisco à mão",
+        "texto"
+      ]
+    ]
+  }
+}

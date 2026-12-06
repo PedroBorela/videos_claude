@@ -15,6 +15,7 @@ import * as Meta from './meta.mjs';
 import * as Ref from './apify.mjs';
 import * as Cenas from './cenas.mjs';
 import * as Codex from './codex.mjs';
+import * as CC from './carrossel-codex.mjs';
 import * as Video from './videoia.mjs';
 import * as Recriar from './recriar.mjs';
 import * as Assistente from './assistente.mjs';
@@ -352,6 +353,20 @@ const server = http.createServer(async (req, res) => {
       try {
         if (p === '/api/codex/status') return json(res, 200, Codex.status({ forcar: url.searchParams.has('forcar') }));
         if (p.startsWith('/api/codex/job/')) return json(res, 200, Codex.jobCodex(p.slice(15)) || { estado: 'sumiu' });
+        // ── Carrossel por imagem (Codex): estilos em acervo/ref/*/estilo.json, projetos em carrosseis-ia/ ──
+        if (p === '/api/codex/carrosseis' && req.method === 'GET') return json(res, 200, { estilos: CC.listarEstilos().map(({ id, nome, descricao, capa, campos }) => ({ id, nome, descricao, capa, campos })), projetos: CC.listar(), codex: Codex.status() });
+        if (p === '/api/codex/carrosseis' && req.method === 'POST') return json(res, 200, CC.criar(await corpo(req)));
+        if (p.startsWith('/api/codex/carrosseis/job/')) { const jid = p.split('/').pop(); return json(res, 200, CC.job(jid) || CC.jobRoteiro(jid) || { estado: 'sumiu' }); }
+        const mc = p.match(/^\/api\/codex\/carrosseis\/([a-z0-9-]+)(?:\/(salvar|roteiro|gerar|compor))?$/);
+        if (mc) {
+          const [, cid, acao] = mc;
+          if (!acao) return json(res, 200, CC.abrir(cid));
+          const b = await corpo(req);
+          if (acao === 'salvar') return json(res, 200, CC.salvar(cid, b));
+          if (acao === 'roteiro') return json(res, 200, CC.gerarRoteiro(cid, { modelo: b.modelo || 'opus', pedido: b.pedido || '' }));
+          if (acao === 'gerar') return json(res, 200, CC.gerar(cid, { ids: Array.isArray(b.ids) && b.ids.length ? b.ids.map(String) : null, refazer: !!b.refazer }));
+          if (acao === 'compor') return json(res, 200, await CC.compor(cid, { so: Array.isArray(b.so) ? b.so.map(Number) : null }));
+        }
         if (p === '/api/codex/quadro' && req.method === 'POST') {
           const b = await corpo(req);
           const refs = (Array.isArray(b.refs) ? b.refs : []).map(String);

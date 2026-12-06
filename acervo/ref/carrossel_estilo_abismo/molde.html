@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<!-- Molde do estilo "Abismo (polvo)". O Estúdio troca __BASE__ e __DADOS__ e tira um print por slide (#0, #1…).
+     Um layout por S.tipo: capa, contexto, jogo, revela, problema, prova, virada, metodo, fecho.
+     Fontes: Adobe Fonts (kits) + Google. Precisa de internet para montar. -->
+<link rel="stylesheet" href="https://use.typekit.net/xos8uza.css">
+<link rel="stylesheet" href="https://use.typekit.net/pwv8rqd.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Great+Vibes&family=Nothing+You+Could+Do&family=DM+Mono:wght@400;500&display=swap">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1350px; overflow: hidden; background: #021822; color: #fff; }
+#c { position: relative; width: 1080px; height: 1350px; overflow: hidden; background: #021822; font-family: 'sofia-pro', sans-serif; font-weight: 300; }
+#c > * { position: absolute; }
+em { font: italic 400 1.28em/1 'ivypresto-headline'; color: #FFC23A; }
+.fundo { inset: 0; width: 1080px; height: 1350px; object-fit: cover; }
+.veu, .neve, .grao, canvas.cam { inset: 0; pointer-events: none; }
+.cab { left: 0; right: 0; top: 40px; display: flex; justify-content: center; align-items: center; gap: 18px; font: 400 25px/1 'sofia-pro'; z-index: 7; }
+.cab i { width: 120px; height: 1.5px; background: rgba(255,255,255,.6); }
+.cab b { font-weight: 700; padding: 11px 20px 13px; border-radius: 40px; background: rgba(3,14,20,.62); box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.16); }
+.centro { left: 60px; right: 60px; text-align: center; z-index: 5; text-shadow: 0 2px 20px rgba(0,12,20,.85); }
+.frase { display: flex; justify-content: center; align-items: baseline; gap: 16px; white-space: nowrap; font-size: 58px; line-height: 1; }
+.frase em { position: relative; font-size: 80px; padding: 0 12px; }
+.frase em svg { position: absolute; left: -10px; top: -8px; width: calc(100% + 20px); height: calc(100% + 18px); overflow: visible; }
+.l1 { font-size: 62px; line-height: 1.12; }
+.l2 { font-size: 70px; line-height: 1.12; font-weight: 700; }
+.l2 em { font-weight: 400; font-size: 1.2em; }
+.texto { font-size: 41px; line-height: 1.34; }
+.texto em { font-size: 1.18em; }
+.resto, .cap { white-space: nowrap; line-height: 1; z-index: 2; }
+.resto { font-family: 'obviously-compressed'; font-weight: 800; letter-spacing: .012em; transform-origin: 0 0; text-shadow: 0 0 22px rgba(255,255,255,.5), 0 0 70px rgba(80,225,255,.55); }
+.cap { font-family: 'Alex Brush'; font-weight: 400; color: #FFB412; -webkit-text-stroke: 7px #FFB412; filter: drop-shadow(0 10px 22px rgba(0,14,30,.6)); }
+.nota { font: 400 40px/1.15 'Nothing You Could Do'; transform: rotate(-6deg); z-index: 6; text-align: center; text-shadow: 0 2px 12px rgba(0,12,20,.9); white-space: pre-line; }
+.nota svg { display: block; margin: 4px auto 0; }
+.micro { font: 500 25px/1.55 'DM Mono', monospace; text-transform: uppercase; letter-spacing: .04em; white-space: pre-line; z-index: 6; text-shadow: 0 2px 10px rgba(0,12,20,.95); }
+.arrasta { right: 40px; bottom: 40px; z-index: 7; font: 400 30px/1 'sofia-pro'; padding: 16px 26px 19px; border-radius: 50px; background: rgba(3,14,20,.74); box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.2); }
+.arrasta i { font-style: normal; color: #FFB412; margin-left: 10px; }
+.obj { z-index: 3; pointer-events: none; }
+.obj img { display: block; width: 100%; }
+.pilulas { left: 110px; right: 110px; z-index: 5; }
+.pilulas div { display: flex; align-items: center; gap: 24px; margin-bottom: 18px; padding: 20px 30px 23px 20px; border-radius: 60px; background: rgba(3,18,28,.76); box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.18), 0 18px 40px rgba(0,8,14,.4); font-size: 39px; }
+.pilulas b { flex: none; width: 58px; height: 58px; border-radius: 50%; display: grid; place-items: center; background: #FFB412; color: #05202c; font: 700 30px/1 'sofia-pro'; }
+.cartao { top: 392px; width: 462px; height: 690px; border-radius: 30px; overflow: hidden; z-index: 4; text-align: center; box-shadow: 0 34px 60px rgba(0,6,12,.6); }
+.cartao > * { position: absolute; left: 0; right: 0; }
+.cartao img { left: 46px; width: 370px; height: 270px; object-fit: contain; }
+.rotulo { top: 1104px; width: 462px; text-align: center; font: italic 400 52px/1 'ivypresto-headline'; z-index: 6; }
+.teste { left: 90px; right: 90px; border-radius: 34px; padding: 40px 44px 48px; background: #F6F0E2; color: #08222e; text-align: center; z-index: 5; box-shadow: 0 30px 60px rgba(0,6,12,.55); }
+.teste small { display: block; font: 500 23px/1 'DM Mono'; text-transform: uppercase; letter-spacing: .16em; margin-bottom: 24px; }
+.teste p { font-size: 43px; line-height: 1.34; }
+.teste em { color: #B4620A; font-size: 1.18em; }
+.convite { left: 90px; right: 90px; border-radius: 30px; padding: 26px 40px 30px; text-align: center; background: rgba(3,18,28,.8); box-shadow: inset 0 0 0 1.5px rgba(255,180,18,.55); font-size: 35px; line-height: 1.35; z-index: 6; }
+.grao { mix-blend-mode: overlay; opacity: .26; z-index: 9; }
+</style></head>
+<body><div id="c"></div>
+<svg width="0" height="0" style="position:absolute"><filter id="ruido"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="11"/><feColorMatrix type="saturate" values="0"/></filter></svg>
+<script>
+const D = /*__DADOS__*/null;
+const I = Number(location.hash.slice(1)) || 0, S = D.slides[I];
+const c = document.getElementById('c');
+const add = (h) => { c.insertAdjacentHTML('beforeend', h); return c.lastElementChild; };
+const md = (s = '') => s.replace(/\*([^*]+)\*/g, '<em>$1</em>').replace(/\n/g, '<br>');
+const rng = (a) => () => { a |= 0; a = (a + 0x6D2B79F5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+
+const fundo = (id, estilo = '') => D.assets[id] && add(`<img class="fundo" decoding="sync" src="${D.assets[id]}" style="${estilo}">`);
+const veu = (g) => add(`<div class="veu" style="background:${g}"></div>`);
+const obj = (a, x, y, w, { blur = 0, rot = 0, esp = 1, z = 3, f = '' } = {}) => D.assets[a] && add(`<div class="obj" style="left:${x}px;top:${y}px;width:${w}px;z-index:${z};transform:rotate(${rot}deg) scaleX(${esp});filter:${[blur && `blur(${blur}px)`, f].filter(Boolean).join(' ') || 'none'}"><img decoding="sync" src="${D.assets[a]}"></div>`);
+// neve marinha: mesma semente por slide, algumas partículas grandes e desfocadas na frente
+const neve = (z = 6, n = 130) => { const r = rng(40 + I); let s = ''; for (let k = 0; k < n; k++) { const g = r() > .93; s += `<circle cx="${r() * 1080}" cy="${r() * 1350}" r="${g ? 5 + r() * 9 : .8 + r() * 2.2}" fill="#d8fbff" opacity="${g ? .18 : .2 + r() * .45}"${g ? ' style="filter:blur(4px)"' : ''}/>`; } add(`<svg class="neve" width="1080" height="1350" style="z-index:${z}">${s}</svg>`); };
+const barras = (x, y) => { const r = rng(7 + I); let s = '', p = 0; while (p < 190) { const w = 2 + Math.floor(r() * 3) * 2; s += `<rect x="${p}" width="${w}" height="44" fill="#fff"/>`; p += w + 3 + Math.floor(r() * 3) * 2; } add(`<svg width="200" height="44" style="left:${x}px;top:${y}px;z-index:6;opacity:.8">${s}</svg>`); };
+const centro = (cls, html, top) => add(`<div class="centro ${cls}" style="top:${top}px">${html}</div>`);
+const titulos = (top = 128) => { centro('l1', md(S.linha1), top); centro('l2', md(S.linha2), top + 76); };
+const nota = (t, x, y, w = 300, rot = -6) => add(`<div class="nota" style="left:${x}px;top:${y}px;width:${w}px;transform:rotate(${rot}deg)">${t}<svg width="150" height="16"><path d="M4 12 C 50 4, 100 2, 146 5" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></svg></div>`);
+const frase = (top) => centro('frase', `<span>${S.antes}</span><em>${S.destaque}<svg viewBox="0 0 200 80" preserveAspectRatio="none"><path d="M178 14 C 140 -4, 40 2, 14 28 C -6 52, 40 76, 108 74 C 170 72, 204 52, 192 30 C 184 16, 150 8, 112 8" fill="none" stroke="#fff" stroke-width="2" vector-effect="non-scaling-stroke"/></svg></em>${S.depois ? `<span>${S.depois}</span>` : ''}`, top);
+
+// palavra gigante: capitular caligráfica dourada + resto condensado, centrados como um bloco
+const medir = (el) => { const x = document.createElement('canvas').getContext('2d'), cs = getComputedStyle(el); x.font = `${cs.fontWeight} 100px ${cs.fontFamily}`; if (el.className === 'resto') x.letterSpacing = '1.2px'; return x.measureText(el.textContent); };
+const linhaBase = (el) => { const s = document.createElement('span'); s.style.cssText = 'display:inline-block;width:0;height:0;vertical-align:baseline'; el.appendChild(s); const y = s.getBoundingClientRect().top - el.getBoundingClientRect().top; s.remove(); return y; };
+const gigantes = [];
+const gigante = (topo, alt, larg = 790) => {
+  const resto = add(`<div class="resto">${S.resto}</div>`), cap = add(`<div class="cap">${S.capitular}</div>`);
+  // o A caligráfico só se lê de primeira na Snell; C e S na Alex Brush
+  if (S.capitular === 'A') Object.assign(cap.style, { fontFamily: "'snell-roundhand-lt-std'", fontWeight: 700, webkitTextStrokeWidth: '3px' });
+  gigantes.push(() => {
+    const m = medir(resto), fs = alt / m.actualBoundingBoxAscent * 100, nat = (m.actualBoundingBoxLeft + m.actualBoundingBoxRight) * fs / 100;
+    const mc = medir(cap), ch = mc.actualBoundingBoxAscent + mc.actualBoundingBoxDescent, cw = mc.actualBoundingBoxLeft + mc.actualBoundingBoxRight;
+    const cfs = Math.min(alt * .9 / ch * 100, alt * .6 / cw * 100), cl = cw * cfs / 100, sob = cl * .08;
+    const w = Math.min(larg, 1030 - cl + sob, nat * 1.18), sx = w / nat, xl = (1080 - (cl - sob + w)) / 2;
+    Object.assign(resto.style, { fontSize: fs + 'px', left: (xl + cl - sob) + 'px', top: '0px', transform: 'none' });
+    const rb = linhaBase(resto); resto.style.top = (topo - (rb - alt)) + 'px'; resto.style.transform = `scaleX(${sx})`;
+    Object.assign(cap.style, { fontSize: cfs + 'px', left: (xl + mc.actualBoundingBoxLeft * cfs / 100) + 'px', top: '0px' });
+    const cb = linhaBase(cap); cap.style.top = (topo - (cb - mc.actualBoundingBoxAscent * cfs / 100)) + 'px';
+  });
+};
+
+// camuflagem: o contorno do polvo preenchido com o próprio recife (deslocado) e só um resto de sombra e luz dele.
+// slides "jogo" e "revela" usam a mesma caixa, então a posição bate exatamente.
+const POUSO = { x: 505, y: 735, w: 450 };
+const carrega = (u) => new Promise((ok) => { const i = new Image(); i.onload = () => ok(i); i.src = u; });
+const camuflado = async () => {
+  const cv = add('<canvas class="cam" width="1080" height="1350" style="z-index:1"></canvas>');
+  if (!D.assets.polvo_pouso || !D.assets.recife) return;
+  const [p, r] = await Promise.all([carrega(D.assets.polvo_pouso), carrega(D.assets.recife)]);
+  const w = POUSO.w, h = Math.round(p.height * w / p.width);
+  const s = Math.max(1080 / r.width, 1350 / r.height), dw = r.width * s, dh = r.height * s, dx = (1080 - dw) / 2, dy = (1350 - dh) / 2;
+  const o = document.createElement('canvas'); o.width = w; o.height = h; const g = o.getContext('2d');
+  g.drawImage(p, 0, 0, w, h);
+  g.globalCompositeOperation = 'source-in'; g.drawImage(r, dx - POUSO.x + 70, dy - POUSO.y + 190, dw, dh);
+  g.globalCompositeOperation = 'soft-light'; g.globalAlpha = .85; g.drawImage(p, 0, 0, w, h);
+  g.globalCompositeOperation = 'multiply'; g.globalAlpha = .14; g.drawImage(p, 0, 0, w, h);
+  g.globalCompositeOperation = 'destination-in'; g.globalAlpha = 1; g.drawImage(p, 0, 0, w, h);
+  const x = cv.getContext('2d'); x.shadowColor = 'rgba(0,12,10,.55)'; x.shadowBlur = 16; x.shadowOffsetY = 8; x.drawImage(o, POUSO.x, POUSO.y);
+};
+
+add(`<div class="cab"><span>${D.serie.toLowerCase()}</span><i></i><b>${D.perfil}</b></div>`);
+
+const T = {
+  capa() {
+    fundo('fundo_abismo');
+    frase(168); gigante(318, 440, 830);
+    obj('polvo_braco', 318, 722, 505, { z: 3, f: 'drop-shadow(0 30px 40px rgba(0,10,18,.65))' });
+    obj('alga', -120, 930, 330, { blur: 9, rot: 14, z: 4 });
+    nota(S.nota, 810, 800, 230);
+    add(`<div class="micro" style="left:56px;top:1150px">${S.micro}</div>`); barras(56, 1244);
+  },
+  contexto() {
+    fundo('polvo_coral'); veu('linear-gradient(180deg, rgba(2,24,34,.93) 0%, rgba(2,24,34,.7) 30%, rgba(2,24,34,0) 52%, rgba(2,24,34,0) 66%, rgba(2,24,34,.9) 80%, rgba(2,24,34,.97) 100%)');
+    titulos(130); gigante(345, 270, 520);
+    centro('texto', md(S.texto), 900);
+    add(`<div class="micro" style="left:56px;top:1115px;color:#a8f1ff">${S.micro}</div>`); barras(56, 1250);
+    nota(S.puxa, 780, 640, 260);
+  },
+  async jogo() {
+    fundo('recife'); veu('linear-gradient(180deg, rgba(2,24,34,.96) 0%, rgba(2,24,34,.88) 33%, rgba(2,24,34,0) 49%, rgba(2,24,34,0) 86%, rgba(2,24,34,.9) 100%)');
+    await camuflado();
+    titulos(128); gigante(340, 250, 600);
+    add(`<div class="centro texto" style="top:1215px;right:420px;left:56px;text-align:left">${md(S.texto)}</div>`);
+    nota(S.nota, 780, 540, 250);
+  },
+  async revela() {
+    fundo('recife', 'filter:brightness(.34) saturate(.7) blur(3px)'); veu('linear-gradient(180deg, rgba(2,24,34,.9) 0%, rgba(2,24,34,.55) 34%, rgba(2,24,34,0) 52%)');
+    const [p] = D.assets.polvo_pouso ? [await carrega(D.assets.polvo_pouso)] : [];
+    const h = p ? p.height * POUSO.w / p.width : 340;
+    obj('polvo_pouso', POUSO.x, POUSO.y, POUSO.w, { z: 3, f: 'drop-shadow(0 0 3px #fff) drop-shadow(0 0 34px rgba(255,190,40,.75)) saturate(1.25) brightness(1.12)' });
+    const ex = POUSO.x + POUSO.w / 2, ey = POUSO.y + h / 2, rx = POUSO.w / 2 + 48, ry = h / 2 + 46;
+    add(`<svg width="1080" height="1350" style="left:0;top:0;z-index:4"><path d="M ${ex + rx * .5} ${ey - ry * .92} C ${ex - rx * .4} ${ey - ry * 1.2}, ${ex - rx * 1.08} ${ey - ry * .5}, ${ex - rx} ${ey + ry * .1} C ${ex - rx * .9} ${ey + ry * .95}, ${ex + rx * .1} ${ey + ry * 1.12}, ${ex + rx * .65} ${ey + ry * .82} C ${ex + rx * 1.18} ${ey + ry * .5}, ${ex + rx * 1.1} ${ey - ry * .55}, ${ex + rx * .25} ${ey - ry * .98}" fill="none" stroke="#FFB412" stroke-width="5" stroke-linecap="round"/></svg>`);
+    titulos(130); centro('texto', md(S.texto), 360);
+    nota(S.nota, 130, ey - 130, 300);
+  },
+  problema() {
+    fundo('cardume'); veu('linear-gradient(180deg, rgba(2,24,34,.94) 0%, rgba(2,24,34,.6) 40%, rgba(2,24,34,.1) 65%, rgba(2,24,34,.35) 80%, rgba(2,24,34,.96) 96%)');
+    titulos(135);
+    add(`<div class="pilulas" style="top:380px">${S.lista.map((t, k) => `<div style="margin-left:${k % 2 ? 40 : 0}px;margin-right:${k % 2 ? 0 : 40}px"><b>${k + 1}</b><span>${t}</span></div>`).join('')}</div>`);
+    centro('texto', md(S.texto), 1175);
+  },
+  prova() {
+    fundo('fundo_abismo', 'filter:brightness(.7) blur(6px)');
+    titulos(130);
+    const img = D.assets.bolo ? `<img decoding="sync" src="${D.assets.bolo}"` : '<img';
+    add(`<div class="cartao" style="left:56px;background:linear-gradient(180deg,#fbe3ec,#e9dcf5);color:#3a3a3a;font-family:Arial,Helvetica,sans-serif">
+      <div style="top:52px;font:700 44px/1 Arial">CONFEITARIA</div><div style="top:112px;font:400 28px/1 Arial">Bolos &amp; Doces</div>
+      ${img} style="top:175px">
+      <div style="top:478px;font:700 29px/1.35 Arial;color:#c2397a">QUALIDADE E<br>PREÇO JUSTO!</div>
+      <div style="left:70px;right:70px;top:588px;padding:20px 0;border-radius:8px;background:#c2397a;color:#fff;font:700 26px/1 Arial">Faça seu pedido</div></div>`);
+    add(`<div class="cartao" style="left:562px;background:radial-gradient(circle at 50% 46%,#1f6b5c,#0b342f 70%);color:#FFF4DC">
+      <div style="top:30px;font:400 100px/1.2 'Great Vibes';color:#FFB412;-webkit-text-stroke:1.6px #FFB412">da Lila</div>
+      <div style="top:150px;font:500 20px/1 'DM Mono';letter-spacing:.24em">BOLOS DE FRUTA</div>
+      ${img} style="top:190px;left:21px;width:420px;height:300px;filter:drop-shadow(0 22px 18px rgba(0,0,0,.45))">
+      <div style="top:495px;font:italic 400 62px/1.1 'ivypresto-headline'">laranja<br>com casca</div>
+      <div style="top:640px;font:300 27px/1 'sofia-pro'">assado na manhã da entrega</div></div>`);
+    add(`<div class="rotulo" style="left:56px;color:#9fb7bf">${S.rotuloA}</div>`);
+    add(`<div class="rotulo" style="left:562px;color:#FFC23A">${S.rotuloB}</div>`);
+    centro('texto', md(S.texto), 1192);
+    add(`<div class="micro" style="left:56px;top:1288px;font-size:17px;opacity:.75">${S.micro}</div>`);
+  },
+  virada() {
+    fundo('fundo_abismo', 'filter:brightness(.5)');
+    veu('radial-gradient(520px 420px at 50% 66%, rgba(30,120,255,.38), transparent 70%)');
+    titulos(135); centro('texto', md(S.texto), 360);
+    obj('aneis', 90, 590, 900, { z: 3, f: 'drop-shadow(0 0 30px rgba(40,150,255,.6))' });
+    obj('alga', 880, 890, 330, { blur: 10, rot: -16, esp: -1, z: 4 });
+    nota(S.nota, 700, 560, 320);
+  },
+  metodo() {
+    fundo('fundo_abismo', 'filter:brightness(.72)');
+    titulos(130);
+    add(`<div class="pilulas" style="top:370px">${S.lista.map((t, k) => `<div><b>${k + 1}</b><span>${t}</span></div>`).join('')}</div>`);
+    add(`<div class="teste" style="top:765px"><small>o teste de uma olhada</small><p>${md(S.teste)}</p></div>`);
+    obj('polvo_olhando', 40, 1045, 300, { z: 6, rot: 8 });
+  },
+  fecho() {
+    fundo('fundo_abismo');
+    frase(150); gigante(285, 395, 760);
+    obj('polvo_olhando', 270, 545, 540, { z: 3, f: 'drop-shadow(0 30px 40px rgba(0,10,18,.65))' });
+    veu('linear-gradient(180deg, transparent 70%, rgba(2,24,34,.92) 86%)'); c.lastElementChild.style.zIndex = 4;
+    centro('texto', md(S.texto), 1055);
+    add(`<div class="convite" style="top:1185px">${md(S.convite)}</div>`);
+    nota(S.nota, 812, 760, 220);
+  },
+};
+
+Promise.resolve(T[S.tipo]()).then(() => {
+  neve();
+  if (I < D.slides.length - 1) add('<div class="arrasta">arrasta<i>→</i></div>');
+  add('<svg class="grao" width="1080" height="1350"><rect width="100%" height="100%" filter="url(#ruido)"/></svg>');
+  const ajusta = () => gigantes.forEach((f) => f());
+  document.fonts.ready.then(() => { ajusta(); setTimeout(ajusta, 1200); setTimeout(ajusta, 4000); });
+});
+</script>
+</body></html>

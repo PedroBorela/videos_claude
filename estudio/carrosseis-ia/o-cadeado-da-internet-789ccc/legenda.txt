@@ -1,0 +1,16 @@
+O cadeado da internet pode ter rachado. Ou não. 🔓
+
+Scott Aaronson (Universidade do Texas, ex-pesquisador da OpenAI) escreveu no blog dele, em 24/11, que ouviu vários boatos: OpenAI, Anthropic ou as duas teriam achado um jeito de fatorar números grandes em tempo polinomial.
+
+Por que isso importa: o RSA, que protege bancos, sites e sistemas de governo, depende de essa conta ser difícil demais para computadores comuns. Um método assim quebraria o RSA sem computador quântico.
+
+O que se sabe de verdade:
+• Aaronson diz ter "quase certeza", por várias fontes, de que os laboratórios têm descobertas importantes em criptografia, mas bem menos certeza do que exatamente são (tradução livre).
+• Nenhum dos dois laboratórios comentou. Nenhum artigo ou demonstração foi publicado.
+• Polinomial não quer dizer rápido na prática.
+
+Por enquanto é boato. Segue pra saber se vira fato e o que fazer pra se proteger.
+
+Fontes: blog Shtetl-Optimized (Scott Aaronson, 24 e 25/11); quantumstate.news; aiweekly.co
+
+#criptografia #segurancadigital #inteligenciaartificial #openai #anthropic

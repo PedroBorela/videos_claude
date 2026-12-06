@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<!-- Comparador: as mesmas palavras da referência em várias fontes, para achar a que bate. ?g=sans|cond|script|italica -->
+<style>
+body { margin: 0; width: 1600px; background: #0556b8; color: #fff; display: grid; grid-template-columns: 1fr 1fr; gap: 0 20px; padding: 10px 20px; box-sizing: border-box; }
+div { height: 108px; display: flex; align-items: center; gap: 18px; white-space: nowrap; overflow: hidden; border-bottom: 1px solid rgba(255,255,255,.18); }
+small { width: 150px; flex: none; font: 15px Consolas, monospace; opacity: .8; white-space: normal; }
+</style></head><body>
+<script>
+const G = {
+  sans: { txt: 'Posts automáticos 100%', px: 52, w: 600, f: ['Outfit','Urbanist','Lexend','Jost','Figtree','Albert Sans','Kumbh Sans','Questrial','Quicksand','Comfortaa','Gantari','Onest','Sora','Red Hat Display','MuseoModerno','Afacad','League Spartan','Manrope','Poppins','Plus Jakarta Sans','Lexend Deca','Urbanist','Mulish','Josefin Sans'] },
+  cond: { txt: 'POSTS LAUDE', px: 92, w: 900, f: ['Anton','Bebas Neue','Oswald','Antonio','Big Shoulders Display','League Gothic','Fjalla One','Saira Extra Condensed','Barlow Condensed','Sofia Sans Extra Condensed','Teko','Encode Sans Condensed','Roboto Condensed','Pathway Extreme','Alumni Sans','Six Caps'] },
+  script: { txt: 'Comenta Claude', px: 76, w: 400, f: ['Great Vibes','Allura','Alex Brush','Pinyon Script','Italianno','Parisienne','Niconne','Playball','Damion','Imperial Script','Birthstone','Corinthia','Style Script','Satisfy','Dancing Script','Petit Formal Script','Norican','Rochester','Yellowtail','Lobster Two','Courgette','Oooh Baby','Lavishly Yours','Sail'] },
+  italica: { txt: 'com Claude · no seu estilo', px: 54, w: 400, it: 1, f: ['Instrument Serif','Cormorant Garamond','Cormorant','Playfair Display','DM Serif Display','Bodoni Moda','Fraunces','Newsreader','Libre Caslon Display','EB Garamond','Libre Baskerville','Gloock','Young Serif','Crimson Pro','Tangerine','Ysabeau'] },
+}[new URLSearchParams(location.search).get('g') || 'sans'];
+const q = G.f.map((n) => 'family=' + n.replace(/ /g, '+') + (G.it ? ':ital@1' : '')).join('&');
+// uma folha por família: se uma não tiver o peso ou o itálico pedido, as outras carregam
+G.f.forEach((n) => { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = `https://fonts.googleapis.com/css2?family=${n.replace(/ /g, '+')}${G.it ? ':ital@1' : G.w === 400 ? '' : ':wght@' + G.w}&display=swap`; l.onerror = () => { const r = document.createElement('link'); r.rel = 'stylesheet'; r.href = `https://fonts.googleapis.com/css2?family=${n.replace(/ /g, '+')}&display=swap`; document.head.append(r); }; document.head.append(l); });
+document.body.innerHTML = G.f.map((n) => `<div><small>${n}</small><span style="font:${G.it ? 'italic ' : ''}${G.w} ${G.px}px '${n}', 'Courier New'">${G.txt}</span></div>`).join('');
+</script>
+</body></html>

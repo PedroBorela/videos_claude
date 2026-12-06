@@ -1,0 +1,11 @@
+{
+  "id": "campo",
+  "nome": "Campo azul",
+  "descricao": "Céu azul profundo com grade fina, campo de flores, título condensado gigante atrás do objeto-herói, capitular caligráfica dourada e flores desfocadas na frente.",
+  "ficha": "ESTILO.md",
+  "molde": "molde.html",
+  "refs": [],
+  "acento": "#FFB412",
+  "temas": ["campo"],
+  "visualAssets": "fotografia comercial hiper-realista, altíssima definição, luz dourada de fim de tarde vinda da esquerda, cores saturadas e limpas, microtextura nítida, profundidade de campo de lente 50 mm"
+}

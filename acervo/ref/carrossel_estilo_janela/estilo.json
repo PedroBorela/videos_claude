@@ -1,0 +1,26 @@
+{
+  "id": "janela",
+  "nome": "Janela editorial",
+  "descricao": "Cartão de janela arredondado sobre preto, objeto-herói 3D que sai da moldura e atravessa para o slide vizinho, texto curto em sans fina com ênfase serif itálica laranja, frase quebrada entre slides.",
+  "ficha": "ESTILO.md",
+  "molde": "molde.html",
+  "refs": [
+    "DfnUGWAnVbC/01.jpg",
+    "DfnUGWAnVbC/04.jpg",
+    "DgIxEUaASB7/05.jpg",
+    "Df-d0C9DKlS/01.jpg",
+    "DgIxEUaASB7/02.jpg",
+    "DgVo7z_FBf4/03.jpg"
+  ],
+  "acento": "#E8731A",
+  "temas": [
+    "escuro",
+    "claro",
+    "cor"
+  ],
+  "visualAssets": "Objetos-herói em render 3D fotorrealista de estúdio (ouro, mármore, vidro), iluminação dramática, foco nítido; elementos pequenos que flutuam (como as abelhas da referência) com desfoque de movimento; nuvens volumosas brancas. Para profundidade, um elemento pequeno do tema (pétalas, estilhaços, folhas, insetos) que o molde usa grande e desfocado nos cantos.",
+  "fundos": {
+    "escuro": "fundo de estúdio quase preto, marrom-café, fumaça suave, brilho quente dourado-alaranjado difuso vindo de baixo, poeira dourada e bokeh, grão de filme; nenhum objeto",
+    "claro": "fundo creme-acinzentado de estúdio, papel levemente texturizado, névoa e nuvens cinza muito difusas embaixo, luz quente suave do alto, poeira fina; nenhum objeto"
+  }
+}

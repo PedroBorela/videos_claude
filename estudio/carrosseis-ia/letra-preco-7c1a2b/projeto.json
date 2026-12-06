@@ -1,0 +1,61 @@
+{
+  "id": "letra-preco-7c1a2b",
+  "titulo": "A sua letra diz o seu valor",
+  "estilo": "campo",
+  "tema": "Tipografia e percepção de preço em pequenos negócios",
+  "perfil": "@pedroborela.dev",
+  "serie": "Letra",
+  "criadoEm": "2026-12-02T23:00:00.000Z",
+  "slides": [
+    {
+      "tipo": "capa",
+      "antes": "a sua",
+      "destaque": "letra",
+      "depois": "diz o seu",
+      "nota": "repara??",
+      "capitular": "V",
+      "resto": "ALOR"
+    }
+  ],
+  "assets": [
+    {
+      "id": "fundo",
+      "tipo": "fundo",
+      "prompt": "Paisagem fotográfica: céu azul cobalto profundo e limpo ocupando os 55% de cima (mais escuro no topo, clareando no horizonte), algumas nuvens brancas baixas, montanhas azuladas distantes com névoa, e embaixo um campo denso de papoulas laranja e margaridas brancas em colinas verdes. No primeiro plano as flores ficam grandes e um pouco desfocadas; ao fundo, nítidas e pequenas. Nenhum objeto, nenhum animal."
+    },
+    {
+      "id": "maquina",
+      "tipo": "recorte",
+      "prompt": "uma máquina de escrever antiga dos anos 1950, esmalte creme levemente amarelado, teclas redondas marfim com aro cromado SEM letras legíveis, alavanca cromada, uma folha de papel totalmente em branco saindo do rolo. Vista de três quartos pela frente, levemente de baixo. Pequenos arranhões e marcas de uso reais."
+    },
+    {
+      "id": "tufo",
+      "tipo": "recorte",
+      "prompt": "uma faixa horizontal e baixa de vegetação de primeiro plano: capim verde, papoulas laranja e pequenas margaridas brancas em várias alturas, bordas superiores irregulares com hastes finas, ocupando a largura toda da imagem. Sem terra, sem vaso."
+    },
+    {
+      "id": "papoula",
+      "tipo": "recorte",
+      "prompt": "uma única flor de papoula laranja grande e aberta, vista de frente um pouco de lado, pétalas finas translúcidas com veios, miolo escuro, sem caule longo."
+    },
+    {
+      "id": "margarida",
+      "tipo": "recorte",
+      "prompt": "uma única margarida branca grande, vista de frente um pouco de lado, miolo amarelo texturizado, sem caule longo."
+    },
+    {
+      "id": "borboleta",
+      "tipo": "recorte",
+      "prompt": "uma única borboleta de asas abertas em tons de âmbar e preto, vista de três quartos, em voo."
+    }
+  ],
+  "objetos": [],
+  "render": {
+    "slides": [
+      "estudio/carrosseis-ia/letra-preco-7c1a2b/slides/01.png"
+    ],
+    "contato": "estudio/carrosseis-ia/letra-preco-7c1a2b/contato.png",
+    "em": "2026-12-03T01:06:41.419Z"
+  },
+  "atualizadoEm": "2026-12-03T01:06:41.422Z"
+}

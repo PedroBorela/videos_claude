@@ -1,0 +1,103 @@
+{
+  "id": "feito-capas-4b7e1c",
+  "titulo": "Capas alternativas: esse post foi feito com o Claude",
+  "estilo": "feito",
+  "tema": "Bastidores: como um design de alta qualidade é feito com o Claude, com dicas",
+  "perfil": "@pedroborela.dev",
+  "serie": "Bastidores",
+  "criadoEm": "2026-12-03T00:40:00.000Z",
+  "slides": [
+    {
+      "tipo": "capa",
+      "antes": "esse",
+      "destaque": "post",
+      "depois": "todo foi feito com o",
+      "capitular": "C",
+      "resto": "LAUDE",
+      "nota": "zero photoshop!",
+      "heroi": "heroi_pc",
+      "capFonte": "Alex Brush",
+      "tela": [
+        0.158,
+        0.157,
+        0.684,
+        0.53
+      ],
+      "telaFundo": "#0a3f96",
+      "arrasta": true
+    },
+    {
+      "tipo": "capa",
+      "antes": "esse",
+      "destaque": "post",
+      "depois": "todo foi feito com o",
+      "capitular": "C",
+      "resto": "LAUDE",
+      "nota": "zero photoshop!",
+      "heroi": "heroi_mao",
+      "capFonte": "Alex Brush",
+      "tela": [
+        0.352,
+        0.024,
+        0.497,
+        0.607
+      ],
+      "telaFundo": "#0a3f96",
+      "arrasta": true,
+      "telaRaio": 34
+    }
+  ],
+  "assets": [
+    {
+      "id": "fundo",
+      "tipo": "fundo",
+      "prompt": "Paisagem fotográfica: céu azul cobalto profundo e limpo ocupando os 55% de cima (mais escuro no topo, clareando no horizonte), algumas nuvens brancas baixas, montanhas azuladas distantes com névoa, e embaixo um campo denso de papoulas laranja e margaridas brancas em colinas verdes. No primeiro plano as flores ficam grandes e um pouco desfocadas; ao fundo, nítidas e pequenas. Nenhum objeto, nenhum animal."
+    },
+    {
+      "id": "tufo",
+      "tipo": "recorte",
+      "prompt": "uma faixa horizontal e baixa de vegetação de primeiro plano: capim verde, papoulas laranja e pequenas margaridas brancas em várias alturas, bordas superiores irregulares com hastes finas, ocupando a largura toda da imagem. Sem terra, sem vaso."
+    },
+    {
+      "id": "papoula",
+      "tipo": "recorte",
+      "prompt": "uma única flor de papoula laranja grande e aberta, vista de frente um pouco de lado, pétalas finas translúcidas com veios, miolo escuro, sem caule longo."
+    },
+    {
+      "id": "margarida",
+      "tipo": "recorte",
+      "prompt": "uma única margarida branca grande, vista de frente um pouco de lado, miolo amarelo texturizado, sem caule longo."
+    },
+    {
+      "id": "borboleta",
+      "tipo": "recorte",
+      "prompt": "uma única borboleta de asas abertas em tons de âmbar e preto, vista de três quartos, em voo."
+    },
+    {
+      "id": "heroi_pc",
+      "tipo": "recorte",
+      "prompt": "um computador de mesa dos anos 90 de plástico translúcido azul-turquesa, formato arredondado e gorducho, visto exatamente de frente, com a tela grande retangular completamente preta, lisa e sem reflexo, dava para ver os circuitos dourados por dentro do plástico. Sem teclado."
+    },
+    {
+      "id": "heroi_mao",
+      "tipo": "recorte",
+      "prompt": "uma mão adulta gigante, vista de baixo para cima, segurando em pé um celular moderno sem marca, de frente para a câmera, com a tela completamente preta, lisa e sem reflexo, vertical e sem inclinação. O pulso entra por baixo."
+    },
+    {
+      "id": "mini_depois",
+      "tipo": "capa",
+      "prompt": ""
+    }
+  ],
+  "objetos": [],
+  "legenda": "",
+  "atualizadoEm": "2026-12-03T04:36:02.263Z",
+  "render": {
+    "slides": [
+      "estudio/carrosseis-ia/feito-capas-4b7e1c/slides/01.png",
+      "estudio/carrosseis-ia/feito-capas-4b7e1c/slides/02.png"
+    ],
+    "contato": "estudio/carrosseis-ia/feito-capas-4b7e1c/contato.png",
+    "em": "2026-12-03T04:36:02.261Z"
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "id": "camuflado-9d2e4a",
+  "titulo": "O seu negócio pode estar camuflado",
+  "estilo": "abismo",
+  "tema": "Camuflagem x ser lembrado: identidade própria em pequenos negócios",
+  "perfil": "@pedroborela.dev",
+  "serie": "Camuflado",
+  "criadoEm": "2026-12-02T23:30:00.000Z",
+  "slides": [
+    {
+      "tipo": "capa",
+      "antes": "o seu",
+      "destaque": "negócio",
+      "depois": "pode estar",
+      "capitular": "C",
+      "resto": "AMUFLADO",
+      "nota": "repara??",
+      "micro": "um polvo explica por que\no cliente passa direto"
+    },
+    {
+      "tipo": "contexto",
+      "linha1": "Ele não tem *osso*",
+      "linha2": "nem concha.",
+      "capitular": "S",
+      "resto": "UMIR",
+      "texto": "Sem armadura, o polvo se defende *sumindo*. Em menos de um segundo ele muda a cor e até a textura da pele.",
+      "micro": "cromatóforos: bolsas de pigmento\nligadas direto ao sistema nervoso\npapilas: sobem a pele e imitam pedra",
+      "puxa": "duvida? procura ele"
+    },
+    {
+      "tipo": "jogo",
+      "linha1": "Tem um polvo",
+      "linha2": "*nesta foto*.",
+      "capitular": "A",
+      "resto": "CHOU?",
+      "texto": "Procure antes de arrastar.",
+      "nota": "3 segundos…"
+    },
+    {
+      "tipo": "revela",
+      "linha1": "Ele estava",
+      "linha2": "*bem aqui*.",
+      "texto": "Você procurou porque eu pedi.\n*Seu cliente não vai procurar:*\nele passa o dedo e segue.",
+      "nota": "achou agora?"
+    },
+    {
+      "tipo": "problema",
+      "linha1": "Muito negócio se camufla",
+      "linha2": "*sem querer*.",
+      "lista": [
+        "o mesmo modelo pronto",
+        "a mesma foto de banco",
+        "a mesma letra de todo mundo",
+        "“qualidade e preço justo”"
+      ],
+      "texto": "No cardume, ninguém é lembrado."
+    },
+    {
+      "tipo": "prova",
+      "linha1": "Duas confeitarias.",
+      "linha2": "O *mesmo bolo*.",
+      "rotuloA": "camuflada",
+      "rotuloB": "acesa",
+      "texto": "Qual das duas você *lembra* amanhã?",
+      "micro": "exemplo ilustrativo, as duas são inventadas"
+    },
+    {
+      "tipo": "virada",
+      "linha1": "Um polvo faz",
+      "linha2": "o *contrário*.",
+      "texto": "Ameaçado, o polvo-de-anéis-azuis não se esconde: *pisca anéis azuis* para ser reconhecido de longe.",
+      "nota": "olha eu aqui!"
+    },
+    {
+      "tipo": "metodo",
+      "linha1": "O seu anel azul",
+      "linha2": "são *três coisas*.",
+      "lista": [
+        "uma cor que é sua",
+        "uma letra que é sua",
+        "uma frase que só você diria"
+      ],
+      "teste": "Cubra o nome no seu último post.\n*Ainda dá pra saber que é seu?*"
+    },
+    {
+      "tipo": "fecho",
+      "antes": "pare de se",
+      "destaque": "camuflar",
+      "depois": "",
+      "capitular": "A",
+      "resto": "CENDA",
+      "texto": "Manda pra um dono de negócio que merece ser visto.",
+      "convite": "Quer um site que não se confunde com os outros? *Me chama no direct.*",
+      "nota": "salva o teste"
+    }
+  ],
+  "assets": [
+    {
+      "id": "fundo_abismo",
+      "tipo": "fundo",
+      "prompt": "Fundo do mar fotográfico: água azul-petróleo profunda, quase preta nos cantos, feixes de luz ciano descendo do alto à esquerda, muitas partículas pequenas em suspensão com algumas desfocadas, silhuetas de algas desfocadas só na borda de baixo. Nenhum animal, nenhum objeto."
+    },
+    {
+      "id": "polvo_braco",
+      "tipo": "recorte",
+      "prompt": "um grande braço de polvo em close macro, subindo em curva de S e enrolando na ponta, pele turquesa-esverdeada com manchas escuras arredondadas, ventosas grandes cor coral-salmão e creme bem visíveis, úmido e brilhante. A base do braço é grossa e fica embaixo."
+    },
+    {
+      "id": "polvo_coral",
+      "tipo": "fundo",
+      "prompt": "Um polvo de verdade camuflado sobre um coral e rocha no fundo do mar, pele no mesmo tom ocre, marrom e creme da rocha, com pequenas saliências na pele, só o olho denunciando; ele ocupa a metade de baixo. A metade de cima é água azul-petróleo escura e calma."
+    },
+    {
+      "id": "recife",
+      "tipo": "fundo",
+      "prompt": "Parede de recife rochoso vista de frente em close, textura densa e uniforme em toda a imagem: rochas com algas curtas, esponjas, coral incrustante em tons ocre, marrom, verde-oliva e creme. Luz suave. Nenhum animal, nenhum peixe."
+    },
+    {
+      "id": "polvo_pouso",
+      "tipo": "recorte",
+      "prompt": "um polvo inteiro pousado, visto de frente e um pouco de cima, os oito braços espalhados para os lados e curvados, cabeça arredondada, um olho visível, pele ocre e marrom mosqueada com saliências."
+    },
+    {
+      "id": "cardume",
+      "tipo": "fundo",
+      "prompt": "Um cardume denso de centenas de peixes prateados absolutamente iguais, todos nadando na mesma direção em formação regular, ocupando os dois terços de baixo; água azul-petróleo escura e calma no terço de cima."
+    },
+    {
+      "id": "aneis",
+      "tipo": "recorte",
+      "prompt": "um polvo-de-anéis-azuis inteiro (Hapalochlaena), corpo amarelo-ocre com muitos anéis azul-elétrico vivos e brilhando, braços abertos e curvados, vista de três quartos pela frente."
+    },
+    {
+      "id": "alga",
+      "tipo": "recorte",
+      "prompt": "um único ramo alto de alga marinha com folhas alongadas verde-oliva e dourado, translúcidas."
+    },
+    {
+      "id": "polvo_olhando",
+      "tipo": "recorte",
+      "prompt": "um polvo inteiro nadando de frente para a câmera, olhando direto, curioso e simpático, cabeça grande, pele turquesa-esverdeada com manchas escuras e ventosas coral-salmão e creme, braços abertos para baixo em leque."
+    },
+    {
+      "id": "bolo",
+      "tipo": "recorte",
+      "estetica": "fotografia de comida realista, luz de janela suave vinda da esquerda, textura nítida e apetitosa",
+      "prompt": "um bolo de laranja caseiro de furo no meio, inteiro, com calda brilhante escorrendo e duas rodelas finas de laranja por cima, sobre um prato de cerâmica creme, visto de três quartos um pouco de cima"
+    }
+  ],
+  "objetos": [],
+  "legenda": "Um polvo muda a cor e a textura da pele para sumir. Muito negócio faz o mesmo sem querer: mesmo modelo, mesma foto, mesma letra.\n\nFaz o teste do último slide: cubra o nome no seu último post. Ainda dá pra saber que é seu?\n\nSalva pra usar no próximo post e manda pra quem tem um negócio.\n\nImagens geradas por IA; as confeitarias do exemplo são inventadas.\n\n#identidadevisual #pequenosnegocios #design #marketinglocal #sites",
+  "render": {
+    "slides": [
+      "estudio/carrosseis-ia/camuflado-9d2e4a/slides/01.png",
+      "estudio/carrosseis-ia/camuflado-9d2e4a/slides/02.png",
+      "estudio/carrosseis-ia/camuflado-9d2e4a/slides/03.png",
+      "estudio/carrosseis-ia/camuflado-9d2e4a/slides/04.png",
+      "estudio/carrosseis-ia/camuflado-9d2e4a/slides/05.png",
+      "estudio/carrosseis-ia/camuflado-9d2e4a/slides/06.png",
+      "estudio/carrosseis-ia/camuflado-9d2e4a/slides/07.png",
+      "estudio/carrosseis-ia/camuflado-9d2e4a/slides/08.png",
+      "estudio/carrosseis-ia/camuflado-9d2e4a/slides/09.png"
+    ],
+    "contato": "estudio/carrosseis-ia/camuflado-9d2e4a/contato.png",
+    "em": "2026-12-03T01:37:15.946Z"
+  },
+  "atualizadoEm": "2026-12-03T01:37:15.947Z"
+}

@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<!-- Molde do estilo "Bastidores": a moldura e a tipografia do Campo azul (aprovadas), herói GRANDE na frente do
+     título, slides de bastidores e riscos desenhados em código (pincel com semente fixa).
+     Um layout por S.tipo: capa, camadas, quem, heroi, letras, pedido, leque, fecho.
+     Fontes: Adobe Fonts (kits) + Google. Precisa de internet para montar. -->
+<link rel="stylesheet" href="https://use.typekit.net/xos8uza.css">
+<link rel="stylesheet" href="https://use.typekit.net/pwv8rqd.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Great+Vibes&family=Nothing+You+Could+Do&family=DM+Mono:wght@400;500&display=swap">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1350px; overflow: hidden; background: #000; color: #fff; }
+.card { position: absolute; left: 34px; top: 34px; width: 1012px; height: 1282px; border-radius: 46px; overflow: hidden; background: #0a4fae; font-family: 'sofia-pro', sans-serif; font-weight: 300; }
+.card > * { position: absolute; }
+em { font: italic 400 1.24em/1 'ivypresto-headline'; color: #FFC23A; }
+.fundo { inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 100%; }
+.ceu { inset: 0; background: linear-gradient(180deg, rgba(0,44,120,.78) 0%, rgba(0,74,170,.45) 26%, rgba(0,90,190,0) 52%); }
+.liso { inset: 0; background: radial-gradient(900px 700px at 50% 32%, #1a74d4, transparent 70%), linear-gradient(180deg, #05307c 0%, #0a52b0 55%, #052a6b 100%); }
+.luz { left: 130px; top: 120px; width: 760px; height: 620px; border-radius: 50%; background: radial-gradient(closest-side, rgba(120,200,255,.55), transparent); mix-blend-mode: screen; }
+.cab { left: 0; right: 0; top: 40px; text-align: center; font: 300 32px/1 'sofia-pro'; z-index: 7; }
+.cab b { font-weight: 700; }
+.min, .x { top: 36px; font: 200 46px/1 'sofia-pro'; z-index: 7; } .min { left: 52px; } .x { right: 52px; }
+.centro { left: 44px; right: 44px; text-align: center; z-index: 5; text-shadow: 0 2px 18px rgba(0,22,70,.7); }
+.frase { display: flex; justify-content: center; align-items: baseline; gap: 20px; white-space: nowrap; font-size: 52px; line-height: 1; }
+.frase em { position: relative; font-size: 76px; padding: 0 10px; }
+.l1 { font-size: 60px; line-height: 1.1; }
+.l2 { font-size: 68px; line-height: 1.12; font-weight: 700; }
+.l2 em { font-weight: 400; font-size: 1.2em; }
+.texto { font-size: 40px; line-height: 1.34; }
+.texto em { font-size: 1.18em; }
+.dica { left: 0; right: 0; top: 106px; text-align: center; font: 500 22px/1 'DM Mono'; letter-spacing: .22em; text-transform: uppercase; color: #FFC23A; z-index: 5; }
+.resto, .cap { white-space: nowrap; line-height: 1; z-index: 1; }
+.resto { font-family: 'obviously-compressed'; font-weight: 800; transform-origin: 0 0; text-shadow: 0 0 22px rgba(255,255,255,.55), 0 0 60px rgba(190,225,255,.45); }
+.cap { font-family: 'Great Vibes'; font-weight: 400; color: #FFB412; -webkit-text-stroke: 7px #FFB412; filter: drop-shadow(0 10px 22px rgba(0,25,80,.5)); }
+.obj { pointer-events: none; } .obj img { width: 100%; display: block; }
+.nota { font: 400 42px/1.12 'Nothing You Could Do'; text-align: center; white-space: pre-line; z-index: 7; text-shadow: 0 2px 10px rgba(0,18,60,.95), 0 0 22px rgba(0,18,60,.7); }
+canvas.riscos { left: 0; top: 0; z-index: 7; pointer-events: none; }
+.arrasta { right: 36px; bottom: 36px; z-index: 8; font: 400 32px/1 'sofia-pro'; padding: 17px 28px 20px; border-radius: 50px; background: rgba(8,20,30,.74); box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.18); }
+.arrasta i { font-style: normal; color: #FFB412; margin-left: 10px; }
+.caixa { border-radius: 30px; background: rgba(3,22,60,.62); box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.2), 0 24px 44px rgba(0,12,40,.35); z-index: 4; }
+.quem { left: 70px; right: 70px; padding: 26px 40px 30px; display: grid; grid-template-columns: 290px 1fr; gap: 26px; align-items: center; }
+.quem b { font: italic 400 54px/1.05 'ivypresto-headline'; }
+.quem span { font-size: 34px; line-height: 1.26; }
+.mini { z-index: 4; border-radius: 22px; box-shadow: 0 30px 50px rgba(0,10,40,.55), 0 0 0 3px rgba(255,255,255,.85); object-fit: cover; }
+.plano { width: 430px; height: 540px; zoom: .8; overflow: hidden; border-radius: 18px; box-shadow: 0 0 0 2.5px rgba(255,255,255,.75), -18px 24px 34px rgba(0,10,40,.42); transform: rotateX(57deg) rotateZ(-38deg); }
+.plano > * { position: absolute; }
+.quadro { width: 276px; height: 350px; overflow: hidden; border-radius: 20px; z-index: 4; box-shadow: 0 22px 36px rgba(0,10,40,.5), 0 0 0 2.5px rgba(255,255,255,.8); background: conic-gradient(#2a66b8 25%, #1b4f9c 0 50%, #2a66b8 0 75%, #1b4f9c 0) 0 0 / 30px 30px; }
+.legq { width: 276px; text-align: center; font: 400 33px/1 'Nothing You Could Do'; z-index: 7; text-shadow: 0 2px 10px rgba(0,18,60,.95); }
+.rotulo { right: 40px; width: 250px; text-align: right; font: 400 36px/1.1 'Nothing You Could Do'; z-index: 7; text-shadow: 0 2px 10px rgba(0,18,60,.9); }
+.voz { left: 60px; right: 60px; z-index: 4; display: flex; align-items: center; justify-content: space-between; height: 178px; border-bottom: 1.5px solid rgba(255,255,255,.22); }
+.voz small { text-align: right; font-size: 31px; line-height: 1.4; opacity: .92; }
+.voz small b { display: block; font: 400 42px/1.2 'Nothing You Could Do'; color: #FFC23A; }
+.pedido { left: 44px; width: 700px; border-radius: 28px; padding: 34px 36px 38px; background: #F6F0E2; color: #0a2440; font: 500 29px/1.45 'DM Mono'; z-index: 4; box-shadow: 0 30px 55px rgba(0,10,40,.5); transform: rotate(-1.2deg); }
+.pedido small { display: block; font: 500 21px/1 'DM Mono'; letter-spacing: .16em; text-transform: uppercase; color: #A9600A; margin-bottom: 20px; }
+.regra { left: 112px; font-size: 36px; z-index: 5; text-shadow: 0 2px 14px rgba(0,18,60,.8); }
+.convite { left: 80px; right: 80px; border-radius: 28px; padding: 22px 36px 26px; text-align: center; background: rgba(3,18,48,.84); box-shadow: inset 0 0 0 1.5px rgba(255,180,18,.6); font-size: 32px; line-height: 1.34; z-index: 7; }
+.grao { inset: 0; mix-blend-mode: overlay; opacity: .3; pointer-events: none; z-index: 9; }
+.trama { inset: 0; z-index: 9; pointer-events: none; opacity: .09; background: radial-gradient(circle at 2px 2px, #fff 1px, transparent 1.6px) 0 0 / 7px 7px; mix-blend-mode: soft-light; }
+.borda { inset: 0; border-radius: 46px; box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.22); z-index: 10; pointer-events: none; }
+</style></head>
+<body><div class="card" id="c"></div>
+<svg width="0" height="0" style="position:absolute"><filter id="ruido"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="11"/><feColorMatrix type="saturate" values="0"/></filter></svg>
+<script>
+const D = /*__DADOS__*/null;
+const TELA = location.hash === '#tela', I = TELA ? 0 : Number(location.hash.slice(1)) || 0;
+const S = TELA ? { ...D.slides[0], feed: false, tela: null, heroiW: undefined, heroiY: undefined, heroiX: undefined, gigante: undefined, arrastaTexto: undefined, ...D.slides[0].telaPost } : D.slides[I];
+const c = document.getElementById('c');
+const add = (h) => { c.insertAdjacentHTML('beforeend', h); return c.lastElementChild; };
+const md = (s = '') => s.replace(/\*([^*]+)\*/g, '<em>$1</em>').replace(/\n/g, '<br>');
+const rng = (a) => () => { a |= 0; a = (a + 0x6D2B79F5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+const A = D.assets;
+const img = (id, cls, estilo) => A[id] && add(`<img class="${cls}" decoding="sync" src="${A[id]}" style="${estilo || ''}">`);
+const obj = (a, x, y, w, { blur = 0, rot = 0, esp = 1, z = 3, f = '' } = {}) => A[a] && add(`<div class="obj" style="left:${x}px;top:${y}px;width:${w}px;z-index:${z};transform:rotate(${rot}deg) scaleX(${esp});filter:${[blur && `blur(${blur}px)`, f].filter(Boolean).join(' ') || 'none'}"><img decoding="sync" src="${A[a]}"></div>`);
+const centro = (cls, html, top) => add(`<div class="centro ${cls}" style="top:${top}px">${html}</div>`);
+const titulos = (top = 140) => { if (S.dica) add(`<div class="dica">${S.dica}</div>`); centro('l1', md(S.linha1), top); centro('l2', md(S.linha2), top + 74); };
+const nota = (t, x, y, w = 280, rot = -6, tam = 42) => add(`<div class="nota" style="left:${x}px;top:${y}px;width:${w}px;transform:rotate(${rot}deg);font-size:${tam}px">${t}</div>`);
+
+// ── riscos: pincel seco desenhado em canvas, com semente fixa ──
+const cv = document.createElement('canvas'); cv.className = 'riscos'; cv.width = 1012; cv.height = 1282; const g = cv.getContext('2d');
+const R = rng(97 + I);
+const spline = (p, passo = 1.4) => { const out = [];
+  for (let i = 0; i < p.length - 1; i++) { const a = p[i - 1] || p[i], b = p[i], d = p[i + 1], e = p[i + 2] || p[i + 1], n = Math.max(2, Math.ceil(Math.hypot(d[0] - b[0], d[1] - b[1]) / passo));
+    for (let k = 0; k < n; k++) { const t = k / n, t2 = t * t, t3 = t2 * t;
+      out.push([0, 1].map((j) => .5 * (2 * b[j] + (-a[j] + d[j]) * t + (2 * a[j] - 5 * b[j] + 4 * d[j] - e[j]) * t2 + (-a[j] + 3 * b[j] - 3 * d[j] + e[j]) * t3))); } }
+  out.push(p[p.length - 1]); return out; };
+const risco = (p, { w = 7, cor = '#fff' } = {}) => {
+  const s = spline(p), n = s.length; g.fillStyle = cor; g.shadowColor = 'rgba(0,16,60,.55)'; g.shadowBlur = 5; g.shadowOffsetY = 2;
+  for (let passada = 0; passada < 3; passada++) { const dx = passada ? (R() - .5) * w * .9 : 0, dy = passada ? (R() - .5) * w * .9 : 0, fase = R() * 6;
+    for (let i = 0; i < n; i++) { const t = i / n, pr = Math.min(1, t * 7 + .35, (1 - t) * 3.2 + .12);
+      if (passada && R() < .35) continue;
+      g.globalAlpha = passada ? .5 : .95;
+      g.beginPath(); g.arc(s[i][0] + dx + Math.sin(t * 23 + fase) * .7 + (R() - .5) * .9, s[i][1] + dy + (R() - .5) * .9, w * (passada ? .2 : .48) * pr * (.85 + R() * .3), 0, 7); g.fill(); } }
+  g.globalAlpha = 1;
+};
+const seta = (p, o) => { risco(p, o); const [x, y] = p[p.length - 1], [px, py] = p[p.length - 2], a = Math.atan2(y - py, x - px), L = 28;
+  for (const s of [-.55, .55]) risco([[x - Math.cos(a + s) * L, y - Math.sin(a + s) * L], [x - Math.cos(a + s * .6) * L * .45, y - Math.sin(a + s * .6) * L * .45], [x, y]], o); };
+const volta = (cx, cy, rx, ry, o) => { const p = []; for (let k = 0; k <= 13; k++) { const a = -1.9 + k / 13 * 7.1, f = 1 + (R() - .5) * .07 + (k > 10 ? .07 : 0); p.push([cx + Math.cos(a) * rx * f, cy + Math.sin(a) * ry * f]); } risco(p, o); };
+const sublinha = (x, y, L, o) => { risco([[x, y + 5], [x + L * .35, y - 2], [x + L * .72, y - 5], [x + L, y - 1]], o); risco([[x + L * .12, y + 18], [x + L * .5, y + 9], [x + L * .86, y + 8]], { ...o, w: (o?.w || 7) * .65 }); };
+const brilho = (x, y, r, o) => { for (const a of [-1.9, -.9, .1]) risco([[x + Math.cos(a) * r * .45, y + Math.sin(a) * r * .45], [x + Math.cos(a) * r * .75, y + Math.sin(a) * r * .75], [x + Math.cos(a) * r, y + Math.sin(a) * r]], o); };
+const xis = (x, y, s, o) => { risco([[x - s, y - s], [x - s * .2, y - s * .1], [x + s, y + s]], o); risco([[x + s, y - s * .9], [x + s * .1, y], [x - s * .9, y + s]], o); };
+const certo = (x, y, s, o) => risco([[x - s, y], [x - s * .45, y + s * .55], [x - s * .2, y + s * .7], [x + s * .3, y - s * .05], [x + s, y - s * .9]], o);
+
+// ── moldura ──
+const grade = (op = 1) => { let s = `<svg width="1012" height="1282" fill="none" stroke="#fff" style="left:0;top:0;opacity:${op}">`;
+  for (let x = 74; x < 1012; x += 144) s += `<line x1="${x}" y1="112" x2="${x}" y2="800" opacity=".13"/>`;
+  for (let y = 112; y <= 800; y += 172) s += `<line x1="0" y1="${y}" x2="1012" y2="${y}" opacity=".13"/>`;
+  s += '<path d="M506 112 L880 486 L506 860 L132 486 Z" opacity=".16"/><circle cx="506" cy="620" r="300" opacity=".14"/><circle cx="506" cy="620" r="96" opacity=".10"/>';
+  for (const [x, d] of [[26, 1], [986, -1]]) for (let k = 0; k <= 62; k++) { const y = 150 + k * 10, L = k % 5 === 0 ? 16 : 8; s += `<line x1="${x}" y1="${y}" x2="${x + d * L}" y2="${y}" opacity=".28"/>`; }
+  add(s + '</svg>'); };
+const campo = () => { img('fundo', 'fundo'); add('<div class="ceu"></div>'); add('<div class="luz"></div>'); grade(); };
+const liso = () => { add('<div class="liso"></div>'); grade(.8); };
+const flores = (y = 0) => { obj('tufo', -40, 1050 + y, 1100, { z: 4 }); obj('papoula', -200, 985 + y, 500, { blur: 11, rot: -14, z: 6 }); obj('margarida', 800, 1050 + y, 380, { blur: 12, rot: 20, z: 6 }); };
+
+// ── título gigante: mesmas proporções da capa aprovada ("VALOR") ──
+const medir = (txt, el) => { const x = document.createElement('canvas').getContext('2d'), cs = getComputedStyle(el); x.font = `${cs.fontWeight} 100px ${cs.fontFamily}`; return x.measureText(txt); };
+const linhaBase = (el) => { const s = document.createElement('span'); s.style.cssText = 'display:inline-block;width:0;height:0;vertical-align:baseline'; el.appendChild(s); const y = s.getBoundingClientRect().top - el.getBoundingClientRect().top; s.remove(); return y; };
+const ajustes = [];
+const gigante = (topo, alt, larg, x0) => {
+  const resto = add(`<div class="resto">${S.resto}</div>`), cap = add(`<div class="cap">${S.capitular}</div>`);
+  if (S.capFonte) cap.style.fontFamily = `'${S.capFonte}'`;
+  ajustes.push(() => {
+    const semAcento = S.resto.normalize('NFD').replace(/[̀-ͯ]/g, '');
+    const m = medir(semAcento, resto), fs = alt / m.actualBoundingBoxAscent * 100;
+    const sx = larg / ((m.actualBoundingBoxLeft + m.actualBoundingBoxRight) * fs / 100);
+    Object.assign(resto.style, { fontSize: fs + 'px', left: x0 + 'px', top: '0px', transform: 'none' });
+    const rb = linhaBase(resto); resto.style.top = (topo - (rb - alt)) + 'px'; resto.style.transform = `scaleX(${sx})`;
+    const mc = medir(S.capitular, cap), ch = mc.actualBoundingBoxAscent + mc.actualBoundingBoxDescent, cw = mc.actualBoundingBoxLeft + mc.actualBoundingBoxRight;
+    const cfs = Math.min(alt * 1.0 / ch * 100, (x0 + 14 - 42) / cw * 100);
+    Object.assign(cap.style, { fontSize: cfs + 'px', left: (42 + mc.actualBoundingBoxLeft * cfs / 100) + 'px', top: '0px' });
+    const cb = linhaBase(cap); cap.style.top = (topo - (cb - mc.actualBoundingBoxAscent * cfs / 100)) + 'px';
+  });
+};
+const frase = (top) => { const f = centro('frase', `<span>${S.antes}</span><em>${S.destaque}</em><span>${S.depois}</span>`, top);
+  ajustes.push(() => { const em = f.querySelector('em').getBoundingClientRect(), cr = c.getBoundingClientRect(); g.__frase || (g.__frase = 1, volta(em.left - cr.left + em.width / 2, em.top - cr.top + em.height * .56, em.width / 2 + 6, em.height * .5, { w: 4.5 })); }); };
+
+// herói da capa: grande, nítido, na frente das letras. Caixa por herói (x é centrado).
+const HEROIS = { heroi_busto: { w: 646, y: 570 }, heroi_pc: { w: 690, y: 566 }, heroi_mao: { w: 660, y: 545 } };
+// tela com cara de feed: cabeçalho, o post na largura toda da tela e os botões (sem números inventados)
+const feed = (W, t, s) => {
+  const H = W * 1233 / 709, sw = t[2] * W, u = (n) => (n * sw).toFixed(1) + 'px';
+  const ic = (d) => `<svg viewBox="0 0 24 24" style="width:${u(.075)};height:${u(.075)};fill:none;stroke:#fff;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round">${d}</svg>`;
+  return `<div style="position:absolute;left:${t[0] * 100}%;top:${t[1] * 100}%;width:${t[2] * 100}%;height:${(t[3] * H).toFixed(1)}px;overflow:hidden;border-radius:${s.telaRaio || 10}px;background:#080b12;font-family:'sofia-pro';color:#fff">
+    <div style="position:absolute;left:50%;top:${u(.012)};width:${u(.05)};height:${u(.05)};margin-left:-${u(.025)};border-radius:50%;background:#000;box-shadow:0 0 0 1.5px #1c2431"></div>
+    <div style="position:absolute;left:${u(.035)};top:${u(.085)};display:flex;align-items:center;gap:${u(.025)}">
+      <span style="width:${u(.09)};height:${u(.09)};border-radius:50%;overflow:hidden;background:#0a52b0;box-shadow:0 0 0 2px #FFB412"><img decoding="sync" src="${A.heroi_busto}" style="width:130%;margin:2% 0 0 -15%;display:block"></span>
+      <b style="font-weight:700;font-size:${u(.046)}">${D.perfil.replace('@', '')}</b></div>
+    <div style="position:absolute;left:0;top:${u(.215)};width:100%;height:${u(1282 / 1012)};overflow:hidden;border-radius:${u(46 / 1012)}"><img decoding="sync" src="${A[s.telaImg]}" style="position:absolute;left:${u(-34 / 1012)};top:${u(-34 / 1012)};width:${u(1080 / 1012)}"></div>
+    <div style="position:absolute;left:${u(.035)};right:${u(.035)};top:${u(.215 + 1282 / 1012 + .028)};display:flex;gap:${u(.04)}">
+      ${ic('<path d="M12 20S3 14.5 3 8.5A4.6 4.6 0 0 1 12 6a4.6 4.6 0 0 1 9 2.500C21 14.500 12 20 12 20Z"/>')}${ic('<path d="M21 11.500a8.5 8.5 0 0 1-12.5 7.500L3 21l2-5.500A8.5 8.5 0 1 1 21 11.500Z"/>')}${ic('<path d="M21 3 3 10.500l7.500 3L13.500 21 21 3Zm0 0L10.500 13.500"/>')}
+      <span style="margin-left:auto">${ic('<path d="M6 3h12v18l-6-4.500L6 21V3Z"/>')}</span></div>
+  </div>`;
+};
+const heroi = (id, { w, y, x } = {}, s = S) => { const h = HEROIS[id] || HEROIS.heroi_busto, W = w || h.w, X = x ?? (1012 - W) / 2, Y = y ?? h.y;
+  obj(id, X, Y, W, { z: 3, f: 'drop-shadow(0 0 2px rgba(255,255,255,.85)) drop-shadow(0 28px 36px rgba(0,16,50,.6))' });
+  // telas (computador, celular): o próprio post dentro da tela, na área medida do recorte
+  const t = s.tela;
+  if (t && s.feed && A[s.telaImg]) { const el = c.lastElementChild; el.insertAdjacentHTML('beforeend', feed(W, t, s)); el.style.position = 'absolute'; }
+  else if (t && A.mini_depois) { const el = c.lastElementChild; el.insertAdjacentHTML('beforeend', `<img decoding="sync" src="${A.mini_depois}" style="position:absolute;left:${t[0] * 100}%;top:${t[1] * 100}%;width:${t[2] * 100}%;height:${t[3] * 100}%;object-fit:contain;background:${s.telaFundo || '#000'};border-radius:${s.telaRaio || 10}px">`); el.style.position = 'absolute'; }
+  return A[id] && c.lastElementChild;
+};
+
+add(`<div class="cab">${D.perfil} | <b>${D.serie}</b></div>`); add('<div class="min">—</div>'); add('<div class="x">×</div>');
+
+const T = {
+  capa() {
+    campo();
+    frase(140); const gg = S.gigante || [242, 392]; gigante(gg[0], gg[1], 646, 316);
+    obj('borboleta', 34, 690, 150, { blur: 3, rot: -16, z: 2 });
+    heroi(S.heroi, { w: S.heroiW, y: S.heroiY, x: S.heroiX });
+    // com o post na tela, as flores nítidas ficam ATRÁS do aparelho para não cobrir o post
+    if (S.feed) { obj('tufo', -40, 1070, 1100, { z: 2 }); obj('papoula', -300, 1030, 500, { blur: 11, rot: -14, z: 6 }); obj('margarida', 800, 1070, 380, { blur: 12, rot: 20, z: 6 }); }
+    else flores(20);
+    obj('papoula', 900, 800, 220, { blur: 5, rot: 34, esp: -1, z: 6 });
+    nota(S.nota, 755, 770, 240, -8, 46);
+    seta([[886, 884], [868, 928], [822, 950], [764, 934]], { w: 6, cor: '#fff' });
+    brilho(944, 756, 44, { w: 5, cor: '#FFC23A' });
+  },
+  camadas() {
+    liso(); titulos(128);
+    const E = 276 / 1012, capa = D.slides[0];
+    const im = (id, x, y, w, extra = '') => `<img decoding="sync" src="${A[id]}" style="position:absolute;left:${x}px;top:${y}px;width:${w}px;${extra}">`;
+    let g2 = ''; for (let x = 74; x < 1012; x += 144) g2 += `<line x1="${x}" y1="112" x2="${x}" y2="800"/>`; for (let y = 112; y <= 800; y += 172) g2 += `<line x1="0" y1="${y}" x2="1012" y2="${y}"/>`;
+    // título na camada: mesma posição e altura da capa quando ela usa `gigante`
+    const gb = capa.gigante ? capa.gigante[0] + capa.gigante[1] : 760, gk = capa.gigante ? capa.gigante[1] / 392 : 1;
+    const camadas = [
+      `<img decoding="sync" src="${A.fundo}" style="position:absolute;inset:0;width:1012px;height:1282px;object-fit:cover;object-position:50% 100%">`,
+      `<svg width="1012" height="1282" fill="none" stroke="#fff" stroke-width="5" style="position:absolute;left:0;top:0">${g2}<path d="M506 112 L880 486 L506 860 L132 486 Z"/><circle cx="506" cy="620" r="300"/></svg>`,
+      `<svg width="1012" height="1282" style="position:absolute;left:0;top:0;overflow:visible"><text class="tl" x="316" y="${gb}" textLength="646" lengthAdjust="spacingAndGlyphs" fill="#fff" style="font:800 ${540 * gk}px 'obviously-compressed'">${capa.resto}</text><text x="30" y="${gb - 20 * gk}" fill="#FFB412" stroke="#FFB412" stroke-width="8" style="font:400 ${520 * gk}px '${capa.capFonte || 'Great Vibes'}'">${capa.capitular}</text></svg>`,
+      im(capa.heroi, 183, 300, 646),
+      im('tufo', -40, 880, 1100) + im('papoula', -170, 760, 500, 'filter:blur(9px)') + im('margarida', 740, 860, 380, 'filter:blur(9px)'),
+      `<div style="position:absolute;left:0;right:0;top:50px;text-align:center;font:700 62px/1 'sofia-pro'">${D.perfil}</div><div style="position:absolute;left:0;right:0;top:170px;text-align:center;font:300 66px/1 'sofia-pro'">${capa.antes} ${capa.destaque} ${capa.depois}</div><div style="position:absolute;right:50px;bottom:60px;font:400 56px/1 'sofia-pro';padding:28px 46px 34px;border-radius:70px;background:rgba(8,20,30,.88)">${capa.arrastaTexto || 'arrasta que eu mostro'} →</div>`,
+    ];
+    if (capa.feed) { const el = heroi(capa.heroi, { w: capa.heroiW, y: capa.heroiY, x: capa.heroiX }, capa); camadas[3] = el.outerHTML; el.remove(); }
+    camadas.forEach((html, k) => {
+      const x = 62 + (k % 3) * 306, y = 318 + Math.floor(k / 3) * 396, rot = [-1.6, 1, -.8, 1.2, -1, 1.5][k];
+      add(`<div class="quadro" style="left:${x}px;top:${y}px;transform:rotate(${rot}deg)"><div style="position:absolute;width:1012px;height:1282px;transform:scale(${E});transform-origin:0 0">${html}</div></div>`);
+      add(`<div class="legq" style="left:${x}px;top:${y + 356}px">${k + 1}. ${S.rotulos[k]}</div>`);
+    });
+    nota(S.nota, 756, 196, 220, 6, 40);
+    seta([[868, 290], [862, 304], [846, 314], [822, 320]], { w: 5 });
+    centro('texto', md(S.texto), 1128); c.lastElementChild.style.fontSize = '37px';
+  },
+  quem() {
+    liso(); titulos(132);
+    S.itens.forEach(([nome, faz], k) => add(`<div class="caixa quem" style="top:${356 + k * 178}px;height:158px${k === 0 ? ';background:#F6F0E2;color:#0a2440;text-shadow:none' : ''}"><b style="${k === 0 ? 'color:#A9600A' : 'color:#FFC23A'}">${nome}</b><span>${faz}</span></div>`));
+    centro('texto', md(S.texto), 1100);
+    const ult = S.itens.at(-1)[0];
+    if (ult === 'Eu') volta(143, 356 + 3 * 178 + 80, 62, 46, { w: 5.5, cor: '#fff' });
+    else ajustes.push(() => { if (g.__quem) return; const b = [...c.querySelectorAll('.quem b')].at(-1), r = document.createRange(); r.selectNodeContents(b);
+      const q = r.getBoundingClientRect(), cr = c.getBoundingClientRect(); g.__quem = 1; volta(q.left - cr.left + q.width / 2, q.top - cr.top + q.height / 2, q.width / 2 + 24, q.height / 2 + 8, { w: 5.5, cor: '#fff' }); });
+    obj('margarida', -150, 1060, 330, { blur: 9, rot: -20, z: 6 });
+  },
+  heroi() {
+    liso(); titulos(140);
+    img('mini_antes', 'mini', 'left:58px;top:420px;width:420px;height:525px;transform:rotate(-3deg);filter:saturate(.55) brightness(.72)');
+    img('mini_depois', 'mini', 'left:528px;top:385px;width:430px;height:538px;transform:rotate(2deg)');
+    xis(268, 682, 120, { w: 15, cor: '#FF6B4A' });
+    nota(S.notaA, 140, 962, 240, -5, 50);
+    nota(S.notaB, 640, 948, 260, -5, 50);
+    certo(906, 396, 52, { w: 13, cor: '#FFC23A' });
+    sublinha(668, 1010, 200, { w: 6, cor: '#FFC23A' });
+    centro('texto', md(S.texto), 1060);
+  },
+  letras() {
+    liso(); titulos(140);
+    const am = S.amostras ?? ['GRITA', 'Assina', 'palavra', 'explica isso.'];
+    const esp = [
+      `<span style="font:800 196px/.82 'obviously-compressed';text-shadow:0 0 22px rgba(255,255,255,.5)">${am[0]}</span>`,
+      `<span style="font:400 142px/1.2 'Alex Brush';color:#FFB412;-webkit-text-stroke:3px #FFB412">${am[1]}</span>`,
+      `<span style="font:italic 400 104px/1 'ivypresto-headline';color:#FFC23A">${am[2]}</span>`,
+      `<span style="font:300 68px/1 'sofia-pro'">${am[3]}</span>`,
+    ];
+    S.vozes.forEach(([nome, papel], k) => add(`<div class="voz" style="top:${352 + k * 178}px">${esp[k]}<small><b>${papel}</b>${nome}</small></div>`));
+    centro('texto', md(S.texto), 1096);
+    brilho(318, 396, 40, { w: 5, cor: '#FFC23A' });
+    obj('borboleta', 868, 1170, 120, { blur: 3, rot: 18, z: 6 });
+  },
+  pedido() {
+    liso(); titulos(140);
+    add(`<div class="pedido" style="top:358px"><small>${S.cartao ?? 'o que o Claude mandou pro ChatGPT'}</small>${S.prompt.replace(/\n/g, '<br>')}</div>`);
+    obj(S.asset, 736, 560, 262, { z: 5, rot: 4, f: 'drop-shadow(0 22px 28px rgba(0,12,44,.65))' });
+    // recorte que termina num corte reto (a mão): some em degradê embaixo
+    if (S.assetFade) c.lastElementChild.style.maskImage = 'linear-gradient(#000 76%, transparent 99%)';
+    S.regras.forEach((t, k) => { add(`<div class="regra" style="top:${966 + k * 60}px">${t}</div>`); certo(80, 988 + k * 60, 17, { w: 6, cor: '#FFC23A' }); });
+    nota(S.nota, 760, 345, 220, 7, 48);
+    seta([[800, 405], [765, 430], [735, 428], [705, 410]], { w: 5.5 });
+  },
+  leque() {
+    liso(); titulos(140);
+    const m = [['mini1', 40, 520, -17], ['mini3', 622, 520, 17], ['mini2', 150, 470, -8], ['mini4', 512, 470, 8], ['mini_depois', 322, 430, 0]];
+    m.forEach(([id, x, y, rot], k) => img(id, 'mini', `left:${x}px;top:${y}px;width:${k === 4 ? 368 : 350}px;height:${k === 4 ? 460 : 438}px;transform:rotate(${rot}deg);z-index:${3 + k}`));
+    nota(S.nota, 700, 340, 240, 6, 50);
+    seta([[760, 400], [720, 405], [690, 420], [668, 448]], { w: 6 });
+    brilho(300, 424, 48, { w: 5, cor: '#FFC23A' });
+    centro('texto', md(S.texto), 1050);
+    obj('papoula', -170, 1090, 380, { blur: 10, rot: -14, z: 6 });
+  },
+  fecho() {
+    campo();
+    frase(132); gigante(330, 330, 650, 296);
+    heroi(S.heroi, { w: 490, y: 560 });
+    flores(30);
+    add('<div style="inset:0;z-index:6;background:linear-gradient(180deg, transparent 68%, rgba(3,20,56,.9) 86%)"></div>');
+    centro('texto', md(S.texto), 1032); c.lastElementChild.style.zIndex = 7;
+    add(`<div class="convite" style="top:1148px">${md(S.convite)}</div>`);
+    nota(S.nota, 752, 690, 220, -8, 50);
+    brilho(940, 690, 46, { w: 5, cor: '#FFC23A' });
+    sublinha(792, 752, 150, { w: 5 });
+  },
+};
+
+T[S.tipo]();
+c.appendChild(cv);
+if (S.arrasta ?? I < D.slides.length - 1) add(`<div class="arrasta">${S.arrastaTexto || (S.tipo === 'capa' ? 'arrasta que eu mostro' : 'arrasta')}<i>→</i></div>`);
+add('<div class="trama"></div>');
+add('<svg class="grao" width="1012" height="1282"><rect width="100%" height="100%" filter="url(#ruido)"/></svg>');
+add('<div class="borda"></div>');
+const encolhe = (el, passou, min = 22) => { let t = parseFloat(getComputedStyle(el).fontSize); while (passou() && t > min) el.style.fontSize = --t + 'px'; };
+const caixa = (el) => el.offsetTop + el.offsetHeight;
+const encaixa = () => {
+  c.querySelectorAll('.frase, .l1, .l2').forEach((el) => { el.style.whiteSpace = 'nowrap'; const itens = [...el.childNodes], r = document.createRange(); r.selectNodeContents(el);
+    Object.assign(el.style, { width: '', left: '', right: '', transform: '' }); const larg = r.getBoundingClientRect().width; if (larg > el.clientWidth + 1) { const k = el.clientWidth / larg; el.style.width = larg + 'px'; el.style.left = (1012 - larg) / 2 + 'px'; el.style.right = 'auto'; el.style.transform = `scale(${k})`; } });
+  c.querySelectorAll('.centro.texto').forEach((el) => encolhe(el, () => caixa(el) > (S.tipo === 'fecho' ? 1140 : 1232)));
+  // convite que passaria do rodapé do cartão sobe; só diminui a letra se fosse encostar na frase de cima
+  c.querySelectorAll('.convite').forEach((el) => { const cima = c.querySelector('.centro.texto'), min = cima ? caixa(cima) + 14 : 0, sobe = () => { el.style.top = (1148 + el.offsetHeight > 1283 ? 1262 - el.offsetHeight : 1148) + 'px'; };
+    sobe(); encolhe(el, () => { sobe(); return el.offsetTop < min; }); });
+  c.querySelectorAll('.quem span').forEach((el) => encolhe(el, () => el.offsetHeight > 140));
+  c.querySelectorAll('.pedido').forEach((el) => encolhe(el, () => caixa(el) > 950, 18));
+  c.querySelectorAll('.voz > span').forEach((el) => encolhe(el, () => el.offsetWidth > 540, 40));
+};
+const ajusta = () => { encaixa(); ajustes.forEach((f) => f()); };
+document.fonts.ready.then(() => { ajusta(); setTimeout(ajusta, 1200); setTimeout(ajusta, 4000); });
+</script>
+</body></html>

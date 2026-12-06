@@ -1,0 +1,249 @@
+{
+  "id": "feito-celular-4b7e1c",
+  "titulo": "Esse post todo foi feito com o Claude (capa do celular)",
+  "estilo": "feito",
+  "tema": "Bastidores: como um design de alta qualidade é feito com o Claude, com dicas",
+  "perfil": "@pedroborela.dev",
+  "serie": "Bastidores",
+  "criadoEm": "2026-12-03T00:40:00.000Z",
+  "slides": [
+    {
+      "tipo": "capa",
+      "antes": "esse",
+      "destaque": "post",
+      "depois": "todo foi feito com o",
+      "capitular": "C",
+      "resto": "LAUDE",
+      "nota": "zero photoshop!",
+      "heroi": "heroi_mao",
+      "capFonte": "Alex Brush",
+      "tela": [
+        0.352,
+        0.024,
+        0.497,
+        0.607
+      ],
+      "telaRaio": 40,
+      "feed": true,
+      "telaImg": "tela_post",
+      "heroiW": 860,
+      "heroiY": 562,
+      "heroiX": -10,
+      "arrastaTexto": "arrasta",
+      "gigante": [
+        236,
+        332
+      ],
+      "capaEmMini": "mini_depois",
+      "telaPost": {
+        "heroi": "heroi_busto",
+        "capFonte": "Alex Brush"
+      }
+    },
+    {
+      "tipo": "camadas",
+      "linha1": "Um post é feito",
+      "linha2": "*de camadas.*",
+      "rotulos": [
+        "paisagem",
+        "grade e luz",
+        "título",
+        "herói",
+        "flores",
+        "assinatura"
+      ],
+      "texto": "Texto nunca vai *dentro da imagem.*",
+      "nota": "é tudo daqui"
+    },
+    {
+      "tipo": "quem",
+      "linha1": "Quem fez",
+      "linha2": "*o quê.*",
+      "itens": [
+        [
+          "Claude",
+          "roteiro, direção de arte, os pedidos de imagem, o layout em código e a revisão"
+        ],
+        [
+          "ChatGPT",
+          "pintou a paisagem, o herói e as flores"
+        ],
+        [
+          "Adobe e Google Fonts",
+          "as letras de verdade, sem acento errado"
+        ],
+        [
+          "Eu",
+          "mandei referência, reprovei o que ficou fraco e aprovei"
+        ]
+      ],
+      "texto": "A última parte é a que *não se terceiriza.*",
+      "nota": "essa!"
+    },
+    {
+      "tipo": "heroi",
+      "dica": "dica 1",
+      "linha1": "O herói tem que",
+      "linha2": "*mandar na capa.*",
+      "texto": "Reprovei a primeira: objeto fino, perdido embaixo do título. Agora ele é grande, toma o centro e se entende *de primeira.*",
+      "notaA": "fraco",
+      "notaB": "agora sim"
+    },
+    {
+      "tipo": "letras",
+      "dica": "dica 2",
+      "linha1": "Cada letra",
+      "linha2": "*tem um papel.*",
+      "vozes": [
+        [
+          "Obviously Compressed",
+          "a que grita"
+        ],
+        [
+          "Alex Brush",
+          "a que assina"
+        ],
+        [
+          "IvyPresto itálica",
+          "a palavra que importa"
+        ],
+        [
+          "Sofia Pro",
+          "a que explica"
+        ]
+      ],
+      "texto": "Uma fonte só, a padrão, deixa o post com *cara de modelo.*",
+      "nota": "repara na diferença"
+    },
+    {
+      "tipo": "pedido",
+      "dica": "dica 3",
+      "linha1": "O pedido real",
+      "linha2": "*do herói.*",
+      "asset": "heroi_mao",
+      "regras": [
+        "um objeto por imagem",
+        "fundo chapado, pra recortar",
+        "uma luz só, sempre do mesmo lado",
+        "nenhum texto dentro da imagem"
+      ],
+      "nota": "a tela vem preta",
+      "prompt": "“[…] uma mão adulta gigante […] segurando em pé um celular moderno sem marca […] com a tela completamente preta, lisa e sem reflexo […]\n\nFUNDO: cor sólida magenta pura #FF00FF […]\n[…] luz dourada de fim de tarde vinda da esquerda […]”",
+      "assetFade": true
+    },
+    {
+      "tipo": "leque",
+      "linha1": "O mesmo processo,",
+      "linha2": "*outros temas.*",
+      "texto": "Muda o assunto, a cor e o objeto. O *método* continua.",
+      "nota": "tudo meu"
+    },
+    {
+      "tipo": "fecho",
+      "antes": "segue pra ver",
+      "destaque": "nascer",
+      "depois": "o",
+      "capitular": "M",
+      "resto": "ÉTODO",
+      "texto": "Salva este post: as dicas já dão pra usar hoje.",
+      "convite": "Quer um design assim pra sua marca? *Me chama no direct.*",
+      "nota": "vem mais",
+      "heroi": "heroi_busto",
+      "capFonte": "Great Vibes"
+    }
+  ],
+  "assets": [
+    {
+      "id": "fundo",
+      "tipo": "fundo",
+      "prompt": "Paisagem fotográfica: céu azul cobalto profundo e limpo ocupando os 55% de cima (mais escuro no topo, clareando no horizonte), algumas nuvens brancas baixas, montanhas azuladas distantes com névoa, e embaixo um campo denso de papoulas laranja e margaridas brancas em colinas verdes. No primeiro plano as flores ficam grandes e um pouco desfocadas; ao fundo, nítidas e pequenas. Nenhum objeto, nenhum animal."
+    },
+    {
+      "id": "tufo",
+      "tipo": "recorte",
+      "prompt": "uma faixa horizontal e baixa de vegetação de primeiro plano: capim verde, papoulas laranja e pequenas margaridas brancas em várias alturas, bordas superiores irregulares com hastes finas, ocupando a largura toda da imagem. Sem terra, sem vaso."
+    },
+    {
+      "id": "papoula",
+      "tipo": "recorte",
+      "prompt": "uma única flor de papoula laranja grande e aberta, vista de frente um pouco de lado, pétalas finas translúcidas com veios, miolo escuro, sem caule longo."
+    },
+    {
+      "id": "margarida",
+      "tipo": "recorte",
+      "prompt": "uma única margarida branca grande, vista de frente um pouco de lado, miolo amarelo texturizado, sem caule longo."
+    },
+    {
+      "id": "borboleta",
+      "tipo": "recorte",
+      "prompt": "uma única borboleta de asas abertas em tons de âmbar e preto, vista de três quartos, em voo."
+    },
+    {
+      "id": "heroi_busto",
+      "tipo": "recorte",
+      "prompt": "um busto de mármore branco de uma escultura clássica inventada (não é obra nem pessoa real), jovem de cabelo cacheado, visto de frente, com olhos castanho-mel vivos e realistas olhando direto para a câmera, soprando uma grande bola de chiclete vermelho-coral brilhante, com fones de ouvido grandes dourado-amarelos na cabeça e uma pequena rachadura dourada no ombro. Do alto dos fones até a base do peito."
+    },
+    {
+      "id": "heroi_pc",
+      "tipo": "recorte",
+      "prompt": "um computador de mesa dos anos 90 de plástico translúcido azul-turquesa, formato arredondado e gorducho, visto exatamente de frente, com a tela grande retangular completamente preta, lisa e sem reflexo, dava para ver os circuitos dourados por dentro do plástico. Sem teclado."
+    },
+    {
+      "id": "heroi_mao",
+      "tipo": "recorte",
+      "prompt": "uma mão adulta gigante, vista de baixo para cima, segurando em pé um celular moderno sem marca, de frente para a câmera, com a tela completamente preta, lisa e sem reflexo, vertical e sem inclinação. O pulso entra por baixo."
+    },
+    {
+      "id": "mini_antes",
+      "tipo": "capa",
+      "prompt": ""
+    },
+    {
+      "id": "mini_depois",
+      "tipo": "capa",
+      "prompt": ""
+    },
+    {
+      "id": "mini1",
+      "tipo": "capa",
+      "prompt": ""
+    },
+    {
+      "id": "mini2",
+      "tipo": "capa",
+      "prompt": ""
+    },
+    {
+      "id": "mini3",
+      "tipo": "capa",
+      "prompt": ""
+    },
+    {
+      "id": "mini4",
+      "tipo": "capa",
+      "prompt": ""
+    },
+    {
+      "id": "tela_post",
+      "tipo": "capa",
+      "prompt": ""
+    }
+  ],
+  "objetos": [],
+  "legenda": "Esse post inteiro foi feito com o Claude: roteiro, direção de arte, layout e revisão. As imagens foram pintadas pelo ChatGPT a pedido dele, e as letras são do Adobe Fonts e do Google Fonts. Sem Photoshop.\n\nSalva as três dicas pro próximo post.\n\nQuer um design assim pra sua marca? Me chama no direct.\n\n#designgrafico #claude #inteligenciaartificial #direcaodearte #tipografia",
+  "atualizadoEm": "2026-12-03T12:23:02.797Z",
+  "render": {
+    "slides": [
+      "estudio/carrosseis-ia/feito-celular-4b7e1c/slides/01.png",
+      "estudio/carrosseis-ia/feito-celular-4b7e1c/slides/02.png",
+      "estudio/carrosseis-ia/feito-celular-4b7e1c/slides/03.png",
+      "estudio/carrosseis-ia/feito-celular-4b7e1c/slides/04.png",
+      "estudio/carrosseis-ia/feito-celular-4b7e1c/slides/05.png",
+      "estudio/carrosseis-ia/feito-celular-4b7e1c/slides/06.png",
+      "estudio/carrosseis-ia/feito-celular-4b7e1c/slides/07.png",
+      "estudio/carrosseis-ia/feito-celular-4b7e1c/slides/08.png"
+    ],
+    "contato": "estudio/carrosseis-ia/feito-celular-4b7e1c/contato.png",
+    "em": "2026-12-03T12:23:02.795Z"
+  }
+}
