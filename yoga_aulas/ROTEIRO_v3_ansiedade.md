@@ -1,8 +1,8 @@
 # Natureza em Cura · Aulas de Yoga · Roteiro v3: "Você conhece alguém assim?"
 
-> **Aprovado em 6/12** (sem os 27 kg e sem as 9 horas). O vídeo ainda segue a v2 até a Thaís gravar este texto.
+> **Aprovado em 6/12** (sem os 27 kg e sem as 9 horas). **Gravado e montado:** o vídeo segue a gravação da Thaís (`voz/`). A tabela do roteiro abaixo traz o texto que ela gravou e os tempos do vídeo final.
 
-Reel vertical 1080×1920, cerca de 75 s, narrado pela Thaís, com animação e fotos do estúdio.
+Reel vertical 1080×1920, 86,6 s, narrado pela Thaís, com animação e fotos do estúdio. Os silêncios da gravação foram cortados (de 91 s para 86,6 s). As cores seguem só a paleta da marca: roxos, lilás, o verde e o azul do logotipo, com amarelo só em detalhes.
 
 ## A ideia: o fio embolado
 
@@ -35,30 +35,30 @@ Por isso o texto diz **"ficou à frente"**, e não "comprovou que é mais eficaz
 
 ## Roteiro
 
-| tempo | bloco | Thaís fala | na tela |
+| tempo | bloco | Thaís fala (gravado) | na tela |
 |---|---|---|---|
-| 0–3 s | **GANCHO** | "Você conhece algum adulto ansioso?" | **VOCÊ CONHECE ALGUÉM ASSIM?** Um adulto desenhado com o coração batendo na camisa e um relógio girando rápido. Em cima da cabeça, um rabisco de fio começa a embolar. Som: tique-taque e coração. |
-| 3–5,5 s | | "Uma criança que não para quieta?" | Entra uma criança pulando sem parar (brinquedos voando), também com o fio embolando na cabeça. |
-| 5,5–9 s | | "Um adolescente que não consegue se concentrar?" | Entra um adolescente com o celular apitando (+99) e o olhar pulando de notificação em notificação. O fio dele é o mais embolado. |
-| 9–12 s | **O NÓ** | "Pois é. Os três podem ser sinais de ansiedade." | Os três fios se puxam para o centro e viram **um nó só**. Carimbo: **ANSIEDADE**. |
-| 12–17 s | **O BRASIL** | "E o Brasil é o país mais ansioso do mundo, segundo a OMS." | Fundo roxo escuro. O nó encolhe e vira o mapa do Brasil, todo de fio embolado. A medalha de **1º LUGAR** despenca. Pílula: **9,3% da população (OMS)**. |
-| 17–21 s | **O QUIZ** | "Agora me diz: qual atividade mais alivia a ansiedade? Musculação? Aeróbico?" | Um quiz no estilo do Instagram: **QUAL MAIS ALIVIA A ANSIEDADE?** com três botões: 🏋 Musculação · 🏃 Aeróbico · 🧘 Yoga. Um dedinho fica indeciso entre os dois primeiros. |
-| 21–26 s | **O PÓDIO** | "Uma meta-análise de 2026 comparou os exercícios, e o yoga ficou na frente dos dois." | O quiz vira um **pódio**: o aeróbico sobe no 3º, a musculação no 2º e o yoga, com o boneco meditando, no topo, com confete de pétalas. Fonte: *Liu et al., 2026*. |
-| 26–29 s | **A VIRADA** | "E sabe o que mais acalma uma cabeça embolada?" | Volta o nó de fio. Uma mão puxa a ponta e o nó **começa a se desfazer**, com som de fio esticando. |
-| 29–37 s | **A MANDALA (arteterapia)** | "Fazer arte com as mãos. Um estudo mostrou que colorir uma mandala por 20 minutos já reduz a ansiedade." | O fio solto vai **tecendo uma mandala olho de Deus ao vivo**, volta a volta, e em volta dela um anel de cronômetro conta **20 min**. Fonte: *Curry & Kasser, 2005*. |
-| 37–42 s | | "A arte acalma, desperta a criatividade e faz o tempo passar leve." | A mandala pronta gira devagar. Quatro palavras orbitam e entram uma a uma, no ritmo: **bem-estar · criatividade · foco · tempo leve**. Depois, a foto das crianças com as mandalas. |
-| 42–47 s | **A NATUREZA EM CURA** | "É pra isso que a Natureza em Cura existe: cuidar do mal do século, em cada pessoa da sua casa." | O fio da mandala se estica e desenha a **lótus da marca**. **O MAL DO SÉCULO TEM CUIDADO** · crianças · adolescentes · adultos (os três personagens do começo voltam, agora sem o fio na cabeça e sorrindo). |
-| 47–52 s | **A PROFESSORA** | "Eu sou a Thaís Campbell, professora de yoga, e vou cuidar de vocês." | Foto `thais_prece`, o nome **Thaís Campbell** e o carimbo verde **PROFESSORA RECÉM-FORMADA**. |
-| 52–61 s | **AS TURMAS** | "Tem Yoga Kids, Yoga pra adolescentes, Yoga pra adultos. E na sexta, a Mandala Yoga: yoga e artesanato juntos." | Quatro cartões entram presos por um fio, cada um com foto e horário: **YOGA KIDS** seg e qua, 18h · **ADOLESCENTES** ter e qui, 15h · **ADULTOS** ter e qui, 19h · **MANDALA YOGA** sex, 18h (crianças e adultos). |
-| 61–66 s | **VALORES** | "Uma vez por semana, 105 reais. Duas vezes, 145. Mandala Yoga, 135." | Etiquetas no varal de lã, como na v2: **R$ 105 · R$ 145 · R$ 135** e o selo **2ª aula na semana: + R$ 40**. |
-| 66–71 s | **CHAMADA** | "Chama no WhatsApp e vem desatar esse nó com a gente." | **VEM DESATAR ESSE NÓ**: o último pedaço de fio se solta e vira um laço. WhatsApp **(33) 99977-4309** · @NaturezaemCura · Rua da Conceição, 170 · Coqueiro. |
-| 71–75 s | **FECHO** | "Desperte sua natureza em cura." | Lótus, logotipo, assinatura manuscrita e os ramos crescendo nos quatro cantos. |
+| 0–11 s | **GANCHO e O NÓ** | "Você conhece algum adulto ansioso? E uma criança que não para quieta? E um adolescente que não consegue se concentrar? Pois é, os três podem ser sinais de ansiedade." | **VOCÊ CONHECE ALGUÉM ASSIM?** Entram, um por vez, o adulto, a criança e o adolescente (com o celular +99), cada um com um rabisco de fio azul embolando na cabeça e a frase em destaque ao lado: **ANSIOSO? · NÃO PARA QUIETA? · NÃO SE CONCENTRA?** Os três fios se juntam num nó só, com o carimbo **ANSIEDADE**. |
+| 11–17,9 s | **O BRASIL** | "E você sabia que o Brasil é o país mais ansioso do mundo, segundo a OMS?" | Fundo roxo escuro. O mapa do Brasil se enche de fio embolado, e a medalha de **1º lugar** cai sobre ele. Pílula: **9,3% da população, segundo a OMS**. |
+| 17,9–27,6 s | **O QUIZ** | "Agora me diz, você sabe qual atividade é mais significativa para o alívio da ansiedade, musculação ou aeróbico ou o próprio yoga?" | **AGORA ME DIZ:** um quiz no estilo do Instagram, **QUAL ATIVIDADE MAIS ALIVIA A ANSIEDADE?** As opções se revelam conforme ela fala: Musculação · Aeróbico · Yoga. Um dedinho fica indeciso, e pontos de interrogação vão aparecendo em volta. |
+| 27,6–34,1 s | **O PÓDIO** | "Uma meta-análise de 2026 comparou os exercícios e o yoga ficou na frente dos dois." | Pílula **META-ANÁLISE · 2026**. Uma lupa passa pelos três ícones, e cada um sobe no seu bloco: aeróbico em 3º, musculação em 2º e o yoga em 1º, com confete de pétalas. **O YOGA FICOU NA FRENTE!** Fonte: *Liu et al., 2026*. |
+| 34,1–40,3 s | **A VIRADA** | "Além disso, sabe o que mais acalma uma cabeça embolada? Fazer arte com as mãos." | O adulto em close, com o fio embolado na cabeça. Uma mão puxa a ponta, o fio se desfaz e o rosto relaxa num sorriso. **FAZER ARTE COM AS MÃOS**. |
+| 40,3–45,9 s | **A MANDALA** | "Outro estudo mostrou que colorir uma mandala por 20 minutos já reduz a ansiedade." | Uma mandala olho de Deus é tecida ao vivo, volta a volta, nas cores da marca. Um anel verde marca os **20 minutos**. **JÁ REDUZ A ANSIEDADE**. Fonte: *Curry & Kasser, 2005*. |
+| 45,9–51,6 s | **A ARTE** | "A arte acalma, desperta a criatividade e faz o tempo passar de forma leve." | **A ARTE**: a mandala pronta gira devagar, e as pílulas entram no ritmo da fala: **ACALMA · DESPERTA A CRIATIVIDADE · O TEMPO PASSA LEVE**. |
+| 51,6–58,3 s | **A NATUREZA EM CURA** | "É para isso que a Natureza em Cura existe, cuidar do mal do século em cada pessoa da sua casa." | A lótus e o nome da marca. **CUIDAR DO MAL DO SÉCULO**. Os três personagens do começo voltam calmos e sorrindo, sem o fio na cabeça: *em cada pessoa da sua casa*. |
+| 58,3–62,4 s | **A PROFESSORA** | "Eu sou a Thaís Campbell, professora de yoga e vou guiar vocês." | Foto da Thaís em prece, o nome **Thaís Campbell** e o carimbo verde **PROFESSORA RECÉM-FORMADA**. |
+| 62,4–69,8 s | **AS TURMAS** | "Tem yoga kids, yoga para adolescentes e yoga para adultos. E na sexta a tão querida aula de mandala." | **TEM YOGA PRA TODA A FAMÍLIA**: quatro cartões presos no varal, cada um com foto e horário. **YOGA KIDS** seg e qua, 18h · **ADOLESCENTES** ter e qui, 15h · **ADULTOS** ter e qui, 19h · **MANDALA YOGA** sex, 18h (crianças e adultos). |
+| 69,8–79,1 s | **VALORES** | "Uma vez por semana, 105 reais, duas vezes 145 e a aula de mandala 135 reais por mês." | **INVESTIMENTO**: etiquetas no varal, **R$ 105 · R$ 145 · R$ 135**, e o selo **2ª aula na semana: + R$ 40**. No fim, a família entra embaixo: *mesmo valor pra kids, adolescentes e adultos*. |
+| 79,1–82,4 s | **CHAMADA** | "Chama no WhatsApp e vem desatar esse nó com a gente." | **VEM DESATAR ESSE NÓ**: foto da Thaís, WhatsApp **(33) 99977-4309** · @NaturezaemCura · Rua da Conceição, 170 · Coqueiro. O último nó do fio se desfaz num laço verde. |
+| 82,4–86,6 s | **FECHO** | "Desperte sua natureza em cura." | Lótus, logotipo, **Te espero no tapete!**, a assinatura manuscrita e os ramos nos cantos. |
 
 **Som.** Começa tenso: tique-taque, coração e notificações em camadas que vão embolando junto com o fio. No pódio entra o tema em G maior. A partir da virada, a tigela tibetana e um violão calmo, com um *pop* de fio a cada volta da mandala.
 
 ---
 
-## Texto para a Thaís gravar
+## Texto que foi enviado para a Thaís gravar
+
+A gravação final ficou um pouco diferente deste texto; o que vale é a tabela acima.
+
 
 Uma frase por vez, duas vezes cada, com 2 segundos de silêncio entre elas.
 

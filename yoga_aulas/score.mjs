@@ -1,6 +1,6 @@
 // Aulas de Yoga · Natureza em Cura · trilha + SFX sintetizados em código. Determinístico (ruído com semente).
 // 120 BPM, Sol maior (G · D · Em · C). A música corre na grade fixa; os efeitos caem nas "batidas de projeto" B(d)
-// de tempo.json (hoje 1:1 com a grade; quando a narração chegar, as âncoras passam a seguir a voz, como em natureza_cura_s1).
+// de tempo.json, que segue a narração da Thaís (v3: d = 2 × segundos da fala; o arranjo escreve S(s)).
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -232,105 +232,98 @@ export function synth() {
     notes.forEach((m, j) => { const fr = note(m); add(mus, t0, len, (tt) => (Math.sin(TAU * fr * tt) + 0.3 * Math.sin(TAU * fr * 2.001 * tt)) * Math.min(1, tt / 1.2, (len - tt) / 1.2), { g, pan: -0.3 + j * 0.2, rev: 0.5 }); });
   };
 
-  // 0–12 · gancho: a cabeça inclina, o peso sobe
-  heartbeat(0, 6, 0.55);
-  { const n = 22; for (let j = 0; j < n; j++) tick(B(1) + (B(6) - B(1)) * Math.pow(j / n, 0.8), 1400 + j * 60, 0.05, 0.2); }
-  bass(B(0), ROOT.G, 3, 0.18); bass(B(3), ROOT.G + 1, 1.5, 0.15);
-  swell(B(3.5), B(6), 0.22);
-  boom(B(6), 0.7); stamp(B(6), 0.4); crash(B(6), 0.12);
-  groove(6, 12, { mel: false });
-  pop(B(6.5), 600, 0.12); stamp(B(8), 0.35); pop(B(9), 900, 0.06);
-  // 12–22 · o dia: 9 horas
-  whoosh(B(12), 0.35, 0.15, 500, 3500);
-  groove(12, 22);
-  for (let j = 0; j < 18; j++) tick(B(13) + j * 0.055, 2200, 0.045);
-  [15.5, 17, 18.5].forEach((b, j) => { pop(B(b), 500 + j * 120, 0.12); whoosh(B(b), 0.2, 0.08, 800, 2500, j % 2 ? 0.3 : -0.3); });
-  [13.5, 16, 17.5, 19].forEach((b, j) => pop(B(b), 760 + j * 40, 0.07, 0.3));
-  ping(B(18.75), 0.1, 0);
-  // 22–31 · ansiedade: coração disparado
-  boom(B(22), 0.45);
-  heartbeat(22, 31, 0.6);
-  { const [a, b] = realRange(22, 31); for (let k = a; k < b; k++) { bass(k * BEAT, ROOT.Em, BEAT * 0.9, 0.16); shaker(k * BEAT + BEAT / 2, 0.03); } }
-  [22, 22.4, 22.8].forEach((b) => stamp(B(b), 0.25));
-  whoosh(B(24), 0.3, 0.15, 3000, 400); stamp(B(24) + 0.3, 0.5); kaching(B(24) + 0.35, 0.08);
-  for (let j = 0; j < 14; j++) tick(B(25) + j * 0.23, 1000, 0.06, 0); // bipe do monitor
-  pop(B(27), 640, 0.12);
-  // 31–43 · crianças
-  whoosh(B(31), 0.35, 0.15, 3000, 600);
-  groove(31, 43, { melG: 0.045 });
-  whoosh(B(32.5), 0.25, 0.12, 600, 2600, 0.4); paper(B(32.6), 0.12);
-  for (let j = 0; j < 10; j++) tick(B(33.2) + j * 0.05, 2400, 0.045);
-  whoosh(B(36), 0.25, 0.12, 600, 2600, 0.4); paper(B(36.1), 0.12);
-  for (let j = 0; j < 14; j++) tick(B(36.7) + j * 0.045, 2000 + j * 50, 0.04);
-  stamp(B(39.5), 0.4); stamp(B(40.25), 0.45);
-  // 43–47.5 · para tudo: levanta a cabeça
-  boom(B(43), 0.35); whoosh(B(43), 0.3, 0.1, 2500, 300);
-  { const n = 16; for (let j = 0; j < n; j++) tick(B(44.5) + j * ((B(46.5) - B(44.5)) / n), 2600 - j * 80, 0.045); }
-  sprout(B(46.6), 0.12, 380); sprout(B(46.8), 0.08, 520); pop(B(46.75), 700, 0.1);
-  // 47.5–62 · respira comigo
-  bowl(B(47.5), 196, 0.22);
-  pad(B(47.5), B(60) - B(47.5), [55, 62, 67, 71], 0.045);
-  sopro(B(48), B(53) - B(48), true, 0.14); sopro(B(53), B(58.5) - B(53), false, 0.12);
-  for (let k = 0; k < 8; k++) glock(B(48.3 + k * 0.55), [67, 71, 74, 79, 78, 74, 71, 67][k], 0.035, (k % 2 ? 0.3 : -0.3));
-  glock(B(58.5), 79, 0.06); glock(B(58.5) + 0.12, 83, 0.05); stamp(B(59.5), 0.3);
-  swell(B(60), B(62), 0.18);
-  // 62–74 · a professora
-  crash(B(62), 0.12); whoosh(B(62), 0.4, 0.15, 3000, 500);
-  groove(62, 74);
-  shutter(B(62) + 0.05, 0.12); pop(B(62.5), 700, 0.08); pop(B(63.5), 640, 0.12); stamp(B(65), 0.45);
-  [68, 68.5, 69, 69.5].forEach((b, j) => { pop(B(b), 560 + j * 90, 0.12, j % 2 ? 0.3 : -0.3); glock(B(b), [74, 79, 83, 86][j], 0.04); });
-  // 74–94 · adultos e kids
-  for (const b0 of [74, 84]) {
-    whoosh(B(b0), 0.32, 0.15, 500, 3500, b0 === 74 ? -0.3 : 0.3);
-    shutter(B(b0 + 0.5), 0.12); pop(B(b0 + 2), 620, 0.13);
-    for (let j = 0; j < 4; j++) pop(B(b0 + 3 + j * 0.5), 760 + j * 70, 0.1, j % 2 ? 0.3 : -0.3);
-    sprout(B(b0 + 6.5), 0.1, 360);
-  }
-  groove(74, 94);
-  shutter(B(88.5), 0.12); boing(B(85), 0.1);
-  // 94–102 · adolescentes: notificações até +99, celular vira tapete
-  { const [a, b] = realRange(94, 97.5); for (let k = a; k < b; k++) { kick(k * BEAT, 0.6); shaker(k * BEAT + BEAT / 2, 0.035); } }
-  [94.5, 94.9, 95.3, 95.6, 95.9, 96.2, 96.45, 96.7].forEach((b, j) => ping(B(b), 0.08, j % 2 ? -0.4 : 0.4));
-  for (let j = 0; j < 12; j++) ping(B(96.8) + j * 0.05, 0.03, (j % 3 - 1) * 0.5);
-  whoosh(B(97.5), 0.3, 0.18, 3500, 300); boom(B(97.6), 0.4);
-  sprout(B(98.3), 0.12, 340); pop(B(98.8), 800, 0.1);
-  groove(98, 102);
-  pop(B(99), 620, 0.13); stamp(B(100), 0.35);
-  // 102–118 · mandala yoga: o fio tecendo
-  whoosh(B(102), 0.35, 0.14, 3000, 500);
-  groove(102, 118, { claps: false, melG: 0.05 });
-  pop(B(102.8), 700, 0.1);
-  scribble(B(103), B(107.5), 0.06);
-  for (let j = 0; j < 11; j++) pluck(B(103) + ((B(107.5) - B(103)) * j) / 11, [67, 71, 74, 79, 74, 71, 76, 79, 83, 79, 86][j], 0.07, 0.3);
-  stamp(B(104.5), 0.35); stamp(B(106), 0.35);
-  shutter(B(108.5), 0.14); pop(B(109.5), 800, 0.08);
-  pop(B(110), 620, 0.13); pop(B(111.5), 700, 0.1); sprout(B(113), 0.1, 360); shutter(B(115), 0.12);
-  // 118–128 · onde: mapa, pino, e o silêncio
-  whoosh(B(118), 0.35, 0.15, 500, 3500);
-  groove(118, 122.5, { mel: false });
-  pop(B(118.6), 520, 0.1); pop(B(119.5), 640, 0.1);
-  whoosh(B(120) + 0.2, 0.3, 0.12, 3000, 500); stamp(B(120) + 0.3, 0.45);
-  pop(B(121), 700, 0.12);
-  cidade(B(120.5), B(123), 0.14);
-  bowl(B(123), 262, 0.24); bowl(B(125.5), 196, 0.14);
-  pad(B(123), B(128) - B(123), [55, 62, 67, 71], 0.03);
-  swell(B(126.5), B(128), 0.16);
-  // 128–140 · valores
-  whoosh(B(128), 0.35, 0.15, 3000, 600);
-  groove(128, 140, { melG: 0.04 });
-  [129, 131.5, 134].forEach((b) => { whoosh(B(b), 0.22, 0.1, 2000, 600); for (let j = 0; j < 6; j++) tick(B(b) + 0.15 + j * 0.05, 2600 + j * 200, 0.04); kaching(B(b) + 0.45, 0.13); });
-  stamp(B(135.5), 0.45); pop(B(137.5), 640, 0.1);
-  // 140–150 · chamada
-  boom(B(140), 0.5); stamp(B(140), 0.35); crash(B(141), 0.1);
-  groove(141, 150);
-  shutter(B(141), 0.1);
-  ping(B(142), 0.1, 0); [141.5, 141.75, 142.5, 142.75].forEach((b, j) => sprout(B(b), 0.07, 340 + j * 40)); pop(B(143), 640, 0.12); pop(B(144), 720, 0.1);
-  // 150–158 · fecho
-  whoosh(B(150), 0.4, 0.15, 3000, 500);
-  bowl(B(150), 196, 0.2); sprout(B(150.25), 0.07, 360); sprout(B(150.5), 0.07, 400); kick(B(150), 0.6); strum(B(150), 'G', 0.08);
-  [150.5, 151, 151.5, 152].forEach((b, j) => glock(B(b), [67, 71, 74, 79][j], 0.06));
-  strum(B(152), 'C', 0.06); strum(B(153), 'D', 0.06); strum(B(154), 'G', 0.08);
-  pop(B(154), 700, 0.1); glock(B(154), 79, 0.06); glock(B(154), 83, 0.04);
+  // ---------- arranjo v3 · tudo no tempo da fala: S(s), s em segundos do áudio original ----------
+  const S = (s) => B(s * 2);
+  const G = (a, b, o) => groove(a * 2, b * 2, o);
+  // 0–8,8 · você conhece alguém assim? (tensão: coração, relógio, notificações)
+  heartbeat(0.6, 2 * 8.8, 0.42);
+  { const [a, b] = realRange(0.6, 2 * 8.8); for (let k = a; k < b; k++) { bass(k * BEAT, ROOT.Em, BEAT * 0.9, 0.12); tick(k * BEAT + BEAT / 2, 1500, 0.04, 0.3); } }
+  stamp(S(0.3), 0.25); stamp(S(0.75), 0.3);
+  [1.3, 3.45, 5.6].forEach((s, j) => { whoosh(S(s) + 0.3, 0.3, 0.12, 600, 3200, -0.3); pop(S(s) + 0.35, 560 + j * 90, 0.1); scribble(S(s + 0.4), S(s + 2.6), 0.035); });
+  [2.16, 4.28, 6.94].forEach((s) => stamp(S(s), 0.28));
+  for (let j = 0; j < 4; j++) boing(S(3.6) + j * 0.33, 0.04);
+  ping(S(6.48), 0.09, 0.3); for (let j = 0; j < 8; j++) ping(S(6.7) + j * 0.17, 0.035, (j % 3 - 1) * 0.5);
+  // 8,8–12,3 · o nó: ANSIEDADE
+  scribble(S(9.0), S(11.1), 0.07); swell(S(9.0), S(11.28), 0.2);
+  pop(S(9.62), 520, 0.1); stamp(S(10.62), 0.3);
+  boom(S(11.28), 0.6); stamp(S(11.28), 0.5); crash(S(11.28), 0.1);
+  // 12,3–19,8 · o Brasil, o país mais ansioso
+  heartbeat(2 * 12.3, 2 * 19.7, 0.55);
+  { const [a, b] = realRange(2 * 12.3, 2 * 19.7); for (let k = a; k < b; k++) { bass(k * BEAT, ROOT.Em, BEAT * 0.9, 0.15); shaker(k * BEAT + BEAT / 2, 0.03); } }
+  pop(S(12.4), 700, 0.1); whoosh(S(13.0) + 0.3, 0.35, 0.14, 3000, 500); scribble(S(13.3), S(17.5), 0.04);
+  [13.58, 14.78, 16.14].forEach((s) => stamp(S(s), 0.3));
+  whoosh(S(16.3), 0.3, 0.15, 3000, 400); stamp(S(16.3) + 0.3, 0.5); kaching(S(16.3) + 0.35, 0.08);
+  pop(S(17.5), 640, 0.12);
+  // 19,8–31 · o quiz
+  whoosh(S(19.7), 0.35, 0.15, 3000, 600);
+  G(19.7, 30.95, { mel: false, claps: true, hat: 0.03 });
+  stamp(S(19.78), 0.3); stamp(S(20.14), 0.32);
+  whoosh(S(21.04), 0.3, 0.14, 500, 3500); pop(S(21.04) + 0.1, 520, 0.12); paper(S(21.3), 0.1); paper(S(21.65), 0.1);
+  [26.74, 28.22, 29.48].forEach((s, j) => { pop(S(s), 600 + j * 120, 0.13, (j - 1) * 0.3); glock(S(s), [71, 74, 79][j], 0.04); });
+  for (let j = 0; j < 10; j++) tick(S(29.7) + j * 0.12, 2200 - (j % 2) * 400, 0.05); // dedinho indeciso
+  // 31–37,8 · o pódio
+  whoosh(S(30.95), 0.32, 0.15, 500, 3500, -0.3);
+  pop(S(31.22), 620, 0.12);
+  { const t0 = S(31.6), t1 = S(34.3); let x = t0, dt = 0.25; while (x < t1) { clap(x, 0.06 + 0.1 * (x - t0) / (t1 - t0), 0); x += dt; dt = Math.max(0.06, dt * 0.93); } } // rufar
+  [[34.36, 0], [34.98, 1]].forEach(([s, j]) => { whoosh(S(s) + 0.25, 0.25, 0.1, 400, 2500, j ? -0.3 : 0.3); stamp(S(s) + 0.3, 0.3); });
+  whoosh(S(35.52) + 0.3, 0.3, 0.14, 400, 3500); boom(S(35.52) + 0.3, 0.45); crash(S(35.6), 0.14);
+  sprinkles(S(36.32), 1.6, 0.05); [79, 83, 86, 91].forEach((m, j) => glock(S(36.32) + j * 0.09, m, 0.05));
+  G(35.5, 37.75, { melG: 0.05 });
+  // 37,8–44,7 · a virada: cabeça embolada → arte com as mãos
+  whoosh(S(37.75), 0.35, 0.14, 3000, 500);
+  scribble(S(37.9), S(41.6), 0.05);
+  { const [a, b] = realRange(2 * 37.75, 2 * 42.6); for (let k = a; k < b; k++) { kick(k * BEAT, 0.45); bass(k * BEAT, ROOT.Em, BEAT * 0.8, 0.1); } }
+  stamp(S(39.2), 0.25); stamp(S(41.02), 0.3);
+  bowl(S(42.6), 196, 0.2); whoosh(S(44.4), 1.8, 0.1, 300, 2400, 0.4); scribble(S(42.6), S(44.5), 0.05);
+  sprout(S(43.2), 0.12, 380); sprout(S(43.4), 0.08, 520);
+  pad(S(42.6), S(44.66) - S(42.6), [55, 62, 67, 71], 0.035);
+  stamp(S(42.6), 0.3); stamp(S(43.34), 0.32);
+  // 44,7–50,6 · a mandala sendo tecida
+  G(44.6, 50.55, { claps: false, melG: 0.05 });
+  pop(S(44.7), 700, 0.08);
+  for (let j = 0; j < 11; j++) pluck(S(44.8) + ((S(50.2) - S(44.8)) * j) / 11, [67, 71, 74, 79, 74, 71, 76, 79, 83, 79, 86][j], 0.07, 0.3);
+  stamp(S(46.02), 0.3);
+  pop(S(47.34), 620, 0.13); for (let j = 0; j < 12; j++) tick(S(47.34) + j * ((S(48.6) - S(47.34)) / 12), 2600, 0.045);
+  stamp(S(48.8), 0.4); sprout(S(49.2), 0.1, 380);
+  // 50,6–56,4 · a arte
+  G(50.55, 56.4, { melG: 0.05 });
+  stamp(S(50.76), 0.35);
+  [51.08, 52.54, 54.44].forEach((s, j) => { pop(S(s), 620 + j * 90, 0.13, (j - 1) * 0.3); sprout(S(s) + 0.1, 0.07, 340 + j * 60); });
+  // 56,4–63,4 · a Natureza em Cura
+  whoosh(S(56.4), 0.4, 0.14, 3000, 500);
+  bowl(S(57.4), 262, 0.18); [67, 71, 74, 79].forEach((m, j) => glock(S(57.4) + j * 0.12, m, 0.05));
+  G(58.8, 63.38, { melG: 0.045 });
+  stamp(S(59.32), 0.3); stamp(S(59.88), 0.38);
+  [61.38, 61.7, 62.12].forEach((s, j) => { pop(S(s), 560 + j * 110, 0.12, (j - 1) * 0.4); sprout(S(s) + 0.3, 0.06, 420 + j * 40); });
+  // 63,4–68 · a professora
+  whoosh(S(63.38), 0.32, 0.14, 500, 3500, -0.3);
+  G(63.38, 68.0);
+  shutter(S(63.42) + 0.05, 0.12); pop(S(63.9), 700, 0.08); pop(S(65.04), 640, 0.12); stamp(S(65.6), 0.45);
+  sprout(S(64.5), 0.06, 360); sprout(S(64.8), 0.06, 400); pop(S(66.98), 900, 0.06);
+  // 68–75,7 · as turmas
+  whoosh(S(68.0), 0.35, 0.15, 3000, 600);
+  G(68.0, 75.65, { melG: 0.05 });
+  stamp(S(68.08), 0.25); stamp(S(68.3), 0.3);
+  [68.62, 69.88, 71.4, 72.7].forEach((s, j) => { whoosh(S(s), 0.22, 0.1, 2000, 600, j % 2 ? 0.3 : -0.3); paper(S(s) + 0.35, 0.12); shutter(S(s) + 0.4, 0.08); });
+  pop(S(73.7), 900, 0.08); pop(S(74.0), 1000, 0.06);
+  // 75,7–85,6 · valores
+  whoosh(S(75.65), 0.35, 0.15, 3000, 600);
+  G(75.65, 85.55, { melG: 0.04 });
+  stamp(S(75.9), 0.3);
+  [76.2, 79.4, 82.3].forEach((s) => { whoosh(S(s), 0.22, 0.1, 2000, 600); for (let j = 0; j < 6; j++) tick(S(s) + 0.15 + j * 0.05, 2600 + j * 200, 0.04); kaching(S(s) + 0.45, 0.13); });
+  stamp(S(81.0), 0.45); [83.3, 83.6, 83.9].forEach((s, j) => pop(S(s), 760 + j * 120, 0.07)); pop(S(84.3), 640, 0.1);
+  // 85,6–89 · chamada: vem desatar esse nó
+  boom(S(85.55), 0.45); crash(S(85.7), 0.1); shutter(S(85.64), 0.1);
+  G(85.6, 88.95, { melG: 0.045 });
+  ping(S(86.04), 0.1, 0); pop(S(86.6), 640, 0.12); pop(S(87.1), 720, 0.1);
+  stamp(S(86.9), 0.35); stamp(S(87.72), 0.45);
+  scribble(S(88.0), S(88.6), 0.06); sprout(S(88.3), 0.12, 380); sprout(S(88.45), 0.09, 520);
+  // 89–fim · fecho
+  whoosh(S(88.95), 0.4, 0.15, 3000, 500);
+  bowl(S(89.0), 196, 0.2); sprout(S(89.25), 0.07, 360); sprout(S(89.5), 0.07, 400); kick(S(89.0), 0.6); strum(S(89.0), 'G', 0.08);
+  [0.5, 1, 1.5, 2].forEach((o, j) => glock(S(89.0) + o, [67, 71, 74, 79][j], 0.06));
+  strum(S(90.0), 'C', 0.06); strum(S(90.5), 'D', 0.06); strum(S(91.0), 'G', 0.08);
+  pop(S(90.9), 700, 0.1); glock(S(91.0), 79, 0.06); glock(S(91.0), 83, 0.04);
 
   // ---------- mixagem ----------
   const duck = new Float32Array(N).fill(1);

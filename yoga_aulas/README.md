@@ -1,31 +1,35 @@
-# Aulas de Yoga · Natureza em Cura (reel 79 s)
+# Aulas de Yoga · Natureza em Cura (reel 86,6 s)
 
-Reel vertical 1080×1920 a 60 fps, 120 BPM, em Sol maior (G · D · Em · C). A trilha e os efeitos são sintetizados em `score.mjs`. Cada quadro é uma função pura do tempo (`window.seek(t)` em `film.js`). O roteiro e o texto da narração estão em `ROTEIRO.md`.
+Reel vertical 1080×1920 a 60 fps, narrado pela Thaís (`voz/`), com trilha a 120 BPM em Sol maior sintetizada em `score.mjs`. Cada quadro é uma função pura do tempo (`window.seek(t)` em `film.js`). O roteiro está em `ROTEIRO_v3_ansiedade.md`.
 
-| batidas | tempo | cena |
-|---|---|---|
-| 0–12 | 0–6 s | Gancho: quanto pesa sua cabeça (5 → 27 kg) |
-| 12–22 | 6–11 s | O dia: mais de 9 h por dia na internet |
-| 22–31 | 11–15,5 s | Ansiedade: o Brasil é o país mais ansioso (OMS) |
-| 31–43 | 15,5–21,5 s | E as crianças? (SBP: tela · OMS: movimento) |
-| 43–62 | 21,5–31 s | A pausa: levanta a cabeça e respira |
-| 62–74 | 31–37 s | A professora |
-| 74–94 | 37–47 s | Yoga Adultos · Yoga Kids |
-| 94–102 | 47–51 s | Adolescentes: o celular vira tapete |
-| 102–118 | 51–59 s | Mandala Yoga: a mandala tecida ao vivo |
-| 118–128 | 59–64 s | Onde: mapa do Coqueiro e a sala silenciosa |
-| 128–140 | 64–70 s | Valores |
-| 140–150 | 70–75 s | Chamada |
-| 150–158 | 75–79 s | Fecho |
+A gravação original tem 91 s. `tools/editar_voz.py` limpa a voz e corta os silêncios: cada pausa de 0,25 s ou mais fica com 0,14 s. O resultado tem 86,6 s. Os cortes viram as âncoras de `tempo.json`, e o filme e a trilha marcam tudo em segundos da gravação original (`S(s)`), então as cenas seguem a fala depois de cada corte.
+
+Cores: só a paleta da marca (roxos, lilás, o verde `#9DCD5A` e o azul `#8388F1` do logotipo), com amarelo só em detalhes. Não há rosa.
+
+| tempo | cena |
+|---|---|
+| 0–11 s | Gancho: adulto ansioso, criança agitada, adolescente sem foco; os fios viram o nó ANSIEDADE |
+| 11–17,9 s | O Brasil é o país mais ansioso do mundo (OMS, 9,3%) |
+| 17,9–27,6 s | Quiz: musculação, aeróbico ou yoga? |
+| 27,6–34,1 s | Pódio da meta-análise de 2026: o yoga na frente |
+| 34,1–40,3 s | A virada: uma cabeça embolada se desfaz |
+| 40,3–45,9 s | Colorir uma mandala por 20 minutos (Curry & Kasser, 2005) |
+| 45,9–51,6 s | A arte acalma, desperta a criatividade, o tempo passa leve |
+| 51,6–58,3 s | Natureza em Cura: cuidar do mal do século |
+| 58,3–62,4 s | Thaís Campbell, professora |
+| 62,4–69,8 s | Turmas: Kids · Adolescentes · Adultos · Mandala Yoga |
+| 69,8–79,1 s | Valores |
+| 79,1–82,4 s | Chamada: vem desatar esse nó |
+| 82,4–86,6 s | Fecho |
 
 ## Rodar
 `fotos` é um link para `../natureza_fotos`, que fica fora do git porque tem fotos de crianças. `node_modules` aponta para o da `colonia_ferias`.
 
 - `node render.mjs`: trilha, batidas, loudness (-14 LUFS) e render completo em `out/yoga_aulas.mp4`.
 - `node render.mjs --sheet`: folha de contato, com um quadro por batida.
-- `node render.mjs --range=37-47 --noaudio`: renderiza só um trecho.
+- `node render.mjs --range=62-70 --noaudio`: renderiza só um trecho.
 
 Os textos, preços, horários e cores ficam em `estudio.json`, em `controles`.
 
-## Quando a narração chegar
-Coloque a voz editada em `voz/voz_edit.wav` e ajuste as âncoras de `tempo.json` para que as batidas de cada cena caiam nas palavras certas. O mesmo processo foi usado em `natureza_cura_s1` (`tools/`).
+## Trocar a narração
+Converta a gravação nova para `voz/voz_original.wav` (mono) e rode `python3 tools/editar_voz.py` (gera `voz/voz_edit.wav` e `tempo.json`). Se o texto mudar, refaça `voz/palavras.json` e ajuste os tempos `S(...)` das cenas. Depois rode `python3 -I tools/gerar_estudio.py` para atualizar `estudio.json`. Para revisar, rode `node render.mjs --sheet` e depois `python3 -I tools/folha.py`.
