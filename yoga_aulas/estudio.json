@@ -1,0 +1,569 @@
+{
+  "w": 1080,
+  "h": 1920,
+  "fps": 60,
+  "dur": 79,
+  "pagina": "index.html",
+  "audio": "out/score.wav",
+  "seletor": "",
+  "controles": {
+    "corRoxo": {
+      "tipo": "cor",
+      "rotulo": "Roxo principal",
+      "valor": "#6A23B5",
+      "trecho": "todo o filme"
+    },
+    "corTitulo1": {
+      "tipo": "cor",
+      "rotulo": "Título: topo do degradê",
+      "valor": "#9A45DD",
+      "trecho": "todo o filme"
+    },
+    "corTitulo2": {
+      "tipo": "cor",
+      "rotulo": "Título: base do degradê",
+      "valor": "#4E1286",
+      "trecho": "todo o filme"
+    },
+    "corVerde": {
+      "tipo": "cor",
+      "rotulo": "Verde",
+      "valor": "#7CC243",
+      "trecho": "todo o filme"
+    },
+    "selo": {
+      "tipo": "texto",
+      "rotulo": "selo",
+      "valor": "1ª VEZ",
+      "trecho": "todo o filme"
+    },
+    "gancho1": {
+      "tipo": "texto",
+      "rotulo": "Gancho · linha 1",
+      "valor": "QUANTO PESA",
+      "trecho": "0–6 s"
+    },
+    "gancho2": {
+      "tipo": "texto",
+      "rotulo": "Gancho · linha 2",
+      "valor": "SUA CABEÇA?",
+      "trecho": "0–6 s"
+    },
+    "ganchoPilula": {
+      "tipo": "texto",
+      "rotulo": "ganchoPilula",
+      "valor": "olhando o celular assim",
+      "trecho": "0–6 s"
+    },
+    "ganchoFonte": {
+      "tipo": "texto",
+      "rotulo": "ganchoFonte",
+      "valor": "estudo de K. Hansraj (2014) sobre a coluna cervical",
+      "trecho": "0–6 s"
+    },
+    "dia1": {
+      "tipo": "texto",
+      "rotulo": "dia1",
+      "valor": "MAIS DE 9 HORAS",
+      "trecho": "6–11 s"
+    },
+    "dia2": {
+      "tipo": "texto",
+      "rotulo": "dia2",
+      "valor": "por dia na internet: é o brasileiro",
+      "trecho": "6–11 s"
+    },
+    "diaCentro1": {
+      "tipo": "texto",
+      "rotulo": "diaCentro1",
+      "valor": "e pra",
+      "trecho": "6–11 s"
+    },
+    "diaCentro2": {
+      "tipo": "texto",
+      "rotulo": "diaCentro2",
+      "valor": "você?",
+      "trecho": "6–11 s"
+    },
+    "diaFonte": {
+      "tipo": "texto",
+      "rotulo": "diaFonte",
+      "valor": "média no Brasil · Bain & Company, 2025",
+      "trecho": "6–11 s"
+    },
+    "ansia1": {
+      "tipo": "texto",
+      "rotulo": "ansia1",
+      "valor": "O BRASIL É O PAÍS",
+      "trecho": "11–15,5 s"
+    },
+    "ansia2": {
+      "tipo": "texto",
+      "rotulo": "ansia2",
+      "valor": "MAIS ANSIOSO",
+      "trecho": "11–15,5 s"
+    },
+    "ansia3": {
+      "tipo": "texto",
+      "rotulo": "ansia3",
+      "valor": "DO MUNDO",
+      "trecho": "11–15,5 s"
+    },
+    "ansiaDado": {
+      "tipo": "texto",
+      "rotulo": "ansiaDado",
+      "valor": "9,3% da população, segundo a OMS",
+      "trecho": "11–15,5 s"
+    },
+    "ansiaFonte": {
+      "tipo": "texto",
+      "rotulo": "ansiaFonte",
+      "valor": "Organização Mundial da Saúde, relatório de 2017",
+      "trecho": "11–15,5 s"
+    },
+    "criancas1": {
+      "tipo": "texto",
+      "rotulo": "criancas1",
+      "valor": "E AS CRIANÇAS?",
+      "trecho": "15,5–21,5 s"
+    },
+    "criancasPergunta1": {
+      "tipo": "texto",
+      "rotulo": "criancasPergunta1",
+      "valor": "QUEM GARANTE",
+      "trecho": "15,5–21,5 s"
+    },
+    "criancasPergunta2": {
+      "tipo": "texto",
+      "rotulo": "criancasPergunta2",
+      "valor": "ESSA HORA?",
+      "trecho": "15,5–21,5 s"
+    },
+    "levanta1": {
+      "tipo": "texto",
+      "rotulo": "levanta1",
+      "valor": "AGORA, LEVANTA",
+      "trecho": "21,5–31 s"
+    },
+    "levanta2": {
+      "tipo": "texto",
+      "rotulo": "levanta2",
+      "valor": "A CABEÇA.",
+      "trecho": "21,5–31 s"
+    },
+    "levantaPilula": {
+      "tipo": "texto",
+      "rotulo": "levantaPilula",
+      "valor": "de volta pros 5 kg",
+      "trecho": "21,5–31 s"
+    },
+    "respira1": {
+      "tipo": "texto",
+      "rotulo": "respira1",
+      "valor": "respira comigo:",
+      "trecho": "21,5–31 s"
+    },
+    "respiraInspira": {
+      "tipo": "texto",
+      "rotulo": "respiraInspira",
+      "valor": "inspira…",
+      "trecho": "21,5–31 s"
+    },
+    "respiraSolta": {
+      "tipo": "texto",
+      "rotulo": "respiraSolta",
+      "valor": "solta devagar…",
+      "trecho": "21,5–31 s"
+    },
+    "respiraSentiu": {
+      "tipo": "texto",
+      "rotulo": "respiraSentiu",
+      "valor": "SENTIU?",
+      "trecho": "21,5–31 s"
+    },
+    "respiraYoga": {
+      "tipo": "texto",
+      "rotulo": "respiraYoga",
+      "valor": "ISSO JÁ É YOGA.",
+      "trecho": "21,5–31 s"
+    },
+    "thaisNome": {
+      "tipo": "texto",
+      "rotulo": "Nome da professora",
+      "valor": "Thaís Campbell",
+      "trecho": "31–37 s"
+    },
+    "thaisPilula": {
+      "tipo": "texto",
+      "rotulo": "thaisPilula",
+      "valor": "professora de yoga",
+      "trecho": "31–37 s"
+    },
+    "thaisCasa": {
+      "tipo": "texto",
+      "rotulo": "thaisCasa",
+      "valor": "tem uma aula pra cada um da casa:",
+      "trecho": "31–37 s"
+    },
+    "adultosPra": {
+      "tipo": "texto",
+      "rotulo": "adultosPra",
+      "valor": "PRA VOCÊ",
+      "trecho": "37–42 s"
+    },
+    "adultosTitulo": {
+      "tipo": "texto",
+      "rotulo": "adultosTitulo",
+      "valor": "YOGA ADULTOS",
+      "trecho": "37–42 s"
+    },
+    "adultosDias": {
+      "tipo": "texto",
+      "rotulo": "Adultos · dias e horário",
+      "valor": "TER e QUI · 19h às 20h",
+      "trecho": "37–42 s"
+    },
+    "adultosFrase": {
+      "tipo": "texto",
+      "rotulo": "adultosFrase",
+      "valor": "a hora em que o seu dia desacelera",
+      "trecho": "37–42 s"
+    },
+    "kidsPra": {
+      "tipo": "texto",
+      "rotulo": "kidsPra",
+      "valor": "PROS PEQUENOS",
+      "trecho": "42–47 s"
+    },
+    "kidsTitulo": {
+      "tipo": "texto",
+      "rotulo": "kidsTitulo",
+      "valor": "YOGA KIDS",
+      "trecho": "42–47 s"
+    },
+    "kidsDias": {
+      "tipo": "texto",
+      "rotulo": "Yoga Kids · dias e horário",
+      "valor": "SEG e QUA · 18h às 19h",
+      "trecho": "42–47 s"
+    },
+    "kidsFrase": {
+      "tipo": "texto",
+      "rotulo": "kidsFrase",
+      "valor": "movimento de verdade, longe da tela",
+      "trecho": "42–47 s"
+    },
+    "teensPra": {
+      "tipo": "texto",
+      "rotulo": "teensPra",
+      "valor": "PROS ADOLESCENTES",
+      "trecho": "47–51 s"
+    },
+    "teensTitulo": {
+      "tipo": "texto",
+      "rotulo": "teensTitulo",
+      "valor": "YOGA TEEN",
+      "trecho": "47–51 s"
+    },
+    "teensDias": {
+      "tipo": "texto",
+      "rotulo": "Adolescentes · dias e horário",
+      "valor": "TER e QUI · 15h às 16h",
+      "trecho": "47–51 s"
+    },
+    "teensFrase": {
+      "tipo": "texto",
+      "rotulo": "teensFrase",
+      "valor": "1 hora sem notificação",
+      "trecho": "47–51 s"
+    },
+    "mandalaTitulo": {
+      "tipo": "texto",
+      "rotulo": "mandalaTitulo",
+      "valor": "MANDALA YOGA",
+      "trecho": "51–59 s"
+    },
+    "mandalaPilula": {
+      "tipo": "texto",
+      "rotulo": "mandalaPilula",
+      "valor": "artesanato criativo",
+      "trecho": "51–59 s"
+    },
+    "mandala1": {
+      "tipo": "texto",
+      "rotulo": "mandala1",
+      "valor": "mãos ocupadas,",
+      "trecho": "51–59 s"
+    },
+    "mandala2": {
+      "tipo": "texto",
+      "rotulo": "mandala2",
+      "valor": "mente quieta.",
+      "trecho": "51–59 s"
+    },
+    "mandalaDias": {
+      "tipo": "texto",
+      "rotulo": "Mandala Yoga · dias e horário",
+      "valor": "SEXTA · 18h às 19h",
+      "trecho": "51–59 s"
+    },
+    "mandalaTags": {
+      "tipo": "texto",
+      "rotulo": "mandalaTags",
+      "valor": "presença · criatividade · expressão",
+      "trecho": "51–59 s"
+    },
+    "mandalaFrase": {
+      "tipo": "texto",
+      "rotulo": "mandalaFrase",
+      "valor": "e você leva pra casa a mandala que fez",
+      "trecho": "51–59 s"
+    },
+    "lugar1": {
+      "tipo": "texto",
+      "rotulo": "lugar1",
+      "valor": "DENTRO DO",
+      "trecho": "59–64 s"
+    },
+    "lugar2": {
+      "tipo": "texto",
+      "rotulo": "lugar2",
+      "valor": "COQUEIRO",
+      "trecho": "59–64 s"
+    },
+    "lugarBairro": {
+      "tipo": "texto",
+      "rotulo": "lugarBairro",
+      "valor": "Coqueiro",
+      "trecho": "59–64 s"
+    },
+    "lugarCidade": {
+      "tipo": "texto",
+      "rotulo": "lugarCidade",
+      "valor": "Manhuaçu",
+      "trecho": "59–64 s"
+    },
+    "endereco": {
+      "tipo": "texto",
+      "rotulo": "Endereço (mapa)",
+      "valor": "Rua da Conceição, 170",
+      "trecho": "59–61,5 s"
+    },
+    "lugarFrase1": {
+      "tipo": "texto",
+      "rotulo": "lugarFrase1",
+      "valor": "um dos bairros mais bem",
+      "trecho": "59–64 s"
+    },
+    "lugarFrase2": {
+      "tipo": "texto",
+      "rotulo": "lugarFrase2",
+      "valor": "localizados de Manhuaçu",
+      "trecho": "59–64 s"
+    },
+    "silencio1": {
+      "tipo": "texto",
+      "rotulo": "silencio1",
+      "valor": "UM CANTINHO",
+      "trecho": "61,5–64 s"
+    },
+    "silencio2": {
+      "tipo": "texto",
+      "rotulo": "silencio2",
+      "valor": "SILENCIOSO",
+      "trecho": "61,5–64 s"
+    },
+    "silencioPilula": {
+      "tipo": "texto",
+      "rotulo": "silencioPilula",
+      "valor": "do jeito que a yoga pede",
+      "trecho": "61,5–64 s"
+    },
+    "valores1": {
+      "tipo": "texto",
+      "rotulo": "valores1",
+      "valor": "INVESTIMENTO",
+      "trecho": "64–70 s"
+    },
+    "preco1Nome": {
+      "tipo": "texto",
+      "rotulo": "preco1Nome",
+      "valor": "YOGA 1x/SEMANA",
+      "trecho": "64–70 s"
+    },
+    "preco1": {
+      "tipo": "numero",
+      "rotulo": "Preço yoga 1x/semana (R$)",
+      "valor": 105,
+      "trecho": "64–70 s"
+    },
+    "preco1Sub": {
+      "tipo": "texto",
+      "rotulo": "preco1Sub",
+      "valor": "por mês",
+      "trecho": "64–70 s"
+    },
+    "preco2Nome": {
+      "tipo": "texto",
+      "rotulo": "preco2Nome",
+      "valor": "YOGA 2x/SEMANA",
+      "trecho": "64–70 s"
+    },
+    "preco2": {
+      "tipo": "numero",
+      "rotulo": "Preço yoga 2x/semana (R$)",
+      "valor": 140,
+      "trecho": "64–70 s"
+    },
+    "preco2Sub": {
+      "tipo": "texto",
+      "rotulo": "preco2Sub",
+      "valor": "por mês",
+      "trecho": "64–70 s"
+    },
+    "preco3Nome": {
+      "tipo": "texto",
+      "rotulo": "preco3Nome",
+      "valor": "MANDALA YOGA",
+      "trecho": "64–70 s"
+    },
+    "preco3": {
+      "tipo": "numero",
+      "rotulo": "Preço Mandala Yoga (R$)",
+      "valor": 135,
+      "trecho": "64–70 s"
+    },
+    "preco3Sub": {
+      "tipo": "texto",
+      "rotulo": "preco3Sub",
+      "valor": "por mês · 1x/semana",
+      "trecho": "64–70 s"
+    },
+    "valoresTodas": {
+      "tipo": "texto",
+      "rotulo": "valoresTodas",
+      "valor": "mesmo valor pra kids, adolescentes e adultos",
+      "trecho": "64–70 s"
+    },
+    "valoresSelo1": {
+      "tipo": "texto",
+      "rotulo": "valoresSelo1",
+      "valor": "2ª aula",
+      "trecho": "64–70 s"
+    },
+    "valoresSelo2": {
+      "tipo": "texto",
+      "rotulo": "valoresSelo2",
+      "valor": "na semana:",
+      "trecho": "64–70 s"
+    },
+    "chamada1": {
+      "tipo": "texto",
+      "rotulo": "chamada1",
+      "valor": "LEVANTA A CABEÇA",
+      "trecho": "70–75 s"
+    },
+    "chamada2": {
+      "tipo": "texto",
+      "rotulo": "chamada2",
+      "valor": "E VEM RESPIRAR",
+      "trecho": "70–75 s"
+    },
+    "whatsapp": {
+      "tipo": "texto",
+      "rotulo": "WhatsApp",
+      "valor": "(33) 99977-4309",
+      "trecho": "70–75 s"
+    },
+    "instagram": {
+      "tipo": "texto",
+      "rotulo": "Instagram",
+      "valor": "@NaturezaemCura",
+      "trecho": "70–75 s"
+    },
+    "enderecoCompleto": {
+      "tipo": "texto",
+      "rotulo": "Endereço (chamada)",
+      "valor": "Rua da Conceição, 170 · Coqueiro",
+      "trecho": "70–75 s"
+    },
+    "fecho1": {
+      "tipo": "texto",
+      "rotulo": "fecho1",
+      "valor": "Te espero no tapete!",
+      "trecho": "75–79 s"
+    },
+    "manuscrito": {
+      "tipo": "texto",
+      "rotulo": "Assinatura manuscrita",
+      "valor": "Desperte sua natureza em cura",
+      "trecho": "75–79 s"
+    },
+    "fechoPilula": {
+      "tipo": "texto",
+      "rotulo": "fechoPilula",
+      "valor": "Yoga · Yoga Kids · Yoga Teen · Mandala Yoga",
+      "trecho": "75–79 s"
+    },
+    "ganchoSelo": {
+      "tipo": "texto",
+      "rotulo": "ganchoSelo (separe com |)",
+      "valor": "O PESO DE UMA | CRIANÇA DE 8 ANOS | NA SUA NUCA",
+      "trecho": "0–6 s"
+    },
+    "diaFatias": {
+      "tipo": "texto",
+      "rotulo": "diaFatias (separe com |)",
+      "valor": "tela · 9h | sono · 8h | trabalho, casa, trânsito… | você?",
+      "trecho": "6–11 s"
+    },
+    "criancasTela": {
+      "tipo": "texto",
+      "rotulo": "criancasTela (separe com |)",
+      "valor": "6 a 10 anos | até 2h de tela | por dia, no máximo | Sociedade Brasileira de Pediatria",
+      "trecho": "15,5–21,5 s"
+    },
+    "criancasMovimento": {
+      "tipo": "texto",
+      "rotulo": "criancasMovimento (separe com |)",
+      "valor": "5 a 17 anos | 60 min de movimento | todo santo dia | Organização Mundial da Saúde",
+      "trecho": "15,5–21,5 s"
+    },
+    "thaisSelo": {
+      "tipo": "texto",
+      "rotulo": "thaisSelo (separe com |)",
+      "valor": "PROFESSORA | EXCELENTE",
+      "trecho": "31–37 s"
+    },
+    "thaisTurmas": {
+      "tipo": "texto",
+      "rotulo": "thaisTurmas (separe com |)",
+      "valor": "ADULTOS | YOGA KIDS | ADOLESCENTES | MANDALA YOGA",
+      "trecho": "31–37 s"
+    },
+    "adultosPraticas": {
+      "tipo": "texto",
+      "rotulo": "adultosPraticas (separe com |)",
+      "valor": "respiração | alongamento | relaxamento | meditação",
+      "trecho": "37–42 s"
+    },
+    "kidsPraticas": {
+      "tipo": "texto",
+      "rotulo": "kidsPraticas (separe com |)",
+      "valor": "movimento | atenção | respiração | criatividade",
+      "trecho": "42–47 s"
+    },
+    "teensNotificacoes": {
+      "tipo": "texto",
+      "rotulo": "teensNotificacoes (separe com |)",
+      "valor": "Grupo da sala (47) | @ te marcou num vídeo | +38 curtidas | Vídeo novo pra você | Nova mensagem (12) | Desafio do dia | Alguém comentou | Você tem 5 notificações",
+      "trecho": "47–51 s"
+    },
+    "mostrarFotos": {
+      "tipo": "booleano",
+      "rotulo": "Mostrar as fotos",
+      "valor": true,
+      "trecho": "todo o filme"
+    }
+  }
+}

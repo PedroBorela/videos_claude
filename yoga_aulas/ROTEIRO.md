@@ -1,30 +1,41 @@
-# Natureza em Cura · Aulas de Yoga · Roteiro
+# Natureza em Cura · Aulas de Yoga · Roteiro v2: "Quanto pesa a sua cabeça?"
 
-Reel vertical 1080×1920, cerca de 65 s. Narração da Thaís Campbell (só a voz gravada), com animação, as fotos do estúdio e trechos do vídeo do estúdio por cima.
-
-**Fontes:** carrossel `colonia_de_ferias_carrossel.pdf` (apesar do nome, é sobre as **aulas regulares de yoga**), as respostas do Pedro e as fotos/vídeo enviados em 4–5/12.
+Reel vertical 1080×1920, 79 s, 120 BPM. Narração da Thaís Campbell, com animação, fotos do estúdio e um trecho do tour em vídeo. O vídeo está pronto sem a voz: quando o áudio chegar, as cenas se ajustam ao ritmo da fala. (O roteiro anterior, da enquete, está em `ROTEIRO_v1_enquete.md`.)
 
 | aula | dias | horário | valor |
 |---|---|---|---|
-| Yoga Kids | segunda e quarta | 18h às 19h | 1x/semana **R$ 105** · 2x/semana **R$ 145** |
-| Yoga para adolescentes | terça e quinta | 15h às 16h | 1x/semana **R$ 105** · 2x/semana **R$ 145** |
-| Yoga para adultos | terça e quinta | 19h às 20h | 1x/semana **R$ 105** · 2x/semana **R$ 145** |
-| Mandala Yoga (artesanato criativo) | sexta | 18h às 19h | 1x/semana **R$ 135/mês** |
+| Yoga Adultos | terça e quinta | 19h às 20h | 1x/semana **R$ 105** · 2x/semana **R$ 140** |
+| Yoga Kids | segunda e quarta | 18h às 19h | mesmo valor |
+| Yoga para adolescentes | terça e quinta | 15h às 16h | mesmo valor |
+| Mandala Yoga (artesanato criativo) | sexta | 18h às 19h | **R$ 135/mês** (1x/semana) |
 
-Endereço: Rua da Conceição, 170 · Coqueiro · Manhuaçu-MG · WhatsApp (33) 99977-4309 · Instagram @NaturezaemCura
+Endereço: Rua da Conceição, 170 · Coqueiro · Manhuaçu-MG · WhatsApp (33) 99977-4309 · @NaturezaemCura
 
 ---
 
-## A ideia: "A enquete da família"
+## A ideia
 
-O vídeo abre com uma pergunta que todo mundo responde de cabeça: **"Quem na sua casa tá precisando mais de yoga: você ou seu filho?"** A pessoa que só ia rolar o feed já se colocou dentro do vídeo. E a resposta, **"os dois"**, é justamente a oferta: tem turma para adulto, para criança e para adolescente.
+O primeiro roteiro abria com uma enquete. Este abre com algo que **está acontecendo com quem assiste, naquele segundo**: a pessoa está com a cabeça inclinada olhando o celular. O vídeo mostra quanto isso pesa na nuca, depois o tamanho do dia que vai para a tela, a ansiedade do país e o que os pediatras recomendam para as crianças.
 
-O fio condutor visual é **um círculo de respiração**, que infla e desinfla como na prática de yoga. Ele:
-- nasce da enquete do gancho, quando as duas barras se fundem;
-- abre cada bloco do vídeo, como uma "inspiração", e fecha cada um, como uma "expiração";
-- no fim vira a lótus da marca.
+Aí vem a virada: o vídeo **para tudo e pede que a pessoa levante a cabeça e respire junto**. Ela faz, sente, e o vídeo fecha: *"Isso já é yoga."* Só então entram a professora, as turmas, o lugar e os preços. Quem chega a esse ponto já sentiu no corpo o que está sendo vendido.
 
-**Regra de leitura:** o que está escrito na tela é **informação** (aula, dias, horário, preço). O que a Thaís fala é **convite**. Quem assiste sem som sai sabendo os horários e os preços; quem assiste com som sai com vontade de ir.
+O fio condutor é **o peso**:
+- abre com 27 kg pendurados na nuca;
+- no meio, a cabeça sobe e o peso volta aos 5 kg;
+- a chamada final repete a ordem: **"Levanta a cabeça e vem respirar"**.
+
+Para o público do **artesanato**, a Mandala Yoga tem um bloco próprio: uma mandala sendo tecida volta a volta na tela, com a frase *"mãos ocupadas, mente quieta"*.
+
+### Os dados (todos com fonte na tela, sem promessa de cura)
+| na tela | fonte |
+|---|---|
+| Com a cabeça inclinada a 60°, o pescoço carrega cerca de **27 kg** (cerca de 5 kg com a cabeça reta), o peso de uma criança de 8 anos | Kenneth Hansraj, *Surgical Technology International*, 2014 (modelo da coluna cervical); a comparação com a criança de 8 anos é do próprio autor |
+| O brasileiro passa **mais de 9 horas por dia** na internet | Bain & Company, pesquisa de 2025: média de 9h13 |
+| O Brasil é o **país mais ansioso do mundo**: 9,3% da população | Organização Mundial da Saúde, relatório de 2017 |
+| De 6 a 10 anos, **no máximo 1 a 2 horas de tela por dia** | Sociedade Brasileira de Pediatria, atualização de 2024 |
+| De 5 a 17 anos, **60 minutos de atividade física por dia** | Organização Mundial da Saúde, diretrizes de 2020 |
+
+O vídeo não diz que yoga cura ansiedade nem dor. Ele mostra o problema, convida para uma respiração e oferece a aula. Esse é o limite do guia da marca.
 
 ---
 
@@ -32,87 +43,68 @@ O fio condutor visual é **um círculo de respiração**, que infla e desinfla c
 
 | tempo | bloco | Thaís fala | na tela |
 |---|---|---|---|
-| 0–3 s | **GANCHO** | "Quem na sua casa tá precisando mais de yoga: você… ou seu filho?" | Uma enquete enorme ocupa a tela, com duas barras: **VOCÊ** e **SEU FILHO**. As porcentagens brigam ao vivo (48% → 61% → 39% → 55%) e a barra vencedora troca a cada meio segundo. |
-| 3–7 s | **VIRADA** | "Pode marcar os dois. Aqui tem aula pra família inteira." | As duas barras se juntam numa só: **OS DOIS · 100%**. A barra se enrola e vira o círculo de respiração, que inspira e se abre revelando a turma: `thais_kids_sentados.jpg`. |
-| 7–12 s | **QUEM FALA** | "Eu sou a Thaís, professora de yoga. E as crianças me chamam de Tia Tatá." | `thais_prece.jpg`, com um zoom bem lento. O nome **Thaís Campbell** é escrito à mão, com o traço verde da marca. No "Tia Tatá", corte para `thais_kids_em_pe.jpg` e entra o selo manuscrito: **uma professora excelente, pra você e pros seus filhos**. |
-| 12–20 s | **PRA VOCÊ · ADULTO** | "Pra você: terça e quinta, das sete às oito da noite. Respiração, alongamento, relaxamento e meditação. A hora em que o seu dia finalmente desacelera." | Começa um rabisco nervoso, o "seu dia", com palavras soltas: *e-mail, trânsito, mercado, reunião*. No "desacelera", o rabisco se alisa numa onda lenta de respiração, e as quatro práticas aparecem uma em cada crista. Fundo: a turma de adultos (recorte do slide 2 do carrossel). Cartão fixo: **ADULTO · TER e QUI · 19h–20h**. |
-| 20–27 s | **YOGA KIDS** | "Pros pequenos, o Yoga Kids: segunda e quarta, das seis às sete. Movimento, atenção e muita imaginação." | As letras de **KIDS** fazem as mesmas posturas da foto: o **I** vira a árvore, o **D** faz a ponte e o **K** fica de ponta-cabeça. Corte seco para `kids_posturas_arvore.jpg`, com as crianças nas mesmas posições (um *match cut*). Fecha em `kids_ceu_estrelado.jpg`. Cartão **YOGA KIDS · SEG e QUA · 18h–19h**. |
-| 27–33 s | **ADOLESCENTES** | "Pros adolescentes: terça e quinta, das três às quatro da tarde. Uma hora sem notificação, pra respirar, focar e se conhecer." | Bolhas de notificação se empilham até **+99**. A cada respiração do círculo, uma fileira some. No fim, sobra um sino com um traço e a tela respira vazia. Cartão **ADOLESCENTES · TER e QUI · 15h–16h**. *(Ainda não temos foto de adolescente; o bloco funciona só com animação.)* |
-| 33–39 s | **MANDALA YOGA** | "E na sexta, das seis às sete, tem Mandala Yoga: a gente tece mandalas com fio colorido. Presença e criatividade nas mãos." | Um fio tece um "olho de Deus" ao vivo: o losango cresce volta a volta, nas cores dos novelos da foto (laranja, verde-água, rosa, vinho). Corte para `mandala_criancas_novelos.jpg`. Cartão **MANDALA YOGA · SEX · 18h–19h**. |
-| 39–42 s | **A SEMANA** | "De segunda a sexta, tem horário pra alguém da sua casa." | Grade da semana **SEG · TER · QUA · QUI · SEX**. Os quatro cartões voam e se encaixam nos dias, um por batida. A semana fica cheia. |
-| 42–50 s | **LOCALIZAÇÃO** | "O estúdio fica dentro do Coqueiro, um dos bairros mais bem localizados de Manhuaçu. E é um cantinho silencioso, do jeito que uma aula de yoga pede." | Mapa ilustrado de Manhuaçu, em traço (esquemático, sem ser um print do Google). O **Coqueiro** se acende e um alfinete em forma de lótus cai nele, com o endereço **Rua da Conceição, 170** bem legível. **Som:** por baixo da voz, um ruído de cidade (buzina, motor) que vai sumindo. No "silencioso", corte para o `tour_estudio.mp4` (a sala com os tapetes e o céu estrelado projetado) e sobra só o som de uma tigela tibetana. |
-| 50–57 s | **VALORES** | "Yoga uma vez por semana sai 105 reais por mês. Duas vezes, 145. E a Mandala Yoga, 135." | Três etiquetas penduradas num fio de lã, como um varal: **YOGA 1x/semana R$ 105** · **YOGA 2x/semana R$ 145** · **MANDALA YOGA R$ 135**, com "por mês" pequeno embaixo. Quando a de 2x entra, ela ganha um carimbo: **a 2ª aula da semana sai por só R$ 40**. |
-| 57–62 s | **CHAMADA** | "Chama no WhatsApp e reserva a sua vaga. Ou a do seu filho. Ou as duas." | A enquete do gancho volta: **VOCÊ ✔ · SEU FILHO ✔**. Embaixo, grande: **WhatsApp (33) 99977-4309** · *reserve sua vaga*. Fundo: `thais_apresentando.jpg`. |
-| 62–65 s | **FECHO** | *(ela mesma)* "Desperte sua natureza em cura." | O círculo de respiração expira pela última vez e desabrocha na lótus da marca. Assinatura manuscrita **Desperte sua natureza em cura** · @NaturezaemCura. |
-
-**Narração:** cerca de 170 palavras. Em ritmo calmo e sorrindo, dá entre 62 e 66 s. Se precisar encurtar, o primeiro corte é o bloco "A SEMANA", que funciona só com imagem.
-
-### Por que "excelente professora" está na tela e não na voz
-Na boca da própria Thaís, "eu sou uma excelente professora" soa como autopropaganda. Escrita na tela, por cima da foto dela rodeada de crianças sorrindo, a frase vira um selo, e a foto prova o que o selo diz. O apelido "Tia Tatá" faz o resto: ninguém ganha apelido carinhoso de criança sem ser uma boa professora.
-
-**Opção mais forte, se der:** uma mãe ou um aluno grava uma frase de 3 segundos ("A Thaís é uma professora incrível") e ela entra logo depois do "Tia Tatá".
-
-### Por que esse gancho funciona
-- **É uma pergunta que a pessoa responde sem querer.** Quem responde "eu" é o público adulto; quem responde "meu filho" é o pai ou a mãe. Os dois públicos ficam presos no mesmo segundo.
-- **A enquete se mexendo prende o olho mesmo sem som.** Os números trocam o tempo todo, e o cérebro quer ver quem ganha.
-- **A resposta é a oferta.** "Os dois" não é uma piada: é a grade de horários, e ela volta na chamada final ("ou as duas"), fechando o círculo.
-
----
-
-## Ganchos alternativos (para testar)
-
-**B · Respira comigo**
-> "Faz isso comigo agora: inspira… … e solta. Sentiu? Imagina uma hora inteira assim."
-
-Na tela, o círculo de respiração cresce por 3 segundos com a palavra *inspira* e encolhe com *solta*. Quem para pra respirar junto já ficou 5 segundos no vídeo.
-
-**C · A agenda lotada**
-> "Olha a sua semana. Agora me mostra onde está a sua hora de respirar."
-
-Na tela, uma agenda de celular entupida de blocos (*reunião, buscar na escola, dever de casa, mercado*). Os blocos se afastam e abrem espaço para os horários de yoga.
+| 0–6 s | **GANCHO** | "Sabia que agora, olhando o celular assim, a sua cabeça pesa uns 27 quilos na sua nuca?" | **QUANTO PESA SUA CABEÇA?** Um boneco de perfil inclina a cabeça para o celular. Um transferidor marca o ângulo (0° → 60°), e um peso de academia em cima da cabeça cresce de 5 para **27 kg**, com tique-taque. Quando chega a 27 kg, o peso cai com um estrondo. Entram a pílula *olhando o celular assim* e o selo **O PESO DE UMA CRIANÇA DE 8 ANOS NA SUA NUCA**. |
+| 6–11 s | **O DIA** | "E o brasileiro passa mais de nove horas por dia na internet. Sobra quanto pra você?" | **MAIS DE 9 HORAS**. Um relógio de 24 h vai se enchendo de fatias: tela 9h (rosa), sono 8h (azul), trabalho, casa e trânsito (lilás). Sobra um fiapo verde que pisca: **e pra você?** |
+| 11–15,5 s | **ANSIEDADE** | "Não é à toa que, segundo a OMS, o Brasil é o país mais ansioso do mundo." | Fundo roxo escuro e um título que treme: **O BRASIL É O PAÍS MAIS ANSIOSO DO MUNDO**. Uma medalha de **1º lugar** despenca do alto. Um eletrocardiograma nervoso corre pela tela, com batimento acelerado no som. Pílula: **9,3% da população, segundo a OMS**. |
+| 15,5–21,5 s | **E AS CRIANÇAS?** | "E as crianças? Os pediatras recomendam no máximo duas horas de tela por dia. E uma hora de movimento, todo dia." | Dois cartões entram de lado. No 1º, um relógio pinta 2h: **6 a 10 anos · até 2h de tela**. No 2º, um cronômetro verde conta até 60: **5 a 17 anos · 60 min de movimento**. Fecha com **QUEM GARANTE ESSA HORA?** |
+| 21,5–23,75 s | **A PAUSA** | "Agora faz isso comigo: levanta a cabeça…" | A música para. **AGORA, LEVANTA A CABEÇA.** O boneco ergue a cabeça, o peso desce de 27 para 5 kg e some com um brotinho. Pílula: *de volta pros 5 kg*. |
+| 23,75–31 s | **RESPIRA** | "…inspira… e solta bem devagar. Sentiu? Isso já é yoga." | A tela abre num círculo de respiração que **cresce por 2,5 s** (*inspira…*) e **encolhe por quase 3 s** (*solta devagar…*), com pétalas brotando em volta e o eletrocardiograma, agora calmo, virando uma onda verde. No som, só a tigela tibetana e o sopro. **SENTIU? ISSO JÁ É YOGA.** |
+| 31–37 s | **A PROFESSORA** | "Eu sou a Thaís Campbell. E no Natureza em Cura tem uma aula dessas pra cada pessoa da sua casa." | Foto `thais_prece`, o nome **Thaís Campbell**, a pílula *professora de yoga* e o carimbo verde **PROFESSORA EXCELENTE** (escrito na tela, não falado por ela). Depois entram quatro pílulas: ADULTOS · YOGA KIDS · ADOLESCENTES · MANDALA YOGA. |
+| 37–42 s | **ADULTOS** | "Pra você: terça e quinta, às sete da noite. Respiração, alongamento, relaxamento e meditação." | Foto da turma de adultos (recorte do carrossel). **TER e QUI · 19h às 20h**, as quatro práticas e **a hora em que o seu dia desacelera**. |
+| 42–47 s | **YOGA KIDS** | "Pros pequenos, o Yoga Kids: segunda e quarta, às seis. Movimento de verdade, longe da tela." | Foto das posturas da árvore, que troca para o céu estrelado. **SEG e QUA · 18h às 19h** · movimento, atenção, respiração, criatividade · **movimento de verdade, longe da tela** (responde ao dado da OMS de antes). |
+| 47–51 s | **ADOLESCENTES** | "Pros adolescentes: terça e quinta, às três da tarde. Uma hora sem notificação." | Só animação. Um celular se enche de notificações e o contador vai a **+99**. Com um *whoosh*, o celular gira e vira um **tapete de yoga** verde, com uma pessoa meditando em cima e um sino cortado. **TER e QUI · 15h às 16h** · **1 hora sem notificação**. |
+| 51–54,25 s | **MANDALA YOGA (artesanato)** | "E na sexta, às seis, tem Mandala Yoga, o nosso artesanato criativo. Com as mãos ocupadas, a mente desacelera…" | Uma mandala "olho de Deus" é **tecida ao vivo**, volta a volta, puxando o fio de um novelo. **mãos ocupadas, mente quieta.** |
+| 54,25–59 s | | "…e você leva pra casa a mandala que fez." | Foto da Thaís com as crianças segurando as mandalas, que depois troca para a dos novelos. **SEXTA · 18h às 19h** · presença · criatividade · expressão · **e você leva pra casa a mandala que fez**. |
+| 59–61,5 s | **ONDE** | "Tudo isso dentro do Coqueiro, um dos bairros mais bem localizados de Manhuaçu…" | Mapa ilustrado (esquemático). O bairro **Coqueiro** acende e um alfinete com a lótus cai nele. **Rua da Conceição, 170**. Por baixo, ruído de rua (motor e buzina). |
+| 61,5–64 s | | "…num cantinho silencioso." | O ruído some e fica só a tigela. **UM CANTINHO SILENCIOSO**, com o vídeo da sala (céu estrelado projetado) e as ondas do som se abrindo. Pílula: *do jeito que a yoga pede*. |
+| 64–70 s | **VALORES** | "Uma vez por semana, 105 reais por mês. Duas vezes, 140. E a Mandala Yoga, 135." | Etiquetas penduradas num varal de lã, com o número correndo até o valor e som de caixa registradora: **R$ 105 · R$ 140 · R$ 135**. Selo: **2ª aula na semana: + R$ 35**. Pílula: *mesmo valor pra kids, adolescentes e adultos*. |
+| 70–75 s | **CHAMADA** | "Então levanta a cabeça e vem respirar com a gente. Chama no WhatsApp e reserva a sua vaga, ou a do seu filho." | **LEVANTA A CABEÇA E VEM RESPIRAR**, com foto da Thaís e ramos crescendo. **WhatsApp (33) 99977-4309** · @NaturezaemCura · Rua da Conceição, 170 · Coqueiro. |
+| 75–79 s | **FECHO** | "Te espero no tapete. Desperte sua natureza em cura." | Lótus da marca, logotipo, **Te espero no tapete!** e a assinatura manuscrita. |
 
 ---
 
 ## Texto para a Thaís gravar
 
-Uma frase por vez, duas vezes cada, com 2 segundos de silêncio entre elas. Celular a um palmo da boca, num cômodo sem eco (quarto com cama e cortina funciona bem). Falar sorrindo, como quem conta uma novidade para uma amiga. Pode mandar o áudio do WhatsApp mesmo, sem filtro.
+Uma frase por vez, duas vezes cada, com 2 segundos de silêncio entre elas. Celular a um palmo da boca, num cômodo sem eco (um quarto com cama e cortina funciona bem).
 
-1. Quem na sua casa tá precisando mais de yoga: você… ou seu filho?
-2. Pode marcar os dois. Aqui tem aula pra família inteira.
-3. Eu sou a Thaís, professora de yoga. E as crianças me chamam de Tia Tatá.
-4. Pra você: terça e quinta, das sete às oito da noite.
-5. Respiração, alongamento, relaxamento e meditação. A hora em que o seu dia finalmente desacelera.
-6. Pros pequenos, o Yoga Kids: segunda e quarta, das seis às sete. Movimento, atenção e muita imaginação.
-7. Pros adolescentes: terça e quinta, das três às quatro da tarde.
-8. Uma hora sem notificação, pra respirar, focar e se conhecer.
-9. E na sexta, das seis às sete, tem Mandala Yoga: a gente tece mandalas com fio colorido. Presença e criatividade nas mãos.
-10. De segunda a sexta, tem horário pra alguém da sua casa.
-11. O estúdio fica dentro do Coqueiro, um dos bairros mais bem localizados de Manhuaçu.
-12. E é um cantinho silencioso, do jeito que uma aula de yoga pede.
-13. Yoga uma vez por semana sai 105 reais por mês. Duas vezes, 145. E a Mandala Yoga, 135.
-14. Chama no WhatsApp e reserva a sua vaga. Ou a do seu filho. Ou as duas.
-15. Desperte sua natureza em cura.
+**Como falar:**
+- Do 1 ao 4, tom de quem conta uma coisa surpreendente para uma amiga.
+- No 5, mais baixo e devagar, como na aula, respirando de verdade junto. As reticências são pausas reais: 2 a 3 segundos inspirando e 3 a 4 segundos soltando o ar.
+- Do 6 em diante, sorrindo.
+
+Pode mandar como áudio do WhatsApp mesmo.
+
+1. Sabia que agora, olhando o celular assim, a sua cabeça pesa uns 27 quilos na sua nuca?
+2. E o brasileiro passa mais de nove horas por dia na internet. Sobra quanto pra você?
+3. Não é à toa que, segundo a OMS, o Brasil é o país mais ansioso do mundo.
+4. E as crianças? Os pediatras recomendam no máximo duas horas de tela por dia. E uma hora de movimento, todo dia.
+5. Agora faz isso comigo: levanta a cabeça… inspira… … e solta bem devagar… … Sentiu? Isso já é yoga.
+6. Eu sou a Thaís Campbell. E no Natureza em Cura tem uma aula dessas pra cada pessoa da sua casa.
+7. Pra você: terça e quinta, às sete da noite. Respiração, alongamento, relaxamento e meditação.
+8. Pros pequenos, o Yoga Kids: segunda e quarta, às seis. Movimento de verdade, longe da tela.
+9. Pros adolescentes: terça e quinta, às três da tarde. Uma hora sem notificação.
+10. E na sexta, às seis, tem Mandala Yoga, o nosso artesanato criativo. Com as mãos ocupadas, a mente desacelera. E você leva pra casa a mandala que fez.
+11. Tudo isso dentro do Coqueiro, um dos bairros mais bem localizados de Manhuaçu, num cantinho silencioso.
+12. Uma vez por semana, 105 reais por mês. Duas vezes, 140. E a Mandala Yoga, 135.
+13. Então levanta a cabeça e vem respirar com a gente. Chama no WhatsApp e reserva a sua vaga, ou a do seu filho.
+14. Te espero no tapete. Desperte sua natureza em cura.
 
 ---
 
-## Material
+## Material usado
 
 As fotos e o vídeo ficam em `natureza_fotos/`, fora do git, porque o repositório é público e as fotos têm crianças.
 
 | arquivo | onde entra |
 |---|---|
-| `thais_kids_sentados.jpg` | VIRADA |
-| `thais_prece.jpg` | QUEM FALA (nome) |
-| `thais_kids_em_pe.jpg` | QUEM FALA (selo "professora excelente") |
-| `carrossel_yoga/slide-2.png` (recorte da foto) | ADULTO |
-| `kids_posturas_arvore.jpg` | YOGA KIDS (match cut das posturas) |
-| `kids_ceu_estrelado.jpg` | YOGA KIDS (fecho) |
-| `mandala_criancas_novelos.jpg` | MANDALA YOGA |
-| `tour_estudio.mp4` (sala vazia, céu estrelado) | LOCALIZAÇÃO |
+| `thais_prece.jpg` | A PROFESSORA |
+| `yoga/adultos.jpg` (recorte do slide 2 do carrossel) | ADULTOS |
+| `kids_posturas_arvore.jpg`, `kids_ceu_estrelado.jpg` | YOGA KIDS |
+| `yoga/mandalas.jpg`, `yoga/novelos.jpg` (recortes dos slides 1 e 4) | MANDALA YOGA |
+| `yoga/tour/` (1 s a 5,2 s de `tour_estudio.mp4`, em quadros) | ONDE (o silêncio) |
 | `thais_apresentando.jpg` | CHAMADA |
 
 ## Falta confirmar
-- [ ] Os R$ 105 e R$ 145 são **por mês**, como a Mandala Yoga? O roteiro assume que sim.
-- [ ] O mesmo preço vale para **Kids, Adolescente e Adulto**? O roteiro assume que sim.
-- [ ] **Foto de adolescente** e a **foto original da turma de adultos**. Hoje a de adultos só existe dentro do carrossel, com texto por cima, e dá para usar só a metade de cima.
-- [ ] Grafia **"Campbell"**: no slide 5 do carrossel está "Campbel", com um L só.
+- [ ] **2x por semana: R$ 140 ou R$ 145?** A primeira mensagem dizia 145 e a última dizia 140. O vídeo usa **140**. É um controle do Estúdio (`preco2`), e o selo "+ R$ 35" se recalcula sozinho.
+- [ ] Quem pode fazer **Mandala Yoga**: só crianças, ou adultos também? O vídeo não diz idade.
+- [ ] Grafia **"Campbell"**: o slide 5 do carrossel escreve "Campbel", com um L só.

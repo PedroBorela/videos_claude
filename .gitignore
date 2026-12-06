@@ -75,3 +75,5 @@ black-october-prints/*_rects.json
 # Fotos com crianças: não versionar (o repositório é público)
 natureza_fotos/
 colonia_ferias/fotos
+yoga_aulas/fotos
+yoga_aulas/node_modules
