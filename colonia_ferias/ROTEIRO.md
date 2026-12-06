@@ -80,23 +80,29 @@ Na tela: a mandala aparece em close, girando, antes de qualquer texto. Precisa g
 
 ---
 
-## Texto para a Thaís gravar
+## Texto para a Thaís gravar (versão animada, 59 s)
 
-Uma frase por vez, duas vezes cada, com 2 segundos de silêncio entre elas. No gancho, uma pausa curta antes do "Mas…": é ali que o vídeo vira.
+Encaixado nas cenas do vídeo já pronto (`colonia_ferias/out/colonia_ferias.mp4`). Uma frase por vez, duas vezes cada, com 2 segundos de silêncio entre elas. Mandar o arquivo original (no WhatsApp, como Documento). Versão para compartilhar: https://claude.ai/artifact/Ti7n6FtfBevdsSTULHEVQx
 
-1. Daqui a vinte anos, seu filho não vai lembrar quantas horas passou no celular nessas férias.
-2. Mas ele vai lembrar da primeira mandala que fez com as próprias mãos.
-3. Eu sou a Thaís, a Tia Tatá, e em dezembro o Natureza em Cura abre a Colônia de Férias.
-4. A primeira vez que ele fica na postura da árvore… sem cair.
-5. A primeira plantinha que ele mesmo plantou.
-6. O primeiro bolo que ajudou a fazer.
-7. E os amigos novos, que ele só conheceu porque estava aqui.
-8. Tem yoga, pintura, plantio, culinária e muita brincadeira. Tudo com carinho e cuidado.
-9. São duas semanas: de 7 a 11, e de 14 a 18 de dezembro.
-10. Pode vir em uma, nas duas, ou só em alguns dias.
-11. A semana inteira sai 260 reais. Quem já é aluno do Yoga Kids paga 230.
-12. E se preferir alguns dias, a diária é 60 reais.
-13. Chama no WhatsApp e garante a vaga do seu filho. Esperamos vocês!
+| cena | tempo | frase |
+|---|---|---|
+| Gancho | 0–4 s | Seu filho, nessas férias… daqui a vinte anos, ele não vai lembrar da tela. |
+| Virada | 4–8 s | Mas vai lembrar da primeira mandala que fez com as próprias mãos. |
+| Quem fala | 8–13 s | Eu sou a Thaís, a Tia Tatá, e essa é a Colônia de Férias do Natureza em Cura! |
+| 1ª vez #1 | 13–16 s | A primeira vez na postura da árvore… sem cair! |
+| 1ª vez #2 | 16–19 s | Plantando a própria plantinha. |
+| 1ª vez #3 | 19–22 s | Criando a própria obra de arte. |
+| 1ª vez #4 | 22–25 s | Fazendo bolo com os amigos. |
+| 1ª vez #5 | 25–28 s | E fazendo amigos novos. |
+| Álbum | 28–30 s | Um álbum inteiro de primeiras vezes. |
+| Vivências | 30–35 s | Tem yoga, pintura, plantio, culinária, brincadeira… e muito carinho. |
+| Quando | 35–39 s | São duas semanas: de 7 a 11 e de 14 a 18 de dezembro. |
+| Quando | 39–42 s | Da uma da tarde às cinco e meia, para crianças a partir de 4 anos. |
+| Valores | 42–46 s | A semana inteira sai duzentos e sessenta reais. Para aluno do Yoga Kids, duzentos e trinta. |
+| Valores | 46–50 s | As duas semanas saem quinhentos e vinte. E a diária avulsa, sessenta reais. |
+| Chamada | 50–55 s | Garanta a vaga do seu filho: chama a gente no WhatsApp! |
+| Fecho | 55–59 s | Esperamos vocês! Desperte sua natureza em cura. |
+| *extra* | depois das datas | A primeira semana já começou, mas ainda dá tempo de entrar! *(só se o post sair depois do dia 7)* |
 
 ---
 
