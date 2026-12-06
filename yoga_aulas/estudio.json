@@ -412,7 +412,7 @@
     "preco2": {
       "tipo": "numero",
       "rotulo": "Preço yoga 2x/semana (R$)",
-      "valor": 140,
+      "valor": 145,
       "trecho": "64–70 s"
     },
     "preco2Sub": {
@@ -532,7 +532,7 @@
     "thaisSelo": {
       "tipo": "texto",
       "rotulo": "thaisSelo (separe com |)",
-      "valor": "PROFESSORA | EXCELENTE",
+      "valor": "PROFESSORA | RECÉM-FORMADA",
       "trecho": "31–37 s"
     },
     "thaisTurmas": {

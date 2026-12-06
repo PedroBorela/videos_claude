@@ -1,12 +1,12 @@
 # Natureza em Cura · Colônia de Férias com a Tia Tatá
 
-Reel de 59 s, 1080×1920 a 60 fps, 120 BPM. Trilha (ukulele, metalofone, palmas, baixo) e efeitos sintetizados em código. Esta primeira versão funciona **sem narração**: tudo o que importa está escrito na tela. Quando a voz da Thaís chegar, ela entra por cima (ver "Narração").
+Reel de 71 s com a narração da Thaís (59 s sem voz), 1080×1920 a 60 fps, 120 BPM. Trilha (ukulele, metalofone, palmas, baixo) e efeitos sintetizados em código. Os tempos da tabela abaixo são os da versão sem voz; com a voz, as cenas seguem `tempo.json`.
 
 ## Cenas (batidas de projeto → segundos)
 
 | batidas | tempo | cena |
 |---|---|---|
-| 0–9 | 0–4,5 s | Gancho: "Seu filho nessas férias:", o tempo de tela sobe até 6h47, chegam notificações, o fio de lã enrola o celular e ele vira uma mandala "olho de Deus" |
+| 0–9 | 0–4,5 s | Gancho: "Não deixe seu filho se perder nas telas", o tempo de tela sobe até 6h47, chegam notificações, o fio de lã enrola o celular e ele vira uma mandala "olho de Deus" |
 | 9–16 | 4,5–8 s | Virada: foto real das mandalas e "…mas vai lembrar da 1ª mandala que fez com as próprias mãos.", com círculo à mão na mandala da menina |
 | 16–26 | 8–13 s | Título no estilo da arte: logo, COLÔNIA DE FÉRIAS, "com a Tia Tatá", sol, aviãozinho e a foto da Thaís |
 | 26–56 | 13–28 s | Primeiras vezes: carimbo 1ª VEZ #1 a #5 (árvore, plantinha, obra de arte, bolo, amigos novos), cada uma com seu efeito |
@@ -35,7 +35,7 @@ Precisa de `ffmpeg` no PATH (ou `FFMPEG=...`).
 
 ## Narração (quando a Thaís gravar)
 
-Mesmo fluxo de `natureza_cura_s1`: limpar a voz em `voz/voz_edit.wav` e ancorar as batidas de projeto na fala em `tempo.json`. A trilha abaixa sozinha sob a voz (`score.mjs`), e filme e efeitos seguem as âncoras.
+Mesmo fluxo de `natureza_cura_s1`. O áudio original fica em `voz/voz_original.wav` (fora do git). `python3 -I tools/editar_voz.py` limpa a voz, grava `voz/voz_edit.wav` e ancora as batidas de projeto na fala em `tempo.json`. A transcrição por palavra está em `voz/palavras.json`. A trilha abaixa sozinha sob a voz (`score.mjs`), e filme e efeitos seguem as âncoras.
 
 ## Arquivos
 

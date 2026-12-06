@@ -3,7 +3,7 @@
 // Sem transições CSS, timers ou estado entre quadros. Ruído só com semente (mulberry32).
 (() => {
 'use strict';
-const TEMPO = window.TEMPO || { dur: 59, ancoras: [[0, 0], [118, 59]] };
+const TEMPO = window.TEMPO || { dur: 59, ancoras: [[0, 0], [118, 59]] }; // com a narração, render.mjs serve tempo.json
 const W = 1080, H = 1920, DUR = TEMPO.dur;
 // Controles do Estúdio (estudio.json → window.CONTROLES). Sem controle, vale o padrão do código.
 const CTRL = window.CONTROLES || {};
@@ -189,7 +189,7 @@ function ramo(c, x, y, len, rot, t, t0, o = {}) {
   const P0 = [0, 0], P1 = [bend * len, -len * 0.55], P2 = [-bend * 0.3 * len, -len];
   const at = (u) => [(1 - u) * (1 - u) * P0[0] + 2 * u * (1 - u) * P1[0] + u * u * P2[0], (1 - u) * (1 - u) * P0[1] + 2 * u * (1 - u) * P1[1] + u * u * P2[1]];
   const tan = (u) => Math.atan2(2 * (1 - u) * (P1[1] - P0[1]) + 2 * u * (P2[1] - P1[1]), 2 * (1 - u) * (P1[0] - P0[0]) + 2 * u * (P2[0] - P1[0]));
-  c.save(); c.translate(x, y); c.scale(flip, 1); c.rotate(rot + 0.045 * Math.sin(t * 1.7 + seed));
+  c.save(); c.translate(x, y); c.scale(flip, 1); c.rotate(rot + 0.05 * Math.sin(t * 1.3 + seed) + 0.02 * Math.sin(t * 2.9 + seed * 2));
   // galho afinando
   c.lineCap = 'round'; c.strokeStyle = line;
   const steps = 40;
@@ -210,6 +210,16 @@ function ramo(c, x, y, len, rot, t, t0, o = {}) {
   for (let i = 0; i < n; i++) { const u = 0.18 + (i / n) * 0.72; folha(u, i % 2 ? 1 : -1, len * 0.3 * size * (1 - i * 0.07)); }
   folha(0.97, 0, len * 0.26 * size); // folha da ponta
   c.restore();
+}
+// ramos crescendo dos quatro cantos da tela final, devagar e balançando
+function cantos(c, t, t0) {
+  const R = [
+    // x, y, comprimento, rotação, flip, atraso, folhas
+    [-30, H + 30, 440, 0.95, 1, 0, 7], [-20, H - 120, 250, 0.5, 1, 0.25, 5],
+    [W + 30, H + 30, 440, 0.95, -1, 0.12, 7], [W + 20, H - 120, 250, 0.5, -1, 0.37, 5],
+    [-30, -30, 400, Math.PI - 0.95, 1, 0.3, 6], [W + 30, -30, 400, Math.PI - 0.95, -1, 0.42, 6],
+  ];
+  R.forEach(([x, y, len, rot, flip, d, n], j) => ramo(c, x, y, len, rot, t, t0 + d, { flip, n, dur: 1.6, seed: 11 + j * 3, bend: 0.22 }));
 }
 function sun(c, x, y, s, t, prog = 1) {
   if (prog <= 0) return;
@@ -421,8 +431,8 @@ function logoLockup(c, x, y, s, t0) { // lótus + "Natureza em Cura" lado a lado
 // 1 · GANCHO (B0–B9): tempo de tela subindo, fio de lã enrola o celular
 // =====================================================================
 const GH = {
-  l1: lista_('gancho1', ['Seu filho', 'nessas férias:']),
-  l2: lista_('gancho2', ['Daqui a 20 anos, ele não', 'vai lembrar da tela…']),
+  l1: lista_('gancho1', ['Não deixe seu filho', 'se perder nas telas']),
+  l2: lista_('gancho2', ['Daqui a 5 ou 10 anos,', 'ele não vai lembrar', 'de nada disso…']),
   tempo: cv_('ganchoTempo', '6h47'),
   notif: lista_('ganchoNotificacoes', ['Vídeo novo pra você', 'Nova fase liberada!', '+12 curtidas', 'Desafio do dia', 'Você está aqui há 6h']),
 };
@@ -508,11 +518,12 @@ function sHook(c, t) {
   paper(c, t, 1, LAV_BG);
   // textos do topo
   if (t < B(4.2)) {
-    chunky(c, GH.l1[0], 540, 290, 128, { t0: 0, stag: 0.03 });
-    chunky(c, GH.l1[1] || '', 540, 440, 128, { t0: B(0.6), stag: 0.03 });
+    chunky(c, GH.l1[0], 540, 290, 112, { t0: 0, stag: 0.025 });
+    chunky(c, GH.l1[1] || '', 540, 430, 112, { t0: B(0.9), stag: 0.025 });
   } else {
-    chunky(c, GH.l2[0], 540, 290, 92, { t0: B(4.2), stag: 0.018 });
-    chunky(c, GH.l2[1] || '', 540, 420, 92, { t0: B(4.6), stag: 0.018 });
+    chunky(c, GH.l2[0], 540, 250, 88, { t0: B(4.2), stag: 0.018 });
+    chunky(c, GH.l2[1] || '', 540, 365, 88, { t0: B(4.6), stag: 0.018 });
+    chunky(c, GH.l2[2] || '', 540, 480, 88, { t0: B(5.2), stag: 0.018 });
   }
   if (t < B(7.7)) {
     const e = 1 - E.inCubic(ramp(t, B(7.3), B(7.7)));
@@ -820,8 +831,7 @@ const FE = { a: cv_('fecho1', 'Esperamos vocês!'), manuscrito: cv_('manuscrito'
 function sFecho(c, t) {
   paper(c, t, 70, LAV_BG);
   const br = 1 + 0.015 * Math.sin((t - B(112)) * 2) * clamp(t - B(112));
-  ramo(c, 340, 860, 380, -0.5, t, B(110.25), { seed: 5, bend: 0.3 });
-  ramo(c, 740, 860, 380, -0.5, t, B(110.5), { flip: -1, seed: 6, bend: 0.3 });
+  cantos(c, t, B(110));
   lotus(c, 540, 600, 600 * br, B(110));
   // logotipo em DejaVu Bold (como no cartão)
   if (t > B(111)) {

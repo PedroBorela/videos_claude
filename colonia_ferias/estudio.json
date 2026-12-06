@@ -2,7 +2,7 @@
   "w": 1080,
   "h": 1920,
   "fps": 60,
-  "dur": 59,
+  "dur": 71.25,
   "pagina": "index.html",
   "audio": "out/score.wav",
   "seletor": "",
@@ -41,337 +41,337 @@
       "tipo": "texto",
       "rotulo": "Primeiras vezes · texto do carimbo",
       "valor": "1ª VEZ",
-      "trecho": "13–28 s"
+      "trecho": "16,5–27,5 s"
     },
     "gancho1": {
       "tipo": "texto",
       "rotulo": "Gancho · frase de cima (linhas com |)",
-      "valor": "Seu filho | nessas férias:",
-      "trecho": "0–2,1 s"
+      "valor": "Não deixe seu filho | se perder nas telas",
+      "trecho": "0–3,5 s"
     },
     "gancho2": {
       "tipo": "texto",
       "rotulo": "Gancho · frase 2 (linhas com |)",
-      "valor": "Daqui a 20 anos, ele não | vai lembrar da tela…",
-      "trecho": "2,1–4,5 s"
+      "valor": "Daqui a 5 ou 10 anos, | ele não vai lembrar | de nada disso…",
+      "trecho": "3,5–7 s"
     },
     "ganchoTempo": {
       "tipo": "texto",
       "rotulo": "Gancho · tempo de tela final",
       "valor": "6h47",
-      "trecho": "0,5–2,5 s"
+      "trecho": "1–4 s"
     },
     "ganchoNotificacoes": {
       "tipo": "texto",
       "rotulo": "Gancho · notificações (com |)",
       "valor": "Vídeo novo pra você | Nova fase liberada! | +12 curtidas | Desafio do dia | Você está aqui há 6h",
-      "trecho": "1–2,5 s"
+      "trecho": "1,5–4 s"
     },
     "virada1": {
       "tipo": "texto",
       "rotulo": "Virada · linha 1",
       "valor": "…mas vai lembrar da",
-      "trecho": "4,5–8 s"
+      "trecho": "7–11,5 s"
     },
     "virada2": {
       "tipo": "texto",
       "rotulo": "Virada · linha 2 (grande)",
       "valor": "1ª mandala que fez",
-      "trecho": "4,5–8 s"
+      "trecho": "7–11,5 s"
     },
     "virada3": {
       "tipo": "texto",
       "rotulo": "Virada · linha 3",
       "valor": "com as próprias mãos.",
-      "trecho": "4,5–8 s"
+      "trecho": "7–11,5 s"
     },
     "titulo1": {
       "tipo": "texto",
       "rotulo": "Título · linha 1",
       "valor": "COLÔNIA DE",
-      "trecho": "8–13 s"
+      "trecho": "11,5–16,5 s"
     },
     "titulo2": {
       "tipo": "texto",
       "rotulo": "Título · linha 2",
       "valor": "FÉRIAS",
-      "trecho": "8–13 s"
+      "trecho": "11,5–16,5 s"
     },
     "tituloPilula": {
       "tipo": "texto",
       "rotulo": "Título · pílula",
       "valor": "com a Tia Tatá",
-      "trecho": "9,5–13 s"
+      "trecho": "13,5–16,5 s"
     },
     "tituloNome": {
       "tipo": "texto",
       "rotulo": "Título · etiqueta na foto",
       "valor": "Thaís Campbell",
-      "trecho": "10,5–13 s"
+      "trecho": "15–16,5 s"
     },
     "vez1a": {
       "tipo": "texto",
       "rotulo": "1ª vez #1 · linha 1",
       "valor": "na postura da árvore…",
-      "trecho": "13–16 s"
+      "trecho": "16,5–20,5 s"
     },
     "vez1b": {
       "tipo": "texto",
       "rotulo": "1ª vez #1 · linha 2 (verde)",
       "valor": "sem cair!",
-      "trecho": "14,7–16 s"
+      "trecho": "19,5–20,5 s"
     },
     "vez2a": {
       "tipo": "texto",
       "rotulo": "1ª vez #2 · linha 1",
       "valor": "plantando a própria",
-      "trecho": "16–19 s"
+      "trecho": "20,5–22 s"
     },
     "vez2b": {
       "tipo": "texto",
       "rotulo": "1ª vez #2 · linha 2",
       "valor": "plantinha",
-      "trecho": "16–19 s"
+      "trecho": "20,5–22 s"
     },
     "vez3a": {
       "tipo": "texto",
       "rotulo": "1ª vez #3 · linha 1",
       "valor": "criando a própria",
-      "trecho": "19–22 s"
+      "trecho": "22–24,5 s"
     },
     "vez3b": {
       "tipo": "texto",
       "rotulo": "1ª vez #3 · linha 2",
       "valor": "obra de arte",
-      "trecho": "19–22 s"
+      "trecho": "22–24,5 s"
     },
     "vez4a": {
       "tipo": "texto",
       "rotulo": "1ª vez #4 · linha 1",
       "valor": "fazendo bolo",
-      "trecho": "22–25 s"
+      "trecho": "24,5–26 s"
     },
     "vez4b": {
       "tipo": "texto",
       "rotulo": "1ª vez #4 · linha 2",
       "valor": "com os amigos",
-      "trecho": "22–25 s"
+      "trecho": "24,5–26 s"
     },
     "vez5a": {
       "tipo": "texto",
       "rotulo": "1ª vez #5 · linha 1",
       "valor": "e fazendo",
-      "trecho": "25–28 s"
+      "trecho": "26–27,5 s"
     },
     "vez5b": {
       "tipo": "texto",
       "rotulo": "1ª vez #5 · linha 2",
       "valor": "amigos novos",
-      "trecho": "25–28 s"
+      "trecho": "26–27,5 s"
     },
     "album1": {
       "tipo": "texto",
       "rotulo": "Álbum · linha 1",
       "valor": "um álbum inteiro de",
-      "trecho": "28–30 s"
+      "trecho": "27,5–30,5 s"
     },
     "album2": {
       "tipo": "texto",
       "rotulo": "Álbum · linha 2",
       "valor": "primeiras vezes",
-      "trecho": "28–30 s"
+      "trecho": "27,5–30,5 s"
     },
     "vivencias1": {
       "tipo": "texto",
       "rotulo": "Vivências · título 1",
       "valor": "VIVÊNCIAS",
-      "trecho": "30–35 s"
+      "trecho": "30,5–37 s"
     },
     "vivencias2": {
       "tipo": "texto",
       "rotulo": "Vivências · título 2",
       "valor": "CRIATIVAS",
-      "trecho": "30–35 s"
+      "trecho": "30,5–37 s"
     },
     "vivenciasItens": {
       "tipo": "texto",
       "rotulo": "Vivências · 5 itens (com |)",
       "valor": "Yoga | Pintura e artes | Plantio | Culinária divertida | Brincadeiras e cuidado",
-      "trecho": "30,5–35 s"
+      "trecho": "31–37 s"
     },
     "vivenciasFim": {
       "tipo": "texto",
       "rotulo": "Vivências · adesivo verde",
       "valor": "e muito carinho!",
-      "trecho": "33–35 s"
+      "trecho": "35,5–37 s"
     },
     "quandoTitulo": {
       "tipo": "texto",
       "rotulo": "Quando · título",
       "valor": "QUANDO?",
-      "trecho": "35–42 s"
+      "trecho": "37–48 s"
     },
     "quandoMes": {
       "tipo": "texto",
       "rotulo": "Quando · mês",
       "valor": "DEZEMBRO",
-      "trecho": "35–42 s"
+      "trecho": "37–48 s"
     },
     "semana1": {
       "tipo": "texto",
       "rotulo": "Quando · semana 1",
       "valor": "7 a 11 de dezembro · seg a sex",
-      "trecho": "37–42 s"
+      "trecho": "39,5–48 s"
     },
     "semana2": {
       "tipo": "texto",
       "rotulo": "Quando · semana 2",
       "valor": "14 a 18 de dezembro · seg a sex",
-      "trecho": "38,5–42 s"
+      "trecho": "41–48 s"
     },
     "horario": {
       "tipo": "texto",
       "rotulo": "Quando · horário",
       "valor": "13h às 17h30",
-      "trecho": "39,5–42 s"
+      "trecho": "43,5–48 s"
     },
     "idade": {
       "tipo": "texto",
       "rotulo": "Quando · idade",
       "valor": "a partir de 4 anos",
-      "trecho": "41–42 s"
+      "trecho": "46,5–48 s"
     },
     "valores1": {
       "tipo": "texto",
       "rotulo": "Valores · título 1",
       "valor": "PLANOS E",
-      "trecho": "42–50 s"
+      "trecho": "48–61 s"
     },
     "valores2": {
       "tipo": "texto",
       "rotulo": "Valores · título 2",
       "valor": "INVESTIMENTO",
-      "trecho": "42–50 s"
+      "trecho": "48–61 s"
     },
     "preco1Nome": {
       "tipo": "texto",
       "rotulo": "Etiqueta 1 · nome",
       "valor": "SEMANA INTEIRA",
-      "trecho": "42,5–50 s"
+      "trecho": "49–61 s"
     },
     "preco1": {
       "tipo": "numero",
       "rotulo": "Etiqueta 1 · valor (R$)",
       "valor": 260,
-      "trecho": "42,5–50 s"
+      "trecho": "49–61 s"
     },
     "preco1Sub": {
       "tipo": "texto",
       "rotulo": "Etiqueta 1 · detalhe",
       "valor": "por semana",
-      "trecho": "42,5–50 s"
+      "trecho": "49–61 s"
     },
     "preco2Nome": {
       "tipo": "texto",
       "rotulo": "Etiqueta 2 · nome",
       "valor": "ALUNO YOGA KIDS",
-      "trecho": "44–50 s"
+      "trecho": "51,5–61 s"
     },
     "preco2": {
       "tipo": "numero",
       "rotulo": "Etiqueta 2 · valor (R$)",
       "valor": 230,
-      "trecho": "44–50 s"
+      "trecho": "51,5–61 s"
     },
     "preco2Sub": {
       "tipo": "texto",
       "rotulo": "Etiqueta 2 · detalhe",
       "valor": "por semana",
-      "trecho": "44–50 s"
+      "trecho": "51,5–61 s"
     },
     "preco3Nome": {
       "tipo": "texto",
       "rotulo": "Etiqueta 3 · nome",
       "valor": "AS 2 SEMANAS",
-      "trecho": "45,5–50 s"
+      "trecho": "55,5–61 s"
     },
     "preco3": {
       "tipo": "numero",
       "rotulo": "Etiqueta 3 · valor (R$)",
       "valor": 520,
-      "trecho": "45,5–50 s"
+      "trecho": "55,5–61 s"
     },
     "preco3Sub": {
       "tipo": "texto",
       "rotulo": "Etiqueta 3 · detalhe",
       "valor": "7 a 18 de dez",
-      "trecho": "45,5–50 s"
+      "trecho": "55,5–61 s"
     },
     "preco4Nome": {
       "tipo": "texto",
       "rotulo": "Etiqueta 4 · nome",
       "valor": "DIÁRIA AVULSA",
-      "trecho": "47–50 s"
+      "trecho": "59–61 s"
     },
     "preco4": {
       "tipo": "numero",
       "rotulo": "Etiqueta 4 · valor (R$)",
       "valor": 60,
-      "trecho": "47–50 s"
+      "trecho": "59–61 s"
     },
     "preco4Sub": {
       "tipo": "texto",
       "rotulo": "Etiqueta 4 · detalhe",
       "valor": "por dia",
-      "trecho": "47–50 s"
+      "trecho": "59–61 s"
     },
     "chamada1": {
       "tipo": "texto",
       "rotulo": "Chamada · linha 1",
       "valor": "GARANTA",
-      "trecho": "50–55 s"
+      "trecho": "61–65,5 s"
     },
     "chamada2": {
       "tipo": "texto",
       "rotulo": "Chamada · linha 2",
       "valor": "A VAGA!",
-      "trecho": "50–55 s"
+      "trecho": "61–65,5 s"
     },
     "whatsapp": {
       "tipo": "texto",
       "rotulo": "Chamada · WhatsApp",
       "valor": "(33) 99977-4309",
-      "trecho": "51–55 s"
+      "trecho": "63–65,5 s"
     },
     "instagram": {
       "tipo": "texto",
       "rotulo": "Chamada · Instagram",
       "valor": "@NaturezaemCura",
-      "trecho": "51,5–55 s"
+      "trecho": "63,5–65,5 s"
     },
     "endereco": {
       "tipo": "texto",
       "rotulo": "Chamada · endereço",
       "valor": "Rua da Conceição, 170 · Coqueiro",
-      "trecho": "52–55 s"
+      "trecho": "64–65,5 s"
     },
     "fecho1": {
       "tipo": "texto",
       "rotulo": "Fecho · frase",
       "valor": "Esperamos vocês!",
-      "trecho": "56–59 s"
+      "trecho": "66–71 s"
     },
     "manuscrito": {
       "tipo": "texto",
       "rotulo": "Fecho · manuscrito",
       "valor": "Desperte sua natureza em cura",
-      "trecho": "56,5–59 s"
+      "trecho": "67,5–71 s"
     },
     "fechoPilula": {
       "tipo": "texto",
       "rotulo": "Fecho · pílula",
       "valor": "Colônia de Férias com a Tia Tatá",
-      "trecho": "57–59 s"
+      "trecho": "68–71 s"
     }
   }
 }

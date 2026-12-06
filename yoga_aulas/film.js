@@ -189,7 +189,7 @@ function ramo(c, x, y, len, rot, t, t0, o = {}) {
   const P0 = [0, 0], P1 = [bend * len, -len * 0.55], P2 = [-bend * 0.3 * len, -len];
   const at = (u) => [(1 - u) * (1 - u) * P0[0] + 2 * u * (1 - u) * P1[0] + u * u * P2[0], (1 - u) * (1 - u) * P0[1] + 2 * u * (1 - u) * P1[1] + u * u * P2[1]];
   const tan = (u) => Math.atan2(2 * (1 - u) * (P1[1] - P0[1]) + 2 * u * (P2[1] - P1[1]), 2 * (1 - u) * (P1[0] - P0[0]) + 2 * u * (P2[0] - P1[0]));
-  c.save(); c.translate(x, y); c.scale(flip, 1); c.rotate(rot + 0.045 * Math.sin(t * 1.7 + seed));
+  c.save(); c.translate(x, y); c.scale(flip, 1); c.rotate(rot + 0.05 * Math.sin(t * 1.3 + seed) + 0.02 * Math.sin(t * 2.9 + seed * 2));
   // galho afinando
   c.lineCap = 'round'; c.strokeStyle = line;
   const steps = 40;
@@ -210,6 +210,16 @@ function ramo(c, x, y, len, rot, t, t0, o = {}) {
   for (let i = 0; i < n; i++) { const u = 0.18 + (i / n) * 0.72; folha(u, i % 2 ? 1 : -1, len * 0.3 * size * (1 - i * 0.07)); }
   folha(0.97, 0, len * 0.26 * size); // folha da ponta
   c.restore();
+}
+// ramos crescendo dos quatro cantos da tela final, devagar e balançando
+function cantos(c, t, t0) {
+  const R = [
+    // x, y, comprimento, rotação, flip, atraso, folhas
+    [-30, H + 30, 440, 0.95, 1, 0, 7], [-20, H - 120, 250, 0.5, 1, 0.25, 5],
+    [W + 30, H + 30, 440, 0.95, -1, 0.12, 7], [W + 20, H - 120, 250, 0.5, -1, 0.37, 5],
+    [-30, -30, 400, Math.PI - 0.95, 1, 0.3, 6], [W + 30, -30, 400, Math.PI - 0.95, -1, 0.42, 6],
+  ];
+  R.forEach(([x, y, len, rot, flip, d, n], j) => ramo(c, x, y, len, rot, t, t0 + d, { flip, n, dur: 1.6, seed: 11 + j * 3, bend: 0.22 }));
 }
 function sun(c, x, y, s, t, prog = 1) {
   if (prog <= 0) return;
@@ -752,7 +762,7 @@ function sRespira(c, t) {
 // =====================================================================
 const TH = {
   nome: cv_('thaisNome', 'Thaís Campbell'), pill: cv_('thaisPilula', 'professora de yoga'),
-  selo: lista_('thaisSelo', ['PROFESSORA', 'EXCELENTE']),
+  selo: lista_('thaisSelo', ['PROFESSORA', 'RECÉM-FORMADA']),
   casa: cv_('thaisCasa', 'tem uma aula pra cada um da casa:'),
   turmas: lista_('thaisTurmas', ['ADULTOS', 'YOGA KIDS', 'ADOLESCENTES', 'MANDALA YOGA']),
 };
@@ -999,7 +1009,7 @@ const VL = {
   a: cv_('valores1', 'INVESTIMENTO'),
   tags: [
     { t: cv_('preco1Nome', 'YOGA 1x/SEMANA'), v: cv_('preco1', '105'), s: cv_('preco1Sub', 'por mês'), bg: ROXO, fg: '#FFFFFF', sub: LAV },
-    { t: cv_('preco2Nome', 'YOGA 2x/SEMANA'), v: cv_('preco2', '140'), s: cv_('preco2Sub', 'por mês'), bg: '#8E45D6', fg: '#FFFFFF', sub: LAV },
+    { t: cv_('preco2Nome', 'YOGA 2x/SEMANA'), v: cv_('preco2', '145'), s: cv_('preco2Sub', 'por mês'), bg: '#8E45D6', fg: '#FFFFFF', sub: LAV },
     { t: cv_('preco3Nome', 'MANDALA YOGA'), v: cv_('preco3', '135'), s: cv_('preco3Sub', 'por mês · 1x/semana'), bg: ROSA, fg: '#FFFFFF', sub: '#FFE3EC' },
   ],
   todas: cv_('valoresTodas', 'mesmo valor pra kids, adolescentes e adultos'),
@@ -1071,8 +1081,7 @@ const FE = { a: cv_('fecho1', 'Te espero no tapete!'), manuscrito: cv_('manuscri
 function sFecho(c, t) {
   paper(c, t, 70, LAV_BG);
   const br = 1 + 0.015 * Math.sin((t - B(152)) * 2) * clamp(t - B(152));
-  ramo(c, 340, 860, 380, -0.5, t, B(150.25), { seed: 5, bend: 0.3 });
-  ramo(c, 740, 860, 380, -0.5, t, B(150.5), { flip: -1, seed: 6, bend: 0.3 });
+  cantos(c, t, B(150));
   lotus(c, 540, 600, 600 * br, B(150));
   if (t > B(151)) {
     const u = E.outCubic(ramp(t, B(151), B(151.5)));
