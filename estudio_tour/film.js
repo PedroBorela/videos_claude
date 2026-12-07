@@ -1139,7 +1139,7 @@ function cartaoTurma(c, C, x, y, t0, t, j) {
   c.fillStyle = '#FFFFFF'; c.beginPath(); c.roundRect(-w / 2, -h / 2, w, h, 34); c.fill(); c.shadowColor = 'transparent';
   c.save(); c.beginPath(); c.roundRect(-w / 2 + 14, -h / 2 + 14, w - 28, 400, 24); c.clip();
   if (C.foto) cover(c, C.foto, 0, -h / 2 + 214, w - 28, 400, 1.06 + 0.06 * clamp(d / 4), C.foco);
-  else C.desenho(c, w - 28, 400, d);
+  else { c.translate(0, -h / 2 + 214); C.desenho(c, w - 28, 400, d); }
   c.restore();
   c.fillStyle = C.cor; c.beginPath(); c.roundRect(-w / 2 + 14, h / 2 - 216, w - 28, 202, 24); c.fill();
   fit(c, C.nome, 0, h / 2 - 140, 58, w - 70, (p) => FONT.d(p), '#FFFFFF', 'center');
