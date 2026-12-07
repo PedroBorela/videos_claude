@@ -1,0 +1,431 @@
+{
+  "w": 1080,
+  "h": 1920,
+  "fps": 60,
+  "dur": 50.58,
+  "pagina": "index.html",
+  "audio": "out/score.wav",
+  "seletor": "",
+  "controles": {
+    "corRoxo": {
+      "tipo": "cor",
+      "rotulo": "Roxo principal",
+      "valor": "#6A23B5",
+      "trecho": "todo o filme"
+    },
+    "corTitulo1": {
+      "tipo": "cor",
+      "rotulo": "Título: topo do degradê",
+      "valor": "#9A45DD",
+      "trecho": "todo o filme"
+    },
+    "corTitulo2": {
+      "tipo": "cor",
+      "rotulo": "Título: base do degradê",
+      "valor": "#4E1286",
+      "trecho": "todo o filme"
+    },
+    "corVerde": {
+      "tipo": "cor",
+      "rotulo": "Verde de destaque",
+      "valor": "#7CC243",
+      "trecho": "todo o filme"
+    },
+    "mapaRua": {
+      "tipo": "texto",
+      "rotulo": "Mapa: nome da rua",
+      "valor": "R. da Conceição",
+      "trecho": "todo o filme"
+    },
+    "bairro": {
+      "tipo": "texto",
+      "rotulo": "Mapa: bairro",
+      "valor": "COQUEIRO",
+      "trecho": "todo o filme"
+    },
+    "zapBoasVindas": {
+      "tipo": "texto",
+      "rotulo": "WhatsApp: mensagem de boas-vindas",
+      "valor": "Oi! Seja bem-vinda à Natureza em Cura",
+      "trecho": "todo o filme"
+    },
+    "listaTitulo": {
+      "tipo": "texto",
+      "rotulo": "Lista: título",
+      "valor": "O QUE TEM AQUI",
+      "trecho": "todo o filme"
+    },
+    "fora1": {
+      "tipo": "texto",
+      "rotulo": "Lá fora: linha 1",
+      "valor": "LÁ FORA,",
+      "trecho": "0,0–2,5 s"
+    },
+    "fora2": {
+      "tipo": "texto",
+      "rotulo": "Lá fora: linha 2",
+      "valor": "O MUNDO",
+      "trecho": "0,0–2,5 s"
+    },
+    "fora3": {
+      "tipo": "texto",
+      "rotulo": "Lá fora: linha 3",
+      "valor": "NÃO PARA.",
+      "trecho": "0,0–2,5 s"
+    },
+    "notif1": {
+      "tipo": "texto",
+      "rotulo": "Notificação 1: título",
+      "valor": "Reunião às 8h",
+      "trecho": "0,0–2,5 s"
+    },
+    "notif1b": {
+      "tipo": "texto",
+      "rotulo": "Notificação 1: texto",
+      "valor": "Você está atrasado(a)",
+      "trecho": "0,0–2,5 s"
+    },
+    "notif2": {
+      "tipo": "texto",
+      "rotulo": "Notificação 2: título",
+      "valor": "Trânsito intenso",
+      "trecho": "0,0–2,5 s"
+    },
+    "notif2b": {
+      "tipo": "texto",
+      "rotulo": "Notificação 2: texto",
+      "valor": "+25 min no seu caminho",
+      "trecho": "0,0–2,5 s"
+    },
+    "notif3": {
+      "tipo": "texto",
+      "rotulo": "Notificação 3: título",
+      "valor": "Grupo da família",
+      "trecho": "0,0–2,5 s"
+    },
+    "notif3b": {
+      "tipo": "texto",
+      "rotulo": "Notificação 3: texto",
+      "valor": "128 mensagens novas",
+      "trecho": "0,0–2,5 s"
+    },
+    "notif4": {
+      "tipo": "texto",
+      "rotulo": "Notificação 4: título",
+      "valor": "Buscar as crianças",
+      "trecho": "0,0–2,5 s"
+    },
+    "notif4b": {
+      "tipo": "texto",
+      "rotulo": "Notificação 4: texto",
+      "valor": "Hoje, 17h30",
+      "trecho": "0,0–2,5 s"
+    },
+    "notif5": {
+      "tipo": "texto",
+      "rotulo": "Notificação 5: título",
+      "valor": "Fatura vence hoje",
+      "trecho": "0,0–2,5 s"
+    },
+    "notif5b": {
+      "tipo": "texto",
+      "rotulo": "Notificação 5: texto",
+      "valor": "Toque para pagar",
+      "trecho": "0,0–2,5 s"
+    },
+    "dentro1": {
+      "tipo": "texto",
+      "rotulo": "Aqui dentro: linha 1",
+      "valor": "AQUI DENTRO,",
+      "trecho": "2,5–9,6 s"
+    },
+    "dentro2": {
+      "tipo": "texto",
+      "rotulo": "Aqui dentro: linha 2",
+      "valor": "ELE PARA.",
+      "trecho": "2,5–9,6 s"
+    },
+    "natureza0": {
+      "tipo": "texto",
+      "rotulo": "Marca: frase pequena",
+      "valor": "essa é a",
+      "trecho": "2,5–9,6 s"
+    },
+    "estudioPilula": {
+      "tipo": "texto",
+      "rotulo": "Marca: pílula",
+      "valor": "ESTÚDIO DE YOGA",
+      "trecho": "2,5–9,6 s"
+    },
+    "endereco": {
+      "tipo": "texto",
+      "rotulo": "Endereço",
+      "valor": "Rua da Conceição, 170 · Coqueiro",
+      "trecho": "2,5–9,6 s"
+    },
+    "espaco1": {
+      "tipo": "texto",
+      "rotulo": "Espaço: cartão 1",
+      "valor": "ACONCHEGANTE",
+      "trecho": "9,6–15,7 s"
+    },
+    "espaco2": {
+      "tipo": "texto",
+      "rotulo": "Espaço: cartão 2",
+      "valor": "SILENCIOSO",
+      "trecho": "9,6–15,7 s"
+    },
+    "espaco3": {
+      "tipo": "texto",
+      "rotulo": "Espaço: cartão 3",
+      "valor": "CLIMATIZADO",
+      "trecho": "9,6–15,7 s"
+    },
+    "espaco4": {
+      "tipo": "texto",
+      "rotulo": "Desacelerar: frase pequena",
+      "valor": "pensado pra você",
+      "trecho": "9,6–15,7 s"
+    },
+    "espaco5": {
+      "tipo": "texto",
+      "rotulo": "Desacelerar: título",
+      "valor": "DESACELERAR",
+      "trecho": "9,6–15,7 s"
+    },
+    "espaco0": {
+      "tipo": "texto",
+      "rotulo": "Espaço: frase pequena",
+      "valor": "um espaço",
+      "trecho": "9,6–15,7 s"
+    },
+    "listaItens": {
+      "tipo": "texto",
+      "rotulo": "Lista: os cinco itens",
+      "valor": "Tapete | Almofada | Céu estrelado | Instrumentos | Cantinho do café",
+      "trecho": "15,7–24,0 s"
+    },
+    "lupaTapete": {
+      "tipo": "texto",
+      "rotulo": "Lupa: tapete",
+      "valor": "tapete",
+      "trecho": "15,7–24,0 s"
+    },
+    "lupaAlmofada": {
+      "tipo": "texto",
+      "rotulo": "Lupa: almofada",
+      "valor": "almofada",
+      "trecho": "15,7–24,0 s"
+    },
+    "ceu1": {
+      "tipo": "texto",
+      "rotulo": "Céu: título",
+      "valor": "CÉU ESTRELADO",
+      "trecho": "15,7–24,0 s"
+    },
+    "ceu2": {
+      "tipo": "texto",
+      "rotulo": "Céu: frase",
+      "valor": "no relaxamento",
+      "trecho": "15,7–24,0 s"
+    },
+    "lupaUkulele": {
+      "tipo": "texto",
+      "rotulo": "Lupa: ukulele",
+      "valor": "ukulele",
+      "trecho": "15,7–24,0 s"
+    },
+    "lupaSinos": {
+      "tipo": "texto",
+      "rotulo": "Lupa: sinos",
+      "valor": "sinos de vento",
+      "trecho": "15,7–24,0 s"
+    },
+    "nuvens": {
+      "tipo": "texto",
+      "rotulo": "Nuvens: título",
+      "valor": "NAS NUVENS",
+      "trecho": "15,7–24,0 s"
+    },
+    "cafe1": {
+      "tipo": "texto",
+      "rotulo": "Café: título, linha 1",
+      "valor": "CANTINHO",
+      "trecho": "24,0–28,6 s"
+    },
+    "cafe2": {
+      "tipo": "texto",
+      "rotulo": "Café: título, linha 2",
+      "valor": "DO CAFÉ",
+      "trecho": "24,0–28,6 s"
+    },
+    "cafe3": {
+      "tipo": "texto",
+      "rotulo": "Café: frase",
+      "valor": "pra você chegar com calma",
+      "trecho": "24,0–28,6 s"
+    },
+    "lupaCafe": {
+      "tipo": "texto",
+      "rotulo": "Café: etiqueta da lupa",
+      "valor": "cafezinho e água",
+      "trecho": "24,0–28,6 s"
+    },
+    "thais0": {
+      "tipo": "texto",
+      "rotulo": "Thaís: frase pequena",
+      "valor": "eu sou a",
+      "trecho": "28,6–34,5 s"
+    },
+    "thaisNome": {
+      "tipo": "texto",
+      "rotulo": "Thaís: nome",
+      "valor": "Thaís Campbell",
+      "trecho": "28,6–34,5 s"
+    },
+    "thaisPilula": {
+      "tipo": "texto",
+      "rotulo": "Thaís: pílula",
+      "valor": "professora de yoga",
+      "trecho": "28,6–34,5 s"
+    },
+    "thais1": {
+      "tipo": "texto",
+      "rotulo": "Detalhes: título",
+      "valor": "CADA DETALHE",
+      "trecho": "28,6–34,5 s"
+    },
+    "thais2": {
+      "tipo": "texto",
+      "rotulo": "Detalhes: título 2",
+      "valor": "COM CARINHO",
+      "trecho": "28,6–34,5 s"
+    },
+    "thais3": {
+      "tipo": "texto",
+      "rotulo": "Família: frase",
+      "valor": "pra receber você e sua família",
+      "trecho": "28,6–34,5 s"
+    },
+    "turma1": {
+      "tipo": "texto",
+      "rotulo": "Turma 1: nome",
+      "valor": "YOGA KIDS",
+      "trecho": "34,5–41,1 s"
+    },
+    "horario1": {
+      "tipo": "texto",
+      "rotulo": "Turma 1: dias e horário",
+      "valor": "SEG e QUA · 18h",
+      "trecho": "34,5–41,1 s"
+    },
+    "turma2": {
+      "tipo": "texto",
+      "rotulo": "Turma 2: nome",
+      "valor": "ADOLESCENTES",
+      "trecho": "34,5–41,1 s"
+    },
+    "horario2": {
+      "tipo": "texto",
+      "rotulo": "Turma 2: dias e horário",
+      "valor": "TER e QUI · 15h",
+      "trecho": "34,5–41,1 s"
+    },
+    "turma3": {
+      "tipo": "texto",
+      "rotulo": "Turma 3: nome",
+      "valor": "ADULTOS",
+      "trecho": "34,5–41,1 s"
+    },
+    "horario3": {
+      "tipo": "texto",
+      "rotulo": "Turma 3: dias e horário",
+      "valor": "TER e QUI · 19h",
+      "trecho": "34,5–41,1 s"
+    },
+    "turma4": {
+      "tipo": "texto",
+      "rotulo": "Turma 4: nome",
+      "valor": "MANDALA YOGA",
+      "trecho": "34,5–41,1 s"
+    },
+    "horario4": {
+      "tipo": "texto",
+      "rotulo": "Turma 4: dia e horário",
+      "valor": "SEXTA · 18h",
+      "trecho": "34,5–41,1 s"
+    },
+    "turmasTitulo": {
+      "tipo": "texto",
+      "rotulo": "Turmas: título de baixo",
+      "valor": "PRA TODA A FAMÍLIA",
+      "trecho": "34,5–41,1 s"
+    },
+    "turmasSelo": {
+      "tipo": "texto",
+      "rotulo": "Turmas: selo da Mandala",
+      "valor": "a tão querida!",
+      "trecho": "34,5–41,1 s"
+    },
+    "turmasTem": {
+      "tipo": "texto",
+      "rotulo": "Turmas: título",
+      "valor": "TEM YOGA",
+      "trecho": "34,5–41,1 s"
+    },
+    "chamada1": {
+      "tipo": "texto",
+      "rotulo": "Chamada: título, linha 1",
+      "valor": "VEM CONHECER",
+      "trecho": "41,1–46,5 s"
+    },
+    "chamada2": {
+      "tipo": "texto",
+      "rotulo": "Chamada: título, linha 2",
+      "valor": "DE PERTO",
+      "trecho": "41,1–46,5 s"
+    },
+    "whatsapp": {
+      "tipo": "texto",
+      "rotulo": "WhatsApp",
+      "valor": "(33) 99977-4309",
+      "trecho": "41,1–46,5 s"
+    },
+    "zapMensagem": {
+      "tipo": "texto",
+      "rotulo": "WhatsApp: mensagem digitada",
+      "valor": "Oi! Quero conhecer o estúdio e garantir minha vaga",
+      "trecho": "41,1–46,5 s"
+    },
+    "zapResposta": {
+      "tipo": "texto",
+      "rotulo": "WhatsApp: resposta",
+      "valor": "Oba! Sua vaga está te esperando",
+      "trecho": "41,1–46,5 s"
+    },
+    "carimboVaga": {
+      "tipo": "texto",
+      "rotulo": "Carimbo (linhas separadas por |)",
+      "valor": "VAGA | GARANTIDA",
+      "trecho": "41,1–46,5 s"
+    },
+    "chamada3": {
+      "tipo": "texto",
+      "rotulo": "Chamada: frase",
+      "valor": "pra você e sua família",
+      "trecho": "41,1–46,5 s"
+    },
+    "manuscrito": {
+      "tipo": "texto",
+      "rotulo": "Fecho: assinatura manuscrita",
+      "valor": "Desperte sua natureza em cura",
+      "trecho": "46,5–50,58 s"
+    },
+    "instagram": {
+      "tipo": "texto",
+      "rotulo": "Instagram",
+      "valor": "@NaturezaemCura",
+      "trecho": "46,5–50,58 s"
+    }
+  }
+}
