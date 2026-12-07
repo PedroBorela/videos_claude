@@ -2,7 +2,7 @@
   "w": 1080,
   "h": 1920,
   "fps": 60,
-  "dur": 86.59,
+  "dur": 85.12,
   "pagina": "index.html",
   "audio": "out/score.wav",
   "seletor": "",
@@ -101,427 +101,427 @@
       "tipo": "texto",
       "rotulo": "Brasil: pílula do topo",
       "valor": "você sabia?",
-      "trecho": "11,0–17,9 s"
+      "trecho": "11,0–17,7 s"
     },
     "ansia1": {
       "tipo": "texto",
       "rotulo": "Brasil: título, linha 1",
       "valor": "O BRASIL É O PAÍS",
-      "trecho": "11,0–17,9 s"
+      "trecho": "11,0–17,7 s"
     },
     "ansia2": {
       "tipo": "texto",
       "rotulo": "Brasil: título, linha 2",
       "valor": "MAIS ANSIOSO",
-      "trecho": "11,0–17,9 s"
+      "trecho": "11,0–17,7 s"
     },
     "ansia3": {
       "tipo": "texto",
       "rotulo": "Brasil: título, linha 3",
       "valor": "DO MUNDO",
-      "trecho": "11,0–17,9 s"
+      "trecho": "11,0–17,7 s"
     },
     "ansiaDado": {
       "tipo": "texto",
       "rotulo": "Brasil: dado",
       "valor": "9,3% da população, segundo a OMS",
-      "trecho": "11,0–17,9 s"
+      "trecho": "11,0–17,7 s"
     },
     "ansiaFonte": {
       "tipo": "texto",
       "rotulo": "Brasil: fonte",
       "valor": "Organização Mundial da Saúde, relatório de 2017",
-      "trecho": "11,0–17,9 s"
+      "trecho": "11,0–17,7 s"
     },
     "quiz1": {
       "tipo": "texto",
       "rotulo": "Quiz: título, linha 1",
       "valor": "AGORA",
-      "trecho": "17,9–27,6 s"
+      "trecho": "17,7–27,3 s"
     },
     "quiz2": {
       "tipo": "texto",
       "rotulo": "Quiz: título, linha 2",
       "valor": "ME DIZ:",
-      "trecho": "17,9–27,6 s"
+      "trecho": "17,7–27,3 s"
     },
     "quizPergunta": {
       "tipo": "texto",
       "rotulo": "Quiz: pergunta (2 linhas, separadas por |)",
       "valor": "QUAL ATIVIDADE MAIS | ALIVIA A ANSIEDADE?",
-      "trecho": "17,9–27,6 s"
+      "trecho": "17,7–27,3 s"
     },
     "quizOpcoes": {
       "tipo": "texto",
       "rotulo": "Quiz: opções A | B | C",
       "valor": "Musculação | Aeróbico | Yoga",
-      "trecho": "17,9–27,6 s"
+      "trecho": "17,7–27,3 s"
     },
     "podioMeta": {
       "tipo": "texto",
       "rotulo": "Pódio: pílula do estudo",
       "valor": "META-ANÁLISE · 2026",
-      "trecho": "27,6–34,1 s"
+      "trecho": "27,3–33,9 s"
     },
     "podioSub": {
       "tipo": "texto",
       "rotulo": "Pódio: subtítulo",
       "valor": "comparou os exercícios",
-      "trecho": "27,6–34,1 s"
+      "trecho": "27,3–33,9 s"
     },
     "podio1": {
       "tipo": "texto",
       "rotulo": "Pódio: título, linha 1",
       "valor": "O YOGA FICOU",
-      "trecho": "27,6–34,1 s"
+      "trecho": "27,3–33,9 s"
     },
     "podio2": {
       "tipo": "texto",
       "rotulo": "Pódio: título, linha 2",
       "valor": "NA FRENTE!",
-      "trecho": "27,6–34,1 s"
+      "trecho": "27,3–33,9 s"
     },
     "podioNomes": {
       "tipo": "texto",
       "rotulo": "Pódio: 2º | 1º | 3º lugar",
       "valor": "Musculação | Yoga | Aeróbico",
-      "trecho": "27,6–34,1 s"
+      "trecho": "27,3–33,9 s"
     },
     "podioFonte": {
       "tipo": "texto",
       "rotulo": "Pódio: fonte",
       "valor": "Liu et al., Psychology Research and Behavior Management, 2026",
-      "trecho": "27,6–34,1 s"
+      "trecho": "27,3–33,9 s"
     },
     "virada1": {
       "tipo": "texto",
       "rotulo": "Virada: frase pequena",
       "valor": "além disso…",
-      "trecho": "34,1–40,3 s"
+      "trecho": "33,9–40,1 s"
     },
     "virada2": {
       "tipo": "texto",
       "rotulo": "Virada: pergunta, linha 1",
       "valor": "SABE O QUE MAIS ACALMA",
-      "trecho": "34,1–40,3 s"
+      "trecho": "33,9–40,1 s"
     },
     "virada3": {
       "tipo": "texto",
       "rotulo": "Virada: pergunta, linha 2",
       "valor": "UMA CABEÇA EMBOLADA?",
-      "trecho": "34,1–40,3 s"
+      "trecho": "33,9–40,1 s"
     },
     "virada4": {
       "tipo": "texto",
       "rotulo": "Virada: resposta, linha 1",
       "valor": "FAZER ARTE",
-      "trecho": "34,1–40,3 s"
+      "trecho": "33,9–40,1 s"
     },
     "virada5": {
       "tipo": "texto",
       "rotulo": "Virada: resposta, linha 2",
       "valor": "COM AS MÃOS",
-      "trecho": "34,1–40,3 s"
+      "trecho": "33,9–40,1 s"
     },
     "mandala1": {
       "tipo": "texto",
       "rotulo": "Mandala: frase pequena",
       "valor": "outro estudo mostrou:",
-      "trecho": "40,3–45,9 s"
+      "trecho": "40,1–45,7 s"
     },
     "mandala2": {
       "tipo": "texto",
       "rotulo": "Mandala: título",
       "valor": "COLORIR UMA MANDALA",
-      "trecho": "40,3–45,9 s"
+      "trecho": "40,1–45,7 s"
     },
     "mandalaMinutos": {
       "tipo": "texto",
       "rotulo": "Mandala: pílula do tempo",
       "valor": "por 20 minutos",
-      "trecho": "40,3–45,9 s"
+      "trecho": "40,1–45,7 s"
     },
     "mandala3": {
       "tipo": "texto",
       "rotulo": "Mandala: resultado",
       "valor": "JÁ REDUZ A ANSIEDADE",
-      "trecho": "40,3–45,9 s"
+      "trecho": "40,1–45,7 s"
     },
     "mandalaFonte": {
       "tipo": "texto",
       "rotulo": "Mandala: fonte",
       "valor": "Curry & Kasser, Art Therapy, 2005",
-      "trecho": "40,3–45,9 s"
+      "trecho": "40,1–45,7 s"
     },
     "arte1": {
       "tipo": "texto",
       "rotulo": "Arte: título",
       "valor": "A ARTE",
-      "trecho": "45,9–51,6 s"
+      "trecho": "45,7–51,3 s"
     },
     "arteBeneficios": {
       "tipo": "texto",
       "rotulo": "Arte: os três benefícios",
       "valor": "ACALMA | DESPERTA A CRIATIVIDADE | O TEMPO PASSA LEVE",
-      "trecho": "45,9–51,6 s"
+      "trecho": "45,7–51,3 s"
     },
     "natureza1": {
       "tipo": "texto",
       "rotulo": "Natureza: frase pequena",
       "valor": "é pra isso que a",
-      "trecho": "51,6–58,3 s"
+      "trecho": "51,3–57,8 s"
     },
     "natureza2": {
       "tipo": "texto",
       "rotulo": "Natureza: título, linha 1",
       "valor": "CUIDAR DO",
-      "trecho": "51,6–58,3 s"
+      "trecho": "51,3–57,8 s"
     },
     "natureza3": {
       "tipo": "texto",
       "rotulo": "Natureza: título, linha 2",
       "valor": "MAL DO SÉCULO",
-      "trecho": "51,6–58,3 s"
+      "trecho": "51,3–57,8 s"
     },
     "naturezaCasa": {
       "tipo": "texto",
       "rotulo": "Natureza: pílula",
       "valor": "em cada pessoa da sua casa",
-      "trecho": "51,6–58,3 s"
+      "trecho": "51,3–57,8 s"
     },
     "thaisNome": {
       "tipo": "texto",
       "rotulo": "Professora: nome",
       "valor": "Thaís Campbell",
-      "trecho": "58,3–62,4 s"
+      "trecho": "57,8–62,0 s"
     },
     "thaisPilula": {
       "tipo": "texto",
       "rotulo": "Professora: pílula",
       "valor": "professora de yoga",
-      "trecho": "58,3–62,4 s"
+      "trecho": "57,8–62,0 s"
     },
     "thaisSelo": {
       "tipo": "texto",
       "rotulo": "Professora: carimbo (linhas separadas por |)",
       "valor": "PROFESSORA | RECÉM-FORMADA",
-      "trecho": "58,3–62,4 s"
+      "trecho": "57,8–62,0 s"
     },
     "thaisGuia": {
       "tipo": "texto",
       "rotulo": "Professora: frase",
       "valor": "e vou guiar vocês",
-      "trecho": "58,3–62,4 s"
+      "trecho": "57,8–62,0 s"
     },
     "turmas1": {
       "tipo": "texto",
       "rotulo": "Turmas: título, linha 1",
       "valor": "TEM YOGA PRA",
-      "trecho": "62,4–69,8 s"
+      "trecho": "62,0–69,0 s"
     },
     "turmas2": {
       "tipo": "texto",
       "rotulo": "Turmas: título, linha 2",
       "valor": "TODA A FAMÍLIA",
-      "trecho": "62,4–69,8 s"
+      "trecho": "62,0–69,0 s"
     },
     "kidsNome": {
       "tipo": "texto",
       "rotulo": "Kids: nome",
       "valor": "YOGA KIDS",
-      "trecho": "62,4–69,8 s"
+      "trecho": "62,0–69,0 s"
     },
     "kidsDias": {
       "tipo": "texto",
       "rotulo": "Kids: dias e horário",
       "valor": "SEG e QUA · 18h",
-      "trecho": "62,4–69,8 s"
+      "trecho": "62,0–69,0 s"
     },
     "kidsSub": {
       "tipo": "texto",
       "rotulo": "Kids: frase",
       "valor": "pros pequenos",
-      "trecho": "62,4–69,8 s"
+      "trecho": "62,0–69,0 s"
     },
     "teensNome": {
       "tipo": "texto",
       "rotulo": "Adolescentes: nome",
       "valor": "ADOLESCENTES",
-      "trecho": "62,4–69,8 s"
+      "trecho": "62,0–69,0 s"
     },
     "teensDias": {
       "tipo": "texto",
       "rotulo": "Adolescentes: dias e horário",
       "valor": "TER e QUI · 15h",
-      "trecho": "62,4–69,8 s"
+      "trecho": "62,0–69,0 s"
     },
     "teensSub": {
       "tipo": "texto",
       "rotulo": "Adolescentes: frase",
       "valor": "1 hora sem notificação",
-      "trecho": "62,4–69,8 s"
+      "trecho": "62,0–69,0 s"
     },
     "adultosNome": {
       "tipo": "texto",
       "rotulo": "Adultos: nome",
       "valor": "ADULTOS",
-      "trecho": "62,4–69,8 s"
+      "trecho": "62,0–69,0 s"
     },
     "adultosDias": {
       "tipo": "texto",
       "rotulo": "Adultos: dias e horário",
       "valor": "TER e QUI · 19h",
-      "trecho": "62,4–69,8 s"
+      "trecho": "62,0–69,0 s"
     },
     "adultosSub": {
       "tipo": "texto",
       "rotulo": "Adultos: frase",
       "valor": "pra você desacelerar",
-      "trecho": "62,4–69,8 s"
+      "trecho": "62,0–69,0 s"
     },
     "mandalaNome": {
       "tipo": "texto",
       "rotulo": "Mandala Yoga: nome",
       "valor": "MANDALA YOGA",
-      "trecho": "62,4–69,8 s"
+      "trecho": "62,0–69,0 s"
     },
     "mandalaDias": {
       "tipo": "texto",
       "rotulo": "Mandala Yoga: dia e horário",
       "valor": "SEXTA · 18h",
-      "trecho": "62,4–69,8 s"
+      "trecho": "62,0–69,0 s"
     },
     "mandalaSub": {
       "tipo": "texto",
       "rotulo": "Mandala Yoga: público",
       "valor": "crianças e adultos",
-      "trecho": "62,4–69,8 s"
+      "trecho": "62,0–69,0 s"
     },
     "valores1": {
       "tipo": "texto",
       "rotulo": "Valores: título",
       "valor": "INVESTIMENTO",
-      "trecho": "69,8–79,1 s"
+      "trecho": "69,0–77,7 s"
     },
     "preco1Nome": {
       "tipo": "texto",
       "rotulo": "Etiqueta 1: nome",
       "valor": "YOGA 1x/SEMANA",
-      "trecho": "69,8–79,1 s"
+      "trecho": "69,0–77,7 s"
     },
     "preco1": {
       "tipo": "numero",
       "rotulo": "Etiqueta 1: valor (R$)",
       "valor": 105,
-      "trecho": "69,8–79,1 s"
+      "trecho": "69,0–77,7 s"
     },
     "preco1Sub": {
       "tipo": "texto",
       "rotulo": "Etiqueta 1: rodapé",
       "valor": "por mês",
-      "trecho": "69,8–79,1 s"
+      "trecho": "69,0–77,7 s"
     },
     "preco2Nome": {
       "tipo": "texto",
       "rotulo": "Etiqueta 2: nome",
       "valor": "YOGA 2x/SEMANA",
-      "trecho": "69,8–79,1 s"
+      "trecho": "69,0–77,7 s"
     },
     "preco2": {
       "tipo": "numero",
       "rotulo": "Etiqueta 2: valor (R$)",
       "valor": 145,
-      "trecho": "69,8–79,1 s"
+      "trecho": "69,0–77,7 s"
     },
     "preco2Sub": {
       "tipo": "texto",
       "rotulo": "Etiqueta 2: rodapé",
       "valor": "por mês",
-      "trecho": "69,8–79,1 s"
+      "trecho": "69,0–77,7 s"
     },
     "preco3Nome": {
       "tipo": "texto",
       "rotulo": "Etiqueta 3: nome",
       "valor": "MANDALA YOGA",
-      "trecho": "69,8–79,1 s"
+      "trecho": "69,0–77,7 s"
     },
     "preco3": {
       "tipo": "numero",
       "rotulo": "Etiqueta 3: valor (R$)",
       "valor": 135,
-      "trecho": "69,8–79,1 s"
+      "trecho": "69,0–77,7 s"
     },
     "preco3Sub": {
       "tipo": "texto",
       "rotulo": "Etiqueta 3: rodapé",
       "valor": "por mês · 1x/semana",
-      "trecho": "69,8–79,1 s"
+      "trecho": "69,0–77,7 s"
     },
     "valoresTodas": {
       "tipo": "texto",
       "rotulo": "Valores: pílula de baixo",
       "valor": "mesmo valor pra kids, adolescentes e adultos",
-      "trecho": "69,8–79,1 s"
+      "trecho": "69,0–77,7 s"
     },
     "valoresSelo1": {
       "tipo": "texto",
       "rotulo": "Valores: carimbo, linha 1",
       "valor": "2ª aula",
-      "trecho": "69,8–79,1 s"
+      "trecho": "69,0–77,7 s"
     },
     "valoresSelo2": {
       "tipo": "texto",
       "rotulo": "Valores: carimbo, linha 2",
       "valor": "na semana:",
-      "trecho": "69,8–79,1 s"
+      "trecho": "69,0–77,7 s"
     },
     "chamada1": {
       "tipo": "texto",
       "rotulo": "Chamada: título, linha 1",
       "valor": "VEM DESATAR",
-      "trecho": "79,1–82,4 s"
+      "trecho": "77,7–80,9 s"
     },
     "chamada2": {
       "tipo": "texto",
       "rotulo": "Chamada: título, linha 2",
       "valor": "ESSE NÓ",
-      "trecho": "79,1–82,4 s"
+      "trecho": "77,7–80,9 s"
     },
     "whatsapp": {
       "tipo": "texto",
       "rotulo": "WhatsApp",
       "valor": "(33) 99977-4309",
-      "trecho": "79,1–82,4 s"
+      "trecho": "77,7–80,9 s"
     },
     "instagram": {
       "tipo": "texto",
       "rotulo": "Instagram",
       "valor": "@NaturezaemCura",
-      "trecho": "79,1–82,4 s"
+      "trecho": "77,7–80,9 s"
     },
     "enderecoCompleto": {
       "tipo": "texto",
       "rotulo": "Endereço",
       "valor": "Rua da Conceição, 170 · Coqueiro",
-      "trecho": "79,1–82,4 s"
+      "trecho": "77,7–80,9 s"
     },
     "fecho1": {
       "tipo": "texto",
       "rotulo": "Fecho: frase",
       "valor": "Te espero no tapete!",
-      "trecho": "82,4–86,59 s"
+      "trecho": "80,9–85,12 s"
     },
     "manuscrito": {
       "tipo": "texto",
       "rotulo": "Fecho: assinatura manuscrita",
       "valor": "Desperte sua natureza em cura",
-      "trecho": "82,4–86,59 s"
+      "trecho": "80,9–85,12 s"
     },
     "fechoPilula": {
       "tipo": "texto",
       "rotulo": "Fecho: pílula das turmas",
       "valor": "Yoga Kids · Adolescentes · Adultos · Mandala Yoga",
-      "trecho": "82,4–86,59 s"
+      "trecho": "80,9–85,12 s"
     }
   }
 }

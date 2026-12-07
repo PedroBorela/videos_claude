@@ -309,8 +309,8 @@ export function synth() {
   // 75,7–85,6 · valores
   whoosh(S(75.65), 0.35, 0.15, 3000, 600);
   G(75.65, 85.55, { melG: 0.04 });
-  stamp(S(75.9), 0.3);
-  [76.2, 79.4, 82.3].forEach((s) => { whoosh(S(s), 0.22, 0.1, 2000, 600); for (let j = 0; j < 6; j++) tick(S(s) + 0.15 + j * 0.05, 2600 + j * 200, 0.04); kaching(S(s) + 0.45, 0.13); });
+  stamp(S(76.4), 0.3);
+  [76.95, 79.4, 82.3].forEach((s) => { whoosh(S(s), 0.22, 0.1, 2000, 600); for (let j = 0; j < 6; j++) tick(S(s) + 0.15 + j * 0.05, 2600 + j * 200, 0.04); kaching(S(s) + 0.45, 0.13); });
   stamp(S(81.0), 0.45); [83.3, 83.6, 83.9].forEach((s, j) => pop(S(s), 760 + j * 120, 0.07)); pop(S(84.3), 640, 0.1);
   // 85,6–89 · chamada: vem desatar esse nó
   boom(S(85.55), 0.45); crash(S(85.7), 0.1); shutter(S(85.64), 0.1);

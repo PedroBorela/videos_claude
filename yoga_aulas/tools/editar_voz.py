@@ -33,7 +33,21 @@ def pausas(arq='voz/voz_original.wav', limiar=-40, minimo=0.25):
         else: i += 1
     return out
 
-CORTES = [(0.0, 0.30)] + [(round(a + FICA / 2, 3), round(b - FICA / 2, 3)) for a, b in pausas()]
+# cortes à mão (pedidos de revisão): pausas curtas que a detecção automática não pega e uma repetição
+EXTRA = [
+    (17.50, 17.76), (18.04, 18.13), (18.47, 18.56),  # "segundo a OMS" corrido, sem pausa entre o Ó e o "eme esse"
+    (60.17, 60.32),                                  # "mal do século" sem o buraco depois do "mal"
+    (74.97, 76.36),                                  # "Uma vez, uma vez por semana": fica só a segunda
+]
+
+def _une(cs):
+    out = []
+    for a, b in sorted(cs):
+        if out and a <= out[-1][1] + 0.02: out[-1] = (out[-1][0], max(out[-1][1], b))
+        else: out.append((a, b))
+    return out
+
+CORTES = [(0.0, 0.30)] + _une([(round(a + FICA / 2, 3), round(b - FICA / 2, 3)) for a, b in pausas()] + EXTRA)
 # Batida de projeto = tempo da fala × 2 (d = 2·s, s = segundos no áudio ORIGINAL): film.js e score.mjs escrevem
 # S(s) = B(2·s) com os instantes de voz/palavras.json. As âncoras seguem cada corte, então cada cena continua
 # entrando na palavra certa.
