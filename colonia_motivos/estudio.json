@@ -2,7 +2,7 @@
   "w": 1080,
   "h": 1920,
   "fps": 60,
-  "dur": 57.62,
+  "dur": 66.02,
   "pagina": "index.html",
   "audio": "out/score.wav",
   "seletor": "",
@@ -41,49 +41,49 @@
       "tipo": "texto",
       "rotulo": "Relatório: apps mais usados (nome · tempo, separados por |)",
       "valor": "Vídeos curtos · 2h58 | Jogos · 1h52 | Redes sociais · 1h17 | Mensagens · 0h40",
-      "trecho": "0,0–12,4 s"
+      "trecho": "0,0–12,6 s"
     },
     "relatorioTitulo": {
       "tipo": "texto",
       "rotulo": "Relatório: título",
       "valor": "Tempo de tela",
-      "trecho": "0,0–12,4 s"
+      "trecho": "0,0–12,6 s"
     },
     "relatorioSub": {
       "tipo": "texto",
       "rotulo": "Relatório: subtítulo",
       "valor": "MÉDIA DIÁRIA · FÉRIAS",
-      "trecho": "0,0–12,4 s"
+      "trecho": "0,0–12,6 s"
     },
     "relatorioAlta": {
       "tipo": "texto",
       "rotulo": "Relatório: alerta de aumento",
       "valor": "▲ 38% em relação à semana passada",
-      "trecho": "0,0–12,4 s"
+      "trecho": "0,0–12,6 s"
     },
     "relatorioMaisUsados": {
       "tipo": "texto",
       "rotulo": "Relatório: rótulo da lista",
       "valor": "MAIS USADOS",
-      "trecho": "0,0–12,4 s"
+      "trecho": "0,0–12,6 s"
     },
     "relatorioLimitar": {
       "tipo": "texto",
       "rotulo": "Relatório: botão de limite",
       "valor": "Limitar tempo de tela",
-      "trecho": "0,0–12,4 s"
+      "trecho": "0,0–12,6 s"
     },
     "galeriaTitulo": {
       "tipo": "texto",
       "rotulo": "Galeria: título",
       "valor": "Memórias",
-      "trecho": "32,8–37,9 s"
+      "trecho": "38,9–44,8 s"
     },
     "galeriaSub": {
       "tipo": "texto",
       "rotulo": "Galeria: subtítulo",
       "valor": "Férias 2026 · com a Tia Tatá",
-      "trecho": "32,8–37,9 s"
+      "trecho": "38,9–44,8 s"
     },
     "placarRotulo": {
       "tipo": "texto",
@@ -155,145 +155,145 @@
       "tipo": "texto",
       "rotulo": "Título: linha 1",
       "valor": "5 COISAS QUE",
-      "trecho": "7,4–12,4 s"
+      "trecho": "7,4–12,6 s"
     },
     "imagina2": {
       "tipo": "texto",
       "rotulo": "Título: linha 2",
       "valor": "TELA NENHUMA ENTREGA",
-      "trecho": "7,4–12,4 s"
+      "trecho": "7,4–12,6 s"
     },
     "motivo1a": {
       "tipo": "texto",
       "rotulo": "Motivo 1: título, linha 1",
       "valor": "MENOS TELA.",
-      "trecho": "12,1–16,6 s"
+      "trecho": "12,3–18,5 s"
     },
     "motivo1b": {
       "tipo": "texto",
       "rotulo": "Motivo 1: título, linha 2",
       "valor": "MAIS VIDA REAL.",
-      "trecho": "12,1–16,6 s"
+      "trecho": "12,3–18,5 s"
     },
     "notif1": {
       "tipo": "texto",
       "rotulo": "Motivo 1: notificação, título",
       "valor": "Movimento",
-      "trecho": "12,1–16,6 s"
+      "trecho": "12,3–18,5 s"
     },
     "notif1b": {
       "tipo": "texto",
       "rotulo": "Motivo 1: notificação, texto",
       "valor": "40 min de yoga hoje",
-      "trecho": "12,1–16,6 s"
+      "trecho": "12,3–18,5 s"
     },
     "pilulas1": {
       "tipo": "texto",
       "rotulo": "Motivo 1: palavras (separadas por |)",
       "valor": "movimento | presença | diversão",
-      "trecho": "12,1–16,6 s"
+      "trecho": "12,3–18,5 s"
     },
     "motivo2a": {
       "tipo": "texto",
       "rotulo": "Motivo 2: título, linha 1",
       "valor": "CRIATIVIDADE NÃO VEM",
-      "trecho": "16,3–21,7 s"
+      "trecho": "18,2–24,8 s"
     },
     "motivo2b": {
       "tipo": "texto",
       "rotulo": "Motivo 2: título, linha 2",
       "valor": "PRONTA NO YOUTUBE",
-      "trecho": "16,3–21,7 s"
+      "trecho": "18,2–24,8 s"
     },
     "notif2": {
       "tipo": "texto",
       "rotulo": "Motivo 2: notificação, título",
       "valor": "Nova obra de arte criada",
-      "trecho": "16,3–21,7 s"
+      "trecho": "18,2–24,8 s"
     },
     "notif2b": {
       "tipo": "texto",
       "rotulo": "Motivo 2: notificação, texto",
       "valor": "feita à mão, sem tutorial",
-      "trecho": "16,3–21,7 s"
+      "trecho": "18,2–24,8 s"
     },
     "pilulas2": {
       "tipo": "texto",
       "rotulo": "Motivo 2: palavras (separadas por |)",
       "valor": "arte | criação | mão na massa",
-      "trecho": "16,3–21,7 s"
+      "trecho": "18,2–24,8 s"
     },
     "motivo3a": {
       "tipo": "texto",
       "rotulo": "Motivo 3: título, linha 1",
       "valor": "CONVIVER TAMBÉM",
-      "trecho": "21,4–27,9 s"
+      "trecho": "24,5–31,9 s"
     },
     "motivo3b": {
       "tipo": "texto",
       "rotulo": "Motivo 3: título, linha 2",
       "valor": "É APRENDER",
-      "trecho": "21,4–27,9 s"
+      "trecho": "24,5–31,9 s"
     },
     "notif3": {
       "tipo": "texto",
       "rotulo": "Motivo 3: notificação, título",
       "valor": "3 amigos novos",
-      "trecho": "21,4–27,9 s"
+      "trecho": "24,5–31,9 s"
     },
     "notif3b": {
       "tipo": "texto",
       "rotulo": "Motivo 3: notificação, texto",
       "valor": "e nenhum deles é online",
-      "trecho": "21,4–27,9 s"
+      "trecho": "24,5–31,9 s"
     },
     "pilulas3": {
       "tipo": "texto",
       "rotulo": "Motivo 3: palavras (separadas por |)",
       "valor": "amizade | cooperação | troca",
-      "trecho": "21,4–27,9 s"
+      "trecho": "24,5–31,9 s"
     },
     "motivo4a": {
       "tipo": "texto",
       "rotulo": "Motivo 4: título, linha 1",
       "valor": "ELE DESCOBRE",
-      "trecho": "27,6–33,1 s"
+      "trecho": "31,6–39,2 s"
     },
     "motivo4b": {
       "tipo": "texto",
       "rotulo": "Motivo 4: título, linha 2",
       "valor": "QUE CONSEGUE",
-      "trecho": "27,6–33,1 s"
+      "trecho": "31,6–39,2 s"
     },
     "notif4": {
       "tipo": "texto",
       "rotulo": "Motivo 4: notificação, título",
       "valor": "Conquista desbloqueada",
-      "trecho": "27,6–33,1 s"
+      "trecho": "31,6–39,2 s"
     },
     "notif4b": {
       "tipo": "texto",
       "rotulo": "Motivo 4: notificação, texto",
       "valor": "plantou pela 1ª vez",
-      "trecho": "27,6–33,1 s"
+      "trecho": "31,6–39,2 s"
     },
     "pilulas4": {
       "tipo": "texto",
       "rotulo": "Motivo 4: palavras (separadas por |)",
       "valor": "autonomia | confiança | descoberta",
-      "trecho": "27,6–33,1 s"
+      "trecho": "31,6–39,2 s"
     },
     "motivo5a": {
       "tipo": "texto",
       "rotulo": "Motivo 5: título, linha 1",
       "valor": "FÉRIAS BOAS",
-      "trecho": "32,8–37,9 s"
+      "trecho": "38,9–44,8 s"
     },
     "motivo5b": {
       "tipo": "texto",
       "rotulo": "Motivo 5: título, linha 2",
       "valor": "VIRAM MEMÓRIA",
-      "trecho": "32,8–37,9 s"
+      "trecho": "38,9–44,8 s"
     },
     "notifApp": {
       "tipo": "texto",
@@ -305,337 +305,337 @@
       "tipo": "texto",
       "rotulo": "Motivo 3: nome do grupo no celular",
       "valor": "Grupo dos amigos",
-      "trecho": "12,1–37,9 s"
+      "trecho": "12,3–44,8 s"
     },
     "elesCriam": {
       "tipo": "texto",
       "rotulo": "Motivo 2: selo",
       "valor": "ELES CRIAM.",
-      "trecho": "12,1–37,9 s"
+      "trecho": "12,3–44,8 s"
     },
     "vamosBrincar": {
       "tipo": "texto",
       "rotulo": "Motivo 3: balão",
       "valor": "VAMOS BRINCAR?",
-      "trecho": "12,1–37,9 s"
+      "trecho": "12,3–44,8 s"
     },
     "barraOrgulho": {
       "tipo": "texto",
       "rotulo": "Motivo 4: rótulo da barra",
       "valor": "orgulho",
-      "trecho": "12,1–37,9 s"
+      "trecho": "12,3–44,8 s"
     },
     "fuiEu": {
       "tipo": "texto",
       "rotulo": "Motivo 4: selo",
       "valor": "FUI EU QUE FIZ!",
-      "trecho": "12,1–37,9 s"
+      "trecho": "12,3–44,8 s"
     },
     "videoEsquece": {
       "tipo": "texto",
       "rotulo": "Motivo 5: pílula cinza",
       "valor": "o vídeo? ele esquece.",
-      "trecho": "12,1–37,9 s"
+      "trecho": "12,3–44,8 s"
     },
     "vividoFica": {
       "tipo": "texto",
       "rotulo": "Motivo 5: pílula verde",
       "valor": "o que viveu aqui, não.",
-      "trecho": "12,1–37,9 s"
+      "trecho": "12,3–44,8 s"
     },
     "oferta1": {
       "tipo": "texto",
       "rotulo": "Oferta: título, linha 1",
       "valor": "COLÔNIA DE",
-      "trecho": "37,6–48,5 s"
+      "trecho": "44,5–56,0 s"
     },
     "oferta2": {
       "tipo": "texto",
       "rotulo": "Oferta: título, linha 2",
       "valor": "FÉRIAS",
-      "trecho": "37,6–48,5 s"
+      "trecho": "44,5–56,0 s"
     },
     "ofertaPilula": {
       "tipo": "texto",
       "rotulo": "Oferta: pílula",
       "valor": "com a Tia Tatá",
-      "trecho": "37,6–48,5 s"
+      "trecho": "44,5–56,0 s"
     },
     "ofertaVivo": {
       "tipo": "texto",
       "rotulo": "Oferta: selo ao vivo",
       "valor": "ACONTECENDO AGORA",
-      "trecho": "37,6–48,5 s"
+      "trecho": "44,5–56,0 s"
     },
     "ofertaTempo": {
       "tipo": "texto",
       "rotulo": "Oferta: chamada",
       "valor": "AINDA DÁ TEMPO!",
-      "trecho": "37,6–48,5 s"
+      "trecho": "44,5–56,0 s"
     },
     "horario": {
       "tipo": "texto",
       "rotulo": "Horário",
       "valor": "13h às 17h30",
-      "trecho": "37,6–48,5 s"
+      "trecho": "44,5–56,0 s"
     },
     "idade": {
       "tipo": "texto",
       "rotulo": "Idade",
       "valor": "a partir de 4 anos",
-      "trecho": "37,6–48,5 s"
+      "trecho": "44,5–56,0 s"
     },
     "preco1Nome": {
       "tipo": "texto",
       "rotulo": "Preço 1: nome",
       "valor": "SEMANA INTEIRA",
-      "trecho": "37,6–48,5 s"
+      "trecho": "44,5–56,0 s"
     },
     "preco1": {
       "tipo": "texto",
       "rotulo": "Preço 1: valor (R$)",
       "valor": "260",
-      "trecho": "37,6–48,5 s"
+      "trecho": "44,5–56,0 s"
     },
     "preco1Sub": {
       "tipo": "texto",
       "rotulo": "Preço 1: detalhe",
       "valor": "14 a 18 de dez",
-      "trecho": "37,6–48,5 s"
+      "trecho": "44,5–56,0 s"
     },
     "preco2Nome": {
       "tipo": "texto",
       "rotulo": "Preço 2: nome",
       "valor": "ALUNO YOGA KIDS",
-      "trecho": "37,6–48,5 s"
+      "trecho": "44,5–56,0 s"
     },
     "preco2": {
       "tipo": "texto",
       "rotulo": "Preço 2: valor (R$)",
       "valor": "230",
-      "trecho": "37,6–48,5 s"
+      "trecho": "44,5–56,0 s"
     },
     "preco2Sub": {
       "tipo": "texto",
       "rotulo": "Preço 2: detalhe",
       "valor": "por semana",
-      "trecho": "37,6–48,5 s"
+      "trecho": "44,5–56,0 s"
     },
     "preco3Nome": {
       "tipo": "texto",
       "rotulo": "Preço 3: nome",
       "valor": "DIÁRIA AVULSA",
-      "trecho": "37,6–48,5 s"
+      "trecho": "44,5–56,0 s"
     },
     "preco3": {
       "tipo": "texto",
       "rotulo": "Preço 3: valor (R$)",
       "valor": "60",
-      "trecho": "37,6–48,5 s"
+      "trecho": "44,5–56,0 s"
     },
     "preco3Sub": {
       "tipo": "texto",
       "rotulo": "Preço 3: detalhe",
       "valor": "por dia",
-      "trecho": "37,6–48,5 s"
+      "trecho": "44,5–56,0 s"
     },
     "mes1": {
       "tipo": "texto",
       "rotulo": "Calendário: mês 1",
       "valor": "DEZEMBRO",
-      "trecho": "37,6–48,5 s"
+      "trecho": "44,5–56,0 s"
     },
     "legenda1": {
       "tipo": "texto",
       "rotulo": "Calendário: legenda lilás",
       "valor": "já está rolando",
-      "trecho": "37,6–48,5 s"
+      "trecho": "44,5–56,0 s"
     },
     "legenda2": {
       "tipo": "texto",
       "rotulo": "Calendário: legenda verde",
       "valor": "ainda dá tempo",
-      "trecho": "37,6–48,5 s"
+      "trecho": "44,5–56,0 s"
     },
     "ofertaTitulo": {
       "tipo": "texto",
       "rotulo": "Oferta: frase de baixo",
       "valor": "GARANTA A VAGA DO SEU FILHO",
-      "trecho": "37,6–48,5 s"
+      "trecho": "44,5–56,0 s"
     },
     "mes2": {
       "tipo": "texto",
       "rotulo": "Calendário: mês 2",
       "valor": "JANEIRO 2027",
-      "trecho": "48,2–50,4 s"
+      "trecho": "55,7–58,8 s"
     },
     "janeiro1": {
       "tipo": "texto",
       "rotulo": "Janeiro: linha 1",
       "valor": "EM JANEIRO",
-      "trecho": "48,2–50,4 s"
+      "trecho": "55,7–58,8 s"
     },
     "janeiro2": {
       "tipo": "texto",
       "rotulo": "Janeiro: linha 2",
       "valor": "TEM MAIS!",
-      "trecho": "48,2–50,4 s"
+      "trecho": "55,7–58,8 s"
     },
     "whatsapp": {
       "tipo": "texto",
       "rotulo": "WhatsApp",
       "valor": "(33) 99977-4309",
-      "trecho": "50,1–53,4 s"
+      "trecho": "58,5–61,9 s"
     },
     "zapMensagem": {
       "tipo": "texto",
       "rotulo": "WhatsApp: mensagem digitada",
       "valor": "Oi! Quero garantir a vaga do meu filho na Colônia de Férias",
-      "trecho": "50,1–53,4 s"
+      "trecho": "58,5–61,9 s"
     },
     "zapResposta": {
       "tipo": "texto",
       "rotulo": "WhatsApp: resposta",
       "valor": "Oba! Tem vaga sim, vem com a gente!",
-      "trecho": "50,1–53,4 s"
+      "trecho": "58,5–61,9 s"
     },
     "carimboVagas": {
       "tipo": "texto",
       "rotulo": "Carimbo (linhas separadas por |)",
       "valor": "VAGAS | LIMITADAS",
-      "trecho": "50,1–53,4 s"
+      "trecho": "58,5–61,9 s"
     },
     "manuscrito": {
       "tipo": "texto",
       "rotulo": "Fecho: assinatura manuscrita",
       "valor": "Desperte sua natureza em cura",
-      "trecho": "53,1–57,6 s"
+      "trecho": "61,6–66,0 s"
     },
     "relatorioFinal": {
       "tipo": "texto",
       "rotulo": "Fecho: relatório, linha 1",
       "valor": "RELATÓRIO DAS FÉRIAS",
-      "trecho": "53,1–57,6 s"
+      "trecho": "61,6–66,0 s"
     },
     "relatorioFinal2": {
       "tipo": "texto",
       "rotulo": "Fecho: relatório, linha 2",
       "valor": "100% vida real",
-      "trecho": "53,1–57,6 s"
+      "trecho": "61,6–66,0 s"
     },
     "instagram": {
       "tipo": "texto",
       "rotulo": "Instagram",
       "valor": "@NaturezaemCura",
-      "trecho": "53,1–57,6 s"
+      "trecho": "61,6–66,0 s"
     },
     "endereco": {
       "tipo": "texto",
       "rotulo": "Endereço",
       "valor": "Rua da Conceição, 170 · Coqueiro, Manhuaçu",
-      "trecho": "53,1–57,6 s"
+      "trecho": "61,6–66,0 s"
     },
     "a1Fala1": {
       "tipo": "texto",
       "rotulo": "Abertura 1: mãe, fala 1",
       "valor": "Filho, sai da tela do celular!",
-      "trecho": "53,1–57,6 s"
+      "trecho": "61,6–66,0 s"
     },
     "a1Fala2": {
       "tipo": "texto",
       "rotulo": "Abertura 1: mãe, fala 2",
       "valor": "Você já tá no celular há quanto tempo?",
-      "trecho": "53,1–57,6 s"
+      "trecho": "61,6–66,0 s"
     },
     "a1Grito": {
       "tipo": "texto",
       "rotulo": "Abertura 1: grito da mãe",
       "valor": "SEIS HORAS?!",
-      "trecho": "53,1–57,6 s"
+      "trecho": "61,6–66,0 s"
     },
     "a2Fala1": {
       "tipo": "texto",
       "rotulo": "Abertura 2: mãe, fala 1",
       "valor": "Quantas horas os meus filhos já mexeram no celular hoje, nessas férias?",
-      "trecho": "53,1–57,6 s"
+      "trecho": "61,6–66,0 s"
     },
     "a2Grito": {
       "tipo": "texto",
       "rotulo": "Abertura 2: grito da mãe",
       "valor": "SEIS HORAS?! NÃO É POSSÍVEL!",
-      "trecho": "53,1–57,6 s"
+      "trecho": "61,6–66,0 s"
     },
     "a2Fala3": {
       "tipo": "texto",
       "rotulo": "Abertura 2: mãe, fala 3",
       "valor": "O que eu vou fazer para que eles saiam das telas?",
-      "trecho": "53,1–57,6 s"
+      "trecho": "61,6–66,0 s"
     },
     "a2Ferias": {
       "tipo": "texto",
       "rotulo": "Abertura 2: pílula \"nessas férias\"",
       "valor": "nessas férias",
-      "trecho": "53,1–57,6 s"
+      "trecho": "61,6–66,0 s"
     },
     "thaisAbre1": {
       "tipo": "texto",
       "rotulo": "Aberturas: Thaís, linha 1",
       "valor": "VOCÊ NÃO QUER",
-      "trecho": "53,1–57,6 s"
+      "trecho": "61,6–66,0 s"
     },
     "thaisAbre2": {
       "tipo": "texto",
       "rotulo": "Aberturas: Thaís, linha 2",
       "valor": "QUE ISSO ACONTEÇA",
-      "trecho": "53,1–57,6 s"
+      "trecho": "61,6–66,0 s"
     },
     "a2Thais3": {
       "tipo": "texto",
       "rotulo": "Abertura 2: Thaís, linha 3",
       "valor": "COM VOCÊ, NÉ?",
-      "trecho": "53,1–57,6 s"
+      "trecho": "61,6–66,0 s"
     },
     "a1Thais3": {
       "tipo": "texto",
       "rotulo": "Abertura 1: Thaís, linha 3",
       "valor": "COM O SEU FILHO, NÉ?",
-      "trecho": "53,1–57,6 s"
+      "trecho": "61,6–66,0 s"
     },
     "a2Filhos": {
       "tipo": "texto",
       "rotulo": "Abertura 2: filhos (nome · idade, separados por |)",
       "valor": "Theo · 9 anos | Bia · 6 anos",
-      "trecho": "53,1–57,6 s"
+      "trecho": "61,6–66,0 s"
     },
     "a2App": {
       "tipo": "texto",
       "rotulo": "Abertura 2: nome do app",
       "valor": "Família",
-      "trecho": "53,1–57,6 s"
+      "trecho": "61,6–66,0 s"
     },
     "thaisNome": {
       "tipo": "texto",
       "rotulo": "Aberturas: nome da Thaís",
       "valor": "Thaís · Tia Tatá",
-      "trecho": "53,1–57,6 s"
+      "trecho": "61,6–66,0 s"
     },
     "a2AppSub": {
       "tipo": "texto",
       "rotulo": "Abertura 2: subtítulo do app",
       "valor": "Tempo de tela · hoje",
-      "trecho": "53,1–57,6 s"
+      "trecho": "61,6–66,0 s"
     },
     "a2Limite": {
       "tipo": "texto",
       "rotulo": "Abertura 2: limite sugerido",
       "valor": "limite sugerido: 2h",
-      "trecho": "53,1–57,6 s"
+      "trecho": "61,6–66,0 s"
     },
     "a2Alerta": {
       "tipo": "texto",
       "rotulo": "Abertura 2: alerta",
       "valor": "3x acima do limite",
-      "trecho": "53,1–57,6 s"
+      "trecho": "61,6–66,0 s"
     }
   }
 }

@@ -1,5 +1,6 @@
 # Aberturas alternativas: a mãe fala primeiro, depois a Thaís, e o filme segue da frase 2 ("Agora imagina…").
-# python3 -I tools/abertura.py --modelo DIR [1 2]
+# python3 -I tools/abertura.py --vibi [1 2]          (vozes da Vibi, tools/vibi.py: 'mae' e 'thais')
+# python3 -I tools/abertura.py --modelo DIR [1 2]     (Kokoro offline)
 # Uma fala com número (ex.: n = 2) substitui a frase do filme com esse número.
 #   → voz/voz_a<n>.wav (abertura + resto da narração de voz/voz_edit.wav) e falas_a<n>.json
 # Render: ABERTURA=<n> node render.mjs [--range=0-15]
@@ -11,33 +12,41 @@ import numpy as np
 
 ABERTURAS = {
     1: [  # mãe e filho: ela chama o filho, pega o celular dele e vê o tempo de tela
-        {'n': 'm1', 'voz': 'mae', 'falada': 'Filho, sai da tela do celular! Você já tá no celular há quanto tempo?', 'vel': 1.05, 'pausa': 1.0},
-        {'n': 'm2', 'voz': 'mae', 'falada': 'Seis horas?!', 'vel': 0.92, 'pausa': 0.55},
-        {'n': 't1', 'voz': 'thais', 'falada': 'Você não quer que isso aconteça com o seu filho, né?', 'vel': 1.05, 'pausa': 0.6},
+        {'n': 'm1', 'voz': 'mae', 'tom': '[annoyed]', 'falada': 'Filho, sai da tela do celular! Você já tá no celular há quanto tempo?', 'vel': 1.05, 'pausa': 1.0},
+        {'n': 'm2', 'voz': 'mae', 'tom': '[shocked]', 'falada': 'Seis horas?!', 'vel': 0.92, 'pausa': 0.55},
+        {'n': 't1', 'voz': 'thais', 'tom': '[warmly]', 'falada': 'Você não quer que isso aconteça com o seu filho, né?', 'vel': 1.05, 'pausa': 0.6},
     ],
     2: [  # só a mãe: confere no próprio celular, se assusta, pergunta o que fazer; a Thaís responde com a frase 2 nova
-        {'n': 'm1', 'voz': 'mae', 'falada': 'Quantas horas os meus filhos já mexeram no celular hoje, nessas férias?', 'vel': 1.05, 'pausa': 1.15},
-        {'n': 'm2', 'voz': 'mae', 'falada': 'Seis horas?! Não é possível!', 'vel': 0.98, 'pausa': 0.45},
-        {'n': 'm3', 'voz': 'mae', 'falada': 'O que eu vou fazer para que eles saiam das telas?', 'vel': 1.02, 'pausa': 0.55},
-        {'n': 2, 'voz': 'thais', 'falada': 'Que tal trocar as telas por cinco coisas que nenhuma tela entrega nessas férias?', 'vel': 1.05, 'pausa': 0.5},
+        {'n': 'm1', 'voz': 'mae', 'tom': '[worried]', 'falada': 'Quantas horas os meus filhos já mexeram no celular hoje, nessas férias?', 'vel': 1.05, 'pausa': 1.15},
+        {'n': 'm2', 'voz': 'mae', 'tom': '[shocked]', 'falada': 'Seis horas?! Não é possível!', 'vel': 0.98, 'pausa': 0.45},
+        {'n': 'm3', 'voz': 'mae', 'tom': '[anxious]', 'falada': 'O que eu vou fazer para que eles saiam das telas?', 'vel': 1.02, 'pausa': 0.55},
+        {'n': 2, 'voz': 'thais', 'tom': '[warmly]', 'falada': 'Que tal trocar as telas por cinco coisas que nenhuma tela entrega nessas férias?', 'vel': 1.05, 'pausa': 0.5},
     ],
 }
 
-def norm(s):
-    s = unicodedata.normalize('NFD', s.lower()); s = ''.join(ch for ch in s if unicodedata.category(ch) != 'Mn')
-    return re.findall(r'[a-z0-9]+', s)
+import os as _os, sys as _sys; _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from texto import norm  # números por extenso
 
 def ler(f, sr=48000):
     return np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-f', 'f32le', '-ac', '1', '-ar', str(sr), '-'], capture_output=True, check=True).stdout, np.float32)
 
 def main():
-    from kokoro_onnx import Kokoro
     from faster_whisper import WhisperModel
-    dir_ = sys.argv[sys.argv.index('--modelo') + 1]
     quais = [int(a) for a in sys.argv[1:] if a.isdigit()] or list(ABERTURAS)
-    k = Kokoro(os.path.join(dir_, 'kokoro-v1.0.onnx'), os.path.join(dir_, 'voices-v1.0.bin'))
-    V = np.load(os.path.join(dir_, 'voices-v1.0.bin'))
-    VOZ = {'thais': V['pf_dora'], 'mae': 0.3 * V['pf_dora'] + 0.7 * V['if_sara']}
+    if '--vibi' in sys.argv:
+        import vibi  # a Vibi fala em velocidade natural ('vel' é só do Kokoro) e usa o tom como etiqueta de emoção
+        gerar = lambda f: vibi.falar(f'{f["tom"]} {f["falada"]}' if f.get('tom') else f['falada'], f['voz'], vel=f.get('vel_vibi', 1.0))
+    else:
+        from kokoro_onnx import Kokoro
+        dir_ = sys.argv[sys.argv.index('--modelo') + 1]
+        k = Kokoro(os.path.join(dir_, 'kokoro-v1.0.onnx'), os.path.join(dir_, 'voices-v1.0.bin'))
+        V = np.load(os.path.join(dir_, 'voices-v1.0.bin'))
+        VOZ = {'thais': V['pf_dora'], 'mae': 0.3 * V['pf_dora'] + 0.7 * V['if_sara']}
+
+        def gerar(f):
+            s, sr = k.create(f['falada'], voice=VOZ[f['voz']], speed=f['vel'], lang='pt-br')
+            s = s.astype(np.float32); a = np.abs(s); on = np.where(a > 0.01)[0]; s = s[max(0, on[0] - 240): on[-1] + 480]
+            return np.interp(np.arange(0, len(s), 0.5), np.arange(len(s)), s).astype(np.float32)  # 24 → 48 kHz
     wm = WhisperModel('medium', device='cpu', compute_type='int8')
     BASE = json.load(open('falas.json', encoding='utf-8'))  # a narração principal (frases 0–11)
     principal = ler('voz/voz_edit.wav')
@@ -47,9 +56,7 @@ def main():
         corte = BASE[segue]['t0'] - 0.06
         partes, t = [np.zeros(int(0.25 * 48000), np.float32)], 0.25
         for f in L:
-            s, sr = k.create(f['falada'], voice=VOZ[f['voz']], speed=f['vel'], lang='pt-br')
-            s = s.astype(np.float32); a = np.abs(s); on = np.where(a > 0.01)[0]; s = s[max(0, on[0] - 240): on[-1] + 480]
-            s = np.interp(np.arange(0, len(s), 0.5), np.arange(len(s)), s).astype(np.float32)  # 24 → 48 kHz
+            s = gerar(f)
             s *= 0.7 / np.abs(s).max()
             partes += [s, np.zeros(int(f['pausa'] * 48000), np.float32)]
             t += len(s) / 48000 + f['pausa']

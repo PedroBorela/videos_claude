@@ -4,9 +4,8 @@
 # serve para a voz provisória e para a gravação da Thaís.  python3 -I tools/alinhar.py
 import difflib, json, re, unicodedata
 
-def norm(s):
-    s = unicodedata.normalize('NFD', s.lower()); s = ''.join(ch for ch in s if unicodedata.category(ch) != 'Mn')
-    return re.findall(r'[a-z0-9]+', s)
+import os as _os, sys as _sys; _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from texto import norm  # números por extenso
 
 FRASES = json.load(open('tools/frases.json', encoding='utf-8'))
 PAL = json.load(open('voz/palavras.json', encoding='utf-8'))

@@ -24,16 +24,30 @@ node render.mjs --serve          # prévia no navegador (/?play)
 `film.js` e `score.mjs` marcam cada entrada por frase e palavra, por exemplo `Wd(8, 'catorze')`. Nenhum segundo está fixo
 no código: se a voz muda, o vídeo e a trilha se realinham sozinhos.
 
-## Voz provisória (atual)
+## Voz provisória (atual): Vibi
 
-Voz feminina sintética (Kokoro, `pf_dora`, pt-BR):
+Vozes ElevenLabs (modelo `eleven_v3`) pela API da Vibi, configuradas em `tools/vibi.py`:
+- Thaís: "Livia - Warm, Expressive and Calm".
+- Mãe: "Juliana Barbieri - Expressive and Warm", mais grave e de outra pessoa.
+
+Cada frase tem um `tom` (etiqueta de emoção do v3, que não é falada), por exemplo:
+- `[serious]` no relatório;
+- `[worried]`, `[shocked]` e `[anxious]` na mãe;
+- `[proudly]` no "fui eu que fiz".
 
 ```
-python3 -I tools/narrar.py --modelo DIR   # → voz/voz_edit.wav
-python3 -I tools/alinhar.py               # → falas.json (a partir de voz/palavras.json)
+python3 -I tools/narrar.py --vibi       # → voz/voz_edit.wav + voz/palavras.json (transcrição)
+python3 -I tools/alinhar.py             # → falas.json
+python3 -I tools/abertura.py --vibi 2   # → voz/voz_a2.wav + falas_a2.json
 ```
 
-`voz/palavras.json` vem da transcrição com faster-whisper, a mesma da etapa 2 de `tools/preparar_voz.py`.
+A chave vai no cabeçalho `xi-api-key`. Na nuvem, o proxy injeta a chave salva no ambiente; no seu computador, exporte
+`VIBI_API_KEY`. Cada fala gerada fica em `voz/vibi_cache/`, então rodar de novo não gasta crédito. Mudar um texto ou
+um tom gera só aquela fala.
+
+Para trocar de voz, mude o `voice_id` em `VOZES` (`tools/vibi.py`).
+
+Sem internet, a voz Kokoro continua disponível: `--modelo DIR` no lugar de `--vibi`.
 
 ## Trocar pela voz da Thaís
 
@@ -64,7 +78,7 @@ e blusa estampada. A sequência:
 A abertura 1 (mãe e filho na sala) continua disponível para comparação.
 
 ```
-python3 -I tools/abertura.py --modelo DIR 2    # → voz/voz_a2.wav e falas_a2.json (vozes provisórias)
+python3 -I tools/abertura.py --vibi 2          # → voz/voz_a2.wav e falas_a2.json (vozes provisórias)
 ABERTURA=2 node render.mjs --range=0-16        # só a abertura → out/trecho_a2_0-16.mp4
 ABERTURA=2 node render.mjs                     # filme inteiro → out/colonia_motivos_a2.mp4
 ```
