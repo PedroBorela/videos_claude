@@ -24,9 +24,11 @@ const AZUL = '#6F7CF0', SOL = '#F6BE1A', INK = '#3A1166';
 const LA = ['#AC62EA', '#8388F1', '#9DCD5A', '#6A23B5', '#F6BE1A', '#4E1286']; // lãs nas cores da marca
 
 // F(i): início da frase i · Fe(i): fim · Wd(i, 'palavra', n): início da n-ésima 'palavra' (sem acento) na frase i
-const F = (i) => (FALAS[i] ? FALAS[i].t0 : 0);
-const Fe = (i) => (FALAS[i] ? FALAS[i].t1 : 0);
-const Wd = (i, w, n = 1) => { const f = FALAS[i]; if (!f) return 0; let k = 0; for (const [tk, s] of f.w) if (tk === w && ++k === n) return s; return f.t0; };
+const FM = Object.fromEntries(FALAS.map((f, j) => [f.n ?? j, f])); // falas por número (0–11) ou nome (m1, m2, t1 na abertura alternativa)
+const ABERTURA = FM.m1 ? FM.m1.abertura : 0;
+const F = (i) => (FM[i] ? FM[i].t0 : 0);
+const Fe = (i) => (FM[i] ? FM[i].t1 : 0);
+const Wd = (i, w, n = 1) => { const f = FM[i]; if (!f) return 0; let k = 0; for (const [tk, s] of f.w) if (tk === w && ++k === n) return s; return f.t0; };
 const TAU = Math.PI * 2;
 const cv = document.getElementById('c');
 cv.width = W; cv.height = H;
@@ -1304,6 +1306,243 @@ function sFecho(c, t) {
 }
 
 // =====================================================================
+// 0 · ABERTURAS COM A MÃE (tools/abertura.py · ABERTURA=1 mãe e filho, ABERTURA=2 só a mãe)
+// =====================================================================
+const MAE = {
+  a1f1: cv_('a1Fala1', 'Filho, sai da tela do celular!'), a1f2: cv_('a1Fala2', 'Você já tá no celular há quanto tempo?'), a1grito: cv_('a1Grito', 'SEIS HORAS?!'),
+  a2f1: cv_('a2Fala1', 'Quantas horas os meus filhos já mexeram no celular hoje?'), a2grito: cv_('a2Grito', 'SEIS HORAS?! NÃO É POSSÍVEL!'),
+  t1a: cv_('thaisAbre1', 'VOCÊ NÃO QUER'), t1b: cv_('thaisAbre2', 'QUE ISSO ACONTEÇA'),
+  t1c: ABERTURA === 2 ? cv_('a2Thais3', 'COM VOCÊ, NÉ?') : cv_('a1Thais3', 'COM O SEU FILHO, NÉ?'),
+  filhos: lista_('a2Filhos', ['Theo · 9 anos', 'Bia · 6 anos']), app: cv_('a2App', 'Família'), thais: cv_('thaisNome', 'Thaís · Tia Tatá'),
+};
+// balão de fala: as palavras estalam no tempo em que são faladas (palavra i do texto = palavra i+idx0 da fala)
+function balao(c, t, fala, texto, x, y, o = {}) {
+  const { px = 58, maxW = 860, cauda = 0, grito = false, idx0 = 0, rot = 0, alpha = 1 } = o;
+  const f = FM[fala]; if (!f || alpha <= 0) return;
+  const ws = texto.split(/\s+/).filter(Boolean);
+  const tW = (i) => { const w = f.w[Math.min(idx0 + i, f.w.length - 1)]; return w ? w[1] : f.t0; };
+  const t0 = tW(0) - 0.12; if (t < t0) return;
+  const font = grito ? FONT.d(px) : FONT.u(px, 900);
+  c.save(); c.font = font;
+  const sp = c.measureText(' ').width, lh = px * 1.2, padX = grito ? 70 : 50, padY = grito ? 60 : 34;
+  const lines = [[]]; let cx = 0;
+  ws.forEach((w, i) => { const ww = c.measureText(w).width; if (cx > 0 && cx + sp + ww > maxW) { lines.push([]); cx = 0; } const x0 = cx > 0 ? cx + sp : 0; lines[lines.length - 1].push([w, i, x0, ww]); cx = x0 + ww; });
+  const lw = lines.map((l) => l[l.length - 1][2] + l[l.length - 1][3]);
+  const bw = Math.max(...lw) + padX * 2, bh = lines.length * lh + padY * 2;
+  const e = popS(t, t0, 0.3, 2.6);
+  c.globalAlpha = alpha; c.translate(x, y); c.rotate(rot); c.scale(e, e);
+  if (grito) {
+    const [sx, sy] = shake(t, tW(0), 16, 5); c.translate(sx, sy);
+    const n = 26, rx = bw / 2 + 30, ry = bh / 2 + 34;
+    const pts = []; for (let k = 0; k < n; k++) { const a = (k / n) * TAU, r = k % 2 ? 0.84 : 1.06; pts.push([Math.cos(a) * rx * r, Math.sin(a) * ry * r]); }
+    const path = () => { c.beginPath(); pts.forEach(([a, b], k) => (k ? c.lineTo(a, b) : c.moveTo(a, b))); c.closePath(); };
+    c.save(); c.translate(10, 14); path(); c.fillStyle = 'rgba(20,6,40,0.35)'; c.fill(); c.restore();
+    path(); c.fillStyle = FRIO.alerta; c.fill(); c.strokeStyle = INK; c.lineWidth = 9; c.lineJoin = 'round'; c.stroke();
+  } else {
+    c.fillStyle = 'rgba(58,17,102,0.22)'; c.beginPath(); c.roundRect(-bw / 2 + 8, -bh / 2 + 12, bw, bh, 44); c.fill();
+    const tx = cauda * bw * 0.32;
+    c.fillStyle = '#FFFFFF'; c.strokeStyle = INK; c.lineWidth = 7; c.lineJoin = 'round';
+    c.beginPath(); c.moveTo(tx - 34, bh / 2 - 6); c.lineTo(tx + 26 * Math.sign(cauda || 1) + cauda * 70, bh / 2 + 70); c.lineTo(tx + 34, bh / 2 - 6); c.closePath(); c.fill(); c.stroke();
+    c.beginPath(); c.roundRect(-bw / 2, -bh / 2, bw, bh, 44); c.fill(); c.stroke();
+    c.beginPath(); c.moveTo(tx - 30, bh / 2 - 4); c.lineTo(tx + 30, bh / 2 - 4); c.lineWidth = 10; c.strokeStyle = '#FFFFFF'; c.stroke();
+  }
+  c.font = font; c.textBaseline = 'middle'; c.textAlign = 'center';
+  lines.forEach((l, li) => l.forEach(([w, i, x0, ww]) => {
+    const we = popS(t, tW(i) - 0.04, 0.2, 2.8); if (we <= 0) return;
+    const wx = -lw[li] / 2 + x0 + ww / 2, wy = -bh / 2 + padY + lh * (li + 0.5);
+    c.save(); c.translate(wx, wy); c.scale(we, we); c.fillStyle = grito ? '#FFFFFF' : INK; c.fillText(w, 0, 2); c.restore();
+  }));
+  c.restore();
+}
+// dedão (cápsula de pele com unha), da base até a ponta, em coordenadas do celular
+function dedao(c, base, tip, w = 124) {
+  const a = Math.atan2(tip[1] - base[1], tip[0] - base[0]) + Math.PI / 2, len = Math.hypot(tip[0] - base[0], tip[1] - base[1]);
+  c.save(); c.translate(base[0], base[1]); c.rotate(a);
+  c.fillStyle = PELE[0]; c.strokeStyle = INK; c.lineWidth = 12;
+  c.beginPath(); c.roundRect(-w / 2, -len - w / 2, w, len + w, w / 2); c.fill(); c.stroke();
+  c.fillStyle = LAV; c.beginPath(); c.roundRect(-w * 0.32, -len - w * 0.38, w * 0.64, w * 0.62, w * 0.28); c.fill(); c.lineWidth = 7; c.stroke(); // unha lilás
+  c.strokeStyle = PELE_S[0]; c.lineWidth = 8; c.beginPath(); c.moveTo(-w * 0.26, -len * 0.42); c.quadraticCurveTo(0, -len * 0.36, w * 0.26, -len * 0.42); c.stroke(); // dobra
+  c.restore();
+}
+// as mãos da mãe segurando um celular (vista dela). x, y, s como em fone(); draw pinta a tela 1080×1920.
+function maosFone(c, t, x, y, s, draw, o = {}) {
+  const { treme = 0, sai = 0, rot = 0, so = false } = o;
+  const tr = treme > 0 ? [treme * 12 * Math.sin(t * 61), treme * 9 * Math.sin(t * 47 + 1)] : [0, 0];
+  c.save(); c.translate(x + tr[0], y + tr[1]); c.rotate(rot); c.scale(s, s);
+  const lados = so ? [-1] : [-1, 1], dy = sai * 1500;
+  // mangas e palmas (atrás do celular)
+  lados.forEach((d) => {
+    c.save(); c.translate(0, dy);
+    const manga = () => { c.beginPath(); c.moveTo(d * 600, 860); c.quadraticCurveTo(d * 700, 1300, d * 860, 1900); };
+    manga(); c.strokeStyle = INK; c.lineWidth = 344; c.lineCap = 'round'; c.stroke();
+    manga(); c.strokeStyle = ROXO_L; c.lineWidth = 320; c.stroke();
+    c.strokeStyle = ROXO; c.lineWidth = 22; c.beginPath(); c.moveTo(d * 450, 1080); c.lineTo(d * 770, 1000); c.stroke(); // punho
+    c.fillStyle = PELE[0]; c.strokeStyle = INK; c.lineWidth = 12;
+    c.beginPath(); c.ellipse(d * 590, 640, 170, 300, d * 0.12, 0, TAU); c.fill(); c.stroke();
+    c.restore();
+  });
+  // sombra do celular e o celular
+  c.fillStyle = 'rgba(10,3,24,0.35)'; c.beginPath(); c.roundRect(-560, -960, 1180, 2020, 150); c.fill();
+  fone(c, 0, 0, 1, 0, draw);
+  // dedões na frente
+  lados.forEach((d) => { c.save(); c.translate(0, dy); dedao(c, [d * 660, 1010], [d * 430, 830]); c.restore(); });
+  c.restore();
+}
+// sala à noite: parede roxa, janela com lua, relógio, sofá
+function salaNoite(c, t, o = {}) {
+  const { giro = 0 } = o;
+  const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#34145E'); g.addColorStop(1, '#1B0B33'); c.fillStyle = g; c.fillRect(0, 0, W, H);
+  c.fillStyle = 'rgba(255,255,255,0.03)'; for (let i = 0; i < 9; i++) c.fillRect(i * 130, 0, 6, 1500); // listras do papel de parede
+  // janela
+  c.fillStyle = '#0E0620'; c.beginPath(); c.roundRect(660, 170, 330, 300, 22); c.fill(); stroke(c, '#5A3A8A', 14); c.stroke();
+  c.save(); c.beginPath(); c.roundRect(660, 170, 330, 300, 22); c.clip();
+  c.fillStyle = LAV; c.beginPath(); c.arc(900, 250, 42, 0, TAU); c.fill(); c.fillStyle = '#0E0620'; c.beginPath(); c.arc(920, 236, 38, 0, TAU); c.fill();
+  const r = mulberry32(12); for (let i = 0; i < 9; i++) brilho(c, 680 + r() * 280, 190 + r() * 260, 8 * (0.6 + 0.4 * Math.sin(t * 3 + i)), 0.9, '#E6D6FB');
+  c.restore(); stroke(c, '#5A3A8A', 10); c.beginPath(); c.moveTo(825, 170); c.lineTo(825, 470); c.moveTo(660, 320); c.lineTo(990, 320); c.stroke();
+  // relógio de parede: dispara quando ela pergunta "há quanto tempo?"
+  c.save(); c.translate(250, 320);
+  c.fillStyle = '#FBF8FF'; c.beginPath(); c.arc(0, 0, 120, 0, TAU); c.fill(); stroke(c, ROXO_L, 18); c.stroke();
+  stroke(c, INK, 8); for (let k = 0; k < 12; k++) { const a = (k / 12) * TAU; c.beginPath(); c.moveTo(Math.cos(a) * 88, Math.sin(a) * 88); c.lineTo(Math.cos(a) * 104, Math.sin(a) * 104); c.stroke(); }
+  const am = -Math.PI / 2 + 0.4 + t * 0.2 + giro * TAU * 4, ah = -Math.PI / 2 + 2.4 + (t * 0.2 + giro * TAU * 4) / 12;
+  stroke(c, INK, 12); c.beginPath(); c.moveTo(0, 0); c.lineTo(Math.cos(ah) * 52, Math.sin(ah) * 52); c.stroke();
+  stroke(c, ROXO, 8); c.beginPath(); c.moveTo(0, 0); c.lineTo(Math.cos(am) * 84, Math.sin(am) * 84); c.stroke();
+  c.fillStyle = INK; c.beginPath(); c.arc(0, 0, 12, 0, TAU); c.fill(); c.restore();
+  // chão e sofá
+  c.fillStyle = '#150828'; c.fillRect(0, 1760, W, 160); c.fillStyle = 'rgba(172,98,234,0.18)'; c.beginPath(); c.ellipse(560, 1840, 520, 60, 0, 0, TAU); c.fill();
+  c.fillStyle = '#5B2A9A'; c.strokeStyle = INK; c.lineWidth = 8;
+  c.beginPath(); c.roundRect(430, 1120, 700, 460, 90); c.fill(); c.stroke();
+  c.fillStyle = '#4A2084'; c.beginPath(); c.roundRect(380, 1480, 760, 300, 70); c.fill(); c.stroke();
+  c.fillStyle = '#5B2A9A'; c.beginPath(); c.roundRect(360, 1340, 130, 440, 60); c.fill(); c.stroke();
+  c.fillStyle = '#7A3FC8'; c.beginPath(); c.roundRect(500, 1200, 200, 170, 50); c.fill(); c.stroke(); // almofada
+}
+// ícones de app subindo do celular do filho
+function bolhasApp(c, t, x, y, t1) {
+  const K = [['camera', '#4E6E9A'], ['zap', '#6E5B8A'], ['sino', '#5B6788'], ['camera', '#AC62EA']];
+  for (let i = 0; i < 7; i++) {
+    const p0 = 0.3 + i * 0.45, d = t - p0; if (d < 0 || d > 1.4 || p0 > t1) continue;
+    const r = mulberry32(70 + i), u = d / 1.4, [k, col] = K[i % 4];
+    const bx = x + (r() - 0.5) * 260 + Math.sin(d * 4 + i) * 20, by = y - 60 - u * 420, e = popS(t, p0, 0.25, 2.6);
+    c.save(); c.globalAlpha = 1 - u * u; c.translate(bx, by); c.scale(e * 0.9, e * 0.9);
+    c.fillStyle = col; c.beginPath(); c.roundRect(-38, -38, 76, 76, 20); c.fill(); stroke(c, INK, 5); c.stroke(); icon(c, k, 0, 0, 24, '#FFFFFF'); c.restore();
+  }
+}
+// sala de dia, desfocada (abertura 2)
+function salaDia(c, t) {
+  c.fillStyle = '#EDE2FA'; c.fillRect(0, 0, W, H);
+  c.save(); c.filter = 'blur(22px)';
+  c.fillStyle = '#FFFFFF'; c.globalAlpha = 0.9; c.beginPath(); c.roundRect(-60, 120, 520, 760, 40); c.fill(); c.globalAlpha = 1; // janela clara
+  c.fillStyle = '#D9C6F4'; c.fillRect(560, 420, 560, 30); c.fillRect(560, 760, 560, 30); // prateleiras
+  [[640, 360, ROXO_L], [780, 340, SOL], [940, 370, AZUL], [700, 700, VERDE], [900, 690, ROXO]].forEach(([a, b, col]) => { c.fillStyle = col; c.beginPath(); c.roundRect(a - 50, b - 70, 100, 130, 20); c.fill(); });
+  c.fillStyle = VERDE; for (let i = 0; i < 6; i++) { c.beginPath(); c.ellipse(140 + i * 40, 980 - i * 30, 70, 30, -0.6 + i * 0.2, 0, TAU); c.fill(); } // planta
+  c.fillStyle = '#C7AEEF'; c.fillRect(0, 1450, W, 470); // bancada
+  c.restore();
+}
+// app de família da mãe: os dois filhos e o tempo de tela de hoje subindo
+function telaFamilia(c, t, o) {
+  const { tc, seis } = o;
+  c.fillStyle = '#FFFFFF'; c.fillRect(0, 0, W, H);
+  c.fillStyle = INK; c.font = FONT.u(34, 800); c.textAlign = 'left'; c.textBaseline = 'alphabetic'; c.fillText('9:41', 70, 78);
+  c.textAlign = 'right'; c.fillText('▮▮▮  100%', W - 70, 78); c.textAlign = 'left';
+  c.font = FONT.u(92, 900); c.fillText(MAE.app, 60, 280);
+  c.fillStyle = '#8A7AA6'; c.font = FONT.u(40, 800); c.fillText(cv_('a2AppSub', 'Tempo de tela · hoje'), 60, 350);
+  const u = ramp(t, tc, seis + 0.15), MIN = [407 * Math.pow(u, 1.6), 252 * Math.pow(u, 1.3)];
+  MAE.filhos.slice(0, 2).forEach((nome, j) => {
+    const cy = 690 + j * 590, e = popS(t, Wd('m1', 'filhos') + j * 0.12, 0.3, 2.4); if (e <= 0) return;
+    const [nm, idade] = nome.split('·').map((x) => x.trim()), m = MIN[j], quente = clamp((m - 120) / 200);
+    c.save(); c.translate(540, cy); c.scale(e, e); c.translate(-540, -cy);
+    c.fillStyle = j === 0 && t > seis ? mixC('#F3ECFD', '#FFE3E1', clamp((t - seis) * 4)) : '#F3ECFD'; c.beginPath(); c.roundRect(40, cy - 260, 1000, 520, 50); c.fill();
+    c.fillStyle = j ? VERDE : AZUL; c.beginPath(); c.arc(160, cy - 150, 76, 0, TAU); c.fill();
+    c.fillStyle = '#FFFFFF'; c.font = FONT.d(84); c.textAlign = 'center'; c.fillText(nm[0] || '?', 160, cy - 120);
+    c.textAlign = 'left'; c.fillStyle = INK; c.font = FONT.u(66, 900); c.fillText(nm, 270, cy - 160);
+    c.fillStyle = '#8A7AA6'; c.font = FONT.u(40, 800); c.fillText(idade || '', 270, cy - 106);
+    c.font = FONT.u(210, 900); c.fillStyle = t < tc ? '#C9BEDA' : mixC(INK, FRIO.alerta, quente);
+    c.fillText(t < tc ? '—' : hm(m), 70, cy + 120);
+    const bw = 920, fr = clamp(m / 420);
+    c.fillStyle = '#E2D6F3'; c.beginPath(); c.roundRect(80, cy + 160, bw, 40, 20); c.fill();
+    c.fillStyle = mixC(VERDE, FRIO.alerta, quente); c.beginPath(); c.roundRect(80, cy + 160, Math.max(40, bw * fr), 40, 20); c.fill();
+    c.fillStyle = INK; c.fillRect(80 + bw * (120 / 420) - 3, cy + 148, 6, 64);
+    c.fillStyle = '#8A7AA6'; c.font = FONT.u(34, 800); c.fillText(cv_('a2Limite', 'limite sugerido: 2h'), 80 + bw * (120 / 420) + 16, cy + 240);
+    if (j === 0 && t > seis) { const a = popS(t, seis + 0.1, 0.3, 2.6); c.save(); c.translate(820, cy - 150); c.scale(a, a); c.fillStyle = FRIO.alerta; c.beginPath(); c.roundRect(-190, -40, 380, 80, 40); c.fill(); c.fillStyle = '#FFFFFF'; c.font = FONT.u(36, 900); c.textAlign = 'center'; c.fillText(cv_('a2Alerta', '3x acima do limite'), 0, 13); c.restore(); }
+    c.restore();
+  });
+  // barra de abas
+  c.fillStyle = '#F6F1FC'; c.fillRect(0, 1700, W, 220); c.fillStyle = '#C9BEDA';
+  [180, 420, 660, 900].forEach((x, k) => { c.beginPath(); c.roundRect(x - 34, 1760, 68, 68, 18); c.fill(); });
+  c.fillStyle = ROXO; c.beginPath(); c.roundRect(420 - 34, 1760, 68, 68, 18); c.fill();
+}
+// a fala da Thaís: o celular cresce até a tela tomar o quadro, escurece e a pergunta entra
+function thaisPergunta(c, t) {
+  const ag = Wd(2, 'agora'), some = 1 - ramp(t, ag - 0.3, ag - 0.02), v = ramp(t, F('t1') + 0.25, F('t1') + 0.55) * some;
+  if (v <= 0) return;
+  c.fillStyle = `rgba(13,11,20,${0.86 * v})`; c.fillRect(0, 0, W, H);
+  c.save(); c.globalAlpha = some;
+  chunky(c, MAE.t1a, 540, 930, 100, { t0: Wd('t1', 'voce'), stag: 0.03, white: true, shadow: '#140A24', maxW: 980 });
+  chunky(c, MAE.t1b, 540, 1060, 100, { t0: Wd('t1', 'isso'), stag: 0.03, white: true, shadow: '#140A24', maxW: 980 });
+  chunky(c, MAE.t1c, 540, 1200, 104, { t0: Wd('t1', 'com'), stag: 0.03, c1: '#9ED65F', c2: '#3F7A16', shadow: '#140A24', maxW: 1000 });
+  const e = E.outBack(ramp(t, F('t1') + 0.1, F('t1') + 0.5), 1.4);
+  if (e > 0) {
+    janela(c, 540, 1530, 300, 300, 150, (cc, w, h) => cover(cc, 'tata', 0, 0, w, h, 1.15, [0.5, 0.36]), { sc: e, aro: '#FFFFFF' });
+    pill(c, MAE.thais, 540, 1730, { t0: F('t1') + 0.25, px: 44, bgc: VERDE, bg2: VERDE_D });
+  }
+  c.restore();
+}
+function sMae1(c, t) {
+  const ts = Fe('m1') + 0.15, seis = Wd('m2', 'seis'), tv = Wd('m1', 'voce');
+  if (t < ts) { // a sala: a mãe chama, o filho nem olha
+    const zq = E.inCubic(ramp(t, Wd('m1', 'quanto'), ts)), z = 1 + 0.025 * t + 0.35 * zq;
+    const fx = lerp(540, 790, zq), fy = lerp(960, 1470, zq);
+    c.save(); c.translate(fx, fy); c.scale(z, z); c.translate(-fx, -fy);
+    salaNoite(c, t, { giro: E.inOutCubic(ramp(t, Wd('m1', 'quanto') - 0.1, ts)) });
+    pessoa(c, 790, 1250, 1.2, 2, t, { fone: 0.8 });
+    c.save(); c.globalCompositeOperation = 'screen'; const gl = c.createRadialGradient(790, 1470, 10, 790, 1420, 420); gl.addColorStop(0, 'rgba(150,160,255,0.45)'); gl.addColorStop(1, 'rgba(150,160,255,0)'); c.fillStyle = gl; c.fillRect(330, 950, 900, 900); c.restore();
+    bolhasApp(c, t, 790, 1430, ts - 0.4);
+    const en = E.outBack(ramp(t, 0, 0.45), 1.2);
+    pessoa(c, lerp(-300, 250, en), 1200, 1.4, 0, t, { poseT: t < tv ? 'agita' : 'unha' });
+    c.restore();
+    balao(c, t, 'm1', MAE.a1f1, 540, 640, { cauda: -1, alpha: 1 - ramp(t, tv - 0.12, tv - 0.02) });
+    balao(c, t, 'm1', MAE.a1f2, 540, 640, { cauda: -1, idx0: MAE.a1f1.split(/\s+/).length });
+    // a mão dela entra e pega o celular
+    const pu = ramp(t, ts - 0.28, ts); if (pu > 0) { c.save(); c.translate(lerp(-200, 660, E.outCubic(pu)), lerp(1900, 1480, E.outCubic(pu))); c.scale(2.2, 2.2); maoPuxa(c, 0, 0, -0.4); c.restore(); }
+    return;
+  }
+  // a vista da mãe: o celular do filho na mão dela, o tempo de tela subindo
+  c.save(); c.filter = 'blur(18px)'; salaNoite(c, t, { giro: 1 }); c.restore();
+  c.fillStyle = 'rgba(13,6,26,0.45)'; c.fillRect(0, 0, W, H);
+  const ch = E.outBack(ramp(t, ts, ts + 0.4), 1.3), zf = E.inOutCubic(ramp(t, F('t1') - 0.15, F('t1') + 0.45));
+  const s = lerp(lerp(0.12, 0.6, ch), 1, zf), x = lerp(lerp(790, 540, ch), 540, zf), y = lerp(lerp(1470, 1010, ch), 960, zf), rot = (1 - ch) * 0.7;
+  const conta = E.inOutSine(ramp(t, ts + 0.35, seis + 0.05));
+  maosFone(c, t, x, y, s, (cc) => telaRelatorio(cc, t, { conta, alerta: clamp((t - seis) * 4) }), { rot, sai: Math.max(1 - ramp(t, ts + 0.05, ts + 0.4), zf * 1.3), treme: t > seis ? Math.exp(-(t - seis) * 1.5) : 0 });
+  balao(c, t, 'm2', MAE.a1grito, 540, 260, { grito: true, px: 110, rot: -0.04, alpha: 1 - zf });
+  thaisPergunta(c, t);
+}
+function sMae2(c, t) {
+  const seis = Wd('m2', 'seis'), tc = Wd('m1', 'celular'), tap = Wd('m2', 'possivel') + 0.35, r0 = tap - 0.35, r1 = tap - 0.18;
+  if (t >= seis && t < r1) { // a reação dela
+    salaDia(c, t);
+    const e = E.outBack(ramp(t, seis, seis + 0.25), 1.6);
+    c.save(); c.translate(540, 1500); c.scale(lerp(0.9, 1, e), lerp(0.9, 1, e)); c.translate(-540, -1500);
+    pessoa(c, 540, 1080, 1.75, 0, t, { poseT: 'cabeca' });
+    c.restore();
+    balao(c, t, 'm2', MAE.a2grito, 540, 330, { grito: true, px: 96, maxW: 760, rot: -0.04 });
+    return;
+  }
+  salaDia(c, t);
+  const sobe = E.outCubic(ramp(t, 0, 0.45)), zf = E.inOutCubic(ramp(t, F('t1') - 0.15, F('t1') + 0.45));
+  const s = lerp(0.6, 1, zf), x = 540, y = lerp(lerp(2500, 1010, sobe), 960, zf);
+  const ab = E.inOutCubic(ramp(t, tap + 0.02, tap + 0.35));
+  maosFone(c, t, x, y, s, (cc) => {
+    if (ab < 1) { cc.save(); cc.translate(-W * ab, 0); telaFamilia(cc, t, { tc, seis }); cc.restore(); }
+    if (ab > 0) { cc.save(); cc.translate(W * (1 - ab), 0); telaRelatorio(cc, t, { conta: 1, alerta: 1 }); cc.restore(); }
+  }, { so: true, sai: zf * 1.3, treme: t > seis ? 0.6 * Math.exp(-(t - seis) * 1.2) : 0 });
+  // o dedo dela toca no cartão do filho
+  const dd = ramp(t, r1, tap), sd = ramp(t, tap + 0.1, tap + 0.45);
+  if (dd > 0 && sd < 1) { const px = lerp(1200, 771, E.outCubic(dd)) + sd * 500, py = lerp(2000, 1042, E.outCubic(dd)) + sd * 600, ap = Math.abs(t - tap) < 0.08 ? 0.9 : 1; c.save(); c.translate(px, py); c.scale(1.9 * ap, 1.9 * ap); dedo(c, 0, 0, -0.5); c.restore(); }
+  balao(c, t, 'm1', MAE.a2f1, 540, 250, { px: 54, maxW: 800, cauda: 0.4, alpha: 1 - ramp(t, seis - 0.1, seis) });
+  if (t > r1) balao(c, t, 'm2', MAE.a2grito, 540, 250, { grito: true, px: 80, maxW: 760, rot: -0.04, alpha: 1 - zf });
+  thaisPergunta(c, t);
+}
+
+// =====================================================================
 // MONTAGEM
 // =====================================================================
 function push(c, t, t0, t1, dir, outFn, inFn) {
@@ -1315,7 +1554,7 @@ function push(c, t, t0, t1, dir, outFn, inFn) {
 const TR = 0.3;
 // [início (s), cena, transição]
 const CENAS = () => [
-  [0, sRelatorio],
+  [0, ABERTURA === 1 ? sMae1 : ABERTURA === 2 ? sMae2 : sRelatorio],
   [Wd(2, 'agora'), sImagina, 'cut'],
   [F(3) - 0.15, (c, t) => sMotivo(c, t, 0), 'cut'],
   [F(4) - 0.1, (c, t) => sMotivo(c, t, 1), 'left'],

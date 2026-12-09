@@ -1,0 +1,92 @@
+# Aberturas alternativas: a mãe fala primeiro, depois a Thaís, e o filme segue da frase 2 ("Agora imagina…").
+# python3 -I tools/abertura.py --modelo DIR [1 2]
+#   → voz/voz_a<n>.wav (abertura + resto da narração de voz/voz_edit.wav) e falas_a<n>.json
+# Render: ABERTURA=<n> node render.mjs [--range=0-15]
+# Vozes provisórias (Kokoro): a Thaís é pf_dora, como no resto do filme; a mãe é uma mistura de vozes, mais aguda,
+# para não soar como a mesma pessoa. As falas da abertura são marcadas por nome (m1, m2, t1) e as do filme
+# mantêm o número original (n = 2…11), então film.js e score.mjs não mudam de índice.
+import difflib, json, os, re, subprocess, sys, unicodedata
+import numpy as np
+
+ABERTURAS = {
+    1: [  # mãe e filho: ela chama o filho, pega o celular dele e vê o tempo de tela
+        {'n': 'm1', 'voz': 'mae', 'falada': 'Filho, sai da tela do celular! Você já tá no celular há quanto tempo?', 'vel': 1.05, 'pausa': 1.0},
+        {'n': 'm2', 'voz': 'mae', 'falada': 'Seis horas?!', 'vel': 0.92, 'pausa': 0.55},
+        {'n': 't1', 'voz': 'thais', 'falada': 'Você não quer que isso aconteça com o seu filho, né?', 'vel': 1.05, 'pausa': 0.6},
+    ],
+    2: [  # só a mãe: ela confere no próprio celular quanto tempo os filhos passaram na tela
+        {'n': 'm1', 'voz': 'mae', 'falada': 'Quantas horas os meus filhos já mexeram no celular hoje?', 'vel': 1.05, 'pausa': 1.25},
+        {'n': 'm2', 'voz': 'mae', 'falada': 'Seis horas?! Não é possível!', 'vel': 0.98, 'pausa': 0.55},
+        {'n': 't1', 'voz': 'thais', 'falada': 'Você não quer que isso aconteça com você, né?', 'vel': 1.05, 'pausa': 0.6},
+    ],
+}
+
+def norm(s):
+    s = unicodedata.normalize('NFD', s.lower()); s = ''.join(ch for ch in s if unicodedata.category(ch) != 'Mn')
+    return re.findall(r'[a-z0-9]+', s)
+
+def ler(f, sr=48000):
+    return np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-f', 'f32le', '-ac', '1', '-ar', str(sr), '-'], capture_output=True, check=True).stdout, np.float32)
+
+def main():
+    from kokoro_onnx import Kokoro
+    from faster_whisper import WhisperModel
+    dir_ = sys.argv[sys.argv.index('--modelo') + 1]
+    quais = [int(a) for a in sys.argv[1:] if a.isdigit()] or list(ABERTURAS)
+    k = Kokoro(os.path.join(dir_, 'kokoro-v1.0.onnx'), os.path.join(dir_, 'voices-v1.0.bin'))
+    V = np.load(os.path.join(dir_, 'voices-v1.0.bin'))
+    VOZ = {'thais': V['pf_dora'], 'mae': 0.3 * V['pf_dora'] + 0.7 * V['if_sara']}
+    wm = WhisperModel('medium', device='cpu', compute_type='int8')
+    BASE = json.load(open('falas.json', encoding='utf-8'))  # a narração principal (frases 0–11)
+    principal = ler('voz/voz_edit.wav')
+    corte = BASE[2]['t0'] - 0.06  # o resto do filme começa na frase 2
+    for n in quais:
+        L = ABERTURAS[n]
+        partes, t = [np.zeros(int(0.25 * 48000), np.float32)], 0.25
+        for f in L:
+            s, sr = k.create(f['falada'], voice=VOZ[f['voz']], speed=f['vel'], lang='pt-br')
+            s = s.astype(np.float32); a = np.abs(s); on = np.where(a > 0.01)[0]; s = s[max(0, on[0] - 240): on[-1] + 480]
+            s = np.interp(np.arange(0, len(s), 0.5), np.arange(len(s)), s).astype(np.float32)  # 24 → 48 kHz
+            s *= 0.7 / np.abs(s).max()
+            partes += [s, np.zeros(int(f['pausa'] * 48000), np.float32)]
+            t += len(s) / 48000 + f['pausa']
+        intro = np.concatenate(partes)
+        # tempos das palavras da abertura
+        x16 = intro[::3]
+        segs, _ = wm.transcribe(x16, language='pt', word_timestamps=True, vad_filter=False, beam_size=5)
+        ouv = []
+        for sg in segs:
+            print(f'  [{sg.start:5.2f}-{sg.end:5.2f}] {sg.text}')
+            for w in sg.words:
+                toks = norm(w.word)
+                for j, tk in enumerate(toks):
+                    ouv.append((tk, w.start + (w.end - w.start) * j / len(toks), w.start + (w.end - w.start) * (j + 1) / len(toks)))
+        rot = [(i, tk) for i, f in enumerate(L) for tk in norm(f['falada'])]
+        sm = difflib.SequenceMatcher(None, [x for _, x in rot], [x for x, _, _ in ouv], autojunk=False)
+        tempo = [None] * len(rot)
+        for a, b, m in sm.get_matching_blocks():
+            for q in range(m): tempo[a + q] = (ouv[b + q][1], ouv[b + q][2])
+        idx = [q for q, v in enumerate(tempo) if v]
+        for q in range(len(tempo)):
+            if tempo[q]: continue
+            p = max([j for j in idx if j < q], default=None); nx = min([j for j in idx if j > q], default=None)
+            if p is None: tempo[q] = (tempo[nx][0] - 0.3, tempo[nx][0] - 0.05)
+            elif nx is None: tempo[q] = (tempo[p][1] + 0.05, tempo[p][1] + 0.3)
+            else: u = (q - p) / (nx - p); s0 = tempo[p][1] + (tempo[nx][0] - tempo[p][1]) * u; tempo[q] = (s0, s0 + 0.2)
+        falas = []
+        for i, f in enumerate(L):
+            ws = [[tk, round(tempo[q][0], 3), round(tempo[q][1], 3)] for q, (fi, tk) in enumerate(rot) if fi == i]
+            falas.append({'n': f['n'], 'voz': f['voz'], 'abertura': n, 't0': ws[0][1], 't1': ws[-1][2], 'w': ws})
+        desloc = len(intro) / 48000 - corte
+        for j, f in enumerate(BASE[2:], start=2):
+            falas.append({'n': j, 't0': round(f['t0'] + desloc, 3), 't1': round(f['t1'] + desloc, 3), 'w': [[w, round(s + desloc, 3), round(e + desloc, 3)] for w, s, e in f['w']]})
+        voz = np.concatenate([intro, principal[int(corte * 48000):]])
+        voz.tofile('voz/tmp.raw')
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', '48000', '-ac', '1', '-i', 'voz/tmp.raw', '-c:a', 'pcm_s16le', f'voz/voz_a{n}.wav'], check=True)
+        os.remove('voz/tmp.raw')
+        json.dump(falas, open(f'falas_a{n}.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+        print(f'abertura {n}: {len(intro) / 48000:.2f} s de abertura; frase 2 começa em {falas[3]["t0"]:.2f} s; fim {falas[-1]["t1"]:.2f} s')
+        for f in falas[:4]: print('  ', f['n'], f['t0'], f['t1'], ' '.join(f'{w[0]}@{w[1]}' for w in f['w']))
+
+if __name__ == '__main__':
+    main()

@@ -48,3 +48,24 @@ python3 -I tools/alinhar.py               # → falas.json (a partir de voz/pala
 
 `estudio.json` tem 88 controles: textos, preços, datas, notificações e cores. O render injeta os mesmos valores.
 Para mudar um texto, altere-o no Estúdio e renderize só o trecho indicado.
+
+## Aberturas alternativas (com a mãe)
+
+Há duas versões do início, para comparar. Nas duas, a cena "Agora imagina…" e todo o resto continuam iguais:
+
+1. **Mãe e filho.** Na sala, à noite, a mãe diz: "Filho, sai da tela do celular! Você já tá no celular há quanto tempo?".
+   Ela pega o celular do filho e a cena passa para a vista dela: o tempo de tela sobe e ela grita "Seis horas?!".
+2. **Só a mãe.** Ela confere no próprio celular, num app de família: "Quantas horas os meus filhos já mexeram no celular hoje?".
+   Os contadores dos dois filhos sobem. Ela reage com "Seis horas?! Não é possível!" e toca no filho para abrir o relatório.
+
+Nas duas, a Thaís fecha com "Você não quer que isso aconteça com o seu filho / com você, né?". Por enquanto as vozes são
+sintéticas: a mãe usa uma mistura de vozes mais aguda, e a Thaís, pf_dora.
+
+```
+python3 -I tools/abertura.py --modelo DIR      # → voz/voz_a1.wav, voz/voz_a2.wav, falas_a1.json, falas_a2.json
+ABERTURA=1 node render.mjs --range=0-14.6      # → out/trecho_a1_0-14.6.mp4 (só a abertura)
+ABERTURA=2 node render.mjs                     # → out/colonia_motivos_a2.mp4 (filme inteiro)
+```
+
+As falas da abertura são marcadas por nome (m1, m2 = mãe; t1 = Thaís). As do filme mantêm o número original.
+Com as gravações reais, troque as falas em `tools/abertura.py` pelo áudio gravado e use o mesmo alinhamento.

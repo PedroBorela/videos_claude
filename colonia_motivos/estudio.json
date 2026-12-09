@@ -534,6 +534,96 @@
       "rotulo": "Endereço",
       "valor": "Rua da Conceição, 170 · Coqueiro, Manhuaçu",
       "trecho": "53,1–57,6 s"
+    },
+    "a1Fala1": {
+      "tipo": "texto",
+      "rotulo": "Abertura 1: mãe, fala 1",
+      "valor": "Filho, sai da tela do celular!",
+      "trecho": "53,1–57,6 s"
+    },
+    "a1Fala2": {
+      "tipo": "texto",
+      "rotulo": "Abertura 1: mãe, fala 2",
+      "valor": "Você já tá no celular há quanto tempo?",
+      "trecho": "53,1–57,6 s"
+    },
+    "a1Grito": {
+      "tipo": "texto",
+      "rotulo": "Abertura 1: grito da mãe",
+      "valor": "SEIS HORAS?!",
+      "trecho": "53,1–57,6 s"
+    },
+    "a2Fala1": {
+      "tipo": "texto",
+      "rotulo": "Abertura 2: mãe, fala",
+      "valor": "Quantas horas os meus filhos já mexeram no celular hoje?",
+      "trecho": "53,1–57,6 s"
+    },
+    "a2Grito": {
+      "tipo": "texto",
+      "rotulo": "Abertura 2: grito da mãe",
+      "valor": "SEIS HORAS?! NÃO É POSSÍVEL!",
+      "trecho": "53,1–57,6 s"
+    },
+    "thaisAbre1": {
+      "tipo": "texto",
+      "rotulo": "Aberturas: Thaís, linha 1",
+      "valor": "VOCÊ NÃO QUER",
+      "trecho": "53,1–57,6 s"
+    },
+    "thaisAbre2": {
+      "tipo": "texto",
+      "rotulo": "Aberturas: Thaís, linha 2",
+      "valor": "QUE ISSO ACONTEÇA",
+      "trecho": "53,1–57,6 s"
+    },
+    "a2Thais3": {
+      "tipo": "texto",
+      "rotulo": "Abertura 2: Thaís, linha 3",
+      "valor": "COM VOCÊ, NÉ?",
+      "trecho": "53,1–57,6 s"
+    },
+    "a1Thais3": {
+      "tipo": "texto",
+      "rotulo": "Abertura 1: Thaís, linha 3",
+      "valor": "COM O SEU FILHO, NÉ?",
+      "trecho": "53,1–57,6 s"
+    },
+    "a2Filhos": {
+      "tipo": "texto",
+      "rotulo": "Abertura 2: filhos (nome · idade, separados por |)",
+      "valor": "Theo · 9 anos | Bia · 6 anos",
+      "trecho": "53,1–57,6 s"
+    },
+    "a2App": {
+      "tipo": "texto",
+      "rotulo": "Abertura 2: nome do app",
+      "valor": "Família",
+      "trecho": "53,1–57,6 s"
+    },
+    "thaisNome": {
+      "tipo": "texto",
+      "rotulo": "Aberturas: nome da Thaís",
+      "valor": "Thaís · Tia Tatá",
+      "trecho": "53,1–57,6 s"
+    },
+    "a2AppSub": {
+      "tipo": "texto",
+      "rotulo": "Abertura 2: subtítulo do app",
+      "valor": "Tempo de tela · hoje",
+      "trecho": "53,1–57,6 s"
+    },
+    "a2Limite": {
+      "tipo": "texto",
+      "rotulo": "Abertura 2: limite sugerido",
+      "valor": "limite sugerido: 2h",
+      "trecho": "53,1–57,6 s"
+    },
+    "a2Alerta": {
+      "tipo": "texto",
+      "rotulo": "Abertura 2: alerta",
+      "valor": "3x acima do limite",
+      "trecho": "53,1–57,6 s"
     }
   }
 }

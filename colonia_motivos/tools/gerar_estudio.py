@@ -27,6 +27,12 @@ ROTULO = {
     'zapResposta': 'WhatsApp: resposta', 'carimboVagas': 'Carimbo (linhas separadas por |)', 'manuscrito': 'Fecho: assinatura manuscrita',
     'relatorioFinal': 'Fecho: relatório, linha 1', 'relatorioFinal2': 'Fecho: relatório, linha 2', 'instagram': 'Instagram', 'endereco': 'Endereço',
 }
+ROTULO |= {
+    'a1Fala1': 'Abertura 1: mãe, fala 1', 'a1Fala2': 'Abertura 1: mãe, fala 2', 'a1Grito': 'Abertura 1: grito da mãe', 'a1Thais3': 'Abertura 1: Thaís, linha 3',
+    'a2Fala1': 'Abertura 2: mãe, fala', 'a2Grito': 'Abertura 2: grito da mãe', 'a2Thais3': 'Abertura 2: Thaís, linha 3', 'a2Filhos': 'Abertura 2: filhos (nome · idade, separados por |)',
+    'a2App': 'Abertura 2: nome do app', 'a2AppSub': 'Abertura 2: subtítulo do app', 'a2Limite': 'Abertura 2: limite sugerido', 'a2Alerta': 'Abertura 2: alerta',
+    'thaisAbre1': 'Aberturas: Thaís, linha 1', 'thaisAbre2': 'Aberturas: Thaís, linha 2', 'thaisNome': 'Aberturas: nome da Thaís',
+}
 for n in range(1, 6):
     ROTULO |= {f'motivo{n}a': f'Motivo {n}: título, linha 1', f'motivo{n}b': f'Motivo {n}: título, linha 2', f'notif{n}': f'Motivo {n}: notificação, título',
                f'notif{n}b': f'Motivo {n}: notificação, texto', f'pilulas{n}': f'Motivo {n}: palavras (separadas por |)'}
@@ -44,6 +50,7 @@ for m in re.finditer(r"(cv_|lista_)\('(\w+)', (\[[^\]]*\]|'[^']*')\)", src):
     mm = re.match(r'(motivo|notif|pilulas)(\d)', key)
     if key.startswith('cor') or key in ('zapBoasVindas', 'placarRotulo', 'placarRotulo2', 'notifApp'): tr = 'todo o filme'
     elif mm: tr = trecho(int(mm.group(2)) + 2, int(mm.group(2)) + 2)
+    elif cena == 0 and (key.startswith(('a1', 'a2', 'thais'))): tr = 'abertura alternativa, 0–10 s'
     elif cena == 0: tr = trecho(0, 2) if key.startswith(('relatorio', 'frio')) else trecho(7, 7) if key.startswith('galeria') else 'todo o filme'
     else: tr = trecho(*CENAS[cena])
     tipo = 'cor' if key.startswith('cor') else 'texto'

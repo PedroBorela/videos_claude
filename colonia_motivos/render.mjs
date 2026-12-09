@@ -5,6 +5,7 @@
 // node render.mjs --range=12-20    → só esse trecho → out/trecho_12-20.mp4
 // node render.mjs --serve          → servidor de prévia (abra /?play e clique)
 // --noaudio reaproveita beats.json/score.wav
+// ABERTURA=1 node render.mjs --range=0-15 → abertura alternativa 1 (veja tools/abertura.py)
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -23,6 +24,8 @@ const CHROME = process.env.CHROME || [
   '/usr/bin/google-chrome', '/usr/bin/chromium',
 ].find((p) => fs.existsSync(p));
 const FPS = 60, W = 1080, H = 1920;
+// ABERTURA=1|2 → abertura alternativa (falas_a<n>.json, voz/voz_a<n>.wav); arquivos de saída levam o sufixo _a<n>
+const AB = +(process.env.ABERTURA || 0), SUF = AB ? `_a${AB}` : '';
 const arg = (k) => {
   const a = process.argv.find((x) => x === `--${k}` || x.startsWith(`--${k}=`));
   return a === undefined ? undefined : a.includes('=') ? a.split('=')[1] : true;
@@ -31,18 +34,18 @@ fs.mkdirSync(OUT, { recursive: true });
 
 function audio() {
   console.time('trilha');
-  const raw = path.join(OUT, 'score_raw.wav');
+  const raw = path.join(OUT, `score_raw${SUF}.wav`);
   const { mix, grid } = synth();
   writeWav(raw, mix);
   const beats = measureBeats(grid, { count: BEATS });
-  fs.writeFileSync(path.join(ROOT, 'beats.json'), JSON.stringify(beats, null, 2));
+  fs.writeFileSync(path.join(ROOT, `beats${SUF}.json`), JSON.stringify(beats, null, 2));
   console.log(`batidas: ${beats.bpm} BPM, offset ${beats.offset}s, ${beats.matched} onsets, resíduo ${beats.residualRmsMs}ms`);
   // loudnorm em duas passadas: -14 LUFS, -1 dBTP
   const p1 = spawnSync(ffmpeg, ['-hide_banner', '-i', raw, '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json', '-f', 'null', '-'], { encoding: 'utf8' });
   const m = JSON.parse(p1.stderr.slice(p1.stderr.lastIndexOf('{'), p1.stderr.lastIndexOf('}') + 1));
   const af = `loudnorm=I=-14:TP=-1.5:LRA=11:measured_I=${m.input_i}:measured_TP=${m.input_tp}:measured_LRA=${m.input_lra}:measured_thresh=${m.input_thresh}:offset=${m.target_offset}:linear=true`;
-  spawnSync(ffmpeg, ['-hide_banner', '-y', '-i', raw, '-af', af, '-ar', '48000', '-c:a', 'pcm_s24le', path.join(OUT, 'score.wav')]);
-  const v = spawnSync(ffmpeg, ['-hide_banner', '-i', path.join(OUT, 'score.wav'), '-af', 'ebur128=peak=true', '-f', 'null', '-'], { encoding: 'utf8' }).stderr;
+  spawnSync(ffmpeg, ['-hide_banner', '-y', '-i', raw, '-af', af, '-ar', '48000', '-c:a', 'pcm_s24le', path.join(OUT, `score${SUF}.wav`)]);
+  const v = spawnSync(ffmpeg, ['-hide_banner', '-i', path.join(OUT, `score${SUF}.wav`), '-af', 'ebur128=peak=true', '-f', 'null', '-'], { encoding: 'utf8' }).stderr;
   const I = v.match(/I:\s+(-?[\d.]+) LUFS/g)?.pop(), TP = v.match(/Peak:\s+(-?[\d.]+) dBFS/g)?.pop();
   console.log(`loudness: ${I}, true ${TP}`);
   console.timeEnd('trilha');
@@ -58,10 +61,10 @@ function serve() {
   const srv = http.createServer((req, res) => {
     const u = decodeURIComponent(new URL(req.url, 'http://x').pathname);
     if (u === '/falas.js') {
-      res.writeHead(200, { 'content-type': 'text/javascript' }); return res.end(`window.FALAS = ${fs.readFileSync(path.join(ROOT, 'falas.json'), 'utf8')};\n`);
+      res.writeHead(200, { 'content-type': 'text/javascript' }); return res.end(`window.FALAS = ${fs.readFileSync(path.join(ROOT, AB ? `falas_a${AB}.json` : 'falas.json'), 'utf8')};\n`);
     }
     if (u === '/beats.js') {
-      const b = fs.existsSync(path.join(ROOT, 'beats.json')) ? fs.readFileSync(path.join(ROOT, 'beats.json'), 'utf8') : 'null';
+      const b = fs.existsSync(path.join(ROOT, `beats${SUF}.json`)) ? fs.readFileSync(path.join(ROOT, `beats${SUF}.json`), 'utf8') : 'null';
       res.writeHead(200, { 'content-type': 'text/javascript' }); return res.end(`window.BEATS = ${b};\n`);
     }
     const f = path.join(ROOT, u === '/' ? 'index.html' : u);
@@ -97,7 +100,7 @@ const shot = async (pg, t) => {
 };
 
 async function encode(pg, t0, t1, file, withAudio = true) {
-  const a = withAudio ? ['-ss', String(t0), '-t', String(t1 - t0), '-i', path.join(OUT, 'score.wav')] : [];
+  const a = withAudio ? ['-ss', String(t0), '-t', String(t1 - t0), '-i', path.join(OUT, `score${SUF}.wav`)] : [];
   const enc = spawn(ffmpeg, ['-hide_banner', '-loglevel', 'error', '-y', '-f', 'image2pipe', '-framerate', String(FPS), '-i', '-', ...a,
     '-vf', 'scale=out_color_matrix=bt709,format=yuv420p', '-c:v', 'libx264', '-preset', 'slow', '-crf', '16', '-profile:v', 'high',
     '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709',
@@ -114,8 +117,8 @@ async function encode(pg, t0, t1, file, withAudio = true) {
 
 (async () => {
   if (arg('serve')) { const srv = await serve(); console.log(`prévia: http://127.0.0.1:${srv.address().port}/?play`); return; }
-  const reuse = arg('noaudio') && fs.existsSync(path.join(ROOT, 'beats.json')) && fs.existsSync(path.join(OUT, 'score.wav'));
-  const beats = reuse ? JSON.parse(fs.readFileSync(path.join(ROOT, 'beats.json'))) : audio();
+  const reuse = arg('noaudio') && fs.existsSync(path.join(ROOT, `beats${SUF}.json`)) && fs.existsSync(path.join(OUT, `score${SUF}.wav`));
+  const beats = reuse ? JSON.parse(fs.readFileSync(path.join(ROOT, `beats${SUF}.json`))) : audio();
   const srv = await serve();
   const { browser, pg } = await page(srv);
 
@@ -134,15 +137,15 @@ async function encode(pg, t0, t1, file, withAudio = true) {
     console.log('quadros gravados');
   } else if (arg('range')) {
     const [a, b] = String(arg('range')).split('-').map(Number);
-    const file = path.join(OUT, `trecho_${a}-${b}.mp4`);
+    const file = path.join(OUT, `trecho${SUF}_${a}-${b}.mp4`);
     console.time('render'); await encode(pg, a, b, file); console.log(`\nvídeo → ${path.relative(ROOT, file)}`); console.timeEnd('render');
   } else {
     console.time('render');
-    await encode(pg, 0, DUR, path.join(OUT, 'colonia_motivos.mp4'));
-    console.log('\nvídeo → out/colonia_motivos.mp4');
+    await encode(pg, 0, DUR, path.join(OUT, `colonia_motivos${SUF}.mp4`));
+    console.log(`\nvídeo → out/colonia_motivos${SUF}.mp4`);
     // capa do card no Estúdio: o fechamento com a lótus e a chamada
     await pg.evaluate((t) => window.seek(t), DUR - 1);
-    fs.writeFileSync(path.join(ROOT, 'poster.jpg'), await pg.screenshot({ type: 'jpeg', quality: 90 }));
+    if (!AB) fs.writeFileSync(path.join(ROOT, 'poster.jpg'), await pg.screenshot({ type: 'jpeg', quality: 90 }));
     console.timeEnd('render');
   }
   await browser.close();

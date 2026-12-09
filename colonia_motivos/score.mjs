@@ -6,14 +6,16 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
-const FALAS = JSON.parse(fs.readFileSync(path.join(HERE, 'falas.json'), 'utf8'));
+export const ABERTURA = +(process.env.ABERTURA || 0); // aberturas alternativas: tools/abertura.py
+const FALAS = JSON.parse(fs.readFileSync(path.join(HERE, ABERTURA ? `falas_a${ABERTURA}.json` : 'falas.json'), 'utf8'));
+const FM = Object.fromEntries(FALAS.map((f, j) => [f.n ?? j, f]));
 export const SR = 48000, BPM = 120, DUR = FALAS[FALAS.length - 1].t1 + 2.4;
 const BEAT = 60 / BPM, TAU = Math.PI * 2;
 export const BEATS = Math.floor(DUR / BEAT);
 const N = Math.ceil(SR * DUR);
 const B = (s) => Math.max(0, Math.round(s / (BEAT / 8)) * (BEAT / 8));
-const F = (i) => FALAS[i].t0, Fe = (i) => FALAS[i].t1;
-const Wd = (i, w, n = 1) => { let k = 0; for (const [tk, s] of FALAS[i].w) if (tk === w && ++k === n) return B(s); throw new Error(`palavra ${w} (${n}) não está na frase ${i}`); };
+const F = (i) => FM[i].t0, Fe = (i) => FM[i].t1;
+const Wd = (i, w, n = 1) => { let k = 0; for (const [tk, s] of FM[i].w) if (tk === w && ++k === n) return B(s); throw new Error(`palavra ${w} (${n}) não está na frase ${i}`); };
 
 function mulberry32(a) {
   return function () {
@@ -293,14 +295,45 @@ export function synth() {
     const f = svf();
     add(fx, t0, 0.5, (tt, k, n) => f(n, 1200 + 3000 * ((Math.floor(tt * 40) * 7) % 5) / 5, 0.6)[1] * (Math.sin(tt * 260) > 0 ? 1 : 0.15) * Math.exp(-tt * 6) * 2, { g });
   };
-  // 0 → POR DIA · relatório frio
-  const pd = Wd(1, 'por');
-  drone(0, pd, 0.12);
-  [0, 1, 2, 3].forEach((j) => { const t = 0.15 + j * 0.85; ping(t, 0.08, j % 2 ? 0.35 : -0.35); if (j % 2) vibra(t + 0.05, 0.35, 0.1); whoosh(t + 0.05, 0.12, 0.05, 2500, 700); });
-  for (let t = Wd(0, 'relatorio'); t < Wd(0, 'minutos') + 0.2; t += 0.125) tick(t, 2200 + 400 * Math.sin(t * 3), 0.035, 0.2);
-  heartbeat(Wd(0, 'seis'), pd, 0.4);
-  swell(Wd(0, 'seis'), pd, 0.16);
-  boom(pd, 0.8); glitch(pd, 0.3); stamp(pd, 0.35);
+  if (!ABERTURA) {
+    // 0 → POR DIA · relatório frio
+    const pd = Wd(1, 'por');
+    drone(0, pd, 0.12);
+    [0, 1, 2, 3].forEach((j) => { const t = 0.15 + j * 0.85; ping(t, 0.08, j % 2 ? 0.35 : -0.35); if (j % 2) vibra(t + 0.05, 0.35, 0.1); whoosh(t + 0.05, 0.12, 0.05, 2500, 700); });
+    for (let t = Wd(0, 'relatorio'); t < Wd(0, 'minutos') + 0.2; t += 0.125) tick(t, 2200 + 400 * Math.sin(t * 3), 0.035, 0.2);
+    heartbeat(Wd(0, 'seis'), pd, 0.4);
+    swell(Wd(0, 'seis'), pd, 0.16);
+    boom(pd, 0.8); glitch(pd, 0.3); stamp(pd, 0.35);
+  } else {
+    // aberturas com a mãe (tools/abertura.py): os mesmos tempos que film.js usa
+    const seis = Wd('m2', 'seis'), t1 = F('t1');
+    // relógio da sala / do celular marcando o tempo
+    for (let t = 0.1; t < seis; t += 0.5) tick(t, 1500, 0.03, 0.3);
+    if (ABERTURA === 1) {
+      const ts = Fe('m1') + 0.15;
+      // o filho jogando: bipes de jogo e notificações saindo do celular dele
+      { const r = mulberry32(31); for (let t = 0.2; t < ts; t += 0.18 + r() * 0.2) bipe(t, 900 + Math.floor(r() * 5) * 220, 0.025, 0.4); }
+      [0.9, 1.7, 2.6].forEach((t, j) => ping(t, 0.06, 0.4 - j * 0.1));
+      whoosh(0.25, 0.3, 0.1, 500, 2600, -0.5); pop(0.3, 600, 0.08); // a mãe entra
+      pop(Wd('m1', 'voce'), 720, 0.09);
+      for (let j = 0; j < 10; j++) tick(Wd('m1', 'quanto') + j * 0.06, 1500 + j * 80, 0.04, 0); // o relógio dispara
+      swell(Wd('m1', 'voce'), ts, 0.1);
+      whoosh(ts + 0.1, 0.35, 0.2, 300, 4500, -0.3); stamp(ts + 0.12, 0.25); // ela pega o celular
+      for (let t = ts + 0.35; t < seis; t += 0.07) tick(t, 2000 + 1500 * ((t - ts) / (seis - ts)), 0.04, 0.2);
+      swell(ts + 0.35, seis, 0.16); heartbeat(ts, seis, 0.4);
+    } else {
+      const tap = Wd('m2', 'possivel') + 0.35;
+      whoosh(0.3, 0.3, 0.08, 400, 2200, 0); // o celular sobe
+      [0, 1].forEach((j) => pop(Wd('m1', 'filhos') + j * 0.12, 640 + j * 120, 0.09, -0.3 + j * 0.6));
+      tecla(Wd('m1', 'celular'), 0.09);
+      { let t = Wd('m1', 'celular') + 0.1, k = 0; while (t < seis) { tick(t, 1800 + 120 * (k % 6), 0.04, 0.2); t += Math.max(0.05, 0.22 - k * 0.012); k++; } }
+      swell(Wd('m1', 'celular'), seis, 0.15); heartbeat(Fe('m1'), seis, 0.4);
+      tecla(tap, 0.12); pop(tap + 0.02, 900, 0.08); whoosh(tap + 0.3, 0.25, 0.1, 2600, 600, 0.3); // abre o relatório
+    }
+    boom(seis, 0.8); glitch(seis, 0.3); stamp(seis, 0.35);
+    drone(Fe('m2') + 0.1, Wd(2, 'agora'), 0.1);
+    whoosh(t1 + 0.4, 0.5, 0.1, 2500, 400); pop(Wd('t1', 'com'), 560, 0.08);
+  }
   // imagina trocar: o dedo liga o limite, a tela vira um celular no mundo de verdade
   const tz = Wd(2, 'cinco');
   tecla(Wd(2, 'trocar'), 0.12); pop(Wd(2, 'trocar') + 0.02, 900, 0.1);
@@ -393,7 +426,7 @@ export function synth() {
 }
 
 function vozEditada(N) {
-  const f = path.join(HERE, 'voz', 'voz_edit.wav'), out = new Float32Array(N);
+  const f = path.join(HERE, 'voz', ABERTURA ? `voz_a${ABERTURA}.wav` : 'voz_edit.wav'), out = new Float32Array(N);
   if (!fs.existsSync(f)) return out;
   const b = fs.readFileSync(f);
   let p = 12, data = null, bits = 16, ch = 1;
