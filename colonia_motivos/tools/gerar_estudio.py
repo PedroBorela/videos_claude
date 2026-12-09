@@ -29,7 +29,7 @@ ROTULO = {
 }
 ROTULO |= {
     'a1Fala1': 'Abertura 1: mãe, fala 1', 'a1Fala2': 'Abertura 1: mãe, fala 2', 'a1Grito': 'Abertura 1: grito da mãe', 'a1Thais3': 'Abertura 1: Thaís, linha 3',
-    'a2Fala1': 'Abertura 2: mãe, fala', 'a2Grito': 'Abertura 2: grito da mãe', 'a2Thais3': 'Abertura 2: Thaís, linha 3', 'a2Filhos': 'Abertura 2: filhos (nome · idade, separados por |)',
+    'a2Fala1': 'Abertura 2: mãe, fala 1', 'a2Fala3': 'Abertura 2: mãe, fala 3', 'a2Ferias': 'Abertura 2: pílula "nessas férias"', 'a2Grito': 'Abertura 2: grito da mãe', 'a2Thais3': 'Abertura 2: Thaís, linha 3', 'a2Filhos': 'Abertura 2: filhos (nome · idade, separados por |)',
     'a2App': 'Abertura 2: nome do app', 'a2AppSub': 'Abertura 2: subtítulo do app', 'a2Limite': 'Abertura 2: limite sugerido', 'a2Alerta': 'Abertura 2: alerta',
     'thaisAbre1': 'Aberturas: Thaís, linha 1', 'thaisAbre2': 'Aberturas: Thaís, linha 2', 'thaisNome': 'Aberturas: nome da Thaís',
 }

@@ -51,21 +51,24 @@ Para mudar um texto, altere-o no Estúdio e renderize só o trecho indicado.
 
 ## Aberturas alternativas (com a mãe)
 
-Há duas versões do início, para comparar. Nas duas, a cena "Agora imagina…" e todo o resto continuam iguais:
+**Escolhida: abertura 2.** A mãe aparece ilustrada (`maeIlustrada` em film.js), com cabelo em mechas, sardas, brincos de folha
+e blusa estampada. A sequência:
 
-1. **Mãe e filho.** Na sala, à noite, a mãe diz: "Filho, sai da tela do celular! Você já tá no celular há quanto tempo?".
-   Ela pega o celular do filho e a cena passa para a vista dela: o tempo de tela sobe e ela grita "Seis horas?!".
-2. **Só a mãe.** Ela confere no próprio celular, num app de família: "Quantas horas os meus filhos já mexeram no celular hoje?".
-   Os contadores dos dois filhos sobem. Ela reage com "Seis horas?! Não é possível!" e toca no filho para abrir o relatório.
+1. Ela olha o celular: "Quantas horas os meus filhos já mexeram no celular hoje, nessas férias?".
+2. Vista dela: no app Família, os contadores dos dois filhos sobem.
+3. Reação, com as mãos na cabeça: "Seis horas?! Não é possível!".
+4. Preocupada, com o dedo no queixo e o celular mostrando 6h47: "O que eu vou fazer para que eles saiam das telas?".
+5. A Thaís responde, e essa fala substitui a frase 2: "Que tal trocar as telas por cinco coisas que nenhuma tela entrega
+   nessas férias?". Depois o filme segue do motivo 1.
 
-Nas duas, a Thaís fecha com "Você não quer que isso aconteça com o seu filho / com você, né?". Por enquanto as vozes são
-sintéticas: a mãe usa uma mistura de vozes mais aguda, e a Thaís, pf_dora.
+A abertura 1 (mãe e filho na sala) continua disponível para comparação.
 
 ```
-python3 -I tools/abertura.py --modelo DIR      # → voz/voz_a1.wav, voz/voz_a2.wav, falas_a1.json, falas_a2.json
-ABERTURA=1 node render.mjs --range=0-14.6      # → out/trecho_a1_0-14.6.mp4 (só a abertura)
-ABERTURA=2 node render.mjs                     # → out/colonia_motivos_a2.mp4 (filme inteiro)
+python3 -I tools/abertura.py --modelo DIR 2    # → voz/voz_a2.wav e falas_a2.json (vozes provisórias)
+ABERTURA=2 node render.mjs --range=0-16        # só a abertura → out/trecho_a2_0-16.mp4
+ABERTURA=2 node render.mjs                     # filme inteiro → out/colonia_motivos_a2.mp4
 ```
 
-As falas da abertura são marcadas por nome (m1, m2 = mãe; t1 = Thaís). As do filme mantêm o número original.
-Com as gravações reais, troque as falas em `tools/abertura.py` pelo áudio gravado e use o mesmo alinhamento.
+As falas da abertura são marcadas por nome (m1, m2, m3 = mãe; t1 = Thaís na abertura 1). Uma fala numerada substitui a frase
+do filme com o mesmo número; na abertura 2 é a frase 2. Com as gravações reais, troque as falas em `tools/abertura.py`
+pelo áudio gravado e use o mesmo alinhamento.

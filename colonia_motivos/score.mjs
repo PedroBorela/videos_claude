@@ -306,7 +306,7 @@ export function synth() {
     boom(pd, 0.8); glitch(pd, 0.3); stamp(pd, 0.35);
   } else {
     // aberturas com a mãe (tools/abertura.py): os mesmos tempos que film.js usa
-    const seis = Wd('m2', 'seis'), t1 = F('t1');
+    const seis = Wd('m2', 'seis'), t1 = ABERTURA === 1 ? F('t1') : 0;
     // relógio da sala / do celular marcando o tempo
     for (let t = 0.1; t < seis; t += 0.5) tick(t, 1500, 0.03, 0.3);
     if (ABERTURA === 1) {
@@ -322,17 +322,27 @@ export function synth() {
       for (let t = ts + 0.35; t < seis; t += 0.07) tick(t, 2000 + 1500 * ((t - ts) / (seis - ts)), 0.04, 0.2);
       swell(ts + 0.35, seis, 0.16); heartbeat(ts, seis, 0.4);
     } else {
-      const tap = Wd('m2', 'possivel') + 0.35;
-      whoosh(0.3, 0.3, 0.08, 400, 2200, 0); // o celular sobe
-      [0, 1].forEach((j) => pop(Wd('m1', 'filhos') + j * 0.12, 640 + j * 120, 0.09, -0.3 + j * 0.6));
-      tecla(Wd('m1', 'celular'), 0.09);
-      { let t = Wd('m1', 'celular') + 0.1, k = 0; while (t < seis) { tick(t, 1800 + 120 * (k % 6), 0.04, 0.2); t += Math.max(0.05, 0.22 - k * 0.012); k++; } }
-      swell(Wd('m1', 'celular'), seis, 0.15); heartbeat(Fe('m1'), seis, 0.4);
-      tecla(tap, 0.12); pop(tap + 0.02, 900, 0.08); whoosh(tap + 0.3, 0.25, 0.1, 2600, 600, 0.3); // abre o relatório
+      const tA = Wd('m1', 'celular') - 0.05, t3 = F('m3'), t2 = F(2);
+      whoosh(0.3, 0.3, 0.08, 400, 2200, 0); pop(0.2, 600, 0.07); // ela levanta o celular
+      whoosh(tA + 0.05, 0.25, 0.12, 2600, 600, 0.3); tecla(tA + 0.05, 0.1); // corta para a vista dela
+      [0, 1].forEach((j) => pop(tA + 0.1 + j * 0.12, 640 + j * 120, 0.09, -0.3 + j * 0.6));
+      { let t = tA + 0.35, k = 0; while (t < seis) { tick(t, 1800 + 120 * (k % 6), 0.04, 0.2); t += Math.max(0.05, 0.24 - k * 0.01); k++; } }
+      swell(tA + 0.3, seis, 0.15); heartbeat(Fe('m1'), seis, 0.4);
+      boom(seis, 0.8); glitch(seis, 0.3); stamp(seis, 0.35);
+      // "o que eu vou fazer?": a pergunta fica no ar
+      whoosh(t3, 0.3, 0.1, 2600, 500, -0.2); drone(t3, t2, 0.07);
+      [0, 1, 2].forEach((k) => pop(t3 + 0.25 + k * 0.35, 520 - k * 60, 0.08, [-0.4, 0.4, 0.3][k]));
+      [76, 74, 71].forEach((m, j) => glock(t3 + 0.3 + j * 0.3, m, 0.04, -0.2));
+      // a Thaís responde: brilho, acorde que abre
+      [67, 71, 74, 79].forEach((m, j) => glock(t2 + j * 0.08, m, 0.06, 0.2)); pad(t2, Wd(2, 'cinco') - t2 + 0.3, [55, 62, 67, 71], 0.035);
+      pop(t2 + 0.05, 700, 0.1); sprinkles(t2, 0.6, 0.03);
+      if (FM[2].w.some((w) => w[0] === 'nessas')) { pop(Wd(2, 'nessas'), 820, 0.1); sprout(Wd(2, 'nessas') + 0.05, 0.06, 420); }
     }
-    boom(seis, 0.8); glitch(seis, 0.3); stamp(seis, 0.35);
-    drone(Fe('m2') + 0.1, Wd(2, 'agora'), 0.1);
-    whoosh(t1 + 0.4, 0.5, 0.1, 2500, 400); pop(Wd('t1', 'com'), 560, 0.08);
+    if (ABERTURA === 1) {
+      boom(seis, 0.8); glitch(seis, 0.3); stamp(seis, 0.35);
+      drone(Fe('m2') + 0.1, F(2), 0.1);
+      whoosh(t1 + 0.4, 0.5, 0.1, 2500, 400); pop(Wd('t1', 'com'), 560, 0.08);
+    }
   }
   // imagina trocar: o dedo liga o limite, a tela vira um celular no mundo de verdade
   const tz = Wd(2, 'cinco');
