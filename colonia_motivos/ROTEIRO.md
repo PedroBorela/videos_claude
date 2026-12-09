@@ -1,5 +1,27 @@
 # Colônia de Férias da Tia Tatá · 5 motivos · Roteiro (três opções, 9/12)
 
+## ✅ Escolhida: Opção B, "O relatório de tempo de tela" (texto final para gravar)
+
+A colônia já começou (7 a 11 de dezembro). O fecho diz que ainda dá tempo de entrar: a semana de 14 a 18 ou a diária avulsa, e que em janeiro tem mais. Os valores aparecem na tela. O pacote das 2 semanas (R$ 520) ficou de fora porque a primeira semana já está correndo.
+
+| # | Thaís fala | na tela |
+|---|---|---|
+| 1 | "Esse pode ser o relatório do seu filho nessas férias: seis horas e quarenta e sete minutos de tela. **Por dia.**" | Relatório de tempo de tela 6h47/dia ▲38%, gráfico subindo, notificações em cascata |
+| 2 | "Agora imagina trocar essas horas por cinco coisas que tela nenhuma entrega." | O dedo aperta "Limitar" |
+| 3 | "Um: menos tela, mais vida real. Aqui, ele troca o scroll por movimento." | 🧘 "40 min de yoga hoje" · postura da árvore · contador 5h20 |
+| 4 | "Dois: criatividade não vem pronta no YouTube. Aqui eles não só assistem. Eles criam." | 🎨 "Nova obra de arte criada" · pinturas · 4h05 |
+| 5 | "Três: conviver também é aprender. Nenhum aplicativo substitui outra criança dizendo: vamos brincar?" | 🤝 "3 amigos novos" · crianças juntas · 2h30 |
+| 6 | "Quatro: ele descobre que consegue. Plantar, cozinhar, criar… e dizer: fui eu que fiz!" | 🌱 "Conquista desbloqueada: plantou pela 1ª vez" · plantio e bolo · 1h00 |
+| 7 | "Cinco: férias boas viram memória. O vídeo ele esquece. O que viveu aqui, não." | 0h00, a tela apaga e acende na galeria "Memórias: Férias 2026" |
+| 8 | "A Colônia de Férias com a Tia Tatá **já começou**, e ainda dá tempo de trazer seu filho! Semana de 14 a 18 de dezembro, ou diária avulsa, pra crianças a partir de 4 anos." | Selo "ACONTECENDO AGORA" · calendário · 13h às 17h30 · a partir de 4 anos · etiquetas: semana R$ 260 · aluno Yoga Kids R$ 230/semana · diária R$ 60 |
+| 9 | "E em janeiro tem mais!" | O calendário vira a página para janeiro |
+| 10 | "Vagas limitadas: chama a gente no WhatsApp." | WhatsApp com a mensagem pronta · (33) 99977-4309 · carimbo VAGAS LIMITADAS · endereço |
+| 11 | "Desperte sua natureza em cura." | Lótus · relatório final "100% vida real" |
+
+---
+
+## As três opções propostas
+
 Reel vertical 1080×1920, com **50 a 60 s** e narração da Thaís. Segue o carrossel "5 motivos para seu filho não ficar de fora", com as mesmas frases e a mesma ordem, na identidade da Natureza em Cura: roxos, lilás, o verde da lótus, a fonte arredondada e os ramos.
 
 As fotos já estão aqui: plantio com a Thaís, bolo, pinturas (árvore, bolinhas, espetinho), mandala de lã, postura da árvore, crianças sentadas no estúdio e o vídeo da sala.
