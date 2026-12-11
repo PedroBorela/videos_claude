@@ -26,7 +26,21 @@ FALAS = [
     ('L7', '[laughs] E festa eu adoro! Bloquinho, Páscoa, arraiá...'),
     ('L8', '[emotional] Esse ano foi de sonho realizado. E eu só cheguei até aqui por causa de vocês. Gratidão, de coração!'),
     ('L9', '[joyful] Feliz Natal e um dois mil e vinte e sete cheio de novos sonhos! [softly] Com carinho... CAF.'),
+    ('L10', '[proud] CAF, Centro de Apoio à Família! [warm] Acolher, cuidar, fortalecer vínculos e construir oportunidades!'),
 ]
+
+# Corta o fim de uma fala já gerada (s): o "CAF." do fim de L9 sai, porque L10 começa dizendo "CAF".
+CORTES = {'L9': 5.0}
+
+
+def cortar(fid, fim):
+    mp3 = os.path.join(DIR, f'{fid}.mp3')
+    if duracao(mp3) <= fim + 0.01:
+        return
+    tmp = mp3 + '.tmp.mp3'
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', mp3, '-t', str(fim), '-af', f'afade=t=out:st={fim - 0.06}:d=0.06',
+                    '-b:a', '192k', tmp], check=True)
+    os.replace(tmp, mp3)
 
 
 def req(method, path, body=None):
@@ -78,7 +92,9 @@ if __name__ == '__main__':
         if fid in refazer or not os.path.exists(os.path.join(DIR, f'{fid}.mp3')):
             print('gerando', fid, flush=True)
             gerar(fid, texto)
-    resumo = {fid: {'dur': round(duracao(os.path.join(DIR, f'{fid}.mp3')), 3), 'frases': srt(os.path.join(DIR, f'{fid}.srt'))}
+    for fid, fim in CORTES.items():
+        cortar(fid, fim)
+    resumo = {fid: {'dur': round(duracao(os.path.join(DIR, f'{fid}.mp3')), 3), 'frases': [f for f in srt(os.path.join(DIR, f'{fid}.srt')) if f['a'] < CORTES.get(fid, 1e9)]}
               for fid, _ in FALAS}
     json.dump(resumo, open(os.path.join(DIR, 'falas.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)
     for fid, v in resumo.items():

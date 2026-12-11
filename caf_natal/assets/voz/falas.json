@@ -140,7 +140,7 @@
   ]
  },
  "L9": {
-  "dur": 5.486,
+  "dur": 5.042,
   "frases": [
    {
     "a": 0.081,
@@ -151,11 +151,21 @@
     "a": 3.967,
     "z": 4.84,
     "texto": "Com carinho …"
+   }
+  ]
+ },
+ "L10": {
+  "dur": 7.079,
+  "frases": [
+   {
+    "a": 0.063,
+    "z": 2.28,
+    "texto": "CAF, Centro de Apoio à Família!"
    },
    {
-    "a": 5.122,
-    "z": 5.32,
-    "texto": "CAF."
+    "a": 2.592,
+    "z": 6.92,
+    "texto": "Acolher, cuidar, fortalecer vínculos e construir oportunidades!"
    }
   ]
  }

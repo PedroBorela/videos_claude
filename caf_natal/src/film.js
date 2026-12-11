@@ -25,7 +25,8 @@ const TX = {
   servicos: String(cv_('servicos', 'DENTISTA, PEDIATRA, PSICÓLOGO, FAMÍLIAS')).split(',').map((s) => s.trim()),
   nomes: String(cv_('agradecidos', 'CRIANÇAS, FAMÍLIAS, EQUIPE, PARCEIROS, DOADORES')).split(',').map((s) => s.trim()),
   carimbo: cv_('textoCarimbo', 'SONHO|REALIZADO'),
-  lema: cv_('lema', 'Acolher, cuidar, fortalecer vínculos|e construir oportunidades.'),
+  lema: cv_('lema', 'Acolher,|cuidar,|fortalecer vínculos|e construir oportunidades!'),
+  nomeCompleto: cv_('nomeCompleto', 'Centro de Apoio à Família'),
   insta: cv_('instagram', '@caf.manhuacu'), site: cv_('site', 'caf-manhuacu.org.br'),
   anoNovo: cn_('anoNovo', 2027),
 };
@@ -174,6 +175,7 @@ function legendas() {
   LEG = [];
   const F = window.FALAS || {}, V = TL.velVoz || 1;
   for (const [id, t0] of Object.entries(TL.voz)) {
+    if ((TL.semLegenda || []).includes(id)) continue;
     for (const f of F[id]?.frases || []) {
       const ws = f.texto.split(/\s+/).filter((w) => /[\p{L}\p{N}]/u.test(w));
       if (!ws.length) continue;
@@ -768,6 +770,13 @@ function luzes(t, y0, t0, n, seed, chase0) {
   }
 }
 const fora_ = (t) => E.inExpo(ramp(t, Q('carinho') - 0.1, Q('carinho') + 0.3));
+// quebra um texto longo em duas linhas no espaço mais perto do meio
+function quebra(s, max) {
+  if (s.length <= max || !s.includes(' ')) return [s];
+  let k = -1;
+  for (let i = 0; i < s.length; i++) if (s[i] === ' ' && (k < 0 || Math.abs(i - s.length / 2) < Math.abs(k - s.length / 2))) k = i;
+  return [s.slice(0, k), s.slice(k + 1)];
+}
 function cenaNatal(t) {
   bg(P.verde);
   aneis(t, '#fff', 0.1);
@@ -820,31 +829,46 @@ function cenaNatal(t) {
     }
     c.restore();
   }
-  // "Com carinho," + logo + lema + Instagram
-  if (t >= car) {
-    const sc = pop(t, car, 0.3);
-    c.save(); c.translate(540, 410); c.scale(sc, sc); txt('Com carinho,', 0, 0, 84, '#fff', { font: UF }); c.restore();
+  // "Com carinho," → (narração: "CAF, Centro de Apoio à Família!") logo + nome + lema palavra por palavra + Instagram
+  const ce = Q('centro'), le = Q('lema');
+  if (t >= car && t < ce + 0.3) {
+    const sc = pop(t, car, 0.3), sai_ = E.inCubic(ramp(t, ce - 0.1, ce + 0.2));
+    c.save(); c.translate(540, 410 - 500 * sai_); c.scale(sc, sc); txt('Com carinho,', 0, 0, 84, '#fff', { font: UF }); c.restore();
+  }
+  if (t >= ce) {
+    const sc = slamS(t, ce, 0.3, 1.5);
+    c.save(); c.translate(540, 425); c.scale(sc, sc); c.rotate(-0.025);
+    quebra(TX.nomeCompleto.toUpperCase(), 16).forEach((ln, j, a) => txtSombra(ln, 0, (j - (a.length - 1) / 2) * 104, caber(ln, 980, 104), P.amarelo, P.preto, 7));
+    c.restore();
   }
   if (t >= lg - 0.05) {
     const p = ramp(t, lg - 0.05, lg + 1.0);
     const b = 1 + 0.03 * pulse(t) * (t > lg + 1 ? 1 : 0) + (t >= Q('final') ? 0.08 * Math.exp(-(t - Q('final')) * 5) : 0);
-    c.save(); c.translate(540, 880); c.rotate(Math.sin(t * 0.9) * 0.02); c.scale(b, b);
+    const enc = E.inOutCubic(ramp(t, ce - 0.25, ce + 0.15)); // a logo encolhe para caber o nome e o lema
+    c.save(); c.translate(540, lerp(900, 835, enc)); c.rotate(Math.sin(t * 0.9) * 0.02); c.scale(b * lerp(1, 0.8, enc), b * lerp(1, 0.8, enc));
     sombra(true, 40, 20, 0.3); c.beginPath(); c.arc(0, 0, 390 * clamp(p * 8), 0, TAU); c.fillStyle = '#fff'; c.fill(); sombra(false);
     DES.logo(c, P, 375, p);
     c.restore();
   }
-  const le = Q('lema');
-  if (t >= le) {
-    TX.lema.split('|').forEach((l, i) => {
-      const s = pop(t, le + i * 0.2, 0.3);
-      c.save(); c.translate(540, 1365 + i * 72); c.scale(s, s); txt(l, 0, 0, caber(l, 980, 58), '#fff', { font: UF }); c.restore();
+  // cada pedaço do lema entra na palavra dita (deixas lema, lema1, lema2, lema3; t_lema arrasta todas juntas)
+  const dL = le - TL.cues.find((q) => q[1] === 'lema')[0];
+  let linha = 0;
+  TX.lema.split('|').forEach((l, i) => {
+    const ti = i ? (CUE['lema' + i] ?? le + i * 0.7) + dL : le;
+    const ls = quebra(l.toUpperCase(), 20), y0 = 1222 + linha * 80;
+    linha += ls.length;
+    if (t < ti) return;
+    const s = slamS(t, ti, 0.25, 1.45);
+    ls.forEach((x, j) => {
+      c.save(); c.translate(540, y0 + j * 80); c.scale(s, s); c.rotate(i % 2 ? 0.02 : -0.02);
+      txtSombra(x, 0, 0, caber(x, 960, 76), i % 2 ? P.amarelo : '#fff', P.preto, 6); c.restore();
     });
-  }
+  });
   const ig = Q('insta');
   if (t >= ig) {
-    pilula(TX.insta, 540, 1545, 72, '#fff', P.preto, { s: pop(t, ig, 0.3, 2.4), rot: -0.02 });
+    pilula(TX.insta, 540, 1640, 72, '#fff', P.preto, { s: pop(t, ig, 0.3, 2.4), rot: -0.02 });
     const s2 = pop(t, ig + 0.25, 0.3);
-    c.save(); c.translate(540, 1650); c.scale(s2, s2); txt(TX.site, 0, 0, 46, P.amarelo, { font: UF }); c.restore();
+    c.save(); c.translate(540, 1745); c.scale(s2, s2); txt(TX.site, 0, 0, 46, P.amarelo, { font: UF }); c.restore();
   }
 }
 

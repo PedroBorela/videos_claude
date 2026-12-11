@@ -1,0 +1,8 @@
+1
+00:00:00,063 --> 00:00:02,280
+CAF, Centro de Apoio à Família!
+
+2
+00:00:02,592 --> 00:00:06,920
+Acolher, cuidar, fortalecer vínculos e construir oportunidades!
+
