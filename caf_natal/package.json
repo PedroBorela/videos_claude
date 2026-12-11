@@ -1,0 +1,16 @@
+{
+  "name": "caf_natal",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "render": "node render.mjs",
+    "sheet": "node render.mjs --sheet",
+    "serve": "node render.mjs --serve"
+  },
+  "dependencies": {
+    "@fontsource/baloo-2": "^5.0.0",
+    "@fontsource/nunito": "^5.0.0",
+    "puppeteer-core": "^25.12.0"
+  }
+}

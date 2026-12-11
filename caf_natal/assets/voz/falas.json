@@ -1,0 +1,162 @@
+{
+ "L1": {
+  "dur": 2.429,
+  "frases": [
+   {
+    "a": 0.069,
+    "z": 0.52,
+    "texto": "Oi!"
+   },
+   {
+    "a": 0.598,
+    "z": 2.28,
+    "texto": "Prazer, eu sou o CAF!"
+   }
+  ]
+ },
+ "L2": {
+  "dur": 11.154,
+  "frases": [
+   {
+    "a": 0.09,
+    "z": 4.76,
+    "texto": "O Centro de Apoio à Família, aqui do bairro São Francisco de Assis, em Manhuaçu."
+   },
+   {
+    "a": 5.213,
+    "z": 7.88,
+    "texto": "Comecei como um sonho, lá em dois mil e nove …"
+   },
+   {
+    "a": 8.433,
+    "z": 11.0,
+    "texto": "e olha só até onde a gente chegou, uai!"
+   }
+  ]
+ },
+ "L3": {
+  "dur": 11.546,
+  "frases": [
+   {
+    "a": 0.059,
+    "z": 7.72,
+    "texto": "Esse ano, minhas crianças e adolescentes aprenderam, jogaram, criaram as próprias regras, fizeram yoga,"
+   },
+   {
+    "a": 7.811,
+    "z": 9.56,
+    "texto": "música, jiu-jitsu …"
+   },
+   {
+    "a": 9.866,
+    "z": 11.4,
+    "texto": "e se divertiram demais!"
+   }
+  ]
+ },
+ "L4": {
+  "dur": 8.673,
+  "frases": [
+   {
+    "a": 0.108,
+    "z": 2.36,
+    "texto": "E aqui ninguém fica de barriga vazia:"
+   },
+   {
+    "a": 2.656,
+    "z": 8.52,
+    "texto": "tem café da manhã, almoço, café da tarde e jantar, com a ajuda de parceiros incríveis!"
+   }
+  ]
+ },
+ "L5": {
+  "dur": 8.673,
+  "frases": [
+   {
+    "a": 0.107,
+    "z": 2.84,
+    "texto": "As mulheres criam, pintam e se cuidam."
+   },
+   {
+    "a": 3.218,
+    "z": 4.12,
+    "texto": "E a melhor idade?"
+   },
+   {
+    "a": 4.564,
+    "z": 8.52,
+    "texto": "Yoga, ginástica e muita conversa boa com lanchinho!"
+   }
+  ]
+ },
+ "L6": {
+  "dur": 6.844,
+  "frases": [
+   {
+    "a": 0.047,
+    "z": 1.64,
+    "texto": "Também cuido da saúde:"
+   },
+   {
+    "a": 1.888,
+    "z": 6.68,
+    "texto": "dentista, pediatra, psicólogo e orientação pra cada família."
+   }
+  ]
+ },
+ "L7": {
+  "dur": 4.441,
+  "frases": [
+   {
+    "a": 0.092,
+    "z": 1.4,
+    "texto": "E festa eu adoro!"
+   },
+   {
+    "a": 1.561,
+    "z": 4.28,
+    "texto": "Bloquinho, Páscoa, arraiá …"
+   }
+  ]
+ },
+ "L8": {
+  "dur": 7.471,
+  "frases": [
+   {
+    "a": 0.087,
+    "z": 2.2,
+    "texto": "Esse ano foi de sonho realizado."
+   },
+   {
+    "a": 2.547,
+    "z": 5.08,
+    "texto": "E eu só cheguei até aqui por causa de vocês."
+   },
+   {
+    "a": 5.397,
+    "z": 7.32,
+    "texto": "Gratidão, de coração!"
+   }
+  ]
+ },
+ "L9": {
+  "dur": 5.486,
+  "frases": [
+   {
+    "a": 0.081,
+    "z": 3.88,
+    "texto": "Feliz Natal e um dois mil e vinte e sete cheio de novos sonhos!"
+   },
+   {
+    "a": 3.967,
+    "z": 4.84,
+    "texto": "Com carinho …"
+   },
+   {
+    "a": 5.122,
+    "z": 5.32,
+    "texto": "CAF."
+   }
+  ]
+ }
+}

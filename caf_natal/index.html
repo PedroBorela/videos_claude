@@ -1,0 +1,23 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>CAF — Prazer, eu sou o CAF</title>
+<style>
+  @font-face { font-family: Baloo; src: url(/node_modules/@fontsource/baloo-2/files/baloo-2-latin-800-normal.woff2) format('woff2'); font-weight: 800; }
+  @font-face { font-family: Baloo; src: url(/node_modules/@fontsource/baloo-2/files/baloo-2-latin-700-normal.woff2) format('woff2'); font-weight: 700; }
+  @font-face { font-family: Nunito; src: url(/node_modules/@fontsource/nunito/files/nunito-latin-800-normal.woff2) format('woff2'); font-weight: 800; }
+  @font-face { font-family: Nunito; src: url(/node_modules/@fontsource/nunito/files/nunito-latin-700-normal.woff2) format('woff2'); font-weight: 700; }
+  html, body { margin: 0; background: #111; overflow: hidden; }
+  canvas { display: block; width: 1080px; height: 1920px; }
+  body.play canvas { width: auto; height: 100vh; margin: 0 auto; cursor: pointer; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<script src="src/timeline.js"></script>
+<script src="out/dados.js"></script>
+<script src="src/desenhos.js"></script>
+<script src="src/film.js"></script>
+</body>
+</html>
