@@ -1,6 +1,7 @@
 // Trilha e efeitos sonoros do filme do CAF, sintetizados em código. Determinístico (ruído com semente).
-// 120 BPM, Dó maior, ciclo C–G–Am–F. Guizos + glockenspiel dão o clima de Natal.
-// Seções: 0–64 s groove · 64–72 s respiro (gratidão) · 72–73 virada · 73–88 refrão final · 88–90 acorde final.
+// 128 BPM, Dó maior, ciclo C–G–Am–F. Guizos + glockenspiel dão o clima de Natal.
+// Seções (de src/timeline.js): groove até a gratidão · gratidão mais leve (sem parar) · refrão final no Natal ·
+// acorde final na deixa "final". Virada de caixa no último tempo de cada cena e prato na entrada da seguinte.
 // Os efeitos caem nas deixas de src/timeline.js; a voz entra com ducking da música.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -48,8 +49,9 @@ const MELODIA_B = { // refrão final: mais alta e cantada
   C: [84, null, 83, 84, 88, null, 84, null], G: [86, null, 83, 79, 83, null, null, null],
   Am: [84, null, 81, 84, 88, null, 86, 84], F: [81, null, 84, 86, 84, null, 79, null],
 };
-const secao = (t) => (t < 64 ? 'groove' : t < 72 ? 'respiro' : t < 73 ? 'virada' : t < 88 ? 'final' : 'fim');
-const leve = (t) => t >= 38 && t < 56; // mulheres/saúde: sem palmas, guizo mais baixo
+const CENA = Object.fromEntries(TL.cenas.map((c) => [c.id, c]));
+const T_FINAL = TL.cues.find((c) => c[1] === 'final')[0];
+const secao = (t) => (t < CENA.gratidao.a - 1e-6 ? 'groove' : t < CENA.natal.a - 1e-6 ? 'respiro' : t < T_FINAL - 1e-6 ? 'final' : 'fim');
 
 export function synth() {
   const bus = () => [new Float32Array(N), new Float32Array(N)];
@@ -81,6 +83,8 @@ export function synth() {
   const baixo = (t0, m, len, g = 1) => { const f = hz(m); add(music, t0, len, (tt) => { const e = Math.exp(-tt * 7) * Math.min(1, tt * 400); return (Math.sin(TAU * f * tt) + 0.5 * Math.sin(TAU * 2 * f * tt) + 0.22 * Math.sin(TAU * 3 * f * tt)) * e; }, { g }); };
   const ep = (t0, m, len, g = 1, pan = 0) => { const f = hz(m); add(music, t0, len, (tt) => { const e = Math.exp(-tt * 5) * Math.min(1, tt * 300); return (Math.sin(TAU * f * tt) + 0.35 * Math.sin(TAU * 2 * f * tt) * Math.exp(-tt * 6) + 0.12 * Math.sin(TAU * 3 * f * tt) * Math.exp(-tt * 10)) * e; }, { g, pan, rev: 0.2 }); };
   const pad = (t0, m, len, g = 1) => { const f = hz(m); add(music, t0, len, (tt) => { const a = Math.min(1, tt / 0.5) * Math.min(1, (len - tt) / 0.6); return (Math.sin(TAU * f * tt) + Math.sin(TAU * f * 1.004 * tt + 1) + 0.3 * Math.sin(TAU * 2 * f * tt)) * 0.33 * a; }, { g, rev: 0.5 }); };
+  const chimbal = (t0, g = 1) => { let prev = 0; add(drums, t0, 0.12, (tt, k, n) => { const hp = n - prev; prev = n; return hp * Math.exp(-tt * 30); }, { g, pan: 0.25 }); };
+  const prato = (t0, g = 1) => { let p1 = 0, p2 = 0; add(drums, t0, 1.8, (tt, k, n) => { const hp = n - 2 * p1 + p2; p2 = p1; p1 = n; return hp * Math.exp(-tt * 2.6) * 0.5; }, { g, rev: 0.3 }); };
   const sino = (t0, m, g = 1, pan = 0, dec = 2.2) => { const f = hz(m); add(music, t0, 1.6, (tt) => (Math.sin(TAU * f * tt) + 0.4 * Math.sin(TAU * f * 2.756 * tt) * Math.exp(-tt * 6) + 0.18 * Math.sin(TAU * f * 5.404 * tt) * Math.exp(-tt * 12)) * Math.exp(-tt * dec) * Math.min(1, tt * 2000), { g, pan, rev: 0.35 }); };
 
   // ---------- música ----------
@@ -90,28 +94,34 @@ export function synth() {
     if (s === 'fim') break;
     const notas = ACORDE[ch];
     if (s === 'groove' || s === 'final') {
-      for (let q = 0; q < 4; q++) kick(t0 + q * BEAT, s === 'final' ? 1 : 0.9);
-      if (!leve(t0)) { clap(t0 + BEAT, 0.55); clap(t0 + 3 * BEAT, 0.55); }
-      for (let e = 0; e < 8; e++) guizo(t0 + e * BEAT / 2, (e % 2 ? 0.5 : 0.28) * (leve(t0) ? 0.6 : 1), e % 2 ? 0.35 : -0.35);
+      for (let q = 0; q < 4; q++) kick(t0 + q * BEAT, s === 'final' ? 1.05 : 0.95);
+      clap(t0 + BEAT, 0.62); clap(t0 + 3 * BEAT, 0.62);
+      if (b % 2 === 1) clap(t0 + 3.75 * BEAT, 0.3);
+      for (let e = 0; e < 16; e++) guizo(t0 + e * BEAT / 4, (e % 4 === 2 ? 0.55 : e % 2 ? 0.2 : 0.32), e % 2 ? 0.4 : -0.4);
+      for (let q = 0; q < 4; q++) chimbal(t0 + q * BEAT + BEAT / 2, 0.32);
       for (let q = 0; q < 4; q++) { baixo(t0 + q * BEAT, BAIXO[ch] - 12, 0.24, 0.5); baixo(t0 + q * BEAT + BEAT / 2, BAIXO[ch], 0.16, 0.32); }
       for (let q = 0; q < 4; q++) notas.forEach((m, j) => ep(t0 + q * BEAT + BEAT / 2, m, 0.3, 0.11, (j - 1) * 0.4));
       const mel = s === 'final' ? MELODIA_B[ch] : MELODIA[ch];
       mel.forEach((m, e) => m && sino(t0 + e * BEAT / 2, m, s === 'final' ? 0.2 : 0.14, 0.2));
       if (s === 'final') mel.forEach((m, e) => m && sino(t0 + e * BEAT / 2, m - 12, 0.08, -0.25));
-    } else if (s === 'respiro') {
+    } else if (s === 'respiro') { // gratidão: mais leve, mas sem parar
       notas.forEach((m) => pad(t0, m, BAR + 0.4, 0.16));
-      pad(t0, BAIXO[ch] - 12, BAR + 0.4, 0.12);
-      MELODIA[ch].forEach((m, e) => m && e % 2 === 0 && sino(t0 + e * BEAT / 2, m, 0.09, 0.3, 1.6));
-      if (b % 2 === 1) for (let e = 0; e < 8; e++) guizo(t0 + e * BEAT / 2, 0.12, e % 2 ? 0.4 : -0.4);
-    } else if (s === 'virada') {
-      for (let e = 0; e < 4; e++) kick(t0 + e * BEAT / 2, 0.5 + e * 0.12);
-      for (let e = 0; e < 8; e++) clap(t0 + BEAT * 2 + e * BEAT / 4, 0.25 + e * 0.05);
+      kick(t0, 0.8); kick(t0 + 2 * BEAT, 0.7); clap(t0 + BEAT, 0.35); clap(t0 + 3 * BEAT, 0.35);
+      for (let e = 0; e < 8; e++) guizo(t0 + e * BEAT / 2, e % 2 ? 0.35 : 0.18, e % 2 ? 0.4 : -0.4);
+      for (let q = 0; q < 4; q++) baixo(t0 + q * BEAT, BAIXO[ch] - 12, 0.3, 0.4);
+      MELODIA[ch].forEach((m, e) => m && sino(t0 + e * BEAT / 2, m, 0.11, 0.3, 1.8));
     }
   }
-  // acorde final (88 s): ressoa até o fim
-  ACORDE.C.concat([72, 76, 79]).forEach((m) => pad(88, m, 2, 0.16));
-  [84, 88, 91, 96].forEach((m, i) => sino(88 + i * 0.06, m, 0.16, (i - 1.5) * 0.3, 1.2));
-  baixo(88, 36, 1.8, 0.6);
+  for (const cn of TL.cenas.slice(1)) {
+    if (cn.a > T_FINAL) continue;
+    for (let e = 0; e < 4; e++) clap(cn.a - BEAT + e * BEAT / 4, 0.25 + e * 0.1);
+    prato(cn.a, 0.5);
+  }
+  // acorde final: ressoa até o fim
+  const tf = T_FINAL, rest = DUR - tf;
+  ACORDE.C.concat([72, 76, 79]).forEach((m) => pad(tf, m, rest, 0.16));
+  [84, 88, 91, 96].forEach((m, i) => sino(tf + i * 0.06, m, 0.16, (i - 1.5) * 0.3, 1.2));
+  baixo(tf, 36, rest - 0.1, 0.6); prato(tf, 0.7);
 
   // ---------- efeitos ----------
   const SOM = {
@@ -136,7 +146,7 @@ export function synth() {
     else SOM[som](t);
   }
   // virada para o refrão final
-  const fr = svf(); add(sfx, 71, 2, (tt, k, n) => { const u = tt / 2; return fr(n, 300 + 5000 * u * u, 0.4)[1] * u * u * 0.9; }, { g: 0.7, rev: 0.3 });
+  const fr = svf(); add(sfx, CENA.natal.a - 1.2, 1.2, (tt, k, n) => { const u = tt / 1.2; return fr(n, 300 + 5000 * u * u, 0.4)[1] * u * u * 0.9; }, { g: 0.6, rev: 0.3 });
 
   // ---------- reverb (Schroeder) no send ----------
   const wet = new Float32Array(N);
@@ -156,7 +166,7 @@ export function synth() {
 
 // decodifica um mp3 da voz para mono float a 48 kHz
 function lerVoz(f) {
-  const r = spawnSync(FFMPEG, ['-v', 'error', '-i', f, '-ac', '1', '-ar', String(SR), '-f', 'f32le', '-'], { maxBuffer: 1 << 28 });
+  const r = spawnSync(FFMPEG, ['-v', 'error', '-i', f, '-af', `atempo=${TL.velVoz || 1}`, '-ac', '1', '-ar', String(SR), '-f', 'f32le', '-'], { maxBuffer: 1 << 28 });
   return new Float32Array(r.stdout.buffer, r.stdout.byteOffset, r.stdout.length / 4);
 }
 

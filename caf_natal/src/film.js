@@ -1,4 +1,4 @@
-// CAF — "Prazer, eu sou o CAF!" · 90 s · 1080×1920
+// CAF — "Prazer, eu sou o CAF!" · 86 s · 1080×1920
 // Todo quadro é função pura do tempo: window.seek(t) pinta o quadro t. Sem transições CSS, timers ou estado
 // entre quadros. Ruído só com semente (mulberry32). Tempos vêm de src/timeline.js (os mesmos do score.mjs).
 (() => {
@@ -19,7 +19,7 @@ const TX = {
   linha1: cv_('nome1', 'CENTRO DE'), linha2: cv_('nome2', 'APOIO À'), linha3: cv_('nome3', 'FAMÍLIA'),
   bairro: cv_('textoBairro', 'Bairro São Francisco de Assis'), cidade: cv_('textoCidade', 'MANHUAÇU · MG'),
   anoInicio: cn_('anoInicio', 2009), anoAtual: cn_('anoAtual', 2026),
-  atividades: String(cv_('atividades', 'MINHAS CRIANÇAS|E ADOLESCENTES, APRENDERAM, JOGARAM, CRIARAM|AS REGRAS, YOGA, MÚSICA, JIU-JITSU, DIVERSÃO')).split(',').map((s) => s.trim()),
+  atividades: String(cv_('atividades', 'MINHAS CRIANÇAS|E ADOLESCENTES, APRENDERAM, JOGARAM, CRIARAM|AS REGRAS, ARTESANATO, YOGA, MÚSICA, JIU-JITSU, DIVERSÃO')).split(',').map((s) => s.trim()),
   refeicoes: String(cv_('refeicoes', 'CAFÉ DA MANHÃ, ALMOÇO, CAFÉ DA TARDE, JANTAR')).split(',').map((s) => s.trim()),
   parceiros: cv_('textoParceiros', 'PARCEIROS INCRÍVEIS'),
   servicos: String(cv_('servicos', 'DENTISTA, PEDIATRA, PSICÓLOGO, FAMÍLIAS')).split(',').map((s) => s.trim()),
@@ -114,6 +114,8 @@ const FOTOS = {
   criancas: ['11_dia_criancas', { x: 0, y: 262, w: 745, h: 418 }], parque: ['12_parque', { x: 0, y: 0, w: 671, h: 446 }],
   bloquinho: ['13_bloquinho', { x: 22, y: 0, w: 688, h: 656 }], yoga: ['14_yoga', { x: 0, y: 96, w: 407, h: 306 }],
   brincando: ['15_brincando', { x: 0, y: 0, w: 446, h: 508 }],
+  musica: ['17_musica', { x: 0, y: 0, w: 422, h: 256 }], yogaCriancas: ['18_yoga_criancas', { x: 38, y: 590, w: 662, h: 570 }],
+  mandalas: ['19_mandalas', { x: 0, y: 0, w: 828, h: 1006 }], jiujitsu: ['20_jiujitsu', { x: 8, y: 0, w: 454, h: 328 }],
 };
 const IMG = {};
 const asp = (k) => FOTOS[k][1].w / FOTOS[k][1].h;
@@ -170,14 +172,14 @@ let LEG = null;
 function legendas() {
   if (LEG) return LEG;
   LEG = [];
-  const F = window.FALAS || {};
+  const F = window.FALAS || {}, V = TL.velVoz || 1;
   for (const [id, t0] of Object.entries(TL.voz)) {
     for (const f of F[id]?.frases || []) {
       const ws = f.texto.split(/\s+/).filter((w) => /[\p{L}\p{N}]/u.test(w));
       if (!ws.length) continue;
       const tot = ws.reduce((a, w) => a + w.length + 1, 0);
-      let tt = t0 + f.a; const pal = [];
-      for (const w of ws) { const d = ((f.z - f.a) * (w.length + 1)) / tot; pal.push({ w, a: tt, z: tt + d }); tt += d; }
+      let tt = t0 + f.a / V; const pal = [];
+      for (const w of ws) { const d = ((f.z - f.a) / V * (w.length + 1)) / tot; pal.push({ w, a: tt, z: tt + d }); tt += d; }
       // blocos de até ~20 letras
       let blk = [];
       const flush = () => { if (blk.length) LEG.push({ a: blk[0].a, z: blk[blk.length - 1].z, pal: blk }); blk = []; };
@@ -204,14 +206,17 @@ function desenhaLegenda(t) {
   let x = -tot / 2;
   b.pal.forEach((p, i) => {
     const ativo = t >= p.a - 0.03;
-    txt(ws[i], x + larg[i] / 2, px * 0.36, px, ativo ? P.amarelo : '#ffffff');
+    const pu = 1 + 0.16 * Math.exp(-Math.max(0, t - p.a) * 14) * (ativo ? 1 : 0);
+    c.save(); c.translate(x + larg[i] / 2, 0); c.scale(pu, pu);
+    txt(ws[i], 0, px * 0.36, px, ativo ? P.amarelo : '#ffffff');
+    c.restore();
     x += larg[i] + esp;
   });
   c.restore();
 }
 
 // ---------- cenas ----------
-// 1 · "Oi! Prazer, eu sou o CAF!" (0–3 s)
+// 1 · "Oi! Prazer, eu sou o CAF!" (0–3,75 s)
 function cenaOi(t) {
   bg(P.verde);
   aneis(t, P.amarelo, 0.22);
@@ -252,21 +257,21 @@ function cenaOi(t) {
 // anéis decorativos (quadrantes do logo) girando devagar no fundo
 function aneis(t, cor, a = 0.18) {
   c.save(); c.globalAlpha = a; c.lineWidth = 70; c.strokeStyle = cor;
-  c.beginPath(); c.arc(1040, 260, 300, t * 0.25, t * 0.25 + Math.PI * 0.75); c.stroke();
-  c.beginPath(); c.arc(40, 1720, 360, -t * 0.2, -t * 0.2 + Math.PI * 0.6); c.stroke();
+  c.beginPath(); c.arc(1040, 260, 300, t * 0.7, t * 0.7 + Math.PI * 0.75); c.stroke();
+  c.beginPath(); c.arc(40, 1720, 360, -t * 0.55, -t * 0.55 + Math.PI * 0.6); c.stroke();
   c.restore();
 }
 
-// 2 · quem sou (3–15 s)
+// 2 · quem sou (3,75–15 s)
 function cenaQuem(t) {
   bg(P.creme);
   aneis(t, P.verde, 0.12);
-  const fase = t < 5.4 ? 0 : t < 8.6 ? 1 : 2;
+  const mp = Q('mapa'), so = Q('sonho');
   // a) nome por extenso
-  if (t < 5.75) {
-    const dy = sai(t, 5.35, 0.35);
+  if (t < mp + 0.25) {
+    const dy = sai(t, mp - 0.15, 0.35);
     c.save(); c.translate(0, dy);
-    const sCaf = pop(t, 3.0, 0.3);
+    const sCaf = pop(t, Q('w_quem'), 0.3);
     c.save(); c.translate(540, 520); c.scale(sCaf, sCaf); c.rotate(-0.04);
     txtSombra('CAF', 0, 0, 230, P.preto, P.amarelo, 12, { ls: 10 });
     c.restore();
@@ -283,13 +288,13 @@ function cenaQuem(t) {
     c.restore();
   }
   // b) mapa com o pino
-  if (t >= 5.3 && t < 8.9) {
-    const dy = entra(t, 5.3, 0.45, 1700) + sai(t, 8.5, 0.35) + 50;
+  if (t >= mp - 0.2 && t < so - 0.1) {
+    const dy = entra(t, mp - 0.2, 0.45, 1700) + sai(t, so - 0.5, 0.35) + 50;
     c.save(); c.translate(0, dy);
     // painel do mapa
     sombra(true); rr(90, 420, 900, 780, 40); c.fillStyle = '#DDEFD9'; c.fill(); sombra(false);
     c.save(); rr(90, 420, 900, 780, 40); c.clip();
-    const ru = E.outCubic(ramp(t, 5.5, 6.3));
+    const ru = E.outCubic(ramp(t, mp, mp + 0.7));
     const ruas = [[[90, 560], [990, 700]], [[90, 900], [990, 820]], [[300, 420], [380, 1200]], [[720, 420], [640, 1200]], [[90, 1100], [990, 1180]], [[480, 420], [990, 560]]];
     ruas.forEach(([a, b], i) => {
       const q = clamp(ru * 1.6 - i * 0.12);
@@ -299,7 +304,7 @@ function cenaQuem(t) {
     });
     // quarteirões com as cores da marca, bem claros
     [[420, 600, P.amarelo], [770, 640, P.verde], [180, 760, P.vermelho], [820, 1000, P.amarelo]].forEach(([x, y, col], i) => {
-      const q = pop(t, 5.7 + i * 0.08, 0.3);
+      const q = pop(t, mp + 0.2 + i * 0.08, 0.3);
       c.save(); c.translate(x, y); c.scale(q, q); c.globalAlpha = 0.45; rr(-60, -45, 120, 90, 16); c.fillStyle = col; c.fill(); c.restore();
     });
     c.restore();
@@ -320,8 +325,8 @@ function cenaQuem(t) {
     c.restore();
   }
   // c) "comecei como um sonho" → contador 2009 → 2026 → colagem
-  if (t >= 8.8) {
-    const dy = entra(t, 8.8, 0.4, 1700) + 40;
+  if (t >= so - 0.2) {
+    const dy = entra(t, so - 0.2, 0.4, 1700) + 40;
     c.save(); c.translate(0, dy);
     txt('COMECEI COMO', 540, 470, 64, P.preto, { font: UF, ls: 6 });
     const ss = pop(t, Q('sonho'), 0.35);
@@ -339,7 +344,7 @@ function cenaQuem(t) {
     // contador
     const a0 = Q('ano2009');
     if (t >= a0) {
-      const r0 = Q('roll'), r1 = r0 + 1.0;
+      const r0 = Q('roll'), r1 = r0 + 0.9;
       const v = TX.anoInicio + (TX.anoAtual - TX.anoInicio) * E.inOutCubic(ramp(t, r0, r1));
       const bate = Math.max(slamS(t, a0, 0.25, 1.35), slamS(t, Q('ano2026'), 0.25, 1.18));
       const cor = t >= Q('ano2026') ? P.verde : P.amarelo;
@@ -366,7 +371,6 @@ function cenaQuem(t) {
     }
     c.restore();
   }
-  void fase;
 }
 // contador de rolagem (dígitos giram como num odômetro)
 // posições contínuas dos dígitos de v, com o carry suave de um odômetro
@@ -397,16 +401,17 @@ function odometro(v, cx, cy, px, fundo, tinta, s = 1, digitos = 4) {
   c.restore(); c.restore();
 }
 
-// 3 · crianças e adolescentes (15–28 s)
+// 3 · crianças e adolescentes (15–26,25 s)
 const ITENS_C = [
   { id: 'c_brincando', foto: 'brincando', W: 620, H: 720, rot: -0.06, dir: -1 },
   { id: 'c_sala', foto: 'sala', W: 960, H: 560, rot: 0.04, dir: 1 },
   { id: 'c_jogo', foto: 'jogo', W: 760, H: 740, rot: -0.05, dir: -1 },
   { id: 'c_regras', foto: 'regras', W: 760, H: 740, rot: 0.06, dir: 1 },
-  { id: 'c_yoga', des: 'yoga', fundo: '#BFE3C4', W: 720, H: 720, rot: -0.04, dir: -1 },
-  { id: 'c_musica', des: 'violao', fundo: '#FFD9D2', W: 720, H: 720, rot: 0.05, dir: 1 },
-  { id: 'c_jiu', des: 'faixa', fundo: P.amarelo, W: 720, H: 720, rot: -0.05, dir: -1 },
-  { id: 'c_parque', foto: 'parque', W: 960, H: 680, rot: 0.03, dir: 1 },
+  { id: 'c_mandala', foto: 'mandalas', W: 680, H: 780, rot: -0.05, dir: -1 },
+  { id: 'c_yoga', foto: 'yogaCriancas', W: 820, H: 740, rot: 0.04, dir: 1 },
+  { id: 'c_musica', foto: 'musica', W: 960, H: 620, rot: -0.04, dir: -1 },
+  { id: 'c_jiu', foto: 'jiujitsu', W: 940, H: 700, rot: 0.05, dir: 1 },
+  { id: 'c_parque', foto: 'parque', W: 960, H: 680, rot: -0.03, dir: -1 },
 ];
 function cenaCriancas(t) {
   bg(P.amarelo);
@@ -455,7 +460,7 @@ function cenaCriancas(t) {
   }
 }
 
-// 4 · alimentação (28–38 s)
+// 4 · alimentação (26,25–35,6 s)
 function cenaComida(t) {
   bg(P.vermelho);
   aneis(t, P.amarelo, 0.18);
@@ -517,7 +522,7 @@ function cenaComida(t) {
   }
 }
 
-// 5 · mulheres e melhor idade (38–48 s)
+// 5 · mulheres e melhor idade (35,6–45 s)
 function cenaMulheres(t) {
   bg(P.creme);
   aneis(t, P.vermelho, 0.1);
@@ -528,7 +533,7 @@ function cenaMulheres(t) {
     c.save(); c.translate(dx, 0);
     const s0 = pop(t, Q('c_artesanato'), 0.3);
     c.save(); c.translate(540, 330); c.scale(s0, s0); txtSombra('AS MULHERES', 0, 0, caber('AS MULHERES', 960, 140), P.preto, P.amarelo, 9); c.restore();
-    if (t >= Q('c_artesanato')) cartao('artesanato', 540 + entra(t, Q('c_artesanato'), 0.35, 1300), 670, 960, 470, { rot: -0.03, zoom: 1.02 + 0.02 * (t - 38) });
+    if (t >= Q('c_artesanato')) cartao('artesanato', 540 + entra(t, Q('c_artesanato'), 0.35, 1300), 670, 960, 470, { rot: -0.03, zoom: 1.02 + 0.02 * (t - Q('w_mulheres')) });
     // pincelada amarela atrás de "PINTAM"
     const p0 = Q('w_pintam'), pu = E.outCubic(ramp(t, p0 - 0.05, p0 + 0.35));
     if (pu > 0) {
@@ -580,7 +585,7 @@ function cenaMulheres(t) {
   }
 }
 
-// 6 · saúde (48–56 s)
+// 6 · saúde (45–52,5 s)
 function cenaSaude(t) {
   bg(P.creme);
   aneis(t, P.verde, 0.12);
@@ -607,9 +612,11 @@ function cenaSaude(t) {
   });
 }
 
-// 7 · festas (56–64 s)
+// 7 · festas (52,5–63,75 s)
 const PAGINAS = [['p_fev', 'FEV', 'BLOQUINHO', 'bloquinho', P.vermelho], ['p_abr', 'ABR', 'PÁSCOA', 'pascoa', P.verde], ['p_jun', 'JUN', 'ARRAIÁ', 'equipe', P.preto]];
-const MONT = [['criancas', P.vermelho], ['grupo', P.amarelo], ['parque', P.verde], ['bloquinho', P.preto], ['pascoa', P.vermelho], ['brincando', P.amarelo], ['regras', P.verde]];
+const MONT = [['criancas', P.vermelho], ['grupo', P.amarelo], ['jiujitsu', P.verde], ['bloquinho', P.preto], ['musica', P.vermelho], ['pascoa', P.amarelo],
+  ['yogaCriancas', P.verde], ['parque', P.preto], ['mandalas', P.vermelho], ['jogo', P.amarelo], ['idosos', P.verde], ['brincando', P.preto], ['sala', P.vermelho],
+  ['artesanato', P.amarelo], ['regras', P.verde]];
 function bandeirinhas(t, y0, t0, seed) {
   const n = 11, u = E.outCubic(ramp(t, t0, t0 + 0.5));
   if (u <= 0) return;
@@ -629,13 +636,14 @@ function bandeirinhas(t, y0, t0, seed) {
 function cenaFesta(t) {
   const m0 = Q('mont0');
   if (t >= m0) { // montagem: um corte por batida
-    let k = 0; for (let i = 0; i < MONT.length; i++) if (t >= Q(`mont${i}`)) k = i;
+    const nM = Math.min(TL.nMont, MONT.length);
+    let k = 0; for (let i = 0; i < nM; i++) if (t >= Q(`mont${i}`)) k = i;
     const [foto, cor] = MONT[k], t0 = Q(`mont${k}`);
     bg(cor);
     bandeirinhas(t, 170, 0, k);
     const r = (rnd(k + 9) - 0.5) * 0.14;
-    cartao(foto, 540, 900, 960, 1000, { rot: r, s: slamS(t, t0, 0.2, 1.25), zoom: 1.05 + 0.06 * ramp(t, t0, t0 + 0.5) });
-    if (k === MONT.length - 1) {
+    cartao(foto, 540 + (k % 2 ? 1 : -1) * 30 * Math.exp(-(t - t0) * 10), 900, 960, 1000, { rot: r, s: slamS(t, t0, 0.18, 1.3), zoom: 1.05 + 0.06 * ramp(t, t0, t0 + 0.5) });
+    if (k >= nM - 3) {
       const s = pop(t, t0, 0.25, 2.8);
       c.save(); c.translate(540, 1480); c.scale(s, s); c.rotate(-0.04); pilula('E MUITO MAIS!', 0, 0, 100, P.preto, P.amarelo); c.restore();
     }
@@ -653,7 +661,7 @@ function cenaFesta(t) {
   txtSombra('FESTA', 0, 0, 280, '#fff', P.preto, 14);
   c.restore();
   if (t < p0 + 0.3) {
-    const sa = pop(t, f0 + 0.75, 0.3, 2.6);
+    const sa = pop(t, f0 + 0.47, 0.3, 2.6);
     c.save(); c.translate(540, lerp(1010, 1600, sobe)); c.scale(sa, sa); c.rotate(0.04);
     pilula('EU ADORO!', 0, 0, 100, P.amarelo, P.preto);
     c.restore();
@@ -690,15 +698,15 @@ function cenaFesta(t) {
   }
 }
 
-// 8 · gratidão (64–73 s)
+// 8 · gratidão (63,75–71,25 s)
 function cenaGratidao(t) {
   const g0 = Q('gratidao');
   bg(P.creme);
   const n0 = Q('n0');
   const mv = E.inOutCubic(ramp(t, n0 - 0.4, n0 + 0.1));
   const px = lerp(540, 300, mv), py = lerp(900, 880, mv), ps = lerp(1, 0.72, mv);
-  const sIn = pop(t, 64.0, 0.45, 1.4);
-  cartao('equipe', px, py + Math.sin(t * 1.3) * 6, 660, 880, { rot: lerp(0.02, -0.05, mv), s: sIn * ps, zoom: 1.02 + 0.015 * (t - 64) });
+  const sIn = pop(t, Q('w_gratidao'), 0.4, 1.6);
+  cartao('equipe', px, py + Math.sin(t * 1.3) * 6, 660, 880, { rot: lerp(0.02, -0.05, mv), s: sIn * ps, zoom: 1.02 + 0.015 * (t - Q('w_gratidao')) });
   // carimbo "SONHO REALIZADO"
   const c0 = Q('carimbo');
   if (t >= c0) {
@@ -733,7 +741,7 @@ function cenaGratidao(t) {
   }
 }
 
-// 9 · Feliz Natal (73–90 s)
+// 9 · Feliz Natal (71,25–86,25 s)
 function luzes(t, y0, t0, n, seed, chase0) {
   const u = E.outCubic(ramp(t, t0, t0 + 0.6));
   if (u <= 0) return;
@@ -847,10 +855,15 @@ function seek(t) {
   t = clamp(t, 0, TL.dur - 1e-4);
   c.setTransform(1, 0, 0, 1, 0, 0);
   const cena = TL.cenas.find((s) => t >= s.a && t < s.z) || TL.cenas[TL.cenas.length - 1];
-  c.save(); CENAS[cena.id](t); c.restore();
+  // soco na batida (mais forte no tempo 1) e tranco quando algo bate na tela
+  const tempo1 = beatIdx(t) % 4 === 0;
+  let k = 1 + 0.014 * pulse(t, 9) + (tempo1 ? 0.012 * pulse(t, 7) : 0);
+  let dy = 0;
+  for (const [tc, , som] of TL.cues) { if ((som === 'slam' || som === 'stamp' || som === 'hit') && t >= tc && t < tc + 0.3) { const e = Math.exp(-(t - tc) * 16); dy = 16 * e * Math.cos((t - tc) * 60); k += 0.03 * e; } }
+  c.save(); c.translate(W / 2, H / 2 + dy); c.scale(k, k); c.translate(-W / 2, -H / 2);
+  CENAS[cena.id](t); c.restore();
   sombra(false);
-  if (t < 73) desenhaLegenda(t);
-  else if (t < 80.6) desenhaLegenda(t);
+  desenhaLegenda(t);
   for (const [id, dir] of WIPES) faixas(t, Q(id), dir);
   iris(t, Q('w_gratidao'), P.creme);
 }

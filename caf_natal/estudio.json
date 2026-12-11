@@ -2,7 +2,7 @@
   "w": 1080,
   "h": 1920,
   "fps": 30,
-  "dur": 90,
+  "dur": 86.25,
   "pagina": "index.html",
   "audio": "out/mix.wav",
   "seletor": "",
@@ -60,7 +60,7 @@
     "atividades": {
       "tipo": "texto",
       "rotulo": "Crianças · palavra de cada cartão (vírgula; | quebra a linha)",
-      "valor": "MINHAS CRIANÇAS|E ADOLESCENTES, APRENDERAM, JOGARAM, CRIARAM|AS REGRAS, YOGA, MÚSICA, JIU-JITSU, DIVERSÃO",
+      "valor": "MINHAS CRIANÇAS|E ADOLESCENTES, APRENDERAM, JOGARAM, CRIARAM|AS REGRAS, ARTESANATO, YOGA, MÚSICA, JIU-JITSU, DIVERSÃO",
       "trecho": "16–28 s"
     },
     "refeicoes": {
@@ -157,22 +157,22 @@
     "t_logo": {
       "tipo": "numero",
       "rotulo": "Final · quando o logo se desenha (s)",
-      "valor": 80.0,
-      "trecho": "80–90 s",
+      "valor": 75.9375,
+      "trecho": "75,9–86,25 s",
       "passo": 0.25
     },
     "t_lema": {
       "tipo": "numero",
       "rotulo": "Final · quando o lema entra (s)",
-      "valor": 82.0,
-      "trecho": "82–90 s",
+      "valor": 77.8125,
+      "trecho": "77,8–86,25 s",
       "passo": 0.25
     },
     "t_insta": {
       "tipo": "numero",
       "rotulo": "Final · quando o Instagram entra (s)",
-      "valor": 84.0,
-      "trecho": "84–90 s",
+      "valor": 79.6875,
+      "trecho": "79,7–86,25 s",
       "passo": 0.25
     }
   }

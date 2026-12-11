@@ -1,4 +1,4 @@
-# CAF — "Prazer, eu sou o CAF!" (90 s, 1080×1920)
+# CAF — "Prazer, eu sou o CAF!" (86 s, 1080×1920)
 
 Vídeo de fim de ano do CAF, Centro de Apoio à Família (Bairro São Francisco de Assis, Manhuaçu, MG).
 O próprio CAF se apresenta em primeira pessoa, agradece o ano e deseja Feliz Natal e um bom 2027.
@@ -24,7 +24,7 @@ O Chrome é procurado em `CHROME`, no caminho padrão do Windows e no Chromium d
 | `src/timeline.js` | fonte única de tempos: início de cada fala, cenas e deixas (com o efeito sonoro de cada uma). Lido pelo filme e pela trilha. |
 | `src/film.js` | o filme: `window.seek(t)` pinta o quadro t (canvas 2D, sem estado entre quadros). |
 | `src/desenhos.js` | ilustrações vetoriais no traço do logo (prato de cada refeição, violão, faixa de jiu-jitsu, yoga, ícones de saúde, pino, estrela) e o **logo do CAF redesenhado em vetor**. |
-| `score.mjs` | trilha a 120 BPM (Dó maior, guizos + glockenspiel), efeitos sonoros nas deixas, voz com ducking. |
+| `score.mjs` | trilha a 128 BPM (Dó maior, guizos + glockenspiel, shaker em semicolcheias, viradas e pratos na troca de cena), efeitos sonoros nas deixas, voz 1,12× (atempo) com ducking. |
 | `beats.mjs` | mede a grade de batidas da trilha → `beats.json`. |
 | `render.mjs` | loudnorm −14 LUFS, folhas de contato, quadros, trechos e render H.264 yuv420p CRF 16. |
 | `tools/voz.py` | narração pelo gateway de TTS (`api.vibi.pro`, compatível com ElevenLabs): voz "Raquel" (jovem, PT-BR), modelo `eleven_v3`, com marcação de sotaque mineiro. |
