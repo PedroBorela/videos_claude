@@ -15,7 +15,7 @@ No Estúdio este é o ambiente **Natureza em Cura** (`naturezaemcura` em `estudi
 - **Bandeira:** as PICs, práticas integrativas reconhecidas e oferecidas pelo SUS.
 - **Lema:** uma cultura de autocuidado em família.
 - **Frase-mãe do infantil:** aqui a criança é ouvida.
-- **Nunca:** promessa de cura, "trata TDAH/depressão", atendimento psicológico, criança identificável, captação no SUS, corpo como resultado estético.
+- **Nunca:** promessa de cura, "trata TDAH/depressão", atendimento psicológico, criança identificável, atendimento do SUS condicionado à casa, corpo como resultado estético.
 
 ---
 
@@ -23,7 +23,7 @@ No Estúdio este é o ambiente **Natureza em Cura** (`naturezaemcura` em `estudi
 
 Centro de Cuidado e Cultura em Manhuaçu. Instagram **@naturezaemcura** · site naturezaemcura.com.br · WhatsApp (33) 98438-5658 · Rua da Conceição nº 170, Coqueiro, Manhuaçu.
 
-- O Allan dá aula de yoga desde 2018; a casa foi construída e aberta no meio de 2020, na pandemia.
+- O Allan dá aula de yoga desde 2018; a Natureza em Cura existe desde 2020, construída e aberta no meio da pandemia.
 - No mesmo endereço acontecem os atendimentos da Natureza Psicológica, que têm marca e comunicação próprias.
 
 ### Posicionamento em três camadas
@@ -564,7 +564,7 @@ Exemplo, tema ansiedade: "A ansiedade é o seu corpo dizendo que algo no present
 - **Promessa:** nenhuma promessa de cura, diagnóstico ou orientação clínica individual. A prática é reconhecida e oferecida pelo SUS; resultado só como possibilidade ou relato ("muita gente me conta que dorme melhor").
 - **TDAH, autismo, depressão:** a aula acolhe, não trata. Pode dizer que acolhe crianças de todos os jeitos e se adapta a cada uma; nunca anunciar yoga como tratamento.
 - **Crianças:** imagem só com autorização assinada dos responsáveis na matrícula (ECA e LGPD), com opção de recusar. Em anúncio pago, mãos, pés, costas e grupo de longe. Nunca expor diagnóstico ou dificuldade de uma criança específica; o depoimento é da mãe, sobre a experiência dela.
-- **Serviço público:** quem o Allan atende nos postos, nos CAPS, em Reduto ou no centro de convivência nunca é convidado para a casa. O SUS aparece como história e prova, nunca como captação. Famílias do centro de neurodivergentes que chegarem sozinhas são bem-vindas como qualquer família.
+- **SUS e particular, os dois caminhos:** o trabalho é oferecido das duas formas. Quem pode vem à casa, no particular; quem não pode segue pelo SUS. Convidar quem chega pelo SUS para a casa é permitido (decisão do Allan, dezembro de 2026), sempre como opção: o atendimento no SUS nunca depende de a pessoa vir à casa, ninguém é pressionado, e contatos e dados do serviço público não são usados para divulgação. Vale conferir uma vez se o credenciamento em Manhuaçu e o contrato em Reduto têm cláusula sobre isso.
 - **Medicinas da floresta:** podem ser citadas (decisão do Allan, dezembro de 2026), como cultura e tradição, em trabalho guiado por especialistas convidados, sem promessa terapêutica. Fica registrado o risco: a regulação da ayahuasca no Brasil (Resolução Conad nº 1/2010) restringe o uso ao contexto religioso e limita a divulgação.
 - **Busca na escola:** hoje a pé e gratuita. Se for cobrada ou feita de carro, checar antes as regras de transporte de crianças.
 - **Corpo e ancestralidade:** nunca corpo como resultado estético, nem antes e depois. Nada de figura humana estilizada representando indígena nem grafismo atribuído a povo específico; ancestralidade vira floresta, território, objeto e textura.
