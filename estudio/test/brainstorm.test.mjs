@@ -51,7 +51,10 @@ test('ambientes com voz própria: Natureza em Cura e Natureza Psi falam com o to
   const nc = vozDoProjeto('naturezaemcura'), np = vozDoProjeto('naturezapsi');
   assert.match(nc.quem, /Natureza em Cura/);
   assert.match(nc.fala, /Allan/);
-  assert.match(nc.quem, /Allan Borela, psicólogo e empreendedor/);
+  assert.match(nc.quem, /Allan Borela, fundador/);
+  assert.match(nc.quem, /Thaís Aguiar Campbell, a tia Tatá/);
+  assert.match(nc.fala, /Thaís/);
+  assert.match(nc.regras, /não atuam como psicólogos/);
   assert.match(nc.regras, /nenhuma promessa de cura/);
   assert.match(nc.regras, /indígena/);
   assert.match(nc.regras, /#AC62EA/);
