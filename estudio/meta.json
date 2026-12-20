@@ -1630,6 +1630,20 @@
           "dado científico sempre com a fonte (autor, ano) e conferido antes de publicar"
         ],
         "cta": "uma chamada só, clara e específica: comentar uma resposta concreta, salvar, marcar alguém ou chamar no WhatsApp (33) 98438-5658"
+      },
+      "vozes": {
+        "allan": {
+          "nome": "Allan Borela",
+          "voice_id": "5e081020-6cb4-456f-95e2-2b3674f7ecb3",
+          "provider": "minimax",
+          "modelo": "speech-2.8-hd"
+        },
+        "thais": {
+          "nome": "Thaís Aguiar Campbell",
+          "voice_id": "9ee0e0e0-c207-4597-a895-ddf59e0164dd",
+          "provider": "minimax",
+          "modelo": "speech-2.8-hd"
+        }
       }
     },
     "naturezapsi": {

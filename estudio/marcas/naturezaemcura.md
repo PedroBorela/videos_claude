@@ -654,6 +654,20 @@ Legenda de verdade, bem escrita, com recursos literários, e não texto de vende
 
 Regra de ouro: antes de gerar qualquer arte, leia o texto do slide em voz alta. Se travar na boca, corrija ali mesmo.
 
+### Vozes clonadas (narração)
+
+O Allan e a Thaís clonaram as próprias vozes na Vibi (conta do Pedro, provedor minimax, modelo `speech-2.8-hd`), em dezembro de 2026. Os IDs estão em `meta.json` → `ambientes.naturezaemcura.vozes`.
+
+```
+python3 -I estudio/narrar.py naturezaemcura allan "Texto falado." voz/voz_original.wav
+python3 -I estudio/narrar.py naturezaemcura thais roteiro.txt voz/voz_original.wav
+```
+
+- A saída entra no mesmo fluxo da narração gravada: `voz/voz_original.wav` → transcrição → `editar_voz.py` → render.
+- Cada fala gerada fica em `estudio/.cache/vibi/`; repetir o mesmo texto não gasta crédito. Um reel de 60 s gasta perto de 1.000 créditos.
+- Escrever números por extenso quando a leitura puder sair errada, e conferir "Tatá" e "Manhuaçu" no primeiro áudio de cada roteiro.
+- A voz clonada só fala o que o Allan e a Thaís aprovariam dizer. Nada de depoimento inventado, e nenhum texto na voz deles sem o roteiro ter passado por eles.
+
 ---
 
 ## 17. Em aberto
