@@ -656,7 +656,7 @@ Regra de ouro: antes de gerar qualquer arte, leia o texto do slide em voz alta. 
 
 ### Vozes clonadas (narração)
 
-O Allan e a Thaís clonaram as próprias vozes na Vibi (conta do Pedro, provedor minimax, modelo `speech-2.8-hd`), em dezembro de 2026. Os IDs estão em `meta.json` → `ambientes.naturezaemcura.vozes`.
+O Allan e a Thaís clonaram as próprias vozes na Vibi (conta do Pedro, provedor minimax, modelo `speech-2.8-hd`), em dezembro de 2026. Aprovadas pelo Allan em 20/12/2026, depois de um teste com texto novo. Os IDs estão em `meta.json` → `ambientes.naturezaemcura.vozes`.
 
 ```
 python3 -I estudio/narrar.py naturezaemcura allan "Texto falado." voz/voz_original.wav
