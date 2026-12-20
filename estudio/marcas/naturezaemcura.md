@@ -11,7 +11,8 @@ No Estúdio este é o ambiente **Natureza em Cura** (`naturezaemcura` em `estudi
 - **O que é:** centro de cuidado e cultura em Manhuaçu, aberto em 2020, com práticas integrativas para a família inteira.
 - **Posicionamento:** yoga para crianças, adolescentes, adultos e idosos, sem competição, com professores e terapeutas formados em psicologia, numa casa fundada por quem leva o yoga aos postos de saúde de Manhuaçu desde 2023.
 - **Quem conduz:** a Thaís (a tia Tatá) dá todas as aulas de yoga da casa; o Allan é o fundador, a voz do movimento, o mestre reiki e o terapeuta holístico.
-- **Público em foco:** famílias (pais de 30 a 40 anos com filhos de 4 anos à adolescência), adulto jovem e mulher no autocuidado, terceira idade e quem tem dor (Yoga Essencial, online), buscadores da tradição.
+- **Público em foco:** famílias (pais de 30 a 40 anos com filhos de 4 anos à adolescência), adulto jovem e mulher no autocuidado, terceira idade e quem tem dor (Yoga Essencial, online), tradição e cultura.
+- **Comunidade:** os buscadores. Quem faz parte da casa está em busca de despertar a sua natureza em cura.
 - **Bandeira:** as PICs, práticas integrativas reconhecidas e oferecidas pelo SUS.
 - **Lema:** uma cultura de autocuidado em família.
 - **Frase-mãe do infantil:** aqui a criança é ouvida.
@@ -73,7 +74,7 @@ Yoga, meditação, reiki, Ayurveda e arteterapia estão na Política Nacional de
 
 ### Thaís Aguiar Campbell, a tia Tatá
 
-- **Papel:** professora da casa. Conduz o Yoga Kids, o yoga adulto, a colônia de férias (crianças e adolescentes) e a mandala do mês dentro do Yoga Kids. Também dá yoga para adultos numa academia da cidade.
+- **Papel:** professora da casa. Conduz o Yoga Kids, o yoga adulto, a colônia de férias (crianças e adolescentes) e a mandala do mês dentro do Yoga Kids, que vai virar aula própria. Também dá yoga para adultos numa academia da cidade.
 - **Formação:** cerca de 300 horas na escola de Maurício Salem com a Yoga Educa, linha Hatha Yoga, com formação específica em yoga infantil; o curso passou por yoga nas escolas, acroyoga, música e psicomotricidade. Começou no fim de 2024 e terminou em janeiro de 2025. Formada em psicologia.
 - **Como chegou ao yoga:** não tinha interesse; o Allan foi cultivando, ela foi percebendo o bem que fazia para ela e decidiu se formar para levar a outras pessoas. Hoje conduz as aulas da casa que ele abriu.
 - **Território:** a criança e a família. O apelido "tia Tatá" é ativo de marca: é como as crianças a chamam e como os pais ouvem em casa.
@@ -110,7 +111,7 @@ Juntos desde 8 de junho de 2022. A história do casal é pública e vira assunto
 | Yoga adulto | Thaís | Cerca de 4, de 24 a 32 anos | R$ 105 · R$ 145 |
 | Yoga adolescentes | Thaís | Turma a abrir | R$ 105 · R$ 145 |
 | Colônia de férias (crianças e adolescentes) | Thaís | 4 a 5, quase todos já alunos | Baixo |
-| Mandala | Thaís | Uma vez por mês dentro do Yoga Kids | Ainda não é aula própria |
+| Mandala | Thaís | Uma vez por mês dentro do Yoga Kids | Vai virar aula própria; preço a definir |
 | Reiki | Allan | Sob procura | R$ 80 a sessão |
 | Curso de reiki | Allan | Por turma | — |
 | Cerimônias e vivências | Especialistas convidados; Allan e Thaís em algumas | Grupo grande de quem já participou, de Manhuaçu e região | Pausadas em 2026 e 2027 |
@@ -160,7 +161,7 @@ O público-alvo diz quem a casa atende. A persona é uma pessoa concreta, compos
 | Adulto jovem e mulher no autocuidado | Foco | Júlia, Patrícia |
 | Adulto de 40 anos ou mais e terceira idade, corpo e mente | Foco (presencial quando houver horário; online pelo Yoga Essencial) | Marcelo, Sônia |
 | Yoga Essencial, online | Foco | Dona Cida, Renata |
-| Buscadores da tradição | Conteúdo de cultura e tradição | Diego, André |
+| Tradição e cultura | Conteúdo de cultura e tradição | Diego, André |
 | Prefeituras | Frente de negócio, fora da comunicação | Márcia, Dr. Paulo |
 
 Com a família, a virada é falar com os pais por eles mesmos, não só como quem paga a aula do filho: **quando você se acalma, seu filho aprende a se acalmar.** O pai que pratica soma para o filho.
@@ -209,9 +210,9 @@ Esses dois são o público do pilates e da academia: **o pilates cuida do corpo;
 
 O que o Yoga Essencial resolve, pelo que o Allan vê nos postos: coluna, lombar, pescoço, tensão, insônia, pressão, peito apertado, pernas doloridas e inchadas, câimbra, dor no quadril, dor de estômago, ansiedade, estresse, fibromialgia. Em comunicação, como relato e possibilidade, nunca como tratamento.
 
-### Buscadores da tradição
+### Tradição e cultura
 
-O foco não está só nas medicinas: é cultura e tradição. Filosofia do yoga, Ayurveda, reiki, saberes ancestrais, e também xamanismo, ayahuasca, rapé e sananga como parte desse universo.
+"Buscadores" é o nome da comunidade inteira; este é o público que busca a tradição em si. O foco não está só nas medicinas: é cultura e tradição. Filosofia do yoga, Ayurveda, reiki, saberes ancestrais, e também xamanismo, ayahuasca, rapé e sananga como parte desse universo.
 
 **Diego, 29, o aventureiro espiritual.** Curioso, quer conhecer as medicinas da floresta e o rapé, sonha com a Amazônia, topa imersão no fim de semana, quer entender de onde vêm as práticas. Frase: "Quero viver isso de verdade, com quem conhece."
 
@@ -480,7 +481,9 @@ São vários, e a casa trabalha um de cada vez, ao longo do tempo. O inimigo é 
 
 ### A comunidade
 
-O nome ainda está em aberto: "a roda" (vem do círculo das aulas) ou "a família Natureza em Cura". Os arquétipos da v3 ajudam a descrever quem é do movimento, com moderação (afastam a mãe e o adulto de entrada; servem mais aos buscadores): curadores de si mesmos, almas em processo, despertos em busca de profundidade, estudantes do invisível, guerreiros e guerreiras da presença, espiritualistas da verdade, guardiões da cultura e do cuidado, místicos com pé no chão, alquimistas que transformam dor em medicina, corações em cura, seres em transição, viajantes do interior, buscadores do propósito, praticantes da natureza interior.
+A comunidade se chama **os buscadores**, que é como o Allan já chama quem vem para a casa. São pessoas em busca de despertar a sua natureza em cura: da saúde mental, do autoconhecimento, da autoestima, de uma nova forma de pensar, de agir e de viver, de uma nova civilização. Funciona em qualquer legenda: "para os buscadores de hoje", "buscador não precisa ter pressa", "quem é buscador, comenta aqui". A mãe que chega pelo Yoga Kids também é buscadora: busca uma infância mais calma para o filho.
+
+Os arquétipos da v3 ajudam a descrever os buscadores, com moderação (afastam a mãe e o adulto de entrada; servem mais ao público de tradição e cultura): curadores de si mesmos, almas em processo, despertos em busca de profundidade, estudantes do invisível, guerreiros e guerreiras da presença, espiritualistas da verdade, guardiões da cultura e do cuidado, místicos com pé no chão, alquimistas que transformam dor em medicina, corações em cura, seres em transição, viajantes do interior, buscadores do propósito, praticantes da natureza interior.
 
 ### Símbolos
 
@@ -491,14 +494,21 @@ O nome ainda está em aberto: "a roda" (vem do círculo das aulas) ou "a famíli
 
 ### Rituais
 
-**Da casa (proposta, em validação):**
-1. **A partilha** no fim de toda aula, infantil e adulta.
-2. **A mandala do mês** no Yoga Kids.
-3. **A colônia de férias**, o ritual de cada temporada.
-4. **A aula da família**, pais e filhos praticando juntos uma vez por mês (nova).
-5. **Os 15 minutos**: a prática curta para fazer em casa, ponte para o Yoga Essencial.
+**Da casa:**
+1. **A partilha** no fim da aula: foi numa partilha que a menina disse "aqui eu sinto que eu sou ouvida".
+2. **A mandala:** hoje uma vez por mês no Yoga Kids; vai virar aula própria.
+3. **A colônia de férias, quatro vezes por ano:** começo do ano, meio do ano, Semana das Crianças e fim do ano. Um calendário fixo que as famílias aprendem a esperar.
+4. **Os 15 minutos:** trechos curtos das aulas no Instagram e no YouTube, para praticar em casa; ponte para o Yoga Essencial. Trecho do Yoga Kids só com a regra de imagem das crianças.
 
-**Pessoais do Allan, que aparecem como bastidor:** abrir e fechar o dia com mantras e orações; diário de gratidão; rapé como medicina de ancoragem; alongamento e respiração ao acordar; meditação antes de dormir; leitura de textos sagrados ao amanhecer; banho de ervas; caminhada com música medicinal; yoga como ritual, não só exercício.
+**Encontros de conexão com a natureza (a desenvolver):**
+- **Cerimônia de cacau** com a Thaís: aberta a homens e mulheres, ou só para mulheres. A versão de mulheres atende uma demanda que já existe na cidade (o grupo de mulheres do personal vive cheio).
+- **Imersão de silêncio no fim de semana:** sem celular, com meditação, yoga, sound healing, estudos de espiritualidade e práticas de reiki.
+- **Do plantio ao prato, em família:** pais e crianças produzindo o próprio alimento, com brincadeiras. Liga à ideia da horta comunitária.
+- Em todos, o Allan pode ensinar práticas curtas do Yoga Essencial.
+
+**Do Allan e da Thaís, que viram bastidor** (pilar "a história do Allan e da Thaís"): academia e aeróbico juntos; violão e cantoria; fogueira; cachoeira; marmitas da semana; filmes épicos; rapé de vez em quando, mostrado como tradição e cultura, sem promessa de efeito. Vivem o que ensinam, sem discurso.
+
+**Pessoais do Allan, que também aparecem como bastidor:** abrir e fechar o dia com mantras e orações; diário de gratidão; rapé como medicina de ancoragem; alongamento e respiração ao acordar; meditação antes de dormir; leitura de textos sagrados ao amanhecer; banho de ervas; caminhada com música medicinal; yoga como ritual, não só exercício.
 
 ### Crenças e linguagem
 
@@ -529,7 +539,7 @@ Para quem chega buscando equilíbrio, presença, movimento ou conexão: pelo ví
 | 4 · O acolhimento | Ninguém julga, ninguém cobra; "você pode só estar aqui". A criança se sente ouvida | A primeira aula e a partilha | Depoimento de quem chegou com medo |
 | 5 · A rotina | Vai toda semana, dorme melhor, a dor diminui, mais paciência com os filhos | Turma fixa, os 15 minutos | Prática curta para casa |
 | 6 · A espiritualidade possível | Quer entender o que está por trás: tradição, yoga, Ayurveda, reiki | Reiki, curso, encontros de tradição, vivências, por convite aceito | Tradição explicada com seriedade |
-| 7 · O pertencimento | Yoga virou jeito de estar no mundo; traz outras pessoas. Na família, a mãe na turma de adultos, o irmão na de adolescentes | Eventos, retiros, aula da família | Bastidor da comunidade, aluno trazendo aluno |
+| 7 · O pertencimento | Yoga virou jeito de estar no mundo; traz outras pessoas. Na família, a mãe na turma de adultos, o irmão na de adolescentes | Encontros de natureza, imersões, cerimônia de cacau | Bastidor dos buscadores, aluno trazendo aluno |
 
 **Frases-âncora:**
 - Você não precisa virar outra pessoa. Precisa voltar a ser quem sempre foi, antes de aprender a se esconder.
@@ -672,8 +682,8 @@ python3 -I estudio/narrar.py naturezaemcura thais roteiro.txt voz/voz_original.w
 
 ## 17. Em aberto
 
-- **Movimento:** nome da comunidade ("a roda" ou "a família Natureza em Cura") e aprovação dos cinco rituais da casa.
-- **Ofertas e preços:** revisão de preço, busca na escola no valor, aula da família, encontro de mulheres, desenho do Yoga Essencial, abertura da turma de adolescentes, parceria com fisioterapeutas. Entra com o método do Leandro Ladeira.
+- **Encontros de natureza:** formato, frequência, local (casa, cachoeira, mata) e preço da cerimônia de cacau, da imersão de silêncio e do encontro em família.
+- **Ofertas e preços:** revisão de preço, busca na escola no valor, aula de mandala, cerimônia de cacau e imersões, desenho do Yoga Essencial, abertura da turma de adolescentes, parceria com fisioterapeutas. Entra com o método do Leandro Ladeira.
 - **Autorizações:** a aluna de 80 anos e a professora que abriu o yoga em Manhuaçu.
 - **Datas a confirmar:** Reiki 1 em 2015 ou 2016; se a pós em ACT está concluída; a prefeitura (a v3 diz aprovação em 2022, no estágio da faculdade; a conversa de dezembro diz credenciamento em meados de 2023, que é o que está nas peças).
 - **Personas:** validar com os alunos novos; anotar a primeira frase de cada pessoa que chega.
