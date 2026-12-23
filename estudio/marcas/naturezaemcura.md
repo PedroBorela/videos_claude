@@ -112,6 +112,7 @@ Juntos desde 8 de junho de 2022. A história do casal é pública e vira assunto
 | Yoga adolescentes | Thaís | Turma a abrir | R$ 105 · R$ 145 |
 | Colônia de férias (crianças e adolescentes) | Thaís | 4 a 5, quase todos já alunos | Baixo |
 | Mandala | Thaís | Uma vez por mês dentro do Yoga Kids | Vai virar aula própria; preço a definir |
+| Aula experimental | Quem conduz a turma | Qualquer turma | R$ 35, abatidos da primeira mensalidade se a pessoa fechar o mês |
 | Reiki | Allan | Sob procura | R$ 80 a sessão |
 | Curso de reiki | Allan | Por turma | — |
 | Cerimônias e vivências | Especialistas convidados; Allan e Thaís em algumas | Grupo grande de quem já participou, de Manhuaçu e região | Pausadas em 2026 e 2027 |
@@ -124,7 +125,7 @@ Juntos desde 8 de junho de 2022. A história do casal é pública e vira assunto
 
 1. **Presencial na casa:** Yoga Kids, adolescentes, adulto, colônia, reiki, cursos.
 2. **Prefeituras:** o modelo do credenciamento do Allan em Manhuaçu (decide a Secretaria de Saúde com a coordenação da atenção primária); a ideia é levar a Thaís a outras prefeituras.
-3. **Digital, o Yoga Essencial:** online, pela marca Natureza em Cura. É o yoga de autocuidado dos postos de saúde, para dor e tensão, para não depender do presencial. Formato decidido: curso pago uma vez só, não assinatura mensal.
+3. **Digital, o Yoga Essencial:** online, pela marca Natureza em Cura. É o yoga de autocuidado dos postos de saúde, para dor e tensão, para não depender do presencial. Formato decidido: um produto pronto e completo, pago uma vez só (não é assinatura), com tudo o que a pessoa precisa para cuidar de si. Depois vêm atualizações, vendidas à parte (trimestrais, semestrais ou anuais), e mais adiante novos formatos do próprio Yoga Essencial.
 
 ### Agenda
 
@@ -144,7 +145,7 @@ Juntos desde 8 de junho de 2022. A história do casal é pública e vira assunto
 | Personal com grupo de mulheres | Treino em grupo, sempre cheio | Alto |
 | **Natureza em Cura** | Yoga Kids com busca, yoga adulto, reiki | **R$ 105 (1x) · R$ 145 (2x)** |
 
-- **A casa é a mais barata da cidade e a única com yoga infantil e busca na escola.** O público do pilates mede qualidade pelo preço; o preço atual diz o contrário do que a casa entrega. A revisão de preços fica para a parte de ofertas (método do Leandro Ladeira). Hipótese: adulto perto de R$ 150 por uma vez na semana; a busca na escola precisa aparecer no valor do Yoga Kids.
+- **A casa é a mais barata da cidade e a única com yoga infantil e busca na escola.** **Decisão (dezembro de 2026): o preço fica acessível de propósito**, como atração, apostando no alcance do marketing. Mensalidade segue em R$ 105 (1x) e R$ 145 (2x). Como o público do pilates costuma medir qualidade pelo preço, a comunicação carrega o valor que o preço não mostra: formação em psicologia, yoga infantil com busca na escola, o trabalho nos postos de saúde desde 2023. A frase de oferta é "o yoga mais completo da cidade, com o preço mais acessível". A busca na escola aparece como parte do que o Yoga Kids inclui.
 - **A concorrente mais parecida com a Thaís** é a professora de yoga e arte. Diferencia: formação em psicologia, yoga infantil e busca na escola.
 - **O grupo de mulheres do personal vive cheio:** há demanda por encontro só de mulheres.
 
@@ -683,7 +684,7 @@ python3 -I estudio/narrar.py naturezaemcura thais roteiro.txt voz/voz_original.w
 ## 17. Em aberto
 
 - **Encontros de natureza:** formato, frequência, local (casa, cachoeira, mata) e preço da cerimônia de cacau, da imersão de silêncio e do encontro em família.
-- **Ofertas e preços:** revisão de preço, busca na escola no valor, aula de mandala, cerimônia de cacau e imersões, preço e conteúdo do curso Yoga Essencial (pagamento único), abertura da turma de adolescentes, parceria com fisioterapeutas. Entra com o método do Leandro Ladeira.
+- **Ofertas e preços:** quantos alunos por turma para o preço acessível fechar a conta, busca na escola no valor, aula de mandala, cerimônia de cacau e imersões, preço e conteúdo do curso Yoga Essencial (pagamento único) e de quanto tempo de atualização vem incluído, abertura da turma de adolescentes, parceria com fisioterapeutas. Entra com o método do Leandro Ladeira.
 - **Autorizações:** a aluna de 80 anos e a professora que abriu o yoga em Manhuaçu.
 - **Datas a confirmar:** Reiki 1 em 2015 ou 2016; se a pós em ACT está concluída; a prefeitura (a v3 diz aprovação em 2022, no estágio da faculdade; a conversa de dezembro diz credenciamento em meados de 2023, que é o que está nas peças).
 - **Personas:** validar com os alunos novos; anotar a primeira frase de cada pessoa que chega.
