@@ -124,7 +124,7 @@ Juntos desde 8 de junho de 2022. A história do casal é pública e vira assunto
 
 1. **Presencial na casa:** Yoga Kids, adolescentes, adulto, colônia, reiki, cursos.
 2. **Prefeituras:** o modelo do credenciamento do Allan em Manhuaçu (decide a Secretaria de Saúde com a coordenação da atenção primária); a ideia é levar a Thaís a outras prefeituras.
-3. **Digital, o Yoga Essencial:** online, pela marca Natureza em Cura. É o yoga de autocuidado dos postos de saúde, para dor e tensão, para não depender do presencial.
+3. **Digital, o Yoga Essencial:** online, pela marca Natureza em Cura. É o yoga de autocuidado dos postos de saúde, para dor e tensão, para não depender do presencial. Formato decidido: curso pago uma vez só, não assinatura mensal.
 
 ### Agenda
 
@@ -683,7 +683,7 @@ python3 -I estudio/narrar.py naturezaemcura thais roteiro.txt voz/voz_original.w
 ## 17. Em aberto
 
 - **Encontros de natureza:** formato, frequência, local (casa, cachoeira, mata) e preço da cerimônia de cacau, da imersão de silêncio e do encontro em família.
-- **Ofertas e preços:** revisão de preço, busca na escola no valor, aula de mandala, cerimônia de cacau e imersões, desenho do Yoga Essencial, abertura da turma de adolescentes, parceria com fisioterapeutas. Entra com o método do Leandro Ladeira.
+- **Ofertas e preços:** revisão de preço, busca na escola no valor, aula de mandala, cerimônia de cacau e imersões, preço e conteúdo do curso Yoga Essencial (pagamento único), abertura da turma de adolescentes, parceria com fisioterapeutas. Entra com o método do Leandro Ladeira.
 - **Autorizações:** a aluna de 80 anos e a professora que abriu o yoga em Manhuaçu.
 - **Datas a confirmar:** Reiki 1 em 2015 ou 2016; se a pós em ACT está concluída; a prefeitura (a v3 diz aprovação em 2022, no estágio da faculdade; a conversa de dezembro diz credenciamento em meados de 2023, que é o que está nas peças).
 - **Personas:** validar com os alunos novos; anotar a primeira frase de cada pessoa que chega.
