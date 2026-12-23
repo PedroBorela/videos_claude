@@ -689,6 +689,10 @@ python3 -I estudio/narrar.py naturezaemcura thais roteiro.txt voz/voz_original.w
 - **Datas a confirmar:** Reiki 1 em 2015 ou 2016; se a pós em ACT está concluída; a prefeitura (a v3 diz aprovação em 2022, no estágio da faculdade; a conversa de dezembro diz credenciamento em meados de 2023, que é o que está nas peças).
 - **Personas:** validar com os alunos novos; anotar a primeira frase de cada pessoa que chega.
 
+## Calendário
+
+Datas gerais e da casa para 2027: `estudio/marcas/naturezaemcura_calendario_2027.md`.
+
 ## Já produzido
 
 - Onda 1 · semana 1, "Água parada dá dengue, corpo parado dá dor": reel narrado em `natureza_cura_s1/` (peça `natureza_cura_s1` no Estúdio).
